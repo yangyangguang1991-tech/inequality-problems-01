@@ -1,0 +1,6 @@
+Moment, leakage, and gap constants verified.
+Cut dimension 16 four-sets 126 unscaled checksum 178822
+Cut dimension 32 four-sets 126 unscaled checksum 1508629
+Local deletion and leakage inequalities checked on a rational grid.
+Two-sided layer splits 792
+Five-label caps and six-label perfect translations 2688 840

@@ -1,0 +1,26 @@
+locator,section,kind,heading,path,formula_count,role
+S143-00,143,Introduction,An error bound for arbitrary Schmidt spectra,proof.md#s143-00,11,Main
+S143-01,143,Theorem,Theorem 21.1 (Computer-Assisted),proof.md#s143-01,8,Main
+S144-00,144,Study,From complex local unitaries to eight projections,proof.md#s144-00,32,Main
+S145-00,145,Study,Cube symmetries and deletion of a pair,proof.md#s145-00,24,Main
+S146-00,146,Study,Triple correlations with Pauli coefficients,proof.md#s146-00,22,Main
+S147-01,147,Lemma,Lemma 21.3 · Rearrangement and complementation in binary groups,proof.md#s147-01,5,Main
+S147-02,147,Note,Proof,proof.md#s147-02,27,Main
+S148-00,148,Study,The four-point benchmark and elimination at minimum rank,proof.md#s148-00,40,Main
+S149-00,149,Introduction,Two estimates for separated ranks,proof.md#s149-00,40,Main
+S149-01,149,Argument,If $i\ge4$,proof.md#s149-01,9,Main
+S149-02,149,Argument,If $j\ge4$,proof.md#s149-02,9,Main
+S150-00,150,Study,Fifteen ranges across different scales,proof.md#s150-00,15,Main
+S151-00,151,Introduction,Six ranks and fourteen planes on a common scale,proof.md#s151-00,3,Main
+S151-01,151,Argument,Four or five points,proof.md#s151-01,3,Main
+S151-02,151,Argument,At least six points,proof.md#s151-02,31,Main
+S151-03,151,Argument,Finite coverage,proof.md#s151-03,18,Main
+S151-04,151,Argument,Manual verification of old ratios,proof.md#s151-04,9,Main
+S152-00,152,Study,A counterexample to a rank-eight marginal relaxation,proof.md#s152-00,28,Main
+S153-00,153,Introduction,Comparison with published and proposed bounds,proof.md#s153-00,0,Main
+S153-01,153,Argument,General Boundary,proof.md#s153-01,2,Main
+S153-02,153,Note,Reordering and priority,proof.md#s153-02,0,Main
+S153-03,153,Argument,Rank seven and rank eight,proof.md#s153-03,0,Main
+S153-04,153,Argument,Local and global comparisons,proof.md#s153-04,0,Main
+S153-05,153,Note,Complex calculation method,proof.md#s153-05,2,Main
+S153-06,153,Conclusion,Scope of the conclusions,proof.md#s153-06,0,Main

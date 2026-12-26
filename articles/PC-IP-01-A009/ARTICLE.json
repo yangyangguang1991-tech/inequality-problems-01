@@ -1,0 +1,64 @@
+{
+  "id": "PC-IP-01-A009",
+  "title": "Fractional covering costs of graph bodies and polytopes",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Signed covering costs",
+      "identifier": "arXiv 2201.08823#page=6",
+      "url": "https://arxiv.org/pdf/2201.08823#page=6"
+    },
+    {
+      "name": "DOI 10.7146",
+      "identifier": "DOI 10.7146/math.scand.a-10456",
+      "url": "https://doi.org/10.7146/math.scand.a-10456"
+    },
+    {
+      "name": "Jaegil Kim. Minimal volume product near Hanner polytopes",
+      "identifier": "arXiv 1212.2544",
+      "url": "https://arxiv.org/abs/1212.2544"
+    },
+    {
+      "name": "Alon Schejter, illumination of complex convex bodies",
+      "identifier": "hexagonmath.org/2611.00007v1",
+      "url": "https://hexagonmath.org/2611.00007v1"
+    },
+    {
+      "name": "Rotem, Schejter and Slomka, the complex illumination problem",
+      "identifier": "DOI 10.1007/s00493-025-00195-7",
+      "url": "https://doi.org/10.1007/s00493-025-00195-7"
+    },
+    {
+      "name": "Alon Schejter, Counterexamples to the complex illumination conjectures",
+      "identifier": "arXiv 2612.09159",
+      "url": "https://arxiv.org/abs/2612.09159"
+    }
+  ],
+  "summary": "For smooth boundary covers with positive curvature coefficient, the fractional cost has an expansion in even powers to every finite order. The ordinary cost has a periodic correction at the adjusted perimeter. These are boundary estimates.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O009"
+  ],
+  "family_ids": [
+    "PC-IP-01-F003"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-009",
+      "result": "Partial result",
+      "location": "Article and Section 46 and the linked proof index",
+      "note": "Weights in a fractional cover measure multiplicity. A lower bound from a test measure also applies to ordinary covers. Equality in the relaxation needs its own construction."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-009/article.pdf",
+  "tex": "entries/PC-IP-01-009/article.tex"
+}

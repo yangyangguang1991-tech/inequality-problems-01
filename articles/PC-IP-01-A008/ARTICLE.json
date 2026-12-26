@@ -1,0 +1,49 @@
+{
+  "id": "PC-IP-01-A008",
+  "title": "Signed covers of simplices and truncations",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Signed covering costs",
+      "identifier": "arXiv 2201.08823#page=6",
+      "url": "https://arxiv.org/pdf/2201.08823#page=6"
+    },
+    {
+      "name": "Alexey Glazyrin. Covering by homothets and illuminating convex bodies",
+      "identifier": "arXiv 1905.10516#page=8",
+      "url": "https://arxiv.org/pdf/1905.10516#page=8"
+    },
+    {
+      "name": "DOI 10.1007",
+      "identifier": "DOI 10.1007/BF01667407",
+      "url": "https://doi.org/10.1007/BF01667407"
+    }
+  ],
+  "summary": "For fractional covers by reversed simplices the relative error is bounded by a constant divided by the square of the dimension, uniformly over the positive cap up to one. Ordinary covers require a separate estimate. A uniform ratio formula describes cap reductions on the inverse dimension scale.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O008"
+  ],
+  "family_ids": [
+    "PC-IP-01-F003"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-008",
+      "result": "Partial result",
+      "location": "Article, including the section on the effect of a small reduction in the cap, and the local proof index",
+      "note": "The signed-cover question is due to G. Fejes Tóth. Ordinary covers, fractional covers and all-negative covers are treated separately."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-008/article.pdf",
+  "tex": "entries/PC-IP-01-008/article.tex"
+}

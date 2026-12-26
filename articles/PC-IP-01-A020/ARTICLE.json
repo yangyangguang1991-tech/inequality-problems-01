@@ -1,0 +1,50 @@
+{
+  "id": "PC-IP-01-A020",
+  "title": "Stable facets of a homogeneous simplex",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Discrete geometry"
+  ],
+  "sources": [
+    {
+      "name": "Left to Solve, homogeneous nine-simplex",
+      "identifier": "lefttosolve.com / monostable-homogeneous-simplex-dimension-nine",
+      "url": "https://lefttosolve.com/physics/p/monostable-homogeneous-simplex-dimension-nine"
+    },
+    {
+      "name": "Papp, Regős, Domokos and Bozóki, Corollary 6",
+      "identifier": "arXiv 2302.04252#page=5",
+      "url": "https://arxiv.org/pdf/2302.04252#page=5"
+    },
+    {
+      "name": "Papp et al., published article",
+      "identifier": "DOI 10.1016/j.ejor.2023.04.028",
+      "url": "https://doi.org/10.1016/j.ejor.2023.04.028"
+    }
+  ],
+  "summary": "Polarity converts the facet test to the equal-point-mass vertex criterion. The eleven-vertex lower bound excludes dimension nine. An integer construction gives examples from dimension ten on.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O020"
+  ],
+  "family_ids": [
+    "PC-IP-01-F008"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-020",
+      "result": "Proof proposed",
+      "location": "Section 104 and the linked proof index",
+      "note": "The lower bound and tree method are due to Papp, Regős, Domokos and Bozóki. Dawson gave the ten-dimensional construction. The public formalization task has its own criteria."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-020/article.pdf",
+  "tex": "entries/PC-IP-01-020/article.tex"
+}

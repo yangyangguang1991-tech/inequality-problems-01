@@ -1,0 +1,491 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A033}
+\hypersetup{pdftitle={Pauli symmetries of reduced states}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Pauli symmetries of reduced states}
+\paperheading{Question}
+Which symmetries of a reduced state enforce the sorted fourth-moment comparison?\par
+\paperheading{Result and approach}
+Suppose each reduced density matrix commutes with a Pauli string with positive rank in both eigenspaces. For rank eight the split may differ on the two sides. At rank nine the block proof treats both ranks at least two. The final argument includes the one-dimensional split and a bound from the marginal commutator norms.\par
+A Clifford change of coordinates turns the symmetry into a block label. Commuting Pauli terms stay within the blocks whereas anticommuting terms connect them. The proof preserves the complex phases until the block estimates can be combined. Synchronized sign products yield a quadratic estimate in the commutator error at fixed spectral gap. The estimate for nearly split spectra permits a minority of opposite sign products, with a loss controlled by their total squared amplitude.\par
+\paperheading{Scope and attribution}
+The symmetry is imposed on the actual reduced matrix of the competitor. Existence of a symmetric member of the orbit alone is insufficient.\par
+\paperheading{A dimension-free comparison along arcs}
+For a unit vector $\psi$ on a qubit register of dimension $d$, write $a_P=\langle\psi,P\psi\rangle$ for Hermitian Pauli strings and $F_\alpha=d^{-1}\sum_P|a_P|^{2\alpha}$ for real $\alpha>1$. Then\par
+\formula{\left|\arcsin\sqrt{F_\alpha(\psi)}-\arcsin\sqrt{F_\alpha(\phi)}\right|
+\le \sqrt2\,\alpha\arccos|\langle\psi,\phi\rangle|.}
+\textbf{Proof.} Align the global phase and follow the unit-speed great circle between the two vectors. Its tangent is complex-orthogonal to the state. Apply Pauli orthogonality to the pure density matrix and its derivative. With normalized summation $E=d^{-1}\sum_P$ this gives $E a^2=1$, $E a a'=0$, $E(a')^2=2$. Put $F=F_\alpha$. Removing a multiple of $a$ before Cauchy--Schwarz gives\par
+\formula{|F'|=2\alpha |E[(a|a|^{2\alpha-2}-Fa)a']|
+\le 2\alpha\sqrt{2(E|a|^{4\alpha-2}-F^2)}
+\le 2\alpha\sqrt{2F(1-F)} .}
+Integrate the derivative of $\arcsin\sqrt F$. To include the endpoints one may first integrate with denominator $2\sqrt{(F+\epsilon)(1-F+\epsilon)}$, then use dominated convergence for the primitive on $[0,1]$. Since the derivative of squared sine has modulus at most one, the same bound holds for differences of the moments.\par
+\subhead{A commutator test for nearly split simple spectra}
+Assume distinct positive squared Schmidt amplitudes at rank eight or nine. Let $g$ be the minimum gap between distinct numbers in this list augmented by zero. On each side $j$ choose a Pauli $P_j$ and write $\epsilon_j=\|[P_j,\rho_j]\|_F$ for the reduced density matrix $\rho_j$. Pinch by replacing it with $(\rho_j+P_j\rho_j P_j)/2$. Choose an ordered eigenbasis in the Pauli eigenspaces, including choices inside ties. Assume the first eight labels occupy both signs at rank eight, or the first nine occupy each sign at least twice at rank nine, separately on each side.\par
+In that basis restore the original ordered eigenvalues to obtain $\sigma_j$. Of all matrices with the original spectrum this one is nearest to the pinching in Frobenius norm, by the trace rearrangement inequality. Thus $\|\sigma_j-\rho_j\|_F\le\epsilon_j$ by comparing to $\rho_j$ and using the triangle inequality. For the corresponding unit eigenvectors $u_i,v_i$ of positive eigenvalues, expand $(\rho_j-\sigma_j)v_i$ in the original eigenbasis. Its squared norm is at least $g^2(1-|\langle u_i,v_i\rangle|^2)$. Align phases so the squared vector distances are at most twice the terms in parentheses. Summing gives a bound $2\epsilon_j^2/g^2$ for the sum of these distances squared.\par
+Use both restored frames with the original Schmidt amplitudes, obtaining a competitor $\phi$ to which Theorem 29.1 applies. Replacing one frame at a time bounds its vector distance from $\psi$ by $\sqrt2(\epsilon_A+\epsilon_B)/g$. Projective angle is at most $\pi/2$ times this distance. The fourth-moment excess over the sorted value is therefore at most $2\pi(\epsilon_A+\epsilon_B)/g$. This controls near symmetry without assuming the original eigenvectors are exactly block supported.\par
+\paperheading{A quadratic error for synchronized signs}
+Keep the hypotheses of the commutator test. Suppose in addition that the two prescribed signs on the $i$th paired eigenvectors have a product independent of $i$. Put $e=2(\epsilon_A^2+\epsilon_B^2)/g^2$. The fourth-moment excess is at most $20e$. Thus the comparison has a quadratic error as the commutators tend to zero at fixed gap.\par
+\textbf{Proof.} Work with $e<1/20$, since the moment is at most one. In each original Schmidt frame project every vector to its prescribed sign. Write its correct and discarded columns as the matrices $C_j,D_j$, respectively. The squared Frobenius error $e_j=\|D_j\|_F^2$ is at most $2\epsilon_j^2/g^2$ by the aligned vector estimate above. For either sign separately, the Gram matrix of the correct columns is identity minus the Gram matrix of their discarded parts. Its eigenvalues lie in $[1-e_j,1]$. Replace the correct columns by their polar isometry within that sign. The squared singular value losses sum to at most $e_j$, so the Frobenius distance from the correct columns to the orthonormalized columns, summed in squares over both signs and then square rooted, is at most $e_j$. Indeed $1-\sqrt{1-t}\le t$ and the sum of squares is bounded by the square of the sum.\par
+Let $\phi$ be the state in these new frames with the original amplitudes. Theorem 29.1 applies. Project $\psi$ onto the common product sign of $P_A\otimes P_B$ and call the result $x$. In expanding the two frames the single-error terms vanish under this projection. The double-error term has norm at most $\sqrt{e_A e_B}$ by the matrix product bound for the Frobenius norm, and the two correct-frame replacements cost at most $e_A+e_B$. Thus $\|x-\phi\|\le3e/2$ and $\delta=1-\|x\|^2\le3e$.\par
+On the unit ball the fourth moment is Lipschitz with constant eight. Differentiate the product of four expectations and bound each of the eight terms by Hölder, using $d^{-1}\sum_P|\langle u,Pv\rangle|^4\le\|u\|^4\|v\|^4$ from Pauli orthogonality. Hence $F_2(x)\le F_2(\phi)+12e$. For completeness, the leakage from this single Pauli eigenspace costs at most $14\delta^2$. Conjugate the signed Pauli to $Z$ on the first qubit by a Clifford and write the other two vector components as $u,v$ with squared norms $A=1-\delta,\delta$. For each remaining Pauli the identity and $Z$ contributions average to $a^4+6a^2b^2+b^4$ for component expectations $a,b$. The $X,Y$ contributions average to at most $8|\langle u,Pv\rangle|^4$. Summing bounds the increase by $14A^2\delta^2+\delta^4\le14\delta^2$. Combining gives $12e+126e^2\le20e$.\par
+\paperheading{A bound for imperfect sign agreement}
+Keep the hypotheses of the commutator test, without requiring a constant sign product. Group the paired labels by that product. Let $\tau\le1/2$ be the sum of squared amplitudes in the lighter group, and keep $e$ as above. The excess of the original fourth moment over the sorted moment is at most\par
+\formula{200e+100\sqrt{\tau e}.}
+This interpolates between a quadratic error for synchronized signs and a linear error in the commutator norm when the minority weight stays positive.\par
+\textbf{Proof.} We may assume $e<1/20$. Use the same polar correction within each sign. It preserves the prescribed ranks separately on each side. Hence the corrected state $\phi$ still satisfies Theorem 29.1. Write the original coefficient matrix as $(C_A+D_A)\Lambda(C_B+D_B)^\top$ with diagonal amplitude matrix $\Lambda$. The two correct-column matrices have operator norm at most one, by their separate sign blocks. Decompose $\psi-\phi$ into the two single-error terms and a remainder comprising the double error and polar correction. As above this remainder has norm at most $3e/2$. The full single-error sum has norm at most $\sqrt{2e}$ by the Frobenius product bound. Its restriction to minority labels has norm at most $\sqrt{2\tau e}$ by using the restricted diagonal matrix of operator norm at most $\sqrt\tau$.\par
+Let $\phi_0$ be the restriction of $\phi$ to majority labels, with no renormalization. It is fixed by the product Pauli multiplied by its majority sign, and the majority single-error vector is negated by that involution. The differential of the fourth moment at $\phi_0$ vanishes on this vector by Pauli invariance. On the unit ball the differential has norm at most eight and is Lipschitz with constant 56. Indeed two differentiations of the product of eight vector positions give at most $8\cdot7$ terms, each bounded by the product of the vector norms by the same Hölder estimate as above. Work throughout over the real underlying vector space.\par
+Since $\|\phi-\phi_0\|=\sqrt\tau$, Taylor expansion at $\phi$ therefore bounds the excess by\par
+\formula{56\sqrt{2\tau e}+8\sqrt{2\tau e}+12e+
+28(\sqrt{2e}+3e/2)^2 .}
+This is at most the displayed bound for $e<1/20$. For larger errors the claim follows from the unit upper bound on the moment.\par
+\paperheading{A commutator estimate independent of spectral gaps}
+\textbf{Theorem.} Keep the rank and the prescribed sign counts for the two ordered pinched eigenbases in the commutator test. Allow arbitrary multiplicities among the Schmidt weights and arbitrary pairings of the signs. Put $\epsilon=\epsilon_A+\epsilon_B$. The excess of the fourth moment over the sorted value is at most\par
+\formula{70\pi\,\epsilon^{1/3}.}
+In particular the bound is uniform as positive eigenvalues merge or tend to zero. The exponent and constant are only upper estimates.\par
+\textbf{Proof.} If $\epsilon=0$, the reduced states already have the required symmetry and the sign counts give the required support ranks. For $\epsilon\ge1$ use the unit bound. Otherwise put $h=\epsilon^{2/3}$, and sort the $r\le9$ positive weights together with zero. Make consecutive clusters, cutting at every gap strictly greater than $h$. Each cluster has diameter at most $rh$. The cluster containing zero will be treated separately.\par
+As in the earlier argument, restore the original ordered eigenvalues in the pinched bases to get $\sigma_j$, at Frobenius distance at most $\epsilon_j$ from $\rho_j$. The trace rearrangement argument allows ties. On each side use complete eigenbases $u_i,v_k$ for these two matrices in that order, with common eigenvalue list $\lambda_i$ padded by zeros. The original positive frames are paired Schmidt frames. Expanding the squared norm gives\par
+\formula{\sum_{i,k}(\lambda_i-\lambda_k)^2|\langle u_i,v_k\rangle|^2
+=\|\rho_j-\sigma_j\|_F^2 .}
+For every cluster away from zero project the original columns into the corresponding restored subspace. The total squared projection error is at most $\epsilon_j^2/h^2$. Within each such subspace take the nearest orthonormal frame to the projected columns. If the singular values of the projection of a frame are $s_i$, the squared distance of the resulting frame from the original one is $2\sum(1-s_i)\le2\sum(1-s_i^2)$ by polar decomposition, with any orthogonal completion on a null space. Thus across these clusters the sum of squared frame distances is at most $2\epsilon_j^2/h^2$. The frames on the two sides may be rotated independently.\par
+Replace the positive weights within each cluster by their mean, including only positive indices in the cluster of zero. Let the new amplitudes be their square roots. The change in amplitude norm is at most $r\sqrt h$ since $(\sqrt x-\sqrt y)^2\le|x-y|$. In the new state use the corrected frames away from zero. For the positive indices grouped with zero use the prescribed pinched basis vectors themselves. Their total weight is at most $r^2h$. Replacing this entire part of the vector costs at most $2r\sqrt h$. Changing the other frames one side at a time costs at most $\sqrt2\,\epsilon/h$, by orthogonality on the other side. The total distance from the original competitor is at most $3r\sqrt h+\sqrt2\,\epsilon/h$.\par
+The new reductions are scalar on each selected cluster subspace. These subspaces are sums of Pauli eigenspaces restricted to the selected basis vectors. Hence both reductions commute with the prescribed Paulis and the rank counts are unchanged. The exact comparison of Theorem 29.1 applies with the new amplitudes. Its sorted state is within $r\sqrt h$ of the original sorted state. Along either change the fourth moment varies by at most $\pi\sqrt2$ times vector distance by the arc estimate. Summing gives the displayed bound since $\sqrt2(4r+\sqrt2)<70$. No individual eigenvector has to be tracked across a vanishing gap.\par
+\paperheading{A square-root estimate with merging weights}
+Under exactly the preceding sign-count hypotheses the excess is at most\par
+\formula{35\pi\sqrt{\epsilon}.}
+The estimate is uniform in the register dimensions. The square root comes from clustering the amplitudes and measuring the change of each frame with its Schmidt weights.\par
+\textbf{Proof.} The cases $\epsilon=0$ and $\epsilon\ge1$ follow as before. Put $h=\sqrt{\epsilon}/9$ and repeat the clustering with $\sqrt{\lambda_i}$ in place of $\lambda_i$. For indices in different clusters,\par
+\formula{(\lambda_i-\lambda_k)^2
+\ge h^2(\sqrt{\lambda_i}+\sqrt{\lambda_k})^2\ge h^2\lambda_i .}
+On side $j$, let $P$ denote the projection onto a restored cluster space away from zero and let $U$ have as columns the original vectors of this cluster. In the polar decomposition $PU=V G^{1/2}$ with $G=U^*PU$, complete $V$ isometrically in the restored space if necessary. Then $U^*V=G^{1/2}$ even on the null space, since $V$ has range in the restored cluster space and $V^*PU=G^{1/2}$. Thus for the diagonal matrix $\Lambda$ of the original weights in this cluster,\par
+\formula{\|(U-V)\Lambda^{1/2}\|_F^2
+=2\operatorname{tr}\Lambda(I-G^{1/2})
+\le2\operatorname{tr}\Lambda(I-G).}
+No commutativity of $\Lambda$ with $G$ is needed. Summing over the clusters and using the squared-distance identity above bounds the total by $2\epsilon_j^2/h^2$. With the original amplitudes change the frames on the two sides in succession. The other side remains orthonormal at each step, so the combined cost in vector norm is at most $\sqrt2\,\epsilon/h$.\par
+The zero cluster has positive amplitudes at most $rh$. Moving the corresponding columns to the prescribed basis on both sides costs at most $2r^{3/2}h$ in vector norm by the triangle inequality. Finally equalize positive weights within every cluster, keeping the sum of the weights fixed in each. Each new amplitude lies between the old extremes, and the change in the amplitude list is at most $r^{3/2}h$ in Euclidean norm. This last cost also bounds the change of the sorted reference. Apply the same exact commuting comparison to these frames and averaged weights. The resulting excess is at most\par
+\formula{\pi\sqrt2\,(4r^{3/2}h+\sqrt2\,\epsilon/h)
+\le\pi(12\sqrt2+18)\sqrt\epsilon<35\pi\sqrt\epsilon.}
+This argument permits independent changes in the two frames within each cluster. It requires no synchronized sign choice.\par
+
+\paperheading{An adaptive estimate using individual spectral gaps}
+The excess under the same sign-count hypotheses is bounded by $23\pi\sqrt\epsilon$. More precisely the bound below can be minimized over partitions of the ordered list of distinct amplitudes into consecutive clusters, including zero in the list. A cluster may be the whole list. Tied amplitudes are never separated.\par
+For each positive index outside the zero cluster let $P_{ij}$ be the orthogonal projection onto its restored cluster on side $j$, and $u_{ij}$ its original unit vector. Let $m_0$ be the total weight in the zero cluster. Let $B$ be the Euclidean change in the amplitude list when positive weights in each cluster are averaged as above. Put\par
+\formula{L_j^2=\sum_{i\ {\rm outside\ the\ zero\ cluster}}
+\lambda_i\|(I-P_{ij})u_{ij}\|^2.}
+Then the excess is bounded by\par
+\formula{\pi\sqrt2\big(\sqrt2(L_A+L_B)+\sqrt{2m_0}+2B\big).}
+If only the weights and the two perturbation norms are known, one can use $L_j\le\epsilon_j\max_i\sqrt{\lambda_i}/g_i$ over these indices, with $g_i$ the least distance in weight from $\lambda_i$ to a weight outside its cluster. Use zero for an empty maximum. This follows by retaining just the indicated cross-cluster terms in the squared-distance identity.\par
+\textbf{Proof.} On the clusters away from zero apply the weighted polar estimate separately on the two sides, changing the corresponding part of the joint vector by at most $\sqrt2(L_A+L_B)$. In the zero cluster use the prescribed restored columns with the original weights. Choose their phases so that the inner product of the old and new parts on this cluster is nonnegative. This is allowed because the symmetry comparison only fixes the two reduced states. Both parts have squared norm $m_0$, so the change costs at most $\sqrt{2m_0}$. The triangle inequality applies to these differences even though an intermediate sum need not be a Schmidt decomposition. The restored frames together are orthonormal on each side. Changing the amplitudes and changing the reference each cost $B$. Apply the same moment continuity bound as above.\par
+For the uniform constant use the cut rule with amplitude gap $h=\sqrt\epsilon/6$ when $\epsilon>0$. Then $L_j\le\epsilon_j/h$ and $m_0\le h^2\sum_{k=1}^9 k^2=285h^2$. In a cluster of $l$ positive entries let $a$ and $b$ denote their arithmetic and quadratic means in amplitude. Its contribution to $B^2$ is $2lb(b-a)\le2l(b^2-a^2)$. The variance is at most $(l^2-1)h^2/12$, by the pairwise variance formula and the distance bound $|i-k|h$ within the cluster. Summing gives $B^2\le120h^2$ since the total rank is at most nine. Thus $\sqrt{2m_0}+2B<46h$. Finally $\sqrt2(6\sqrt2+46/6)<23$. The exact commuting case handles $\epsilon=0$.\par
+
+\paperheading{A two-thirds power under synchronization after clustering}
+A sign test on subspaces can replace a lower bound on all the positive spectral gaps. Let $\ell>0$ be the smallest positive squared amplitude, $r=8$ or $9$ the rank and $\epsilon=\epsilon_A+\epsilon_B$. Cluster the positive squared amplitudes at any gap threshold $0<h<\ell$, cutting wherever the gap is strictly greater than $h$. Use the restored spectral subspaces on both sides, with the same rank and sign counts as in the preceding test. Assume the following condition only at the chosen scale.\par
+In each cluster, let $U_A,U_B$ be the paired original frames. On the respective sides choose the polar isometries $V_A,V_B$ of their projections into the restored cluster spaces, as above. Write $S_j=V_j^*P_jV_j$ for the sign operators in these coordinate spaces. Require, for one common $\xi\in\{1,-1\}$,\par
+\formula{S_B=\xi\,\overline{S_A}}
+in every cluster. At a singular polar factor existence of such completions suffices. The bar is entrywise conjugation in the paired Schmidt coordinates. No separation of two distinct weights in a single cluster is required.\par
+Then the excess is at most\par
+\formula{8 r^{3/2} h/\sqrt{\ell}+40\epsilon^2/h^2.}
+In particular $h=\epsilon^{2/3}<\ell$ gives the stated power for fixed positive lower weight when the sign test holds at this scale. Arbitrary relative sign rotations are outside this assertion.\par
+\textbf{Proof.} Equalize the squared amplitudes to their mean in each cluster. The change in each amplitude is bounded by $rh/(2\sqrt{\ell})$ by the difference of squares. The change of the state and of the sorted reference therefore costs at most $8r^{3/2}h/\sqrt\ell$ in their moment difference, by the unit-ball Lipschitz inequality above.\par
+Diagonalize $S_A$ by a unitary $W$ in each cluster. Rotate both original and both polar frames on the first side by $W$ and on the second by its complex conjugate. The equalized state is unchanged since $W(\overline W)^\top=I$. The rotated polar columns have individual signs whose paired products equal $\xi$, since each restored subspace is invariant. The total squared distance of original to polar columns is at most $2(\epsilon_A^2+\epsilon_B^2)/h^2$ by the cross-cluster sum and polar bound, including the padded zero eigenspaces in that sum. Rotation preserves this cost. Projection of each rotated original column onto the indicated sign therefore discards squared norm totaling at most this same quantity.\par
+Use the proof of the synchronized quadratic estimate with that last quantity in place of $e$. Its small-error part uses only the discarded squared norms, the common product sign and the preserved ranks on each side. Equal weights inside a cluster do not alter these counts. When the quantity is at least $1/20$, the bound by twenty times the quantity is automatic. This gives the second term and proves the claim. The hypothesis is invariant under simultaneous changes of paired coordinates within exact ties when the polar completions are transported with them.\par
+
+\paperheading{An estimate for approximate synchronization}
+In the cluster argument define\par
+\formula{\omega^2=\min_{\xi=\pm1}
+\sum_{\rm clusters}\|S_B-\xi\overline{S_A}\|_F^2}
+for the chosen polar completions. The same estimates on ranks and sign counts give a bound on the excess of\par
+\formula{8r^{3/2}h/\sqrt\ell+
+20\left(\sqrt2\,\epsilon/h+\omega/2\right)^2 .}
+In particular an error $\omega=O(\epsilon^{1/3})$ permits the two-thirds exponent when $h=\epsilon^{2/3}<\ell$. Exact synchronization is unnecessary.\par
+\textbf{Proof.} Take the minimizing common sign. If the squared quantity in parentheses is at least $1/20$ the bound is automatic. Otherwise $\omega<2$. In each cluster the two Hermitian involutions $S_B$ and $\xi\overline{S_A}$ must have the same positive multiplicity. A difference in multiplicities would give a unit vector in the positive subspace of one and the negative subspace of the other, forcing norm difference at least two. Thus the desired signs preserve the prescribed counts.\par
+After equalization and the conjugate rotations of the preceding proof, assign signs using the diagonalized first involution and the common product sign. On the first side the rotated polar columns have exactly the desired signs. On the second side their total wrong-sign squared norm is $\omega^2/4$, by applying the projections $(I-\sigma P_B)/2$ column by column with the prescribed signs $\sigma$. This uses invariance of the restored cluster space. The concatenated frame distance from the original rotated columns to these polar columns is at most $\sqrt2\,\epsilon/h$. Projecting onto the unwanted signs and using the triangle inequality gives the displayed squared quantity as the new discarded mass. The synchronized quadratic argument now applies to those assigned signs. The cost of equalizing the weights is unchanged.\par
+
+\paperheading{Choosing both sign bases together}
+There is a sharp expression for the minimum discarded polar mass before charging the rotation from the original frames. In each cluster set $S=S_A$, $T=\xi\overline{S_B}$ with the same common sign $\xi$ as above. Let $\lambda_j$ run over the eigenvalues of $(S-T)^2$ in all clusters, with multiplicities. Put\par
+\formula{e_*=\sum_j(1-\sqrt{1-\lambda_j/4}).}
+The preceding bound on the excess holds with $\sqrt{e_*}$ in place of $\omega/2$. If $\omega<2$, then\par
+\formula{e_*\le\frac{\omega^2}{4(1+\sqrt{1-\omega^2/4})}.}
+Thus for small mismatch the sign contribution alone has at most half the previous leading squared cost.\par
+\textbf{Proof.} Within each equalized cluster choose an orthonormal basis $u_j$ and signs $\sigma_j$ on side one and the conjugate basis with signs $\xi\sigma_j$ on side two. The two wrong-sign squared norms for a column add to\par
+\formula{1-\sigma_j\langle u_j,(S+T)u_j\rangle/2 .}
+The sum of the absolute diagonal entries of a Hermitian matrix is at most its trace norm by spectral decomposition, with equality in an eigenbasis. Thus the minimum without prescribed counts is the cluster dimension minus half the trace norm of $S+T$. Since $(S+T)^2=4I-(S-T)^2$, summing gives $e_*$. Rationalizing the square roots and using $\sum_j\lambda_j=\omega^2$ gives the stated inequality.\par
+Use the minimizing basis and transport the paired original frames as before. If the squared total bound $(\sqrt2\,\epsilon/h+\sqrt{e_*})^2$ is at least $1/20$, the claimed estimate is automatic. Otherwise $e_*<1$. In each cluster a mismatch between an assigned sign count and the rank of the corresponding sign projection costs at least one unit of discarded mass on that side, by the trace bound for two projections. Hence the assignments have the required counts on both sides. The triangle inequality and synchronized quadratic estimate complete the proof. This argument does not assert that the unconstrained minimum has the correct counts for large mismatch.\par
+
+\paperheading{Direct optimization with sign counts}
+There is a test on the original Schmidt frames requiring neither a polar completion of a cluster nor an a priori commutator estimate. Take rank $r=8$ or $9$ and choose any consecutive partition of the positive amplitudes. Replace each amplitude in a cluster by the quadratic mean there. Write $B$ for the Euclidean distance from the original amplitude vector to this normalized replacement. For chosen local Paulis $P_A,P_B$ and a common sign $\xi$, use the original paired frames to define a Hermitian matrix $H$ on each cluster.\par
+\formula{H=U_A^*P_AU_A+\xi\,\overline{U_B^*P_BU_B}.}
+Collect all their eigenvalues in decreasing order $\lambda_1,\ldots,\lambda_r$, retaining multiplicities. Define\par
+\formula{e_\xi=\min_{m_0\le m\le r-m_0}
+\left(r+\frac12\sum_{i=1}^r\lambda_i-\sum_{i=1}^m\lambda_i\right),
+\qquad
+m_0=\begin{cases}1&r=8,\\2&r=9.\end{cases}}
+The minimum is over integers. The excess over the sorted fourth moment is at most\par
+\formula{16B+20\min_{\xi=\pm1} e_\xi .}
+One may minimize this expression over the partitions, paired Schmidt frames and local Paulis. The sign cost is exact for conjugate rotations within the chosen clusters.\par
+\textbf{Proof.} Equalization preserves the norm and the ordering of the amplitudes. It costs at most $8B$ for the moment of the state and the same for the sorted reference by the preceding Lipschitz estimate. Conjugate rotations in each cluster now leave the state unchanged. A rotated column indexed by a unit vector $u$ in the cluster and assigned signs $\sigma,\xi\sigma$ loses total squared norm $1-\sigma\langle u,Hu\rangle/2$ when projecting the two original columns. For $m$ positive first signs, the second positive count is $m$ or $r-m$. Both count restrictions are therefore precisely the displayed interval.\par
+The sum of the diagonal entries selected for the first positive signs is bounded by the sum of the largest $m$ eigenvalues of the direct sum. In an eigenbasis the selection weights lie in $[0,1]$ and sum to $m$. The bound is attained by diagonalizing each cluster separately and assigning positive signs to the largest $m$ eigenvalues across clusters, breaking ties arbitrarily. This gives the asserted exact discarded mass, even though the compressions need not be involutions. For mass below $1/20$ the synchronized quadratic argument applies directly to the rotated original columns with these counts. The small discarded mass guarantees full column rank after projection within each sign, since the squared operator norm of the discarded part is less than one. For larger mass the unit bound suffices. No assertion of small mass for arbitrary frames is needed.\par
+
+\paperheading{Pinching the amplitude matrix instead of merging clusters}
+For the same ranks, sign counts and common sign $\xi$, form $H$ on the entire positive Schmidt space by the preceding formula and let $D$ be the diagonal matrix of the ordered positive amplitudes, $\|D\|_F=1$. Let $\Pi$ be any orthogonal projection of allowed rank $m$. Set\par
+\formula{e=r+\operatorname{tr}(H)/2-\operatorname{tr}(\Pi H),\qquad
+y=\|[\Pi,D]\|_F^2 .}
+Then the excess over the sorted fourth moment is bounded above by\par
+\formula{16\sqrt{2-2\sqrt{1-y}}+20e .}
+This bound has no partition parameter. It charges only the mixing of opposite sign spaces.\par
+\textbf{Proof.} Let $D_0=\Pi D\Pi+(I-\Pi)D(I-\Pi)$. It is positive definite and $\|D-D_0\|_F^2=y$, by writing both differences in two blocks. Thus $\|D_0\|_F=\sqrt{1-y}>0$. In the paired frames replace the coefficient matrix by $D_0/\|D_0\|_F$. The state changes in norm by exactly $\sqrt{2-2\sqrt{1-y}}$ since pinching is an orthogonal projection for the Frobenius inner product. The sorted amplitude vector changes by at most this amount by trace rearrangement. These two changes give the first term by the two Lipschitz comparisons.\par
+Diagonalize the replacement within the two blocks, with conjugate changes on the opposite frame. Assign the first positive signs on the range of $\Pi$ and the second signs by $\xi$. The total discarded mass is exactly $e$ by taking the two block traces, independently of the bases chosen there. The preceding synchronized sign estimate gives the second term, with the unit bound covering $e\ge1/20$.\par
+Take in particular the projection onto the largest $m$ eigenvalues of $H$. If $e<1/20$ the sign separation is automatic:\par
+\formula{\lambda_m-\lambda_{m+1}\ge4-2e,\qquad
+\sqrt y\le\frac{\|[H,D]\|_F}{4-2e}.}
+Indeed $2e$ is the sum of the nonnegative deficiencies $2-\lambda_i$ on the first block and $2+\lambda_i$ on the second, since $\|H\|_{\rm op}\le2$. Their sum controls the two boundary terms together. In an eigenbasis of $H$ each cross-block entry of the commutator is the corresponding entry of $D$ times an eigenvalue difference at least $4-2e$ in absolute value. This proves the second inequality. The gap used here is a consequence of small discarded sign mass. There is no lower bound on gaps between Schmidt amplitudes.\par
+
+\paperheading{Fourth-power loss for exact sign frames}
+Keep the pinching notation and all rank and sign counts. The excess over the sorted fourth moment is at most\par
+\formula{12e+8\sqrt{2ey}+14(\sqrt y+2\sqrt e)^4 .}
+In particular, if the sign projections are exact, the bound is $14y^2$. The gain comes from leaving the pinched amplitude matrix unnormalized.\par
+\subhead{A comparison for the sorted amplitudes}
+We use \href{https://openquantumproblems.com/p/E27}{Wang's eighth-root inequality and Nistal's relabeling comparison} at order two. Here are direct arguments for the needed forms. On unnormalized vectors set $N(x)=F_2(x)^{1/8}$ using the homogeneous degree-eight formula. With $d$ the full dimension, put $R_x=(xx^*)^{\otimes2}$ and let $\mathcal T$ average conjugation by $P^{\otimes2}$ over the Hermitian Pauli labels. This is an orthogonal projection in Hilbert-Schmidt space since phases cancel in conjugation and labels form a group modulo phases. Consequently\par
+\formula{\begin{aligned}
+d^{-1}\sum_P|\langle x,Py\rangle|^4
+&=d\langle\mathcal T(R_x),\mathcal T(R_y)\rangle\\
+&\le N(x)^4 N(y)^4 .
+\end{aligned}}
+Use the triangle inequality for the fourth-power sum on the four terms in $\langle x+y,P(x+y)\rangle$. It gives $N(x+y)^2\le(N(x)+N(y))^2$. Homogeneity and the identity Pauli show that $N$ is a norm.\par
+For paired computational labels, pad the amplitude list $v$ with zeros to the smaller register size. Extra fixed zero qubits have moment one. The fourth moment is\par
+\formula{\sum_{x,u_1,u_2,u_3}\ \prod_{\eta\in\{0,1\}^3}
+v_{x+\sum_i\eta_i u_i}}
+over the binary label space. Indeed the displacements on the two sides must agree. Summing their phase characters in the fourth power forces the four starting labels to sum to zero. They then form the ordered parallelogram $x,x+u_1,x+u_2,x+u_1+u_2$ with common displacement $u_3$. The phase sum cancels the ambient normalization.\par
+For any nonzero direction pair the labels differing by that direction. Take representatives with bit zero in the highest changed position, a complementary subspace. Keep each pair mean and replace its half-difference by its absolute value, putting the larger amplitude first. This does not decrease the displayed sum. Indeed fix the four projected labels $x,u_1,u_2,u_3$ in the complement and average over their four free bits. In each factor the signed difference is multiplied by a character of these bits. Each product of characters averages to zero or one. Pair means are nonnegative, so taking absolute values of all differences can only increase the expansion. If any two entries are inverted in binary numerical order use their difference as the direction. Each effective step increases the list lexicographically and only finitely many permutations exist. Thus the sorted list is maximal.\par
+It follows that the sorted moment for the eigenvalues of $D_0$ is at most the original sorted moment. Indeed diagonalize $D_0$ in its two blocks. Its eigenvalues are the diagonal entries of $D$ in that basis, a doubly stochastic mixture of the original amplitudes. Such a matrix is a convex combination of permutation matrices. For completeness its positive support contains a perfect matching by Hall's condition, since the row sums on any subset cannot exceed the number of neighboring columns. Subtract the minimum entry along a matching times its permutation and renormalize the remainder if nonzero. The number of positive entries decreases. Convexity of the norm and the sorting comparison give the conclusion.\par
+\subhead{The two parity components}
+It suffices to work at $e<1/20$, since otherwise $12e+14(2\sqrt e)^4\ge1$. Work in a basis adapted to $\Pi$, with conjugate basis change on the other frame. Here $D$ denotes the transformed matrix and $D_1=D-D_0$ is off the two diagonal blocks, with $\|D_1\|_F=\sqrt y$. Project the columns onto their assigned signs, giving $C_A,C_B$ and remainders $W_A,W_B$. The assigned sign products are $\xi$. Write $e_j=\|W_j\|_F^2$, so $e_A+e_B=e$. The $C_j$ are contractions. Correcting each sign block by its polar isometry gives frames $V_j$ with $\|C_j-V_j\|_F\le e_j$. Indeed within each sign the Gram deficiency is positive of trace equal to its discarded mass, and $1-\sqrt{1-t}\le t$ on $[0,1]$.\par
+The component of sign product $\xi$ is\par
+\formula{\begin{aligned}
+x_+={}&C_A D_0 C_B^\top+W_A D_0 W_B^\top\\
+&+W_A D_1 C_B^\top+C_A D_1 W_B^\top .
+\end{aligned}}
+It differs from $\phi=V_A D_0 V_B^\top$ in norm by at most $e+e/2+\sqrt{2ey}$, bounding the two polar changes, the double error and the two mixed terms respectively. The other component has norm at most $\sqrt y+\sqrt{2e}+e\sqrt y/2\le\sqrt y+2\sqrt e$, by the same expansion with the two blocks exchanged. Diagonalization within the blocks shows that $\phi$ satisfies the sign-count comparison after normalization. By homogeneity its moment is bounded by the sorted moment for $D_0$, hence by that for $D$. Apply the unit-ball Lipschitz constant eight to $x_+$ and $\phi$, and the single-Pauli leakage bound to the fourth power of the other component norm. This proves the estimate.\par
+\paperheading{An external rank-eight theorem and its scope}
+The \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{rank-eight preprint by Saturnboots} states optimality at order two on arbitrary qubit registers for Schmidt rank at most eight. In its notation $p_i=\mu_i^2$, padding the amplitudes to eight, the optimal fourth moment is\par
+\formula{7\left(\sum_i p_i^2\right)^2-6\sum_i p_i^4+
+168\sum_{I\in\mathcal P}\prod_{i\in I}p_i+
+1344\prod_i\mu_i ,}
+where $\mathcal P$ consists of the fourteen four-subsets of the first eight binary labels with sum zero. This statement includes arbitrary zero padding of the local registers. It subsumes the value comparison for rank eight under additional support or spectral assumptions. It gives neither a general rank-nine theorem nor a comparison at noninteger orders.\par
+The \href{https://openquantumproblems.com/p/E27}{E27 catalogue} distinguishes this AI-written preprint from Kang's two-register result in local dimensions at most eight. The preprint uses Sierant's sector and occupation bounds and Xiao's two-probe method. Its Sections 3 and 4--16 address different inequalities. The determinant correction alone is insufficient because the weighted plane term may have a positive excess. The companion Rank-Eight-Proof.pdf reconstructs the complete value argument and gives a separate proof of the equality orbit. The restricted comparisons retain their own hypotheses.\par
+
+\paperheading{Consequences of the unrestricted rank-eight comparison}
+The support comparison at rank eight needs no commuting symmetry on either side. At rank nine the perturbative comparison in the companion allows the two frames to start in arbitrary positions, without an assumed decomposition into sign blocks.\par
+The accompanying \textit{proof and equality cases} give a self-contained verification of the order-two theorem of \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{Saturnboots}. The file Rank-Eight-Proof.pdf also contains the quantitative comparison, the equality argument and a separate rank-nine result. The rank-nine condition uses amplitudes proportional to a unit eight-vector followed by a positive entry at most $10^{-7}$ times the product of its eight coordinates. General rank nine remains open.\par
+
+\paperheading{Independent Pauli splittings and a bound from commutator norms}
+For the order-two moment the following strengthens the rank-nine result. Throughout this section a nontrivial splitting of a density matrix means a commuting Hermitian Pauli with positive rank on both signs. A scalar action on the support is excluded.\par
+\textbf{Theorem.} At rank nine the ordered value is an upper bound if each reduced density has a nontrivial splitting. The two positive ranks may be one and eight. The signs and the ranks on opposite sides need not agree. The bound is attained in the class by the ordered state. Through rank eight no splitting is necessary.\par
+There is also an estimate without sign choices or a spectral gap. For a reduced density $C$ in dimension $D$ write $\epsilon_a=\|[W_a,C]\|_F$ for the entire list of Hermitian Pauli commutator norms, including the identity. For each nonzero label $b$ define\par
+\formula{m_b=\left(-\frac1{2D}\sum_a(-1)^{[a,b]}\epsilon_a^2\right)^{1/2},
+\qquad
+\eta(C)=\min_{b\ne0,\ m_b<1}\frac{\epsilon_b}{1-m_b}.}
+The bracket in the sign is the binary symplectic form. This is a function of the commutator norms alone. For a rank-nine state $\psi$ with marginals $C_A,C_B$ one has\par
+\formula{F(\psi)-F_{\rm CB}
+\le 4\,18^{1/4}\left(\sqrt{\eta(C_A)}+\sqrt{\eta(C_B)}\right).}
+The estimate is uniform in both register sizes. It does not assert that one unqualified small commutator is sufficient. In particular the minimum excludes an unused ancillary bit acting by a scalar. At zero it recovers exactly the hypothesis of the splitting theorem on the corresponding side.\par
+\subhead{Reduction to one marginal at a time}
+For a trace-one positive matrix $C$ write $G(C)$ here for the moment of the unit vector with coefficient matrix $\sqrt C$. Section 1 of the \textit{companion proof} gives\par
+\formula{F(\psi)\le\frac{G(C_A)+G(C_B)}2 .}
+Indeed the two fourth tensor sums pair by the trace inner product after transposition. Apply twice the inner product bound by the sum of squared norms. Each squared norm is the moment of the frame paired with its conjugate, hence the value at the specified square root. This works for repeated eigenvalues and different register sizes.\par
+For a commuting split with both ranks at least two apply \textit{the block comparison} to that conjugate pair. For the remaining split let $z$ span the one-dimensional part of the support and let $R$ be the other eigenspace within the support. The fourth exterior action of the splitting Pauli is minus the identity on $z\wedge\Lambda^3 R$. The invariant projection therefore vanishes there. Terms with two copies of $z$ vanish identically. This is exactly condition (L) in Section 17 of the companion, also on the conjugate side. Thus $G(C)\le F_{\rm CB}$ for either kind of split. The ordered state has a splitting by the fourth binary coordinate. This proves the exact assertion.\par
+\subhead{Detecting a nontrivial action}
+With $c_b=\operatorname{tr}(W_b C)$, orthogonality and conjugation give\par
+\formula{\epsilon_a^2=2\operatorname{tr}C^2-\frac2D\sum_b(-1)^{[a,b]}c_b^2 .}
+Character orthogonality over all $D^2$ labels yields $m_b=|c_b|$ for $b\ne0$. In particular the square root is real. The smaller of the two sign masses is $(1-m_b)/2$. The minimum exists since two anticommuting Paulis cannot both have deterministic signs in one state. It vanishes precisely when some commuting Pauli has both sign masses positive.\par
+\subhead{Restoring the spectrum and taking the square root}
+Fix a minimizing Pauli $W_b$. In an ordered eigenbasis of $(C+W_b C W_b)/2$ respecting its two signs, restore the original eigenvalues of $C$, including zeros, to obtain $S$. By nearest-point trace rearrangement as in the simple-spectrum test,\par
+\formula{\|S-C\|_F\le\epsilon_b,\qquad
+\|S-C\|_1\le\sqrt{18}\,\epsilon_b .}
+Here the second norm is the trace norm. The difference has rank at most eighteen. If all positive eigenvalues of $S$ have the same sign space, the opposite projection gives\par
+\formula{(1-m_b)/2\le\|S-C\|_1\le\sqrt{18}\,\epsilon_b .}
+Then $8\,18^{1/4}\sqrt{\eta(C)}\ge1$, which bounds the single-frame excess trivially.\par
+Otherwise $S$ has a nontrivial splitting and the exact assertion applies to $G(S)$. We include the square-root estimate to keep track of the norm convention. Put $A=\sqrt C$, $B=\sqrt S$ and $E=A-B$. For an orthonormal eigenbasis of $E$ with eigenvalues $e_i$, the diagonal entries of $C-S=AE+EB$ equal $e_i(A_{ii}+B_{ii})$. Their absolute sum dominates $\sum_i e_i^2$, since $A,B$ are positive semidefinite. This proves the Powers–Strømer inequality in the needed case,\par
+\formula{\|\sqrt C-\sqrt S\|_F^2\le\|C-S\|_1 .}
+For two normalized vectors with Pauli expectation lists $a,b$, the fourth moments differ by at most eight times the vector distance. In fact $|a_j^4-b_j^4|\le 2|a_j-b_j|(|a_j|+|b_j|)$. The normalized Euclidean norm of each list is one and that of the difference is the Frobenius distance between the pure densities, at most twice the vector distance. The normalization here divides the sum of squares by the Hilbert dimension. Applying this to the vectorized square roots gives\par
+\formula{G(C)-F_{\rm CB}\le8\,18^{1/4}\sqrt{\epsilon_b}
+\le8\,18^{1/4}\sqrt{\eta(C)} .}
+Combining the two independent bounds proves the result. In the earlier setting where the nine restored slots meet both signs on each side one can simply use $\epsilon_b$ on each side, with no divisor. No synchronized ordering of eigenvectors across the two sides occurs in this argument.\par
+\paperheading{The two smallest amplitudes at rank nine}
+Sections 15 to 45 of the \textit{companion proof} give a stronger sufficient condition independent of the size of the first seven amplitudes. Let $t$ be the ninth amplitude and $\nu_7$ the eighth, in decreasing order. The ordered state maximizes the order-two moment if $3342t^2\le1907\nu_7^2$. Section 45 proves this uniform bound. The same comparison holds at every last ratio when amplitudes two through eight coincide. There is no gap requirement if each support contains an eight-dimensional stabilizer code. In these cases the maximizing states form one local Clifford orbit up to phase. Arbitrary rank nine is unresolved here.\par
+\paperheading{Scope of the one-dimensional splitting argument}
+The split with dimensions one and eight proves the ordered upper bound. The positive loss asserted for certain unbalanced splits in Theorem 29.1 applies only to the rows of the table there. Extending that loss to every one-dimensional split at rank nine would be false. The ordered representative itself has such a split and attains the ordered value. In fact for the one-dimensional sector the stronger conclusion of the companion applies if both sides have this property, with no condition on which Schmidt coefficient the isolated vector carries. The argument uses the isolated line as a subspace of the support. It is invariant under a change of eigenbasis within repeated eigenvalues.\par
+There is a convenient direct estimate in the notation of the commutator theorem. Denote by $s$ the smaller of the two sign masses for the chosen Pauli and put $E=\|[C,W_b]\|_F$. If $\sqrt{18}E<s$, the spectrum-restored matrix must retain both signs. The excess for this marginal is then at most $8\,18^{1/4}\sqrt{E}$. If both marginals meet this test one takes the average. Here $s=(1-m_b)/2$ is recoverable from the full list. Alternatively, for a fixed Pauli, continuity of the two off-diagonal blocks gives the same conclusion whenever the displayed test holds.\par
+For clarity, the fourth-power Lipschitz step only needs the inequality\par
+\formula{|x^4-y^4|\le 2|x-y|(|x|+|y|),\qquad |x|,|y|\le1 .}
+Pauli orthogonality gives norm one to the expectation lists in the normalization of the proof. The pure-state density difference has Frobenius norm at most twice the vector difference. This gives the factor eight for one marginal. A bound on a single commutator without a sign-mass requirement would permit an unused ancillary qubit, so no inference about an unrestricted frame follows from such a bound.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://openquantumproblems.com/p/E27}{Open Quantum Problems}\par}
+\noindent {\small \href{https://arxiv.org/html/2609.13106v2\#S3}{Sierant, Section 3 / arXiv 2609.13106v2\#S3}\par}
+\noindent {\small \href{https://arxiv.org/html/2609.13106v2\#A2}{Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy. arXiv 2609.13106v2\#A2}\par}
+
+\clearpage
+\paperheading{251. Pauli symmetry at ranks eight and nine}
+\subhead{Abstract}
+In the order-two nonlocal stabilizer entropy problem, local unitaries can realize a fixed Schmidt spectrum in arbitrarily large registers. We consider reduced matrices with Pauli symmetry. A side admits a nontrivial splitting if its reduced matrix commutes with a Pauli string and has positive rank in both eigenspaces. At rank eight the splitting can be chosen independently on each side. In this block argument at rank nine, both ranks on each side are at least two. The companion argument for a one-dimensional sector is given separately in the main article. In these classes, exact optimal values for the sorted computational-basis state are obtained. Any complex unitary transformation is allowed within the blocks, and there is no upper limit on the ambient dimension. At rank eight, all optimal states and stability estimates are also obtained.\par
+There are two main steps in the proof. First, the purity contribution between the two diagonal blocks is estimated separately, allowing the use of the low-rank purity theorem directly. Second, the cross term of the two second exterior powers is transformed into a product inequality for complex sequences. We present a sharp comparison theorem that involves only truncated square integrals. The relationship between the rank-nine $8+1$ decomposition and the general rank-eight problem in large registers is described in \textit{Section 261}.\par
+\subhead{Define}
+Let $r=8,9$ and $d_A,d_B$ be powers of two that are not less than $r$. The amplitude satisfies $\mu_0\ge\cdots\ge\mu_{r-1}>0$ and $\sum_i\mu_i^2=1$. Let $t_i=\mu_i^2$, set $\phi_\mu=\sum_{i<r}\mu_i |i,i\rangle$, and fill the high bits with zeros for binary labels. Use $\mathcal P_d$ to represent the $d$-dimensional Hermitian Pauli sequence, and each phase class takes only one representative given by the tensor product $I,X,Y,Z$. Let\par
+\formula{F(\psi)=\frac1{d_A d_B}\sum_{P,Q}|\langle\psi,(P\otimes Q)\psi\rangle|^4,
+ \qquad M_2(\psi)=-\log_2 F(\psi).}
+The non-increasing sequence $u$ is arranged in order, and its amplitude is denoted by $u_i$. Define\par
+\formula{\begin{aligned}
+ I(u)&=7\Big(\sum_i u_i^4\Big)^2-6\sum_i u_i^8,\\
+ C(u)&=\sum_{\substack{S\subset\{0,\ldots,\min(8,|u|)-1\}\\|S|=4,\ \oplus S=0}}\prod_{i\in S}u_i^2,
+ &D_8(u)&=\prod_{i=0}^{7}u_i,\\
+ F_*(u)&=I(u)+168 C(u)+1344D_8(u).
+ \end{aligned} \quad \text{(AA1)}}
+When fewer than eight items are present $D_8=0$. $\oplus$ is bitwise XOR. Here, $C(\mu)$ is the same as $C_8(t)$ in \textit{Section 238}. There are fourteen planes on the first eight points. Adding label 8 does not increase the number of planes. The standard value $F(\phi_\mu)=F_*(\mu)$ is described in \textit{Sections 238}--239. All purity formulas are homogeneous of degree eight in the amplitudes, and no re-normalization is required during partitioning.\par
+\subhead{Theorem 29.1}
+For the double state $\psi$ with a given amplitude, let a non-identity Pauli string $P$ be chosen on each side and the local reduced density matrix $\rho$ be commuting with it. $k\ge l$ denotes the rank of $\rho$ restricted to the two eigenspaces of $P$, allowing different assignments of $P$ and ranks on both sides. Each side must satisfy the following table respectively.\par
+{\footnotesize  Schmidt rank / Available Allocation / Allocations using the rank-seven theorem of Xiao \par}
+{\footnotesize  8 / $4+4,\ 5+3,\ 6+2,\ 7+1$ / $7+1$ \par}
+{\footnotesize  9 / $5+4,\ 6+3,\ 7+2$ / $7+2$ \par}
+Then $F(\psi)\le F_*(\mu)$. Among all allowed states in the same row of the table,\par
+\formula{\min M_2=-\log_2 F_*(\mu).}
+When the rank is eight, $\mathcal O_\mu$ denotes the local Clifford and global phase orbits of $\phi_\mu$. Equality holds exactly for $\mathcal O_\mu$, and\par
+\formula{\operatorname{dist}_2(\psi,\mathcal O_\mu)
+ \le 2\cdot10^9\,\mu_7^{-4}\,[F_*(\mu)-F(\psi)]^{1/4}. \quad \text{(AA2)}}
+The distance is the Euclidean distance between unit vectors. If either side has an allocation in the indicated table with $l\le3$, the following stronger loss applies. In particular, at rank nine this requires an allocation in the table. The allocation with ranks eight and one is excluded.\par
+\formula{F_*(\mu)-F(\psi)\ge672 D_8(\mu).}
+Therefore, the reachability of the minimum entropy refers to the union of the entire row in the table. The optimal values for each fixed unbalanced allocation are not provided.\par
+\subhead{Applicable Scope}
+The diagonalized matrix and Pauli commutation relations serve as tests for the current state, and do not require the Schmidt spectrum to be degenerate. Knowing that the image space is invariant under Pauli operations is not sufficient for directly applying this proof. If a Pauli matrix has only one eigenvalue across the entire image, for example from an unused auxiliary state, it also does not constitute a non-trivial decomposition. The two supporting assumptions in \textit{Section 238} can be used interchangeably. General local unitary operators may not preserve any of these assumptions. The unconditional problem of E27 \textit{R230} still has unsolved parts.\par
+\paperheading{252. From a square root to two independent blocks}
+$\psi=\sum_{ij}Z_{ij}|i,j\rangle$ is represented by the coefficient matrix $Z$, and $F(Z)$ is denoted as purity. Let $Z=U\operatorname{diag}(\mu)V^\dagger$, $N_U=U\operatorname{diag}(\mu)U^\dagger$, and $N_V=V\operatorname{diag}(\mu)V^\dagger$ be respectively the complex conjugate positive square root of the reducible matrix on the first side and the reducible matrix on the second side. The complex conjugate transforms each Pauli string into itself or its negative. Sierant's paired reduction \textit{R221} or \textit{Section 210} provides\par
+\formula{F(Z)\le\sqrt{F(N_U)F(N_V)}\le\tfrac12(F(N_U)+F(N_V)).}
+Therefore, only one $N$ needs to be studied. The square root remains in a block structure. The given Pauli string is transformed into a $Z$-type string through Clifford conjugation, and if necessary, $X$ exchange is used on two blocks. Clifford conjugation only permutes the purity summation terms.\par
+\formula{N=A\oplus B,\quad A,B\succeq0\quad\text{ on  }\mathbb C^d\text{  on },\qquad
+ \operatorname{rank}A=k,\quad\operatorname{rank}B=l .}
+The dimension of the unilateral storage device here is $2d$. Let the positive eigenvalues be arranged in a non-decreasing order, which is denoted as $u,v$. After merging and sorting, we obtain $\mu$. Each block may contain zero eigenvalues, and there are no restrictions on the relative positions of the two eigenvectors.\par
+Defined on $\Lambda^2\mathbb C^d\otimes\Lambda^2\mathbb C^d$\par
+\formula{\begin{aligned}
+ \Pi&=d^{-2}\sum_{P\in\mathcal P_d}\Lambda^2 P\otimes\Lambda^2 P,& K&=(d/2)\Pi,\\
+ G&=\Lambda^2 A\otimes\Lambda^2 B,&
+ a&=\operatorname{tr}(KGKG),\qquad b=\operatorname{tr}(KG^2),\\
+ T&=\operatorname{tr}(A^4)\operatorname{tr}(B^4),&
+ L&=d^{-1}\sum_P(\operatorname{tr} A^2 P)^2(\operatorname{tr} B^2 P)^2 .
+ \end{aligned} \quad \text{(AA3)}}
+$\Lambda^j$ denotes the exterior power functor. \textit{Section 255} will explain that $\Pi$ is a projection. Here, $a,b$ accounts for the contributions of two columns from each block. In \textit{Section 239}, the same notation also includes four columns per block. In this paper, $a_{\rm all},b_{\rm all}$ refers to the total amount in that case.\par
+\subhead{Theorem 29.2 (Intersection estimation for any rank)}
+For the above two blocks, the dimension and rank are not restricted by the range in the table, and there are\par
+\formula{\begin{aligned}
+ F(A\oplus B)-F(A)-F(B)
+ &\le14(L+8a)\\
+ &\le14T+168b+112(a-b).
+ \end{aligned} \quad \text{(AA4)}}
+If $A,B$ are all diagonal in the computational basis, then two inequalities are equivalent. The advantage of estimating $F(A),F(B)$ separately is that it preserves all the deficit used in the low-rank upper bound. Even if the purity of a block is known, it cannot be directly concluded that its exterior power spectrum overlap holds.\par
+\paperheading{253. An orthogonal decomposition of squared Pauli traces}
+\subhead{Prerequisites for proving Theorem 29.2}
+For $P,Q\in\mathcal P_d$, the sign $\chi(P,Q)=\pm1$ distinguishes commutation and anticommutation. $H_{PQ}=\chi(P,Q)/d$ constitutes a real symmetric orthogonal matrix, since the distinct commutation characters on the binary Pauli labels are orthogonal. For any complex matrix $C$, write\par
+\formula{f_C(Q)=(\operatorname{tr} C Q)^2,\qquad
+ e_C(Q)=\operatorname{tr}\Lambda^2(CQ).}
+The square here is algebraic. Expand $C$ as $d^{-1}\sum_R(\operatorname{tr}CR)R$ and use \formula{\operatorname{tr}\Lambda^2 M=((\operatorname{tr}M)^2-\operatorname{tr}(M^2))/2} to obtain\par
+\formula{(H f_C)(Q)=\operatorname{tr}((CQ)^2),\qquad e_C=\tfrac12(1-H) f_C. \quad \text{(AA5)}}
+This is the complex bilinear version of the Pauli transformation \textit{R254} from Sierant Appendix B. By taking the conjugate inner product with the first variable, $(1-H)/2$ is an orthogonal projection. Therefore\par
+\formula{\langle f_C,f_D\rangle=\langle f_C,Hf_D\rangle+2\langle e_C,e_D\rangle,\qquad
+ |\langle f_C,Hf_D\rangle|\le d\|C\|_{\rm HS}^2\|D\|_{\rm HS}^2 .\quad \text{(AA6)}}
+The second formula uses $|H_{PQ}|=1/d$ and $\sum_Q|f_C(Q)|=d\|C\|_{\rm HS}^2$.\par
+In (AA6), take $C=A^2,D=B^2$ and divide by $d$. Here $e_C,e_D$ is all real, and its inner product is $d^2\operatorname{tr}(G^2\Pi)=2db$. Therefore\par
+\formula{L\le T+4b.}
+Two equivalent $L$ expressions will also be used. Let $U_P=\|APA\|_{\rm HS}^2$, $V_P=\|BPB\|_{\rm HS}^2$, and $W_P=\|APB\|_{\rm HS}^2$ be defined. Then\par
+\formula{L=d^{-1}\sum_P U_P V_P=d^{-1}\sum_P W_P^2.}
+The first formula is due to $U=Hf_{A^2},V=Hf_{B^2}$. The second formula is due to $W_P=\operatorname{tr}(A^2PB^2P)$. It is a $H$ transformation of the real function $Q\mapsto(\operatorname{tr}A^2Q)(\operatorname{tr}B^2Q)$.\par
+\paperheading{254. Separating the interaction of two blocks}
+Let $r_{PQ}=\operatorname{tr}(APAQ)$, $s_{PQ}=\operatorname{tr}(BPBQ)$ and $z_{PQ}=\operatorname{tr}(APBQ)$ be defined. The first two numbers are real. Set\par
+\formula{X=d^{-2}\sum_{P,Q}r_{PQ}^2s_{PQ}^2,\quad
+ Y=d^{-2}\sum_{P,Q}|z_{PQ}|^4,\quad
+ R=d^{-2}\sum_{P,Q}\big((\Re z_{PQ})^4+(\Im z_{PQ})^4\big).}
+When computing the Pauli expectation for the coefficient matrix, transposition on the second register introduces at most one overall negative sign. When both first bits of the two registers remain partitioned, each of the four terms appears twice for $r+s,r-s$. When both first bits are exchanged and partitioned, the absolute values of the four terms are each twice for $2|\Re z|,2|\Im z|$. When only one first bit is exchanged and partitioned, the trace is zero. Dividing by $(2d)^2$ yields\par
+\formula{F(A\oplus B)=F(A)+F(B)+6X+8R,\qquad R\le Y . \quad \text{(AA7)}}
+Now fix $P$. Take $C=APA,D=BPB$ for $X$ in (AA6), and $C=D=APB$ for $Y$. The upper bound of the sum of the first terms of both is $L$ when divided by $d^2$. The two sums required for the second term are exactly the same.\par
+\formula{\begin{aligned}
+ d^{-2}\sum_P\langle e_{APA},e_{BPB}\rangle
+ &=d^{-2}\sum_P\|e_{APB}\|_2^2\\
+ &=d^2\operatorname{tr}(G\Pi G\Pi)=4a.
+ \end{aligned} \quad \text{(AA8)}}
+To check the second line abbreviate $A_2=\Lambda^2 A$, and likewise for the other operators. The product in the first sum is\par
+\formula{\operatorname{tr}(A_2P_2A_2Q_2)\operatorname{tr}(B_2P_2B_2Q_2),} can be directly added to the trace of the tensor product. The conjugate of the second and in the middle is obtained by taking the adjoint and cyclic shift, and the product is\par
+\formula{\operatorname{tr}(A_2P_2B_2Q_2)\operatorname{tr}(B_2P_2A_2Q_2).} Therefore, after merging, the second $G$ is replaced by $B_2\otimes A_2$. The operator of the two exterior power factors is identity on the image of $\Pi$, as explained in \textit{Section 255}. Thus, this replacement does not change the result when sandwiched between two $\Pi$.\par
+This gives $X,Y\le L+8a$. Substitute into (AA7) and apply $L\le T+4b$ to obtain (AA4). If the $A,B$ are all diagonal in the computational basis, the Pauli expansion of $A^2,B^2$ contains only commuting diagonal strings. When the displacement of $P$ is set to $h$, the non-zero Pauli coefficients of $APA,BPB$ are all at the same displacement $h$, and the corresponding strings commute with $P$. This latter fact can also be directly seen from $P(APA)P=APA$, hence these strings commute with each other. For $APB$, the displacement remains fixed at $h$. When the coefficients cancel out the phase of $P$, they become real or pure imaginary respectively, i.e., $\overline{z_{PQ}}=\chi(P,Q)z_{PQ}$. This is because the diagonal block is real, and when $P,Q$ has the same displacement, the product of the phase of the matrix elements is squared to be $\chi(P,Q)$. Two $Q,Q'$ with the same displacement satisfy $\chi(Q,Q')=\chi(P,Q)\chi(P,Q')$. Therefore, all non-zero terms in (AA6) have the same sign and $R=Y$. Both two-step estimates converge to the same value. $\square$\par
+\paperheading{255. Mixed exterior powers and an antisymmetric Bell basis}
+Using the standard orthonormal exterior-power basis, $e_i\wedge e_j$ corresponds to $(e_i\otimes e_j-e_j\otimes e_i)/\sqrt2$ and $i<j$. For each Hermitian Pauli string $Q$ with $Q^{\mathsf T}=-Q$, put $b_Q=\operatorname{vec}(Q)/\sqrt d$. The vectors are arranged in matrix form with two indices. These vectors form a set of standard orthonormal bases for $\Lambda^2\mathbb C^d$. Because $P\otimes P$ transforms $Q$ into $PQP^{\mathsf T}$, and the eigenvalues of each $b_Q$ are $\chi(P,Q)$ multiplied by the transpose sign determined solely by $P$. The orthogonality of character exchange yields\par
+\formula{\Pi=\sum_{Q^{\mathsf T}=-Q}|b_Q\otimes b_Q\rangle\langle b_Q\otimes b_Q| .}
+This not only proves the projection property, but also completes the exchange identities used in (AA8).\par
+$\Lambda^4(\mathbb C^d\oplus\mathbb C^d)$ is decomposed according to the number of vectors in the selected two blocks. In \textit{Section 239}, the operator $K_{\rm all}$ acting on the entire $2d$-dimensional register is a $2d/4$ multiplied by a fourth power of the Pauli average. Its restriction on $(2,2)$ is precisely $K$ of (AA3). Indeed, the two vectors of the first block are written first. The first part $I,Z$ remains unchanged; $X,Y$ involves swapping two pairs, and both the wedge reordering signs and the phase product of $Y$ are positive. The exchange is identity on the image of $\Pi$. For odd assignments $(3,1),(1,3)$, $I,Z$ cancels out, and $X,Y$ also cancels out. The remaining direct sum composed of $(4,0),(0,4)$ is uncoupled from $(2,2)$.\par
+Take the eigenframe of $A,B$ as $U,V$, and the eigenvalues are in order $u,v$. Consider the skew-symmetric matrices\par
+$U^\dagger Q\bar U,\ V^\dagger Q\bar V$'s strictly upper triangular part is arranged as column vectors according to the index $p_Q,q_Q$. Here, $\int$ denotes the sum of antisymmetric Pauli strings, with each term weighted by $2/d$, and the total mass is not required to be one. Since each Bell vector carries a factor $\sqrt{2/d}$ in the exterior-power basis, compression $K$ yields\par
+\formula{M=\int (p_Qp_Q^\dagger)\otimes(q_Qq_Q^\dagger),\qquad
+ \int p_Qp_Q^\dagger=I_{\binom k2},\qquad
+ \int q_Qq_Q^\dagger=I_{\binom l2}. \quad \text{(AA9)}}
+Let $X_u=\operatorname{diag}_{i<j}(u_i u_j)$, $X_v$ be similar, and $J=X_u\otimes X_v$. Then $a=\operatorname{tr}(MJMJ)$, $b=\operatorname{tr}(MJ^2)$. For any $j$-order principal block corresponding to $p_Q$, the sum of the modulus squares in the strict upper triangular part is at most $\lfloor j/2\rfloor$, because it is antisymmetric and has an even rank. The sum of the modulus squares for each specified row is at most 1. $q_Q$ also satisfies the same estimate.\par
+If $l\le3$, then $0\preceq M\preceq I$ follows immediately from (AA9). Therefore\par
+$a\le\operatorname{tr}(MJ I J)=b$. The following two sections discuss the excess in $l=4$.\par
+\paperheading{256. Controlling products by capped squares}
+The following conclusions do not involve Pauli operators. Denote $z_+=\max(z,0)$.\par
+\subhead{Theorem 29.3}
+Let $f,g$ be a non-negative measurable function on the same measure space, $D\ge E\ge0$, $H\ge J\ge0$. If for all $c\ge0$\par
+\formula{\begin{aligned}
+ \int(f-c)_+^2&\le\tfrac12[(D-c)_+^2+(E-c)_+^2],\\
+ \int(g-c)_+^2&\le\tfrac12[(H-c)_+^2+(J-c)_+^2],
+ \end{aligned} \quad \text{(AA10)}}
+Then\par
+\formula{\int f^2g^2\le\tfrac12(D^2H^2+E^2J^2). \quad \text{(AA11)}}
+At the two points $1/2$ with equal mass, $(D,H),(E,J)$ are placed respectively to achieve equality. If the right-hand sides of both equations are replaced by the same pair of non-negative weights for $1/2$, the weights in the conclusion can also be replaced similarly.\par
+\subhead{Proof}
+If $D=E$, then $f\le D$ is almost everywhere given by the threshold $D$. For $g$, a threshold of zero can be used. The same applies to $H=J$. Otherwise, by swapping the two functions, $EH\ge JD$ can be defined, and written as\par
+\formula{u=\frac{H-J}{D-E}>0,\qquad v=uD-H=\frac{EH-JD}{D-E}\ge0.}
+Construct two functions\par
+\formula{\begin{aligned}
+ \Phi(s)&=\tfrac{u^2}2(s-v/u)_+^4+\tfrac{2uv}3(s-v/u)_+^3,\\
+ \Psi(t)&=u^{-2}\left(\tfrac12t^4+\tfrac{4v}3t^3+v^2t^2\right).
+ \end{aligned}}
+Then $s,t\ge0$ gives $s^2t^2\le\Phi(s)+\Psi(t)$, and equals $t=(us-v)_+$. Specifically, set $w=us-v$, multiply by $6u^2$, and at $w\ge0$ it is\par
+\formula{(w-t)^2\left[3(w+t)^2+4v(w+2t)\right],}
+$w<0$ becomes $3t^4+8vt^3+6(v^2-u^2s^2)t^2$. This yields the required Young inequality and equality. When $m=3,4$ occurs,\par
+\formula{z_+^m=\tfrac12 m(m-1)(m-2)\int_0^\infty(z-x)_+^2 x^{m-3}\,dx .}
+Therefore, (AA10) can be applied separately to $\Phi(f),\Psi(g)$, with all thresholds and weights being non-negative. By adding the two terms and setting them equal at $(D,H),(E,J)$, we obtain (AA11). $\square$\par
+\subhead{Complex sequence cases}
+Let $x,y$ be two orthogonal unit vectors in $L^2$, and each satisfies $|x|,|y|\le1$ at every point. If $s_1\ge s_2\ge0$, then $f=|s_1x+s_2y|$ satisfies the first equation of (AA10), where $D=s_1+s_2,E=s_1-s_2$. In fact, $h=(x+y)/2,j=(x-y)/2$ are orthogonal to each other, and the square of their norms is $1/2$. For real numbers $a,b$, it holds\par
+\formula{|ah+bj|\le(|a+b|+|a-b|)/2=\max(|a|,|b|).}
+Replace the coefficient of $Dh+Ej$ with $(D-c)_+,(E-c)_+$, and the remainder has a modulus at each point no greater than $c$. Therefore, by taking the square of the norm of the new linear combination, the assertion is established. This step is related to the truncation method in \textit{Section 171}. Only two columns are needed, and it applies to complex numbers.\par
+For another pair satisfying the same conditions, let $x',y'$, $g=|t_1x'+t_2y'|$, $t_1\ge t_2\ge0$. There is no need for orthogonality between the two pairs. Substitute the sums and differences of the two groups into (AA11), resulting in\par
+\formula{\int f^2g^2\le
+ (s_1^2+s_2^2)(t_1^2+t_2^2)+4s_1s_2t_1t_2 . \quad \text{(AA12)}}
+Let $x=x'=1$ and $y=y'$ take values of +1 or -1 at two equally likely points, i.e., they are equal. This also indicates that the cross-term coefficient 4 cannot be reduced.\par
+\paperheading{257. Determinant corrections in four and five columns}
+\subhead{Proposition 29.4}
+When $l=4,\ 4\le k\le5$, let $D_0=u_0 u_1 u_2 u_3 v_0 v_1 v_2 v_3$, then\par
+\formula{a-b\le12D_0\le12D_8(\mu). \quad \text{(AA13)}}
+\subhead{Proof}
+For clarity, $\int_P,\int_Q$ denotes the two sums of (AA9). Fix $P$, and set $\alpha=X_u p_P,\ \beta=X_v q_P$. Then\par
+\formula{a=\int_P\int_Q|\langle\alpha,p_Q\rangle|^2 |\langle\beta,q_Q\rangle|^2,\qquad
+ b=\int_P\|\alpha\|^2\|\beta\|^2 .}
+Treat the binary indicator vector as a two-form; $\alpha$ can be written in a unitary basis.\par
+$s_1e_1\wedge e_2+s_2e_3\wedge e_4$, $s_1\ge s_2\ge0$. Here, the basis vectors are numbered starting from 1. $\beta$ is isomorphic under an independent unitary transformation, with coefficients given by $t_1,t_2$. To illustrate the standard form in the complex case, consider the complex antisymmetric matrix $S$, the anti-linear mapping $Jx=S\bar x$ satisfies $J^2=-SS^\dagger$, and $\langle x,Jy\rangle=-\langle y,Jx\rangle$. Take the largest eigenvalue $SS^\dagger$ of $s^2>0$ and the corresponding unit vector $x$. Then $x,-Jx/s$ consists of a pair of orthogonal unit vectors, from which standard antisymmetric blocks are obtained, while the orthogonal complement remains unchanged. Recalling back to zero yields the conclusion. When the dimension is at most five, there are at most two such blocks.\par
+Transform $p_Q$ into the basis of $\alpha$, and take its $12,34$ two coordinates as $x(Q),y(Q)$. By (AA9), they are orthogonal and normalized. The antisymmetric matrix after changing the basis remains contractive, thus the norms of the two coordinates are at most 1. The same holds for $q_Q$. As shown by (AA12)\par
+\formula{a-b\le4\int_P s_1s_2t_1t_2 .}
+Let $\operatorname{pf}_2(z)=z\wedge z/2$ be the four-form. Its norm on the standard form is the product of two coefficients. Due to $X_u=\Lambda^2\operatorname{diag}(u)$, functoriality of the exterior power gives\par
+\formula{\begin{aligned}
+ s_1s_2&\le u_0u_1u_2u_3\,\|\operatorname{pf}_2(p_P)\|\le u_0u_1u_2u_3,\\
+ t_1t_2&\le v_0v_1v_2v_3\,\|\operatorname{pf}_2(q_P)\|
+        \le v_0v_1v_2v_3\,\|q_P\|^2/2 .
+ \end{aligned}}
+The first row uses coefficients for the antisymmetric contraction, both of which are at most 1. The second row uses the product of two numbers, which is at most half of the square of the sum. Taking the trace of (AA9), $\int_P\|q_P\|^2=\binom42=6$. Therefore, the upper bound is $4\cdot6D_0/2=12D_0$. Finally, $D_0$ is the product of eight amplitudes in the full spectrum, which is at most the product of the first eight. $\square$\par
+\subhead{Constant check}
+Take $A,B$, which is diagonal and positive on the same four computational labels $0,1,2,3$. The entire eight points form an affine three-space. There are twelve planes, each containing two rows, with one complementary plane per plane. $M$ consists of a second-order whole block in each pair, hence $a-b=12D_0$. Additionally, a positive amplitude not exceeding that of the remaining eight items is placed on label 4 of the first block, without adding any new planes, and the constants remain unchanged. This example also verifies the determinant coefficients $112\cdot12=1344$ in (AA4).\par
+\paperheading{258. Replacing within-block weights and retaining mixed terms}
+\subhead{Proposition 29.5}
+For each assignment in the table of Theorem 29.1,\par
+\formula{C(u)+C(v)+b\le C(\mu). \quad \text{(AA14)}}
+\subhead{Proof}
+Combine the columns of the two blocks in the full spectrum order, and choose any order for equal values. The same order shall be used within each block. The non-negative four-element set weight $m_S$ is defined as follows.\par
+\textbullet\ When four blocks are present, assign 1 to the continuous numbers starting from zero within each block. If the XOR of the four numbers is zero, assign 0, otherwise assign 0.\par
+\textbullet\ When there are two pairs of two columns each, the true diagonal elements of (AA9) are used. For the pair $ij,ab$, this value is $\int |p_Q(ij)|^2|q_Q(ab)|^2$.\par
+\textbullet\ The weights for the remaining cases are zero.\par
+The weighted sum $\sum_S m_S\prod_{i\in S}\mu_i^2$ of this array is exactly on the left side of (AA14). There is no requirement that the replaced array be implemented using a common frame.\par
+First, consider a single block. Any three points uniquely determine the fourth candidate point. At point $j$, the total weight and the weight of a specified single point have the following upper bounds: $f(j),s(j)$. The weight of two specified points is at most $\lfloor(j-2)/2\rfloor$, since the remaining points with a given difference pair up with each other.\par
+{\footnotesize  $j$ / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7 \par}
+{\footnotesize  $f(j)$ / 0 / 0 / 0 / 0 / 1 / 1 / 3 / 7 \par}
+{\footnotesize  $s(j)$ / 0 / 0 / 0 / 0 / 1 / 1 / 2 / 4 \par}
+These counts can be verified within an octagonal cube. Five points cannot accommodate two different planes. Six points correspond to the removal of two points, leaving $14-7-7+3=3$ planes. The number of planes containing fixed points in six points is $7-3-3+1=2$. Removing one point yields two values for seven points.\par
+Take any subset, which contains $j,h$ columns. Let $c(j)=\binom j2,\ p(j)=\lfloor j/2\rfloor$. Only mixed terms are considered. The following table is obtained from (AA9) and the row norm bound. Both single points and identical blocks are assigned to the first block, and the other positions can be exchanged $j,h$.\par
+{\footnotesize  Fixed object / Upper bound for the total mixed weight containing the label \par}
+{\footnotesize  None / $\min\{c(j)p(h),c(h)p(j)\}$ \par}
+{\footnotesize  A point / $\min\{(j-1)p(h),c(h)\}$ \par}
+{\footnotesize  Two points in the same block / $p(h)$ \par}
+{\footnotesize  Two pieces, each with one point / $\min(j-1,h-1)$ \par}
+For example, when two points are located in two blocks, the integrand is the product of the square sums of two specified rows in the selected columns. One factor is at most 1 per point, and the integral of the other factor equals the number of candidates in that row. For the total weight row, a strictly upper triangular square sum boundary per point is used for each block, while an integral identity is used for the other block. The same reasoning applies to the remaining two rows. The edges of the three columns are at most 1. When the three columns belong to the same block, they come from the unique complement point, and when there are two such points, a per-point boundary per specified row is sufficient.\par
+By adding the two tables, the total weight of the five columns is at most 1, that of the six columns is at most 3, and the weight of the single point specified in the six columns is at most 2. Specifically, the five columns across blocks are arranged according to $4+1,3+2$, and both total bounds are 1. The six columns across blocks are arranged according to $5+1,4+2,3+3$, with a total bound of $1,3,3$, and the individual point bounds do not exceed $1,2,2$. The two fixed points in the seven columns, if they belong to the same block, have a total bound of $p(j-2)+p(h)\le2$. If they are across blocks, they have a bound of $\min(j-1,h-1)\le2$. In both equations corresponding to the nine columns, the value is at most 3. There are also other cases for the nine columns.\par
+{\footnotesize  Allocation / Total weight / A specified singleton in the first block / A specified singleton in the second block \par}
+{\footnotesize  $5+4$ / $\le14$ / $\le7$ / $\le7$ \par}
+{\footnotesize  $6+3$ / $\le12$ / $\le5$ / $\le6$ \par}
+{\footnotesize  $7+2$ / $\le10$ / $\le5$ / $\le3$ \par}
+Therefore, the seven-column coefficient theorem in \textit{Section 131} applies to every seven-column subset. For an eight-column case, the minimum value is subtracted from the eight probabilities simultaneously, and the fourfold product is expanded according to the number of occurrences of the minimum value. The constant term is handled using the seven-column theorem, while the first to fourth orders are represented by ternary, binary, unit, and total weight bounds $1,3,7,14$. These four quantities can all be obtained by summing the ternary margins on the eight-column data. Using the same method for nine columns, first subtract the ninth probability. The constant term uses the eight-column conclusion, and the upper bounds required for the remaining four items for the first eight indicators remain $1,3,7,14$. These values are obtained under the sorting criteria, hence yielding (AA14). The complete translation argument is described in \textit{Section 243}. $\square$\par
+\subhead{The differences in seven columns of input}
+The above proof merely uses 210 rational certificates from procedure Q4 in \textit{Section 131} to compare abstract weights, without fixing the weight bounds for two columns under any seven-frame assumption. In the next section, the general seven-column block is treated using the publicly available purity theorem. The inputs and proofs for both cases are different.\par
+\paperheading{259. Combining the block purity estimates}
+For blocks with rank at most six, an ordered bound is provided by Sierant, version two \textit{R222}. If the rank of the block is seven, the result of Heming Xiao's any register of rank seven \textit{R224} is used. Dividing the block by the Hilbert--Schmidt norm and multiplying by the corresponding result raised to the eighth power yields\par
+\formula{F(A)\le I(u)+168C(u),\qquad F(B)\le I(v)+168C(v).}
+When $k\le6$, the conclusion of Xiao is not required. Due to $I(\mu)=I(u)+I(v)+14T$, Theorem 29.2 and Proposition 29.5 are provided.\par
+\formula{F(N)\le I(\mu)+168 C(\mu)+112(a-b).}
+If $l\le3$, \textit{Section 255} provides $a\le b$. If $l=4$, \textit{Section 257} provides $a-b\le12D_0$. Hence, a more precise unilateral estimate exists.\par
+\formula{F(N)\le F_*(\mu)-1344\,[D_8(\mu)-D_0], \quad \text{(AA15)}}
+Here, $l\le3$ is defined with respect to $D_0=0$. Taking the arithmetic mean of both sides yields the upper bound on purity and the strict gap of Theorem 29.1. For $\phi_\mu$, applying the $Z$ operator acting on the bit with binary weight 4, the two regions contain exactly $4+4$ or $5+4$ labels, thus achieving the target value in the union. In particular, in the case of $5+4$, if the minimum positive amplitude of the five-column block is strictly greater than that of the four-column block, (AA15) will also exclude the equality sign.\par
+There is also an extension independent of the external rank-seven theorem. Suppose the image of the seven-column block in its $d$ dimensional register lies in a sixteen-point affine four-space of a stabilizer basis. \textit{Section 244} supplies the spectral overlap bound and the rank-seven compression in \textit{Section 134} gives $a_{\rm block}\le b_{\rm block}$. The block purity bound then follows from \textit{Section 239} alone. Similarly, for any seven-column block of the binary domain that has been verified in \textit{Section 242}, \textit{Section 131} can also be directly applied.\par
+\paperheading{260. Equality and stability at rank eight}
+Let $r=8$ and $g=F_*(\mu)-F(\psi)$. If $l\le3$ has already been assigned $g\ge672D_8(\mu)\ge672\mu_7^8$, then the right-hand side of (AA2) exceeds 2, while the left-hand side is at most 2. It is also impossible to achieve the minimum entropy. The remaining task is to prove an upper bound on the non-negative deficit for $4+4$. Here, one cannot arbitrarily add a deficit to the left-hand side in (AA4).\par
+\textit{Section 255} divides the four exterior powers into a mixed part, a block part, and a zero part. For $4+4$, each of the four blocks on both sides has a one-dimensional dimension. First, perform a Pauli average over the entire register. When restricted to $(4,0),(0,4)$, the first $I,Z$ yields a diagonal block, while $X,Y$ yields a non-diagonal block. All four blocks are $(d/4)d^{-2}\sum_P\Lambda^4 P$. This can also be directly obtained using the formula for the sum of planes in the same direction. When compressed to two unit wedges, it becomes a semidefinite matrix\par
+\formula{M_0=\begin{pmatrix}m_0&z\\\bar z&m_1\end{pmatrix},
+ \qquad 0\le m_0,m_1\le1,\quad |z|^2\le m_0m_1.}
+The bound on a single four-index term follows from the three-index marginal. Let $x=\prod_i u_i,y=\prod_i v_i$. The contribution of the same block to $b_{\rm all}$ is at most $x^2+y^2=C(u)+C(v)$, hence $b_{\rm all}\le C(\mu)$. The contribution to $a_{\rm all}-b_{\rm all}$ is\par
+\formula{(m_0^2-m_0)x^2+(m_1^2-m_1)y^2+2|z|^2xy\le2D_8(\mu).}
+Adding the $12D_8(\mu)$ formula for the mixed part yields the two elements of (Z4) in \textit{Section 239}. Accordingly\par
+\formula{F(N)+\mathcal D(N)=I(\mu)+96a_{\rm all}+72b_{\rm all}\le F_*(\mu).}
+By applying the lemma 26.3 in \textit{Section 216} to both sides, we obtain (AA2). If one side uses any support condition in \textit{Section 238}, the strengthened estimate applies on that side and the same argument goes through. $g=0$ yields an equivalence classification from (AA2) and the closure property of the orbit, while the reverse holds due to Clifford invariance. The states in the orbit retain the required decomposition. Theorem 29.1 is proved. $\square$\par
+\paperheading{261. Equivalence of the eight-plus-one and rank-eight questions}
+\subhead{Dense examples}
+In a sufficiently large register, first split according to the leading bit and then choose generic $k,l$-dimensional subspaces independently in the two blocks. The image can occupy every coordinate in every stabilizer basis. Indeed, a fixed stabilizer vector projects nontrivially onto at least one block. Its projection is orthogonal to a random positive-dimensional subspace of that block with probability zero. There are only finitely many stabilizer rays in fixed dimension. The finite union of these events still has probability zero. Place any prescribed positive spectrum in the resulting image. Therefore, when the dimension exceeds sixteen, the conclusion given in \textit{Section 251} indeed covers the states beyond the two support conditions in \textit{Section 238}.\par
+\subhead{A stronger exterior power theorem}
+When $k\le6$, all entries in the table can actually be proven to satisfy $b_{\rm all}\le C(\mu)$ and $a_{\rm all}-b_{\rm all}\le14D_8(\mu)$. If $l\le3$, only the first block may contain four-column terms. Its spectral overlap is bounded by Sierant's six-column upper bound \textit{R223}, and its $a-b$ is compressed using rank seven methods. If $l=4$, then $k=4,5$. The proof for the same block in \textit{Section 260} is extended as follows. Decompose the block Gram matrix into a common direction index space, written as\par
+$(T_A,T_B)^\dagger(T_A,T_B)$, where the columns of $T_A,T_B$ are respectively the planes and in each direction of the two eigen outer products. The trace of the Gram matrix of both is at most 1, which is the four- and five-column bound. Let $J_A,J_B$ be the diagonal matrix composed of the four amplitude products within each block, $Z_i=T_iJ_iT_i^\dagger$. The $a-b$ values for each individual block are non-positive, and cross terms\par
+\formula{2\operatorname{tr}(Z_A Z_B)\le 2\operatorname{tr}(Z_A)\operatorname{tr}(Z_B)\le2D_0 .}
+The individual block $b$ is at most the square of the product of the first four terms of that block, i.e., each $C$. This is proved using (AA13) and (AA14). For general seven-column blocks, this paper only applies their purity results and does not extend this strengthening formula further.\par
+\subhead{Proposition 29.6}
+The following two statements regarding the entire positive spectrum and all allowed registers are equivalent.\par
+\textbullet\ The upper bound on the second-order purity of E27 with general rank eight holds.\par
+\textbullet\ The upper bound on the second-order purity of E27 with rank nine holds when it can be decomposed as $8+1$ on both sides.\par
+To prove the forward direction, let $k=8,l=1$. $\Lambda^2 B=0$ gives $a=b=0$. By (AA4), we have $F(N)\le F(A)+F(B)+14T$. The rank-one upper bound is $F(B)\le I(v)$, which can be obtained from the norm of the normalized Pauli expectation being at most 1 and Parseval's theorem. If $F(A)\le F_*(u)$, then\par
+\formula{F(N)\le I(\mu)+168 C(u)+1344D_8(u)\le F_*(\mu).}
+The final step requires that all eight ordered components do not exceed the corresponding first eight components after merging and sorting. It can be applied separately on both sides. This reasoning also indicates that if an upper bound can be verified for a specific eight-column block, the $8+1$ on that side can be combined with any other side in the table.\par
+For the converse work directly with the bipartite state. For any $\psi$ of rank eight, add a flag qubit on each side and take\par
+\formula{\psi_\epsilon=\sqrt{1-\epsilon^2}\,|0,0\rangle_{\rm flag}\psi
+   +\epsilon\, |1,1\rangle_{\rm flag}|0,0\rangle_{\rm old},\qquad 0<\epsilon<1.}
+Both sides are decomposed as $8+1$. Let $\epsilon$ drop to zero. The finite Pauli and continuity are preserved, and the sorted target value is also continuous. The two additional zero positions do not change purity. Thus, the upper bound for rank eight is established. $\square$\par
+\subhead{Corollary  /  Quantitative inferences}
+Let the unilateral excess be denoted as $E(A)=F(A)-F_*(u)$. The same proof actually yields $E(A\oplus B)\le E(A)$, where $A$ has rank eight and $B$ has rank one. If $8+1$ provides a counterexample, at least one of the eight blocks will give a counterexample. If there exists a strict counterexample with rank eight, the above construction with the flag bits still yields a strict counterexample for sufficiently small positive $\epsilon$. This reduction does not eliminate the difficulty associated with general rank eight.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

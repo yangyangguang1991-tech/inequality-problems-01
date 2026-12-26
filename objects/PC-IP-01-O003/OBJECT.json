@@ -1,0 +1,35 @@
+{
+  "id": "PC-IP-01-O003",
+  "title": "Power-weight generating function",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1910.03004",
+      "url": "https://arxiv.org/pdf/1910.03004"
+    },
+    {
+      "name": "DOI 10.1090",
+      "identifier": "DOI 10.1090/proc/17511",
+      "url": "https://doi.org/10.1090/proc/17511"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1401.8052v4#S3.SS5",
+      "url": "https://arxiv.org/html/1401.8052v4#S3.SS5"
+    },
+    {
+      "name": "www.sciencedirect.com",
+      "identifier": "www.sciencedirect.com/science/article/pii/S0024379511000978",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0024379511000978"
+    }
+  ],
+  "summary": "When do odd Taylor coefficients of the power weight admit a positive moment representation?",
+  "path": "README.md"
+}

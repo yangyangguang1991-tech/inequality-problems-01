@@ -1,0 +1,239 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error Guide.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{IP-01}
+\hypersetup{pdftitle={Inequality Problems, Volume I}}
+\begin{document}
+\front{READER GUIDE  /  FIRST EDITION}{Inequality Problems, Volume I}
+\paperheading{A question-first guide}
+Each entry contains a manuscript, a proof index and its sources. A local verification script checks the file inventory and runs the computational evidence when present. Start with a question below, then follow the corresponding identifier in the repository. Each article has its own identifier and citation.\par
+\paperheading{Status and scope}
+A proposed proof for a stated range leaves broader conjectures open. A verified checksum records a successful comparison of bytes. The underlying proof still depends on the reductions in the article. The verification labels describe the methods used in each entry.\par
+\paperheading{Discrete Hardy, Rellich and Birman inequalities}
+Weights obtained from finite differences. The generator, order, exponent and offset specify the problem.\par
+
+\begin{samepage}\subhead{001\enspace Positive expansions of the optimal discrete weight}
+Does the optimal Hardy--Rellich--Birman weight have a positive expansion at every admissible lattice point?\par
+{\small For every real p greater than one, the expansion has strictly positive coefficients and converges even at the first admissible point. The exact radius follows from the last shifted factor.\par}\end{samepage}
+
+\begin{samepage}\subhead{002\enspace Integrality and parity of a discrete weight}
+What denominator clears the quadratic coefficients in Remark 6 of the earlier expansion problem?\par
+{\small Scaling coefficient k by four to the power k minus the order gives an integer. Its parity is determined by a binary generating series.\par}\end{samepage}
+
+\begin{samepage}\subhead{003\enspace Moments of a first-order power weight}
+When do odd Taylor coefficients of the power weight admit a positive moment representation?\par
+{\small A boundary-value formula separates positivity of moments from positivity of the individual coefficients.\par}\end{samepage}
+
+\begin{samepage}\subhead{004\enspace Sign changes in the alternative Birman weight}
+For which orders, exponents and lattice sites is the alternative weight positive or larger than the classical weight?\par
+{\small The alternative discrete weight is eventually negative for fixed exponents between one and two. When phase exponents coincide, we prove a uniform oscillatory estimate. Its decay exponent is optimal for the stated amplitude norm and freely chosen coefficients.\par}\end{samepage}
+\paperheading{Coverings by equal positive homothets}
+Minimize the common scale of translated copies with a fixed orientation.\par
+
+\begin{samepage}\subhead{005\enspace Truncated boxes and illumination in three dimensions}
+Which retained vertices of a cube force six or seven smaller positive homothets to cover a body?\par
+{\small For a cube missing one corner the optimum in dimension five is 7/12. In dimension six it is strictly greater than 53/94 and at most 4/7. In higher dimensions the squared loss budget divided by the number of free coordinates has a lower bound with both a logarithm and a log-log term.\par}\end{samepage}
+
+\begin{samepage}\subhead{006\enspace Cross-polytopes with a few extra copies}
+When does the optimal common scale for the unit cross-polytope first decrease as copies are added beyond twice the dimension?\par
+{\small Three and four extra copies give sharp cross-polytope scales. Nearly equal weights still encode partition. A cost approximation allows nested quotas and overlapping groups of bounded incidence treewidth.\par}\end{samepage}
+
+\begin{samepage}\subhead{007\enspace Common scales for covers of a simplex}
+What scale is optimal with D + k copies of a simplex on D vertices when D is at least k squared or at least 4k minus 4, and with seven or eight copies of a tetrahedron?\par
+{\small For D vertices and k extra copies the balanced partition formula holds for D at least k squared, and also for k at least two with D at least 4k minus 4. The two tetrahedral factors are 7/11 and 19/31.\par}\end{samepage}
+
+\clearpage
+\paperheading{Signed and fractional covering costs}
+Minimize the total absolute scale under restrictions on signs and multiplicity.\par
+
+\begin{samepage}\subhead{008\enspace Signed covers of simplices and truncations}
+What total absolute scale is forced if positive and negative homothets may be mixed?\par
+{\small For fractional covers by reversed simplices the relative error is bounded by a constant divided by the square of the dimension, uniformly over the positive cap up to one. Ordinary covers require a separate estimate. A uniform ratio formula describes cap reductions on the inverse dimension scale.\par}\end{samepage}
+
+\begin{samepage}\subhead{009\enspace Fractional covering costs of graph bodies and polytopes}
+When is a vertex or torus measure optimal for bounding a fractional covering cost?\par
+{\small For smooth boundary covers with positive curvature coefficient, the fractional cost has an expansion in even powers to every finite order. The ordinary cost has a periodic correction at the adjusted perimeter. These are boundary estimates.\par}\end{samepage}
+
+\begin{samepage}\subhead{010\enspace Planar and product bounds for signed coverings}
+How do reversal and Cartesian products affect the covering cost of a convex disk?\par
+{\small Endpoint reversal applies to small signed copies on a smooth boundary. With positive curvature coefficient a change of arclength gives a uniform expansion of the ordinary boundary cost with error of order five in the scale cap.\par}\end{samepage}
+\paperheading{Moment and variational inequalities}
+Find extrema at fixed moments, support, location or prescribed weights.\par
+
+\begin{samepage}\subhead{011\enspace The information interval at two fixed distances}
+What Jensen--Shannon divergences are possible when total variation and half the triangular discrimination are fixed?\par
+{\small Two extremal laws for a scalar likelihood contrast give the exact interval, including all boundary points and all values between the endpoints.\par}\end{samepage}
+
+\begin{samepage}\subhead{012\enspace Power-mean ratios with prescribed weights}
+Which data minimize and maximize a power-mean ratio at fixed weights and range?\par
+{\small For the minimum, assign the two smallest weights to opposite endpoints in both possible orders. All remaining arguments take a common value. The maximum reduces to endpoint assignments.\par}\end{samepage}
+
+\begin{samepage}\subhead{013\enspace A Nesbitt sum at fixed total variation}
+What is the least excess of the normalized Nesbitt sum at a given distance from the uniform vector?\par
+{\small The minimum reduces to a finite choice of the number of coordinates above the mean, with constant entries on either side.\par}\end{samepage}
+
+\begin{samepage}\subhead{014\enspace A cubic remainder for finite free convolution}
+What sharp remainder survives in the three-root reciprocal Fisher information inequality?\par
+{\small For centered cubics the deficit is a sum of two squares with a sharp coefficient in the chosen normalization.\par}\end{samepage}
+
+\begin{samepage}\subhead{015\enspace A sharp perturbation of a distance form}
+Which perturbations preserve negative definiteness for signed groups at fixed locations?\par
+{\small A one-dimensional Dirichlet quotient determines the best universal coefficient at a fixed multiplicity cap and the optimal perturbation size.\par}\end{samepage}
+\paperheading{Permanents of stochastic matrices}
+Compare a permanent with products or Gram matrices under rank or type constraints.\par
+
+\begin{samepage}\subhead{016\enspace Permanent bounds beyond the Gyires ratio}
+When is the permanent of a stochastic Gram matrix bounded by that of its doubly stochastic factor?\par
+{\small At every rank, the one-sided permanent comparisons hold for squared second singular value at most 5309/25600. The proof uses a joint lower bound for diagonal and off-diagonal row energies and rational certificates. A positive four-cycle family gives an upper obstruction.\par}\end{samepage}
+
+\clearpage
+\paperheading{Extremal laws of sums}
+Optimize probabilities or ratios under restrictions on independence, variance or support.\par
+
+\begin{samepage}\subhead{017\enspace The sharp square-root constant for Poisson-binomial density ratios}
+What is the sharp uniform square-root factor for pointwise comparison with a Poisson law of equal mean, and how can the optimum at prescribed moments be computed?\par
+{\small We prove the sharp global square-root bound analytically. For a prescribed deficit through 71/100 we classify every maximizing law with exact rational checks for the higher indices. The first tie lies strictly between 0.61807655884 and 0.61807655885.\par}\end{samepage}
+
+\begin{samepage}\subhead{018\enspace Support budgets and jumps for independent sums}
+How does the maximum probability that a scaled observation exceeds the sum of independent copies depend on support and scale?\par
+{\small Weak Perron numbers characterize feasibility thresholds in the stated range. Empirical counts separate the three components of variation. Power integrals of a single sequence of step functions test for densities in each prescribed integrability class above one.\par}\end{samepage}
+\paperheading{Partition functions under covers}
+Vary the graph cover while keeping couplings inherited from the base graph.\par
+
+\begin{samepage}\subhead{019\enspace Lee--Yang zeros along cyclic graph covers}
+What can the trace formula for a split-vertex Ising cell tell us about the first zero and the other passbands?\par
+{\small For weak added edges over a connected core the optimal connected lifts trivial over the core use one cyclic type. In separating fields two distinct added edges tie identically precisely when they are parallel and equally coupled. For arbitrary allowed fields at most one value of a single varying coupling can produce identity with a fixed competitor.\par}\end{samepage}
+
+\clearpage
+\paperheading{Stable facets of simplices}
+Vary dimension or the center of mass. Stability requires contact in the relative interior.\par
+
+\begin{samepage}\subhead{020\enspace Stable facets of a homogeneous simplex}
+Can a homogeneous nine-dimensional simplex have exactly one stable facet?\par
+{\small Polarity converts the facet test to the equal-point-mass vertex criterion. The eleven-vertex lower bound excludes dimension nine. An integer construction gives examples from dimension ten on.\par}\end{samepage}
+
+\begin{samepage}\subhead{021\enspace The critical mass ratio for a nine-dimensional simplex with one stable facet}
+What is the infimum of the barycentric mass ratio permitting exactly one stable facet in dimension nine?\par
+{\small An isolated zero of a system of 29 quadratics specifies the infimum between 1.0480871674 and 1.0480871678. A singular certificate excludes the endpoint and a perturbation approaches it. For volume densities the infimum is strictly between the square of this ratio and 1.159606.\par}\end{samepage}
+\paperheading{Finite perfect communication games}
+Compare classical messages with quantum preparations and measurements on a fixed space.\par
+
+\begin{samepage}\subhead{022\enspace Two projective measurements and perfect messages}
+In which dimension can two projective measurement settings first require more classical messages than the dimension?\par
+{\small For finite games without shared entanglement the proposed threshold is six. Paired minors give a simulation at dimension at most five, and a reflection supplies a separation.\par}\end{samepage}
+
+\begin{samepage}\subhead{023\enspace Perfect ququart communication and a small-error threshold}
+Can two arbitrary measurements on a ququart beat four classical messages in a perfect communication game?\par
+{\small Yi Yu is credited with the negative answer for general measurements. Liuning Peng reports a Lean 4 formalization. Assuming the frame theorem, an error below an absolute constant divided by the outcome count already implies perfect classical feasibility.\par}\end{samepage}
+
+\begin{samepage}\subhead{024\enspace Minimal conflict graphs for a qutrit advantage}
+How few preparations and promised pairs suffice for a perfect separation with binary outputs in dimension three?\par
+{\small Orthogonality and coloring lead to thirteen preparations and a construction with 31 promised pairs. The finite obstruction list is part of the proof.\par}\end{samepage}
+
+\clearpage
+\paperheading{Information and noise stability}
+Bound information by a moment deficit for balanced functions on the discrete cube.\par
+
+\begin{samepage}\subhead{025\enspace A deficit in balanced Boolean information}
+Does the stated coefficient give a universal lower bound on the balanced Boolean information deficit in terms of the noise-stability deficit?\par
+{\small Two endpoint noise inequalities yield an explicit multiple of the noise-stability deficit and a Fourier-tail bound. For nontrivial correlation, equality in the first bound forces a signed coordinate.\par}\end{samepage}
+
+\clearpage
+\paperheading{Stabilizer entropy at prescribed rank}
+Fix Schmidt amplitudes and optimize a Pauli moment over local unitary orbits. Rank, order and support assumptions vary.\par
+
+\begin{samepage}\subhead{026\enspace A rational certificate at Schmidt rank seven}
+Can the rank-seven fourth moment comparison be checked by a small rational certificate?\par
+{\small A finite reduction supplies 210 rational spectral checks, together with obstructions to weaker relaxations.\par}\end{samepage}
+
+\begin{samepage}\subhead{027\enspace Exterior powers at Schmidt rank eight}
+Which frame conditions or amplitude restrictions imply the sorted-basis bound at rank eight?\par
+{\small The companion proof reconstructs the rank-eight value theorem of Saturnboots on arbitrary registers. We retain a positive defect, bound support leakage and classify all equality states up to local Clifford operations.\par}\end{samepage}
+
+\begin{samepage}\subhead{028\enspace Spectral error estimates from binary planes}
+How far can the fourth moment move from its sorted value for an arbitrary Schmidt spectrum?\par
+{\small The fourth-moment curvature constant is fourteen. Actual Pauli data improve strictly on the scalar signed-measure bound at noninteger powers above one. The fourth-moment gap vanishes through rank eight and in a specified rank-nine region.\par}\end{samepage}
+
+\begin{samepage}\subhead{029\enspace Real orders and the limits of universal sorting}
+For which entropy orders and fixed spectra does a sorted state remain optimal?\par
+{\small A comparison at integer orders uses the largest rank in a pair of initial intervals to improve the count of binary translations. The comparison applies to unrestricted local unitaries. It does not imply exact optimality.\par}\end{samepage}
+
+\begin{samepage}\subhead{030\enspace Small ranks at integral and real orders}
+Can low Schmidt rank remove dependence on the number of ancillary qubits at higher orders?\par
+{\small The small-rank comparison has specific assumptions on the order. At all integral orders at least two, the largest initial interval gives an additional bound on the possible entropy gap for arbitrary local unitaries.\par}\end{samepage}
+
+\begin{samepage}\subhead{031\enspace Repeated Schmidt amplitudes and equality cases}
+How much multiplicity suffices for the sorted state to optimize the rank-eight fourth moment?\par
+{\small At rank eight no multiplicity condition is necessary at order two, by the value theorem of Saturnboots proved in the companion. The interpolation problem at real orders has a four-atom extremal signed measure and a strict separation from actual Pauli data.\par}\end{samepage}
+
+\begin{samepage}\subhead{032\enspace Sparse Schmidt support and exceptional spectral blocks}
+When do bounds on stabilizer-basis support suffice at ranks eight and nine?\par
+{\small At rank nine the ordered maximum and equality orbit hold through a last squared amplitude ratio of 1907/3342. The direct argument reaches 311/557. For a specified orthonormal pair and a perpendicular seven-dimensional subspace the unweighted pair mass is strictly less than 3.187939.\par}\end{samepage}
+
+\begin{samepage}\subhead{033\enspace Pauli symmetries of reduced states}
+Which symmetries of a reduced state enforce the sorted fourth-moment comparison?\par
+{\small At rank nine independent nontrivial Pauli splittings suffice, including a one-dimensional sign space. The excess is bounded by a square-root estimate using only the two lists of marginal Pauli commutator norms, without a spectral gap or paired signs.\par}\end{samepage}
+
+\clearpage
+\paperheading{Stabilizer moments and spectral projections}
+Bound moments by compression, convolution and counts of affine configurations. Both cutoff ranks and register sizes vary.\par
+
+\begin{samepage}\subhead{034\enspace Dyadic spectral steps and stability}
+When are all minimizers of a fixed-spectrum entropy related by local Clifford operations?\par
+{\small At order two we classify all maximizing states through rank eight and in a rank-nine neighborhood up to local Clifford operations. For fixed majority overlap with a stabilizer vector we determine the Shannon minimum.\par}\end{samepage}
+
+\begin{samepage}\subhead{035\enspace Projection bounds beyond dyadic ranks}
+Which non-dyadic cutoffs can occur in a spectrum while preserving the sorted fourth-moment maximum?\par
+{\small Certain non-dyadic descents allow arbitrary ancillary registers. At order two all patterns through rank eight are admissible. We also give an interpolation bound at real orders with a strict improvement for Pauli data.\par}\end{samepage}
+
+\begin{samepage}\subhead{036\enspace Multiple drops and grouped Schmidt spectra}
+Which collections of spectral drops can be treated simultaneously in arbitrary registers?\par
+{\small Grouped monomials control simultaneous drops. At order two we allow every combination through rank eight. At real orders the approximation from positive integer moments improves uniformly on orthogonal qubit states.\par}\end{samepage}
+
+\begin{samepage}\subhead{037\enspace Threefold quantum convolution and mixed moments}
+How concentrated can threefold convolution be under eigenvalue caps on its inputs?\par
+{\small Through three qubits the ordered bound holds at all spectra. For two pure shifted inputs and four simple tops the active ranks determine the optimal stability exponent. Weighted vertex covers give exact distances for alternating chains of small rotations. The distance formula extends to multiple small rotations at a common spectral drop.\par}\end{samepage}
+
+\begin{samepage}\subhead{038\enspace Four blocks and adjacent spectral drops}
+Which four-block spectra admit a proof with dimension bounds or with arbitrary ancillas?\par
+{\small Four-block comparisons hold under dimension or amplitude conditions. At order two four blocks of size at most two require no amplitude condition. Concentration in a common Pauli basis improves the scalar curvature estimate at noninteger exponents.\par}\end{samepage}
+
+\begin{samepage}\subhead{039\enspace An open set of rank-eight spectra and a four-block comparison}
+Can the sorted state be proved optimal on an open set of distinct rank-eight amplitudes with no restriction on the two registers?\par
+{\small The explicit box of distinct amplitudes is contained in the full rank-eight theorem of Saturnboots. Its proof is included. A retained defect gives support and marginal estimates, and all maximizing states form one local Clifford orbit.\par}\end{samepage}
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

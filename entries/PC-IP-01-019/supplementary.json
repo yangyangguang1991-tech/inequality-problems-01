@@ -1,0 +1,54 @@
+{
+  "Additional-Checks": {
+    "script": "Additional-Checks.py",
+    "expected": "Additional-Checks.txt"
+  },
+  "Band-Ties": {
+    "script": "Band-Ties.py",
+    "expected": "Band-Ties.txt"
+  },
+  "Boundary-Tests": {
+    "script": "Boundary-Tests.py",
+    "expected": "Boundary-Tests.txt"
+  },
+  "Cycle-Extrema": {
+    "script": "Cycle-Extrema.py",
+    "expected": "Cycle-Extrema.txt"
+  },
+  "Endpoint-Checks": {
+    "script": "Endpoint-Checks.py",
+    "expected": "Endpoint-Checks.txt"
+  },
+  "Finite-Covers": {
+    "script": "Finite-Covers.py",
+    "expected": "Finite-Covers.txt"
+  },
+  "First-Contact": {
+    "script": "First-Contact.py",
+    "expected": "First-Contact.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Path-Support": {
+    "script": "Path-Support.py",
+    "expected": "Path-Support.txt"
+  },
+  "Separation-Checks": {
+    "script": "Separation-Checks.py",
+    "expected": "Separation-Checks.txt"
+  },
+  "Sheet-Checks": {
+    "script": "Sheet-Checks.py",
+    "expected": "Sheet-Checks.txt"
+  },
+  "Terminal-Spins": {
+    "script": "Terminal-Spins.py",
+    "expected": "Terminal-Spins.txt"
+  },
+  "Type-Identity": {
+    "script": "Type-Identity.py",
+    "expected": "Type-Identity.txt"
+  }
+}

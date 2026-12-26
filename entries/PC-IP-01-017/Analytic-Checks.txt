@@ -1,0 +1,13 @@
+Deletion and differential identities: 168 rational pairs OK
+Differentiated Bessel equation and completed squares: 24 rational inputs OK
+Three Bessel enclosures OK
+Finite-sum diagnostic, rounded. Columns: n, offset, winning index,
+shift/e minus predicted limit, scaled second coefficient minus prediction
+32 0.25 32 -0.009206793 0.000467777
+32 0.75 33 -0.007063999 -0.000053435
+128 0.25 128 -0.002283779 0.000115100
+128 0.75 129 -0.001788553 -0.000013807
+512 0.25 512 -0.000569848 0.000028661
+512 0.75 513 -0.000448575 -0.000003480
+2048 0.25 2048 -0.000142394 0.000007158
+2048 0.75 2049 -0.000112234 -0.000000872

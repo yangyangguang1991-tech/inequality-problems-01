@@ -1,0 +1,16 @@
+{
+  "id": "PC-IP-01-F012",
+  "title": "Stabilizer moments and spectral projections",
+  "type": "Problem family",
+  "disciplines": [
+    "Computer Science",
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "summary": "Bound moments by compression, convolution and counts of affine configurations. Both cutoff ranks and register sizes vary.",
+  "sources": [],
+  "path": "README.md"
+}

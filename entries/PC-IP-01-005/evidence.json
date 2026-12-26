@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P016",
+    "title": "Supports on ten vertices",
+    "file": "P016.js",
+    "sha256": "e6d40d19bb4dc08a1a24377f4d66ed963f59737a7e8ba54012ff0450d7f8c7c1",
+    "inputs": {},
+    "stdout_sha256": "6a79f67da62b13385ca5391b4f4c365466ca0def04f76c6cf098a86c1af3e8dc",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P017",
+    "title": "Colorings of cross-polytopes",
+    "file": "P017.js",
+    "sha256": "e9cd9d40c00f335fb6a35f8cd914595d6d1c61b5e160cd62b942521e0bfd1c3b",
+    "inputs": {},
+    "stdout_sha256": "71f7a36f95fd1594b2a3ad21d122e4f92170b76a25ec9637b813f173228852b4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E005",
+    "file": "E005.py",
+    "inputs": {},
+    "title": "Test the product lifting step for the retained hull in three cut coordinates and one free coordinate. Each sampled point must lie in one translated inner hull.",
+    "sha256": "9c73a9fe3ab1d67adf57f5fb71ee450426541b6c4bc1d412bc15a1e1154ffe56",
+    "stdout_sha256": "d5a9c23ebe6e69ff295ddd123a0b6043cfdab9612b87eed5f5dc1595bc67f8af",
+    "invoke": "script"
+  }
+]

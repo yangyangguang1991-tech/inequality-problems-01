@@ -1,0 +1,46 @@
+{
+  "id": "PC-IP-01-001",
+  "title": "Does the optimal Hardy–Rellich–Birman weight have a positive expansion at every admissible lattice point?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Remark 2.14",
+      "identifier": "arXiv 2605.25238v1#S2.E15",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.E15"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    }
+  ],
+  "summary": "For every real p greater than one, the expansion has strictly positive coefficients and converges even at the first admissible point. The exact radius follows from the last shifted factor.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A001"
+  ]
+}

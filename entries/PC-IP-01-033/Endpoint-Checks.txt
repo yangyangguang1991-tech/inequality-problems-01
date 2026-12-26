@@ -1,0 +1,7 @@
+005  threshold cells against blocker choices 552
+008  strict phase counts 5520
+017  transfer derivatives, including ties 3515 1643
+017  two-trial polynomial substitutions 164
+019  exact cubic field corrections 684
+033  prescribed sign counts 22
+037  repeated-pair tuples 570

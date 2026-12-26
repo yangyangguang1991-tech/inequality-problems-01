@@ -1,0 +1,4 @@
+Fine orders 1728 coarse branches 320
+Local contradictions 261 strict signs 1556 joint contradictions 2174
+Reverse search [(0, 1), (1, 59), (2, 496), (3, 1623), (4, 4019), (5, 22060), (6, 45412), (7, 69453), (8, 155636), (9, 72415)]
+No complete selection. No strict improvement over 7/12.

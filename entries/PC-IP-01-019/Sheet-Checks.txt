@@ -1,0 +1,2 @@
+Formal coefficient comparisons 36
+Loops, parallel edges and two-edge paths included

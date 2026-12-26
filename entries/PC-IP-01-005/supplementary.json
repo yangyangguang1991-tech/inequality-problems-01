@@ -1,0 +1,74 @@
+{
+  "Additional-Checks": {
+    "script": "Additional-Checks.py",
+    "expected": "Additional-Checks.txt"
+  },
+  "Boundary-Tests": {
+    "script": "Boundary-Tests.py",
+    "expected": "Boundary-Tests.txt"
+  },
+  "Compatibility-Checks": {
+    "script": "Compatibility-Checks.py",
+    "expected": "Compatibility-Checks.txt"
+  },
+  "Corner-Budget": {
+    "script": "Corner-Budget.py",
+    "expected": "Corner-Budget.txt"
+  },
+  "Cross-checks": {
+    "script": "Cross-checks.py",
+    "expected": "Cross-checks.txt"
+  },
+  "Dual-Checks": {
+    "script": "Dual-Checks.py",
+    "expected": "Dual-Checks.txt"
+  },
+  "Elimination-Checks": {
+    "script": "Elimination-Checks.py",
+    "expected": "Elimination-Checks.txt"
+  },
+  "Endpoint-Checks": {
+    "script": "Endpoint-Checks.py",
+    "expected": "Endpoint-Checks.txt"
+  },
+  "Face-Order": {
+    "script": "Face-Order.py",
+    "expected": "Face-Order.txt"
+  },
+  "Hull-Checks": {
+    "script": "Hull-Checks.py",
+    "expected": "Hull-Checks.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Joint-Checks": {
+    "script": "Joint-Checks.py",
+    "expected": "Joint-Checks.txt"
+  },
+  "Minimum-Excess": {
+    "script": "Minimum-Excess.py",
+    "expected": "Minimum-Excess.txt"
+  },
+  "Overlap-Checks": {
+    "script": "Overlap-Checks.py",
+    "expected": "Overlap-Checks.txt"
+  },
+  "Pair-Assignments": {
+    "script": "Pair-Assignments.py",
+    "expected": "Pair-Assignments.txt"
+  },
+  "Reduced-Checks": {
+    "script": "Reduced-Checks.py",
+    "expected": "Reduced-Checks.txt"
+  },
+  "Strict-Orders": {
+    "script": "Strict-Orders.py",
+    "expected": "Strict-Orders.txt"
+  },
+  "Triple-Checks": {
+    "script": "Triple-Checks.py",
+    "expected": "Triple-Checks.txt"
+  }
+}

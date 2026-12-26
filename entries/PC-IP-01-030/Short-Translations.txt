@@ -1,0 +1,2 @@
+Single choices through dimension 16: 53712
+Four-pair rank lists in dimension 4, both signs: 7486

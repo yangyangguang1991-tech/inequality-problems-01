@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-009 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-009 — Fractional covering costs of graph bodies and polytopes"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For smooth boundary covers with positive curvature coefficient, the fractional cost has an expansion in even powers to every finite order. The ordinary cost has a periodic correction at the adjusted perimeter. These are boundary estimates."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-009"

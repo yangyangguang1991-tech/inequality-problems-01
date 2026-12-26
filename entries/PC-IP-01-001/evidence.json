@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P001",
+    "title": "Positivity, integrality and parity",
+    "file": "P001.js",
+    "sha256": "34bb9b326148ccd55263a05030afa514f1144595a7a3f909b20641ee761e462e",
+    "inputs": {},
+    "stdout_sha256": "f467c72b8dd9e0933a60ad9934ddd99c907da4a3fad540f4caa70095c4d52175",
+    "invoke": "stdin"
+  },
+  {
+    "id": "verify-hardy",
+    "title": "Verify Hardy",
+    "file": "verify-hardy.js",
+    "sha256": "0897ca3c1a7d8af53d6e2a50d32668d41faff0a8d2d5bb6c5049149b57d6a0f9",
+    "inputs": {},
+    "stdout_sha256": "af87362ad8cebd084682bc946cbd23691d40ab8d509d2171976121a412a3bf93",
+    "invoke": "script"
+  },
+  {
+    "id": "E001",
+    "file": "E001.py",
+    "inputs": {},
+    "title": "Check the order-one quadratic generator directly. Its exact weight is the sum of a positive geometric series, including at the first site.",
+    "sha256": "01e12df6723e84b41cffbbb0ad66e0135c46ed2b0026a707923dd0bbe8ec1729",
+    "stdout_sha256": "d6c773ef1daac8ea35fa58fa5b6fb2e97ba926cbbd2afd24cca3a56ccea24c34",
+    "invoke": "script"
+  }
+]

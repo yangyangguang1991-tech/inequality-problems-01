@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-006",
+  "title": "When does the optimal common scale for the unit cross-polytope first decrease as copies are added beyond twice the dimension?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Antal Joós, covering factors",
+      "identifier": "DOI 10.55016/ojs/cdm.v20i2.77509",
+      "url": "https://doi.org/10.55016/ojs/cdm.v20i2.77509"
+    },
+    {
+      "name": "Joós, published text",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=9",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=9"
+    },
+    {
+      "name": "Joós, third conjecture",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=10",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=10"
+    },
+    {
+      "name": "cdm.ucalgary.ca",
+      "identifier": "cdm.ucalgary.ca/article/view/77509",
+      "url": "https://cdm.ucalgary.ca/article/view/77509"
+    },
+    {
+      "name": "Lu Liu, Chan He and Senlin Wu, Finite Attainment and Rationality of Homothetic Covering Functionals",
+      "identifier": "10.3390/math14234364",
+      "url": "https://doi.org/10.3390/math14234364"
+    }
+  ],
+  "summary": "Three and four extra copies give sharp cross-polytope scales. Nearly equal weights still encode partition. A cost approximation allows nested quotas and overlapping groups of bounded incidence treewidth.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O006"
+  ],
+  "family_ids": [
+    "PC-IP-01-F002"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A006"
+  ]
+}

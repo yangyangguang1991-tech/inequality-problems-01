@@ -1,0 +1,39 @@
+{
+  "id": "PC-IP-01-A002",
+  "title": "Integrality and parity of a discrete weight",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Optimal discrete Hardy–Rellich–Birman inequalities, Remark 6",
+      "identifier": "arXiv 2405.07742v1#S1",
+      "url": "https://arxiv.org/html/2405.07742v1#S1"
+    }
+  ],
+  "summary": "Scaling coefficient k by four to the power k minus the order gives an integer. Its parity is determined by a binary generating series.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O002"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-002",
+      "result": "Proof proposed",
+      "location": "Section 3 and the linked proof index",
+      "note": "The expansion and positivity are inputs from the source. The arithmetic statement concerns only its specified normalization."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-002/article.pdf",
+  "tex": "entries/PC-IP-01-002/article.tex"
+}

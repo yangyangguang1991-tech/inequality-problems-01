@@ -1,0 +1,63 @@
+{
+  "id": "PC-IP-01-022",
+  "title": "In which dimension can two projective measurement settings first require more classical messages than the dimension?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Cruzeiro, two measurement settings",
+      "identifier": "arXiv 2608.05092v2#S4.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S4.SS3"
+    },
+    {
+      "name": "Cruzeiro, finite communication games",
+      "identifier": "arXiv 2608.05092",
+      "url": "https://arxiv.org/abs/2608.05092"
+    },
+    {
+      "name": "Emmanuel Zambrini Cruzeiro. Perfect Games in Dimension-Bounded Communication",
+      "identifier": "arXiv 2608.05092v2#S3",
+      "url": "https://arxiv.org/html/2608.05092v2#S3"
+    },
+    {
+      "name": "Yi Yu, The minimum dimension of a perfect prepare-and-measure separation with two receiver inputs is five",
+      "identifier": "DOI 10.5281/zenodo.25110949",
+      "url": "https://doi.org/10.5281/zenodo.25110949"
+    },
+    {
+      "name": "Liuning Peng, Lean 4 formalization report, aiXiv 2612.04335",
+      "identifier": "aixiv.online/abs/2612.04335",
+      "url": "https://aixiv.online/abs/2612.04335"
+    }
+  ],
+  "summary": "For finite games without shared entanglement the proposed threshold is six. Paired minors give a simulation at dimension at most five, and a reflection supplies a separation.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O022"
+  ],
+  "family_ids": [
+    "PC-IP-01-F009"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A022"
+  ]
+}

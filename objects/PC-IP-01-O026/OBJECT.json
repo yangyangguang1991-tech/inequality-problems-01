@@ -1,0 +1,42 @@
+{
+  "id": "PC-IP-01-O026",
+  "title": "Rank-seven spectral polynomial",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    },
+    {
+      "name": "Heming Xiao, rank-seven argument",
+      "identifier": "github.com / 04896eee2c449fdaa7e0fa98652afdd1f47dfd18",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy/tree/04896eee2c449fdaa7e0fa98652afdd1f47dfd18"
+    },
+    {
+      "name": "research.shunyaekam.com",
+      "identifier": "research.shunyaekam.com/papers/schmidt-rank-seven/",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/"
+    }
+  ],
+  "summary": "Can the rank-seven fourth moment comparison be checked by a small rational certificate?",
+  "path": "README.md"
+}

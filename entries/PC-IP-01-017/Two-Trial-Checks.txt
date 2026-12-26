@@ -1,0 +1,5 @@
+Strict transition bracket: 0.61807655884 0.61807655885
+Test, degrees, terminal boxes, depth, minimum: 1 (6, 3, 3) 1 0 27/1250
+Test, degrees, terminal boxes, depth, minimum: 2 (6, 2, 2) 1 0 1/200
+Test, degrees, terminal boxes, depth, minimum: 3 (8, 3, 4) 1 0 83/3125
+Test, degrees, terminal boxes, depth, minimum: 4 (10, 4, 5) 1 0 347733/9765625

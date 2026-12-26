@@ -1,0 +1,42 @@
+{
+  "Additional-Checks": {
+    "script": "Additional-Checks.py",
+    "expected": "Additional-Checks.txt"
+  },
+  "Boundary-Flux": {
+    "script": "Boundary-Flux.py",
+    "expected": "Boundary-Flux.txt"
+  },
+  "Boundary-Tests": {
+    "script": "Boundary-Tests.py",
+    "expected": "Boundary-Tests.txt"
+  },
+  "Endpoint-Checks": {
+    "script": "Endpoint-Checks.py",
+    "expected": "Endpoint-Checks.txt"
+  },
+  "Face-Laws": {
+    "script": "Face-Laws.py",
+    "expected": "Face-Laws.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Moment-Correction": {
+    "script": "Moment-Correction.py",
+    "expected": "Moment-Correction.txt"
+  },
+  "Moving-Caps": {
+    "script": "Moving-Caps.py",
+    "expected": "Moving-Caps.txt"
+  },
+  "Phase-Counts": {
+    "script": "Phase-Counts.py",
+    "expected": "Phase-Counts.txt"
+  },
+  "Taper-Checks": {
+    "script": "Taper-Checks.py",
+    "expected": "Taper-Checks.txt"
+  }
+}

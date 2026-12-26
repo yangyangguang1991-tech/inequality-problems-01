@@ -1,0 +1,5 @@
+Four cubic rows from Saturnboots, Section 16, verified.
+Coordinate supports in dimension 8 tested 1
+Coordinate supports in dimension 16 tested 39203
+Binary sign transform checked in dimensions 8, 16 and 32.
+Covering fractions and uniform support constants verified.

@@ -1,0 +1,52 @@
+{
+  "id": "PC-IP-01-019",
+  "title": "What can the trace formula for a split-vertex Ising cell tell us about the first zero and the other passbands?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Statistical mechanics"
+  ],
+  "sources": [
+    {
+      "name": "Watanabe, cyclic covers",
+      "identifier": "arXiv 2612.02542v1#S3.SS1.SSS3",
+      "url": "https://arxiv.org/html/2612.02542v1#S3.SS1.SSS3"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "identifier": "arXiv 2612.02542v1#S2.SS2",
+      "url": "https://arxiv.org/html/2612.02542v1#S2.SS2"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "identifier": "arXiv 2612.02542v1#S1.SS4",
+      "url": "https://arxiv.org/html/2612.02542v1#S1.SS4"
+    }
+  ],
+  "summary": "For weak added edges over a connected core the optimal connected lifts trivial over the core use one cyclic type. In separating fields two distinct added edges tie identically precisely when they are parallel and equally coupled. For arbitrary allowed fields at most one value of a single varying coupling can produce identity with a fixed competitor.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O019"
+  ],
+  "family_ids": [
+    "PC-IP-01-F007"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A019"
+  ]
+}

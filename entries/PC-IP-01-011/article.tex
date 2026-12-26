@@ -1,0 +1,76 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A011}
+\hypersetup{pdftitle={The information interval at two fixed distances}}
+\begin{document}
+\front{RESEARCH ARTICLE}{The information interval at two fixed distances}
+\paperheading{Question}
+What Jensen--Shannon divergences are possible when total variation and half the triangular discrimination are fixed?\par
+\paperheading{Result and approach}
+Let $M=(P+Q)/2$ and $X=|dP/dM-dQ/dM|/2$. Write $v=\mathbb EX$ and $s=\mathbb EX^2$. For $v^2<s<v$ put $b=s/v$, $a=(v-s)/(1-v)$ and $h(x)=((1+x)\log(1+x)+(1-x)\log(1-x))/2$. Then\par
+\formula{\frac{v}{b}h(b)\le J(P,Q)\le
+ \frac{(1-v)h(a)+(v-a)\log2}{1-a}.}
+Quadratic Hermite interpolation at $0,b,b$ and at $a,a,1$ bounds $h$ because its third derivative is positive in the interior. The two endpoint laws have supports $\{0,b\}$ and $\{a,1\}$. Their mixtures preserve both moments. Every such law is realized using an independent fair sign $S$ and densities $1\pm SX$. The boundary cases give $h(v)$ and $v\log 2$.\par
+\paperheading{Scope and attribution}
+All logarithms in this comparison are natural. The construction uses a symmetric sign to realize a scalar law by two probability measures.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://arxiv.org/abs/1302.0336}{Adityanand Guntuboyina, Sujayam Saha, Geoffrey Schiebinger. Sharp Inequalities for f-divergences. arXiv 1302.0336}\par}
+\noindent {\small \href{https://arxiv.org/abs/1403.7164}{Igal Sason. Tight Bounds for Symmetric Divergence Measures and a Refined Bound for Lossless Source Coding. arXiv 1403.7164}\par}
+\noindent {\small \href{https://arxiv.org/abs/2210.09571}{Tomohiro Nishiyama. On Relations Between Tight Bounds for Symmetric f-Divergences and Binary Divergences. arXiv 2210.09571}\par}
+
+\clearpage
+\paperheading{6. The information range determined by two moments}
+{\small\color{muted} Use natural logarithms. The scalar contrast lies in the closed unit interval.\par}
+For probability measures $P,Q$ put $M=(P+Q)/2$, $X=|dP/dM-dQ/dM|/2$. Then $0\le X\le1$. Let $v=\mathbb E_M X$ be total variation, $s=\mathbb E_M X^2$ half the triangular discrimination, and\par
+\formula{h(x)=\tfrac12((1+x)\log(1+x)+(1-x)\log(1-x)).}
+Use $0\log0=0$. The Jensen--Shannon divergence is $J=\mathbb E_M h(X)$. Conversely, given any law for $X$ on the unit interval, take an independent fair sign $S$ and use densities $1+SX,1-SX$ relative to their joint law. Both integrate to one. The feasible moments are exactly $0\le v\le1$, $v^2\le s\le v$, by Jensen, $X^2\le X$ and the constructions below.\par
+\textbf{Exact range.} For $v^2<s<v$ put $b=s/v$ and $a=(v-s)/(1-v)$, so $0<a<v<b<1$. Then\par
+\formula{L=\frac vb h(b)\le J\le U=\frac{(1-v)h(a)+(v-a)\log2}{1-a}.}
+The unique laws of the contrast at equality have supports $\{0,b\}$ for $L$ and $\{a,1\}$ for $U$. Their probabilities at $b$ and at one are $v/b$ and $(v-a)/(1-a)$, respectively. Mixing these laws realizes the closed interval. On the boundary $s=v^2$ the contrast is constant and $J=h(v)$. When $s=v$ it is binary and $J=v\log2$. These formulas agree at the corners.\par
+\textbf{Interpolation and sharp remainders.} Let $q_-,q_+$ be the quadratic Hermite interpolants of $h$ at $0,b,b$ and $a,a,1$, respectively. Since $h'''(x)=2x/(1-x^2)^2>0$ on the open interval, $q_-\le h\le q_+$, strictly off the nodes. Only continuity at one is needed when it occurs as a simple endpoint node, by the repeated Rolle argument for the interpolation remainder. The expectation of a quadratic is fixed by $v,s$, so evaluation at the corresponding two-point laws gives the bounds. In fact,\par
+\formula{J-L\ge c_-\mathbb E[X(X-b)^2],\qquad
+U-J\ge c_+\mathbb E[(1-X)(X-a)^2],}
+where $c_-=(b h'(b)-2h(b))/b^3$ and $c_+=q_+(0)/a^2$. These positive coefficients are the third divided differences at $0,0,b,b$ and $0,a,a,1$, respectively. The cubic $q_-+c_-x(x-b)^2$ interpolates $h$ twice at zero and at $b$. The cubic $q_+-c_+(1-x)(x-a)^2$ interpolates it at $0,a,a,1$. The signs follow from $h''''(x)=2(1+3x^2)/(1-x^2)^3>0$ and the corresponding fourth-degree nodal products. In the upper inequality, equality of the cubic and $h$ restricts the support to $\{0,a,1\}$. The identity $\mathbb E[(1-X)(X-a)]=0$ then excludes positive mass at zero.\par
+Neither coefficient can be increased at fixed interior moments. For the lower bound use the two-point law of mean $v$ on $\{t,(s-vt)/(v-t)\}$. Its second moment is $s$. As $t\downarrow0$ the corrected error is $O(t^2)$ by double contact, while $\mathbb E[X(X-b)^2]$ has a strictly positive linear term. For the upper bound assign mass $\eta$ at zero, mass $(1-\eta-v)/(1-d)$ at $d=(v-s)/(1-\eta-v)$, and the rest at one. All weights are positive for small $\eta>0$ and the moments are unchanged. The corrected error is $O(\eta^2)$ while the remainder factor is at least $\eta a^2$.\par
+For a uniform contrast, $v=1/2$, $s=1/3$ and $J=\log2-1/2$. The interval is approximately $[0.18193948,0.21576155]$, narrowing to $[0.18674954,0.20514286]$ with the corrections.\par
+\textbf{Binary prediction.} For prior $\pi$ use $X=|2\Pr(Y=1\mid Z)-1|$. The Bayes error and minimum squared prediction risk are $(1-v)/2$ and $(1-s)/4$. Feasibility requires $v\ge|2\pi-1|$. If $v>0$, an independent sign of mean $(2\pi-1)/v$ gives the posterior $(1+SX)/2$ with the correct prior. If $v=0$, take the constant posterior $1/2$. Mutual information is $H(\pi)-\log2+\mathbb E h(X)$, where $H$ denotes binary entropy. For related work see \textit{multiple divergence constraints}, \textit{total variation} and \textit{triangular discrimination}.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

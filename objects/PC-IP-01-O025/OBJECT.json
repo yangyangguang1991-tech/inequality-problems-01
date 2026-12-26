@@ -1,0 +1,31 @@
+{
+  "id": "PC-IP-01-O025",
+  "title": "Boolean noise deficit",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Boolean analysis"
+  ],
+  "sources": [
+    {
+      "name": "Javanmard, Mirrokni and Woodruff, symmetric q-stability on the interval from 1/2 to 9",
+      "identifier": "arXiv 2612.11578",
+      "url": "https://arxiv.org/abs/2612.11578"
+    },
+    {
+      "name": "Symmetric noise stability, Lean development",
+      "identifier": "github.com/google-research/symmetric-q-stability-lean",
+      "url": "https://github.com/google-research/symmetric-q-stability-lean"
+    },
+    {
+      "name": "Symmetric noise stability, introduction",
+      "identifier": "arXiv 2612.11578v1#S1",
+      "url": "https://arxiv.org/html/2612.11578v1#S1"
+    }
+  ],
+  "summary": "Does the stated coefficient give a universal lower bound on the balanced Boolean information deficit in terms of the noise-stability deficit?",
+  "path": "README.md"
+}

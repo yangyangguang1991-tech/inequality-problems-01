@@ -1,0 +1,11 @@
+[
+  {
+    "id": "E003",
+    "file": "E003.py",
+    "inputs": {},
+    "title": "At the moment threshold use the square-root generator and test all forward differences up to order twelve with the alternating sign convention.",
+    "sha256": "ae2f4cf90896ac405ba565e03af351d4ece4aabc4d83b9b5c45abb211bf7c461",
+    "stdout_sha256": "5668af50c2f0ff2b6c37cf14adb75784d88e5dbc7e500d680531f9e90b18b4bc",
+    "invoke": "script"
+  }
+]

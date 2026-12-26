@@ -1,0 +1,54 @@
+{
+  "id": "PC-IP-01-A017",
+  "title": "The sharp square-root constant for Poisson-binomial density ratios",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press, variance-bound proposal and the square-root question",
+      "identifier": "www.evidencepress.org/releases/poisson-binomial-density-ratio/",
+      "url": "https://www.evidencepress.org/releases/poisson-binomial-density-ratio/"
+    },
+    {
+      "name": "Dümbgen and Wellner, Poisson-binomial density ratios, Theorems 1 and 2",
+      "identifier": "arXiv 1910.03444#page=2",
+      "url": "https://arxiv.org/pdf/1910.03444#page=2"
+    },
+    {
+      "name": "Mattner, extremal Bernoulli laws",
+      "identifier": "arXiv 2204.06040",
+      "url": "https://arxiv.org/abs/2204.06040"
+    },
+    {
+      "name": "Baillon, Cominetti and Vaisman, point probabilities",
+      "identifier": "DOI 10.1017/S0963548315000127",
+      "url": "https://doi.org/10.1017/S0963548315000127"
+    }
+  ],
+  "summary": "We prove the sharp global square-root bound analytically. For a prescribed deficit through 71/100 we classify every maximizing law with exact rational checks for the higher indices. The first tie lies strictly between 0.61807655884 and 0.61807655885.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IP-01-F006"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-017",
+      "result": "Proof proposed",
+      "location": "Article and Section 72 and the linked proof index",
+      "note": "The question follows the Evidence Press variance-bound manuscript. The proof derives the central and small-mean bounds directly and uses the earlier sharp point-mass constant. The global comparison requires no computer assistance. The fixed-moment characterization is an algorithm with truncation bounds. No external verification of the proposed sharp factor is implied."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-017/article.pdf",
+  "tex": "entries/PC-IP-01-017/article.tex"
+}

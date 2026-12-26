@@ -1,0 +1,4 @@
+Overhead 0 ceilings in thousandths [934]
+Overhead 9/2 ceilings in thousandths [962, 449, 626]
+Overhead 15/2 ceilings in thousandths [126, 657, 917, 17, 246, 166]
+Alignment, transfer and endpoint comparisons verified.

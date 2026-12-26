@@ -1,0 +1,25 @@
+{
+  "id": "PC-IP-01-O014",
+  "title": "Reciprocal root information for a cubic",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "First Proof, first batch",
+      "identifier": "1stproof.org/first-batch.html",
+      "url": "https://1stproof.org/first-batch.html"
+    },
+    {
+      "name": "First Proof, research report",
+      "identifier": "arXiv 2602.15822",
+      "url": "https://arxiv.org/abs/2602.15822"
+    }
+  ],
+  "summary": "What sharp remainder survives in the three-root reciprocal Fisher information inequality?",
+  "path": "README.md"
+}

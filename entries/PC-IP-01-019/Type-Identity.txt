@@ -1,0 +1,2 @@
+Eligible edge pairs by order [0, 63, 5730]
+Parallel-edge identities verified

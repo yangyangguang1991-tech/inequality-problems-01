@@ -1,0 +1,43 @@
+locator,section,kind,heading,path,formula_count,role
+S005-00,5,Introduction,A class of three-dimensional Hadwiger coverings,proof.md#s005-00,0,Main
+S005-01,5,Theorem,Theorem 4 · A class of three-dimensional Hadwiger coverings,proof.md#s005-01,5,Main
+S005-02,5,Argument,Lower bound,proof.md#s005-02,2,Main
+S005-03,5,Argument,High-dimensional constructions,proof.md#s005-03,18,Main
+S005-04,5,Argument,Plane case,proof.md#s005-04,22,Main
+S011-00,11,Introduction,Bodies with several truncated corners,proof.md#s011-00,2,Main
+S011-01,11,Argument,Two opposite angles,proof.md#s011-01,19,Main
+S011-02,11,Argument,Four interleaved angles,proof.md#s011-02,32,Main
+S011-03,11,Note,Geometric argument,proof.md#s011-03,1,Main
+S011-04,11,Argument,Relation to the illumination literature,proof.md#s011-04,1,Main
+S012-00,12,Introduction,Exact checks for the alternative Birman weight,proof.md#s012-00,6,Main
+S012-01,12,Argument,Scope of the argument,proof.md#s012-01,5,Main
+S013-01,13,Theorem,Theorem 9 · The covering factor for a single missing corner,proof.md#s013-01,13,Main
+S013-02,13,Argument,Lower bound and finite evidence,proof.md#s013-02,10,Main
+S013-03,13,Argument,Outer region,proof.md#s013-03,11,Main
+S013-04,13,Argument,Construction,proof.md#s013-04,38,Main
+S013-05,13,Argument,Preparatory work,proof.md#s013-05,1,Main
+S020-01,20,Theorem,Theorem 14 · Six cube corners and the nine-vertex problem,proof.md#s020-01,3,Main
+S020-02,20,Argument,Spatial diagonal,proof.md#s020-02,30,Main
+S020-03,20,Argument,Adjacent missing corners,proof.md#s020-03,51,Main
+S020-04,20,Argument,The same diagonal,proof.md#s020-04,28,Main
+S020-05,20,Theorem,Theorem 15 (Seven pairs of antipodal points),proof.md#s020-05,17,Main
+S020-06,20,Corollary,Corollary · Sharp bound for nine vertices,proof.md#s020-06,4,Main
+S021-00,21,Introduction,Evidence for the nine-vertex case,proof.md#s021-00,0,Main
+S021-01,21,Argument,Scope of the conclusions,proof.md#s021-01,0,Main
+S026-01,26,Theorem,Theorem 20 · Cross-polytopal projections and ten vertices,proof.md#s026-01,55,Main
+S026-02,26,Argument,Three-dimensional ten-vertex,proof.md#s026-02,7,Main
+S027-01,27,Example,High even-order finite examples,proof.md#s027-01,6,Main
+S027-02,27,Argument,Original problem and prior results,proof.md#s027-02,1,Main
+S027-03,27,Argument,Recent research records,proof.md#s027-03,0,Main
+S027-04,27,Note,Scope of the argument,proof.md#s027-04,2,Main
+S037-01,37,Theorem,Theorem 27 · Three-dimensional polytopes with exactly ten vertices,proof.md#s037-01,7,Main
+S037-02,37,Lemma,Lemma · Two Geometric Lemmas,proof.md#s037-02,16,Main
+S037-03,37,Argument,"Five-point group, five isolated points without four points coplanar",proof.md#s037-03,41,Main
+S037-04,37,Argument,"Five-point group, four isolated points in one plane",proof.md#s037-04,29,Main
+S037-05,37,Argument,"Two three-point groups, four isolated points in the same plane",proof.md#s037-05,17,Main
+S037-06,37,Argument,"Two three-point groups, four isolated points are affinely independent",proof.md#s037-06,50,Main
+S042-01,42,Theorem,"Theorem 31 · Parity, cube corners and illumination",proof.md#s042-01,6,Main
+S042-02,42,Argument,Hat with a cap,proof.md#s042-02,38,Main
+S042-03,42,Argument,Only keep all odd angles,proof.md#s042-03,14,Main
+S042-04,42,Argument,Complete calculation of cutting a plane at each corner,proof.md#s042-04,25,Main
+S042-05,42,Argument,Sharp construction,proof.md#s042-05,16,Main

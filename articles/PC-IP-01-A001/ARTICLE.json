@@ -1,0 +1,44 @@
+{
+  "id": "PC-IP-01-A001",
+  "title": "Positive expansions of the optimal discrete weight",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Remark 2.14",
+      "identifier": "arXiv 2605.25238v1#S2.E15",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.E15"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    }
+  ],
+  "summary": "For every real p greater than one, the expansion has strictly positive coefficients and converges even at the first admissible point. The exact radius follows from the last shifted factor.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-001",
+      "result": "Proof proposed",
+      "location": "Section 1 and the linked proof index",
+      "note": "The optimality theorem is due to Štampach and Waclawek. Their alternative weight uses a different generator. Transferring positivity between the two changes the problem."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-001/article.pdf",
+  "tex": "entries/PC-IP-01-001/article.tex"
+}

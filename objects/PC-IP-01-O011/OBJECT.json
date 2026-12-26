@@ -1,0 +1,30 @@
+{
+  "id": "PC-IP-01-O011",
+  "title": "Likelihood contrast",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1302.0336",
+      "url": "https://arxiv.org/abs/1302.0336"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1403.7164",
+      "url": "https://arxiv.org/abs/1403.7164"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2210.09571",
+      "url": "https://arxiv.org/abs/2210.09571"
+    }
+  ],
+  "summary": "What Jensen–Shannon divergences are possible when total variation and half the triangular discrimination are fixed?",
+  "path": "README.md"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "AN1-0",
+    "g": "1",
+    "t": "[0.25,0.5]",
+    "rule": "General",
+    "leaves": 417,
+    "depth": 19,
+    "marginScaled": 216067,
+    "crossLeaves": 463,
+    "source": "proof.md#s403"
+  },
+  {
+    "id": "AN1-1",
+    "g": "1",
+    "t": "[0.18,0.25]",
+    "rule": "AN21",
+    "leaves": 330,
+    "depth": 17,
+    "marginScaled": 84309,
+    "crossLeaves": 377,
+    "source": "proof.md#s403"
+  },
+  {
+    "id": "AN1-2",
+    "g": "1",
+    "t": "[0.172,0.18]",
+    "rule": "AN21 and S ≤ 0.0106",
+    "leaves": 12,
+    "depth": 11,
+    "marginScaled": 2826900,
+    "crossLeaves": 9,
+    "source": "proof.md#s403"
+  },
+  {
+    "id": "AN1-3",
+    "g": "1/2",
+    "t": "[0.153,0.5]",
+    "rule": "General",
+    "leaves": 228,
+    "depth": 20,
+    "marginScaled": 204091,
+    "crossLeaves": 247,
+    "source": "proof.md#s403"
+  },
+  {
+    "id": "AN1-4",
+    "g": "1/2",
+    "t": "[0.09,0.153]",
+    "rule": "AN19",
+    "leaves": 146,
+    "depth": 18,
+    "marginScaled": 210544,
+    "crossLeaves": 121,
+    "source": "proof.md#s403"
+  }
+]

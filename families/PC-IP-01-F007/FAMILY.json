@@ -1,0 +1,15 @@
+{
+  "id": "PC-IP-01-F007",
+  "title": "Partition functions under covers",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Statistical mechanics"
+  ],
+  "summary": "Vary the graph cover while keeping couplings inherited from the base graph.",
+  "sources": [],
+  "path": "README.md"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F001",
+  "title": "Discrete Hardy, Rellich and Birman inequalities",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "summary": "Weights obtained from finite differences. The generator, order, exponent and offset specify the problem.",
+  "sources": [],
+  "path": "README.md"
+}

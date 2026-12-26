@@ -1,0 +1,378 @@
+[
+  {
+    "id": "P048",
+    "title": "Rational checks and marginal obstructions at rank seven",
+    "file": "P048.js",
+    "sha256": "27e57d3451beb99b686feb8dded0e8c51cd574ee8b443a64f90994fb25425266",
+    "inputs": {},
+    "stdout_sha256": "76a2cc19d0bc0ce5c7bb22a97f54e5ad41c6b6520a220ec7abe5e4330f106985",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P050",
+    "title": "Exterior powers and complement signs",
+    "file": "P050.js",
+    "sha256": "1dd142c7a78bb884f3f3d69551e4a14c5d7dfd6c70755f4c5661f3220407f52e",
+    "inputs": {},
+    "stdout_sha256": "daad95f22ebd7233d73e8327eac9cd86254eda190180d9c55c1fb68524215be9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P051",
+    "title": "Spectral regions and remainders",
+    "file": "P051.js",
+    "sha256": "b882ea4ac5f3150966d5772794b04e8f23d964a674eeebd586be41944c9867d3",
+    "inputs": {},
+    "stdout_sha256": "ccf1d09dd69ee1abddc5c1b960038e3fbe0400e44cf3e82106e371c967dcae02",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P052",
+    "title": "Exceptional monomials and projections",
+    "file": "P052.js",
+    "sha256": "3e298182aa1b8ce58604a3ea75613a83b78c753e27f42667590f20646b91012c",
+    "inputs": {},
+    "stdout_sha256": "492fed485e6097b942f7c74bd0a726cf53eaa6cc470652ecc1a60db7e771feb3",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P053",
+    "title": "Gaussian integer frames and complete Pauli sums",
+    "file": "P053.js",
+    "sha256": "8da8696fae032e95be2917d7e30f0166c3d742e68fb5362beae1ad3539533755",
+    "inputs": {},
+    "stdout_sha256": "5a95a6674242358b41339eb84fede668fa3f466df765106e6692ed2333d05c5e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P057",
+    "title": "Two amplitudes at rank eight",
+    "file": "P057.js",
+    "sha256": "9341ecd09578eee9fb891fe7cf6b196969115f95fc3cf3c2af7daea6be2209d1",
+    "inputs": {},
+    "stdout_sha256": "e94613375141b09bb42803ad20b52b99c9856729b11797eb853145181e25a3ac",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P058",
+    "title": "Three exceptional amplitudes at rank eight",
+    "file": "P058.js",
+    "sha256": "d879f21662b51e264b2e7550a4c31c30ea531a6ada14ef36ffb685583843271a",
+    "inputs": {},
+    "stdout_sha256": "f728c2ab0f7455d0254e9c113baf7fa7efe40ac41ccc6394fd9fdd04fcc87a65",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P059",
+    "title": "Three copies and critical dimension examples",
+    "file": "P059.js",
+    "sha256": "f01c36043b32e07cec56037ca9c3a00087bc2bc56e3839f115bf5829c9594420",
+    "inputs": {},
+    "stdout_sha256": "ea1c4ec913726111ea325f9d29aee19f6e72f501dd411f37fc6347c0cebfdf70",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P060",
+    "title": "Self-dual code comparisons",
+    "file": "P060.js",
+    "sha256": "1deb0beb2d567b85f6f26c901757e96503b8ab5d29567381b0e4d796cecd1f2f",
+    "inputs": {},
+    "stdout_sha256": "eae0558cc4adc977405a9d71ef549861d9f57d6fc070ab7c5caa866bf56da540",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P061",
+    "title": "Rank-four compressions and partial sums",
+    "file": "P061.js",
+    "sha256": "ecd76f1b75232a1cb6afdeb6565f9e7ddc6bfc91f02295748de8acddc8f7ed37",
+    "inputs": {},
+    "stdout_sha256": "693e34e007a18b51aa8fbf05312ba76f2e86384c3b3aceda8aa3d06c8a2f5df0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P062",
+    "title": "Two-level spectra and computational-basis equality",
+    "file": "P062.js",
+    "sha256": "eadcf8d54434a6938edd040610b0a9fd48a5789b9f82213688ac0c0a3ee9d26f",
+    "inputs": {},
+    "stdout_sha256": "0c65a8420a2797134551385911406b01f436417df40f1fe7020ce97b53b95689",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P063",
+    "title": "Mixed rank-eight certificates",
+    "file": "P063.js",
+    "sha256": "f15a477ef9b27edfc736591722dae6f1b38373036d17a5fa84f364e6739c1c87",
+    "inputs": {},
+    "stdout_sha256": "ab7f27fecb14a9396daa656c63a6abf261b3095b27d55753b714408f40143183",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P064",
+    "title": "Quartic polynomials and Walsh coefficients",
+    "file": "P064.js",
+    "sha256": "b5c7ebf15ad03cd1971ed1b5904c7cb7896d40c47fb1725e286cfd4d4a008a28",
+    "inputs": {},
+    "stdout_sha256": "dfc0e1fa11c3c37e796143e5e4deb467dac642fbfc8f9d44a129bbb69e50d256",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P065",
+    "title": "Five-column Gram matrices and equality",
+    "file": "P065.js",
+    "sha256": "869da482498f8299e3a306b2197fe4d45801113bd1895380fc89deec69614bce",
+    "inputs": {},
+    "stdout_sha256": "83d9dc6779bc823a67f7e140360ac741507459fd079e314431c80e0475aec3c4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P066",
+    "title": "Two duals for two high and one low amplitude",
+    "file": "P066.js",
+    "sha256": "757ff1a0c0fc99cbcd3c12ed1d699bb0842519ab7e8e8d1f9701fc890928eeb7",
+    "inputs": {},
+    "stdout_sha256": "d6e3ecb3949a6f57b283a3be120bce183c21ceffd5f848940a6a42961086429b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P067",
+    "title": "Five-dimensional contraction identities",
+    "file": "P067.js",
+    "sha256": "389394819959eeab0dd8af1095cce3ad6e85f8250e366c8b9e6907e4547bf83e",
+    "inputs": {},
+    "stdout_sha256": "5c184c4db6788d30de1d7fd1781cce60fa45634baa53457c86024802807512da",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P068",
+    "title": "An eighth-degree polynomial for sharpness",
+    "file": "P068.js",
+    "sha256": "b260c76d512d733952243cd561654c51f5ed0611b8819cdabbbc319ba917057c",
+    "inputs": {},
+    "stdout_sha256": "584b9289b46a31f5fed545f5c9679adfd0b7805b2360403e86b4b256af666fa7",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P069",
+    "title": "The global dual for two high and one low amplitude",
+    "file": "P069.js",
+    "sha256": "d0d09de7d7f4109736cb6f04adbe319e94808f275de577c7f358ee2d697b4d88",
+    "inputs": {},
+    "stdout_sha256": "da34b5f3af0fc0d72b3653a6c52c1eb8ced2adead7c6fd2c870b44a42103f87e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P070",
+    "title": "Plane counts, affine orders and supports",
+    "file": "P070.js",
+    "sha256": "fa135e6f6f0ac9e3335e0fb65fd45d6c0529514e12897ccc444c8ba02bef967c",
+    "inputs": {},
+    "stdout_sha256": "7ee969421237fbec20eff23de2248cd05ab366807d26a55a5af590109a592146",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P071",
+    "title": "Integer certificates and relaxation witnesses",
+    "file": "P071.js",
+    "sha256": "eac8e971e84c797e4723e3ba7c7a69bd037e31b7809b0fe740cff37acb16cdfa",
+    "inputs": {
+      "duals-paired.json": "ad3c35453b99bc3f8989a90710cfa8654dce18008eeaa02b4cf785ac1c360d58"
+    },
+    "stdout_sha256": "ad2a256f7e1dac312996ccd481df60cd2a1586fdf7a470ffc3a9b0bb77ad4397",
+    "invoke": "script"
+  },
+  {
+    "id": "P072",
+    "title": "Character sampling and subset moments",
+    "file": "P072.js",
+    "sha256": "ba1f9629441551dcf0df11a3a3666e109112bae1330fce4c01d81e82b6e348f4",
+    "inputs": {},
+    "stdout_sha256": "2f43142983425b3ffd58a344725855770214b0a90cb6164c2d209af97308905a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P073",
+    "title": "Fourfold values in two parameter regions",
+    "file": "P073.js",
+    "sha256": "7505ebbda4365799a24b6388124de3e1763b1e2d5997c7f10cad6f7ca57c3b31",
+    "inputs": {
+      "duals-fourfold.json": "7b616b75fb741cf53381638116fd1c462e4dfd8d14f94bd50bd28c0c60ec48ba"
+    },
+    "stdout_sha256": "25310ceb26adf1c977d26431949de71fb1137ed286dcb166e3b8a45939d9704e",
+    "invoke": "script"
+  },
+  {
+    "id": "P074",
+    "title": "Mixed minors and eleven-point witnesses",
+    "file": "P074.js",
+    "sha256": "e244127205e669db06aa16ddbc55f75b78ddac3290f14162cbbba444230df8fe",
+    "inputs": {
+      "minor-witnesses.json": "d583121840cf2055410f805acc664553ede9acc84c622543bf9d57965d048183"
+    },
+    "stdout_sha256": "73d4a4f4c066e103b23a3795b5c579119532d97f33782996bc305f6e95f469d8",
+    "invoke": "script"
+  },
+  {
+    "id": "P075",
+    "title": "Off-diagonal terms on sixteen points",
+    "file": "P075.js",
+    "sha256": "48df28ad930c7d26a5d538df962673e5744820596a422994e0d71ebdbbf6b50f",
+    "inputs": {},
+    "stdout_sha256": "558bf03a04fcf418ca76ef0c1abaeb500d02148bc113af8328f782e142febf72",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P076",
+    "title": "Complex unitaries and interference",
+    "file": "P076.js",
+    "sha256": "486da97b3f7c9da06577db9cc039362940d7c619a7516b8c2f976502681e808b",
+    "inputs": {},
+    "stdout_sha256": "cec09bc9122da782ff73bba3e4e5e11ce69e366522e459877585e6a306729f63",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P077",
+    "title": "Marginals on nine-point sets",
+    "file": "P077.js",
+    "sha256": "ec1f43425d56adbb5524e8aed9979d4da04c4fa73b91e01769b0c6ce77988aff",
+    "inputs": {},
+    "stdout_sha256": "f891c99fe0f53926e2ac979fa560c06201e2c8d95851e8c8e775bd638aeb2e47",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P078",
+    "title": "Three points outside an eight-point core",
+    "file": "P078.js",
+    "sha256": "a60c18f46dddbd47c785d7c3b3137e0f560bf094a058ffb462b50f58dcc02577",
+    "inputs": {},
+    "stdout_sha256": "0c7bb002ebb22d0f09dbb0188f94f42dd9c71bb5614115c08817f73555a16ce1",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P079",
+    "title": "An integer fourth-moment witness",
+    "file": "P079.js",
+    "sha256": "8f151462b1abc39095255b1afc1c53a32fbc494a1a904b74490be6588649a254",
+    "inputs": {},
+    "stdout_sha256": "67466638bb27f3e5c6527005718bf6a6b6c95be43c232c4380e06760837a9551",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P080",
+    "title": "Antisymmetric Pauli and plane terms",
+    "file": "P080.js",
+    "sha256": "a6592c82d54eb84891b140540c7c1f33ad00563c06788b6714fdd146a6e7d167",
+    "inputs": {},
+    "stdout_sha256": "4fca9b554e6d7c7ac9c21b0c5b8c2891b11caa8cd792a78e972d691db66b547b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P081",
+    "title": "Product comparisons and endpoints",
+    "file": "P081.js",
+    "sha256": "447f6cd8e90252ed79016d098a1e21e0ec240d0cae90772a185476fb3f3040f2",
+    "inputs": {},
+    "stdout_sha256": "ab60176638dc7d38522527b12b0b4bac15b6f7d6607c666b27122cbc2af5a7c5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P082",
+    "title": "Seven allocations of labels",
+    "file": "P082.js",
+    "sha256": "7cd00674d0f397977a39e3aac6588c9cec24f5a13060067341a527e3bb88b838",
+    "inputs": {},
+    "stdout_sha256": "15dfe2caca7fda48df60443c7c43fc6f306e5cdcb77ca8d7dfb73841bc9e01a6",
+    "invoke": "stdin"
+  },
+  {
+    "id": "verify-mixed",
+    "title": "Verify Mixed",
+    "file": "verify-mixed.py",
+    "sha256": "adfcaa536cf27d1e02b0eceb957c9d095ef467d9c7d644cf37b6ae2da21299bf",
+    "inputs": {
+      "duals-mixed.json": "14d97de4f117efc9210a07af9610c5430b9b37e0c3e92a871627a1b84e10f8a1"
+    },
+    "stdout_sha256": "8c4c3e4a517d8ff41d1b7705a75123c6bc19ac41288ccb241f91dd2d8463b8db",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-triple",
+    "title": "Verify Triple",
+    "file": "verify-triple.py",
+    "sha256": "a329bdf8c54d86739f6390b01eefd694c8418b5ef05e3b9853a3e7e26aa0cdc0",
+    "inputs": {
+      "duals-triple.json": "aed850b977a85cf1ed231ee00cb04f84fa0307dcae4ffa02ae3ad93fee24d951"
+    },
+    "stdout_sha256": "c457972d9dd33bde88d30b3449c43184a5a53f4f5f3dcd65150e378408e1c54d",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-quartic",
+    "title": "Verify Quartic",
+    "file": "verify-quartic.py",
+    "sha256": "dc8aad3f43594c6262fce3b712a5118ec9a1303f7b8ace83c7a75e56c002dd0c",
+    "inputs": {
+      "duals-quartic.json": "eed6d3146edbdfac9d6fdb06bb1014392c477d30928e1cec997d77e1ed7a530a"
+    },
+    "stdout_sha256": "bec7925792eb10bf3e6237c2552d86168e2109b392764da9448270b19c28c26d",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-paired",
+    "title": "Verify Paired",
+    "file": "verify-paired.py",
+    "sha256": "6e4402d4287631b40b60d9a0f9556239007a98b755c6cf0f4d30261dd2bcda4e",
+    "inputs": {
+      "duals-paired.json": "ad3c35453b99bc3f8989a90710cfa8654dce18008eeaa02b4cf785ac1c360d58"
+    },
+    "stdout_sha256": "245737536b1a72d4ee1aec9f8db106f84967eaa9a5a1acf71ca37d7e868161fc",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-fourfold",
+    "title": "Verify Fourfold",
+    "file": "verify-fourfold.py",
+    "sha256": "b77033318025bbeaa8c934ebca0dbb8eae1867b07553f7775ac657fc9d449ea3",
+    "inputs": {
+      "duals-fourfold.json": "7b616b75fb741cf53381638116fd1c462e4dfd8d14f94bd50bd28c0c60ec48ba"
+    },
+    "stdout_sha256": "f66f6b05bbf705d73cede29930d39e03fd5172327880ab41ebfabbd4909a8e92",
+    "invoke": "script"
+  },
+  {
+    "id": "check-occupation",
+    "title": "Check Occupation",
+    "file": "check-occupation.py",
+    "sha256": "9d80bd4169b0e9ef93634e33c03a53e94d555e7224b66a4d0385364a9d9608cc",
+    "inputs": {},
+    "stdout_sha256": "3f986df26e19a25f12db682c0943b598d5f228a3e348b76f513563926535c01c",
+    "invoke": "script"
+  },
+  {
+    "id": "check-symmetry",
+    "title": "Check Symmetry",
+    "file": "check-symmetry.py",
+    "sha256": "fb0299352da484c115a07f34656bedd1510e7b47c23b059966df27203678e62f",
+    "inputs": {},
+    "stdout_sha256": "de472b4fae2db8cd5a9b44aa09428a4c73020ce7520c3613304c725382b44bb2",
+    "invoke": "script"
+  },
+  {
+    "id": "pauli-sum",
+    "title": "Pauli Sum",
+    "file": "pauli-sum.py",
+    "sha256": "cf4a9372b793a560c4da8a57522775e5d60d6c9d008405809e72065cc3e46cb6",
+    "inputs": {},
+    "stdout_sha256": "b32a8689f4079b5b7c565d44f60d2310da12aa7e4222e9f57a6d6c61a8d9cda2",
+    "invoke": "script"
+  },
+  {
+    "id": "E033",
+    "file": "E033.py",
+    "inputs": {},
+    "title": "Check the commutator identity for a non-diagonal rational state using a diagonal Pauli. Pinching changes the state by half the commutator norm.",
+    "sha256": "371fee4e0061bc51785a4d882c30da9a4363541a5531803b83267723026ab4c6",
+    "stdout_sha256": "bb7800645b79606fd8bfe9d68a0e372efe87e248990ec80b04d4759f391e6779",
+    "invoke": "script"
+  }
+]

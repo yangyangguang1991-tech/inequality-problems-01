@@ -1,0 +1,20 @@
+Radius squared 9 maximum in billionths 271396985
+Radius squared 17 maximum in billionths 223740929
+Radius squared 30 maximum in billionths 190813382
+3 635 6 -2262
+4 188 3 -52128
+5 38 3 -829054
+6 24 2 -1113716
+7 15 1 -2929948
+8 14 1 -1034299
+9 10 1 -175079
+10 8 0 -491549
+11 8 0 -6690558
+12 8 0 -4129551
+13 8 0 -1088231
+14 8 0 -3607630
+15 12 1 -1089015
+16 8 0 -5174354
+17+ 733 4 -235443
+Falling-factorial enclosures verified: 101303
+Leaves 1717 upper bound scaled by 10^9 -2262

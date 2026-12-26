@@ -1,0 +1,59 @@
+{
+  "id": "PC-IP-01-A006",
+  "title": "Cross-polytopes with a few extra copies",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Antal Joós, covering factors",
+      "identifier": "DOI 10.55016/ojs/cdm.v20i2.77509",
+      "url": "https://doi.org/10.55016/ojs/cdm.v20i2.77509"
+    },
+    {
+      "name": "Joós, published text",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=9",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=9"
+    },
+    {
+      "name": "Joós, third conjecture",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=10",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=10"
+    },
+    {
+      "name": "cdm.ucalgary.ca",
+      "identifier": "cdm.ucalgary.ca/article/view/77509",
+      "url": "https://cdm.ucalgary.ca/article/view/77509"
+    },
+    {
+      "name": "Lu Liu, Chan He and Senlin Wu, Finite Attainment and Rationality of Homothetic Covering Functionals",
+      "identifier": "10.3390/math14234364",
+      "url": "https://doi.org/10.3390/math14234364"
+    }
+  ],
+  "summary": "Three and four extra copies give sharp cross-polytope scales. Nearly equal weights still encode partition. A cost approximation allows nested quotas and overlapping groups of bounded incidence treewidth.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O006"
+  ],
+  "family_ids": [
+    "PC-IP-01-F002"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-006",
+      "result": "Partial result",
+      "location": "Article and Section 22 and the linked proof index",
+      "note": "The conjectures are due to Joós. No conclusion for five extra copies in dimension at least six follows from a partial enumeration."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-006/article.pdf",
+  "tex": "entries/PC-IP-01-006/article.tex"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "P022",
+    "title": "Lattice tests for hypersimplices",
+    "file": "P022.js",
+    "sha256": "fb05e70198d00ba9b38cced5f9a884ce58e5c1da0a8e39011173d817ed9fa868",
+    "inputs": {},
+    "stdout_sha256": "4f0f42e9da5c60b200df3ca967fb0d0b2b96581dd22658d0a0b3e6161725c20c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P023",
+    "title": "Edge graphs, covers and distance forms",
+    "file": "P023.js",
+    "sha256": "316fc076b44276f5d0e15d64690a82f953146f223bfe48df720c4cc1016791f6",
+    "inputs": {},
+    "stdout_sha256": "1272e4444f6d3a50889838ae9c82bf0f8556162cff111c0963f5f7ff0d7aa857",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P024",
+    "title": "Semicircles, oblique cuts and permanents",
+    "file": "P024.js",
+    "sha256": "75f89cddf6ba83c4ab68eb27358ea8b17b2f59c7058fc67e96745896b1a0ae16",
+    "inputs": {},
+    "stdout_sha256": "884d57da503c0455dc64d2eedd325caed64e91ec1cdfb58f269661aacf8fc565",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P025",
+    "title": "Matrices, probability ratios and quadrilaterals",
+    "file": "P025.js",
+    "sha256": "d60b2250596d24e3db8342bec2aeb0c26ab97aaccfc57c36b40e578a85a0222c",
+    "inputs": {},
+    "stdout_sha256": "9570c013d01e5b7f8772c158e9d7d6af6f2aa1bc2191799845f400ee54351ea3",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E010",
+    "file": "E010.py",
+    "inputs": {},
+    "title": "Enumerate six semicircle centers on an eight-point cyclic grid, allowing repetitions. Constant triple multiplicity on open cells forces antipodal matching.",
+    "sha256": "ae6529d6bd29f418868f51db17126c7ca5888ddff8390b7ee6165cc69d3b64ce",
+    "stdout_sha256": "065e9460374d11f2e8fc6fda63554aa63a75eb68a23a3f88e651b41232d3d0be",
+    "invoke": "script"
+  }
+]

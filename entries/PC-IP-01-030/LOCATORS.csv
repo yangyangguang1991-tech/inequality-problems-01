@@ -1,0 +1,127 @@
+locator,section,kind,heading,path,formula_count,role
+S169-01,169,Argument,Abstract,proof.md#s169-01,11,Main
+S169-02,169,Theorem,Theorem 23.1 · Schmidt rank at most four at integral orders,proof.md#s169-02,3,Main
+S170-00,170,Study,Cubic principal minors for four-column Pauli compressions,proof.md#s170-00,51,Main
+S171-00,171,Introduction,A capped-square inequality on one register,proof.md#s171-00,34,Main
+S171-01,171,Argument,The one-sided optimum at real orders,proof.md#s171-01,16,Main
+S172-00,172,Introduction,Positive combinations of elementary symmetric polynomials,proof.md#s172-00,10,Main
+S172-01,172,Argument,Key properties,proof.md#s172-01,15,Main
+S173-00,173,Introduction,Principal compressions and a Bell basis,proof.md#s173-00,37,Main
+S173-01,173,Lemma,Lemma · Second-order subformula lemma,proof.md#s173-01,32,Main
+S174-00,174,Introduction,Triangular parts of the second and third exterior powers,proof.md#s174-00,18,Main
+S174-01,174,Argument,Second exterior power,proof.md#s174-01,16,Main
+S175-00,175,Introduction,Simultaneous comparison of four symmetric polynomials,proof.md#s175-00,22,Main
+S175-01,175,Argument,Decomposition of second-order coefficients,proof.md#s175-01,23,Main
+S176-00,176,Study,Combining the two sides and recovering equality,proof.md#s176-00,16,Main
+S177-01,177,Theorem,Theorem 23.2 · Real orders for flat rank-three spectra,proof.md#s177-01,23,Main
+S178-01,178,Theorem,Theorem 23.3 · High-rank two-level spectra in equal registers,proof.md#s178-01,69,Main
+S179-01,179,Theorem,Theorem 23.4 · One high and two low amplitudes in rank eight,proof.md#s179-01,3,Main
+S179-02,179,Argument,Grouping and Objectives,proof.md#s179-02,25,Main
+S179-03,179,Argument,Additional inequalities for mixed groups,proof.md#s179-03,12,Main
+S180-00,180,Study,A common direction from two near-extremal three-forms,proof.md#s180-00,99,Main
+S181-00,181,Introduction,A mixed inequality from a common direction,proof.md#s181-00,42,Main
+S181-01,181,Note,Integer certificates,proof.md#s181-01,31,Main
+S182-00,182,Study,Saturation in the other mixed direction,proof.md#s182-00,51,Main
+S183-00,183,Study,An operator constraint for five columns,proof.md#s183-00,25,Main
+S184-01,184,Note,Scope of Public Issues,proof.md#s184-01,1,Main
+S184-02,184,Argument,Ancillary registers,proof.md#s184-02,0,Main
+S184-03,184,Note,Finite and analytic arguments,proof.md#s184-03,0,Main
+S184-04,184,Conclusion,Limits of the comparison,proof.md#s184-04,0,Main
+S185-01,185,Argument,Abstract,proof.md#s185-01,8,Main
+S185-02,185,Theorem,Theorem 24.1 · Real orders without a spectral gap,proof.md#s185-02,5,Main
+S185-03,185,Note,The relevant part lemma used,proof.md#s185-03,27,Main
+S186-00,186,Introduction,A polynomial of four signs and an ordering argument,proof.md#s186-00,11,Main
+S186-01,186,Lemma,Lemma · Equivalence Comparison Lemma,proof.md#s186-01,12,Main
+S187-00,187,Study,A remainder and a real threshold at rank three,proof.md#s187-00,41,Main
+S188-00,188,Introduction,Extending the range of a quartic comparison,proof.md#s188-00,8,Main
+S188-01,188,Argument,The position of the root,proof.md#s188-01,18,Main
+S188-02,188,Argument,Extension Selection,proof.md#s188-02,34,Main
+S189-01,189,Argument,Small root region,proof.md#s189-01,23,Main
+S189-02,189,Argument,Big root region,proof.md#s189-02,22,Main
+S190-00,190,Study,A lower bound on the dominant residue,proof.md#s190-00,72,Main
+S191-00,191,Introduction,Interior errors and multiple roots,proof.md#s191-00,5,Main
+S191-01,191,Argument,Inside the sector,proof.md#s191-01,12,Main
+S191-02,191,Argument,Except for the sector,proof.md#s191-02,22,Main
+S191-03,191,Argument,Through degenerate points,proof.md#s191-03,19,Main
+S192-00,192,Introduction,Odd principal minors for five columns,proof.md#s192-00,5,Main
+S192-01,192,Theorem,Theorem 24.2 · Odd principal minors for five columns,proof.md#s192-01,1,Main
+S192-02,192,Argument,Projections at an odd number of positions,proof.md#s192-02,24,Main
+S192-03,192,Argument,Three positions on the Bell basis,proof.md#s192-03,30,Main
+S192-04,192,Argument,Relations between projections,proof.md#s192-04,30,Main
+S192-05,192,Argument,The part without $v$,proof.md#s192-05,46,Main
+S193-00,193,Study,Large thresholds for five nonzero eigenvalues,proof.md#s193-00,35,Main
+S194-01,194,Theorem,Theorem 24.3 · Four equal moduli among five eigenvalues,proof.md#s194-01,7,Main
+S194-02,194,Argument,The five coefficients after truncation,proof.md#s194-02,31,Main
+S194-03,194,Argument,A quadratic form bound from the joint operator estimate,proof.md#s194-03,34,Main
+S194-04,194,Note,Comparison and Equivalence Conditions,proof.md#s194-04,16,Main
+S195-01,195,Theorem,Theorem 24.4 · High-rank binary spectra with auxiliary registers,proof.md#s195-01,11,Main
+S195-02,195,Argument,Symmetrization and Parameters,proof.md#s195-02,13,Main
+S195-03,195,Argument,Near-stable groups,proof.md#s195-03,30,Main
+S195-04,195,Argument,Auxiliary bit elimination in full group cases,proof.md#s195-04,67,Main
+S195-05,195,Argument,Two-level threshold,proof.md#s195-05,20,Main
+S195-06,195,Argument,Quarter group,proof.md#s195-06,54,Main
+S196-01,196,Theorem,Theorem 24.5 · Removal of ancillary qubits at dyadic multiples,proof.md#s196-01,34,Main
+S196-02,196,Argument,Threshold and full group,proof.md#s196-02,23,Main
+S196-03,196,Argument,Minimum group,proof.md#s196-03,22,Main
+S196-04,196,Argument,The intermediate subgroup,proof.md#s196-04,54,Main
+S196-05,196,Argument,Returning from probability order to group moments,proof.md#s196-05,19,Main
+S200-01,200,Argument,Quantifiers for Public Issues,proof.md#s200-01,3,Main
+S200-02,200,Note,Prior results and the present argument,proof.md#s200-02,4,Main
+S200-03,200,Argument,Integer and real orders,proof.md#s200-03,0,Main
+S200-04,200,Note,Reusable verification,proof.md#s200-04,0,Main
+S200-05,200,Conclusion,Scope of the conclusions,proof.md#s200-05,0,Main
+S154-00,154,Introduction,Optimality at high orders and a dimension threshold,proof.md#s154-00,12,Supporting
+S154-01,154,Theorem,Theorem 22.1 · Optimality at high orders and a dimension threshold,proof.md#s154-01,4,Supporting
+S154-02,154,Theorem,Theorem 22.2 · Optimality at high orders and a dimension threshold,proof.md#s154-02,11,Supporting
+S155-00,155,Introduction,Pauli partial sums from stabilizer fidelity,proof.md#s155-00,8,Supporting
+S155-01,155,Note,Proof,proof.md#s155-01,38,Supporting
+S155-02,155,Note,Sharpness and equality,proof.md#s155-02,23,Supporting
+S156-00,156,Study,Rank two at every order,proof.md#s156-00,26,Supporting
+S157-00,157,Introduction,Three copies without a universal optimizer,proof.md#s157-00,8,Supporting
+S157-01,157,Proposition,Proposition,proof.md#s157-01,2,Supporting
+S157-02,157,Note,Proof,proof.md#s157-02,26,Supporting
+S158-00,158,Introduction,A critical exponent for unsigned Walsh coefficients,proof.md#s158-00,4,Supporting
+S158-01,158,Theorem,Theorem 22.3 · A critical exponent for unsigned Walsh coefficients,proof.md#s158-01,5,Supporting
+S158-02,158,Lemma,Lemma · Preserving Lemma,proof.md#s158-02,21,Supporting
+S158-03,158,Argument,Necessity,proof.md#s158-03,28,Supporting
+S158-04,158,Argument,Low-dimensional reverse bounds,proof.md#s158-04,8,Supporting
+S159-01,159,Argument,Exact moment formula,proof.md#s159-01,7,Supporting
+S159-02,159,Argument,Positive ordering,proof.md#s159-02,27,Supporting
+S159-03,159,Counterexample,Counterexample · Failure of the proposed extension,proof.md#s159-03,69,Supporting
+S159-04,159,Lemma,Lemma · Complex Phase Lemma,proof.md#s159-04,24,Supporting
+S160-00,160,Introduction,Perfect Pauli correlations at fixed Schmidt spectrum,proof.md#s160-00,4,Supporting
+S160-01,160,Proposition,Proposition,proof.md#s160-01,29,Supporting
+S161-00,161,Study,From nearly fixed labels to a code,proof.md#s161-00,41,Supporting
+S162-01,162,Argument,Quadratic Error,proof.md#s162-01,33,Supporting
+S162-02,162,Argument,Threshold,proof.md#s162-02,7,Supporting
+S162-03,162,Argument,Compare each part individually,proof.md#s162-03,37,Supporting
+S133-01,133,Note,Problem and conventions,proof.md#s133-01,8,Supporting
+S133-02,133,Theorem,Theorem A,proof.md#s133-02,10,Supporting
+S133-03,133,Theorem,Theorem B,proof.md#s133-03,1,Supporting
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,proof.md#s134-00,61,Supporting
+S167-01,167,Theorem,Theorem,proof.md#s167-01,0,Supporting
+S167-02,167,Argument,Grouping,proof.md#s167-02,25,Supporting
+S167-03,167,Argument,The complete 80-line constraints,proof.md#s167-03,36,Supporting
+S167-04,167,Note,Parameter domain and precise verification,proof.md#s167-04,26,Supporting
+S163-00,163,Introduction,Binary self-dual codes at integral orders,proof.md#s163-00,34,Supporting
+S163-01,163,Conclusion,Conclusion,proof.md#s163-01,1,Supporting
+S164-01,164,Theorem,Theorem 22.4 · A uniform entropy gap estimate at integral orders,proof.md#s164-01,3,Supporting
+S164-02,164,Note,Proof,proof.md#s164-02,62,Supporting
+S166-01,166,Theorem,Theorem,proof.md#s166-01,27,Supporting
+S166-02,166,Argument,General linear constraints,proof.md#s166-02,20,Supporting
+S166-03,166,Argument,Additional cross-layer constraints,proof.md#s166-03,45,Supporting
+S166-04,166,Note,Integer certificates,proof.md#s166-04,13,Supporting
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,proof.md#s131-00,16,Supporting
+S131-01,131,Argument,Finite Spectrum Inequality,proof.md#s131-01,22,Supporting
+S135-00,135,Study,Paying for overlap in dimension seven,proof.md#s135-00,53,Supporting
+S136-00,136,Study,Explicit constants in the full-dimensional regime,proof.md#s136-00,21,Supporting
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,proof.md#s137-00,45,Supporting
+S138-00,138,Study,A determinant correction with inexact triple marginals,proof.md#s138-00,56,Supporting
+S139-00,139,Study,Two exceptional amplitudes,proof.md#s139-00,25,Supporting
+S140-00,140,Study,Signed affine decompositions for real frames,proof.md#s140-00,26,Supporting
+S144-00,144,Study,From complex local unitaries to eight projections,proof.md#s144-00,32,Supporting
+S143-00,143,Introduction,An error bound for arbitrary Schmidt spectra,proof.md#s143-00,11,Supporting
+S143-01,143,Theorem,Theorem 21.1 (Computer-Assisted),proof.md#s143-01,8,Supporting
+S147-01,147,Lemma,Lemma 21.3 · Rearrangement and complementation in binary groups,proof.md#s147-01,5,Supporting
+S147-02,147,Note,Proof,proof.md#s147-02,27,Supporting
+S152-00,152,Study,A counterexample to a rank-eight marginal relaxation,proof.md#s152-00,28,Supporting

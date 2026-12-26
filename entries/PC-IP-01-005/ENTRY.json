@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-005",
+  "title": "Which retained vertices of a cube force six or seven smaller positive homothets to cover a body?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Aiger, Har-Peled and Žužić",
+      "identifier": "arXiv 2611.32334v3",
+      "url": "https://arxiv.org/abs/2611.32334v3"
+    },
+    {
+      "name": "Dror Aiger, Sariel Har-Peled, Goran Žužić. Hadwiger's Covering Conjecture in Three Dimensions",
+      "identifier": "arXiv 2611.32334v3#S4",
+      "url": "https://arxiv.org/html/2611.32334v3#S4"
+    },
+    {
+      "name": "msp.org",
+      "identifier": "msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf",
+      "url": "https://msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf"
+    },
+    {
+      "name": "Lu Liu, Chan He and Senlin Wu, Finite Attainment and Rationality of Homothetic Covering Functionals",
+      "identifier": "10.3390/math14234364",
+      "url": "https://doi.org/10.3390/math14234364"
+    }
+  ],
+  "summary": "For a cube missing one corner the optimum in dimension five is 7/12. In dimension six it is strictly greater than 53/94 and at most 4/7. In higher dimensions the squared loss budget divided by the number of free coordinates has a lower bound with both a logarithm and a log-log term.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O005"
+  ],
+  "family_ids": [
+    "PC-IP-01-F002"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A005"
+  ]
+}

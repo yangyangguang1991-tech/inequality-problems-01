@@ -1,0 +1,2 @@
+Two-list condition and mixed residual norms: 256 exact checks
+Simple leading eigenvalue with a repeated lower block: 1640 exact checks

@@ -1,0 +1,64 @@
+{
+  "id": "PC-IP-01-028",
+  "title": "How far can the fourth moment move from its sorted value for an arbitrary Schmidt spectrum?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "github.com",
+      "identifier": "github.com / main.tex",
+      "url": "https://github.com/0thernes/nonlocal-magic-spectral-frontier/blob/90941a104870f470fd8c8d850681605548191cd4/paper/main.tex"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "The fourth-moment curvature constant is fourteen. Actual Pauli data improve strictly on the scalar signed-measure bound at noninteger powers above one. The fourth-moment gap vanishes through rank eight and in a specified rank-nine region.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O028"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "companion": {
+    "text": "Rank-Eight-Proof.md",
+    "pdf": "Rank-Eight-Proof.pdf",
+    "tex": "Rank-Eight-Proof.tex",
+    "check": "Rank-Eight-Checks.py"
+  },
+  "article_ids": [
+    "PC-IP-01-A028"
+  ]
+}

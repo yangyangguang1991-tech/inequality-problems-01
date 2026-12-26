@@ -1,0 +1,185 @@
+# Computational evidence
+
+[Run instructions](../REPRODUCE.md)
+
+- [E001](../entries/PC-IP-01-001/code/E001.py) Check the order-one quadratic generator directly. Its exact weight is the sum of a positive geometric series, including at the first site.
+- [E002](../entries/PC-IP-01-002/code/E002.py) Reconstruct the quadratic Stirling formula at orders two to four, and independently multiply the binary parity series. Odd indices are included.
+- [E003](../entries/PC-IP-01-003/code/E003.py) At the moment threshold use the square-root generator and test all forward differences up to order twelve with the alternating sign convention.
+- [E004](../entries/PC-IP-01-004/code/E004.py) Check the count at and to both sides of every integer transition. Strict negativity excludes the zero itself.
+- [E005](../entries/PC-IP-01-005/code/E005.py) Test the product lifting step for the retained hull in three cut coordinates and one free coordinate. Each sampled point must lie in one translated inner hull.
+- [E006](../entries/PC-IP-01-006/code/E006.py) Recompute the off-center obstruction using every sign and every marked coordinate. The strict margin concerns the local test only. Check the unshifted opposite offset and every free mark at the perturbed optimum.
+- [E007](../entries/PC-IP-01-007/code/E007.py) Check balanced reciprocal minimization by enumerating all small compositions. This is the discrete minimization after the geometric reduction.
+- [E008](../entries/PC-IP-01-008/code/E008.py) Enumerate negative caps on a rational barycentric grid. A second check verifies the finite positive approximation to the uniform cap measure. Also verify the inner-simplex correction for clipped caps and the three-dimensional gap.
+- [E009](../entries/PC-IP-01-009/code/E009.py) Check the separation step on every simple graph on four labeled vertices. Every pair of distinct maximal independent sets needs an edge between the two differences.
+- [E010](../entries/PC-IP-01-010/code/E010.py) Enumerate six semicircle centers on an eight-point cyclic grid, allowing repetitions. Constant triple multiplicity on open cells forces antipodal matching.
+- [E011](../entries/PC-IP-01-011/code/E011.py) For all interior moment pairs on a small rational grid verify that both two-point laws have exactly the specified moments. Boundary laws follow by taking constant or Bernoulli variables.
+- [E012](../entries/PC-IP-01-012/code/E012.py) Check the stationary-point identity for the arithmetic to harmonic ratio, then compare the maximum on a rational grid with the endpoint maximum.
+- [E013](../entries/PC-IP-01-013/code/E013.py) Compare the integer rule against every rational probability vector of denominator twelve in dimensions two through four.
+- [E014](../entries/PC-IP-01-014/code/E014.py) Verify the convolution deficit by direct subtraction. Test the equality direction of the sharp quadratic remainder separately.
+- [E015](../entries/PC-IP-01-015/code/E015.py) On two gaps the Dirichlet quotient is exactly half the interior weight. Verify the two affine branches of the perturbation bound on either side of their intersection.
+- [E016](../entries/PC-IP-01-016/code/E016.py) Independently compute permanents for three column classes at orders three and six by summing over permutations. These examples test both Gram orientations. They do not supply an asymptotic threshold. Verify the quadratic permanent coefficient directly for centered rank-two and higher-rank perturbations.
+- [E017](../entries/PC-IP-01-017/code/E017.py) Enumerate small rational Bernoulli laws and compare central maximization using the exact ratio with its common exponential removed. Test the derivative signs through deletion identities and all rational bounds in the analytic tail.
+- [E018](../entries/PC-IP-01-018/code/E018.py) Check a matrix whose smaller eigenvalue has a larger algebraic conjugate. A separate polynomial in the resultant calculation must be the minimal polynomial of the candidate radius. Construct a row-bounded lift for a matrix with an oversized row and check the aggregate map.
+- [E019](../entries/PC-IP-01-019/code/E019.py) Generate band angles for every integer partition of up to twelve sheets and recover all multiplicities by odd-divisor inversion. No trigonometric rounding is used.
+- [E020](../entries/PC-IP-01-020/code/E020.py) Check the polar calculation on a regular nine-simplex. The second example tests a projection landing on the relative boundary, which fails the strict test.
+- [E021](../entries/PC-IP-01-021/code/E021.py) Square the rational enclosures and compare the density bounds without floating-point conversion. The separate P116 program is needed for the actual computer-assisted certificate.
+- [E022](../entries/PC-IP-01-022/code/E022.py) Exhaust all permutations at dimension six for the rank-one reflection. Use repeated rows or a singular principal block to find a vanishing minor.
+- [E023](../entries/PC-IP-01-023/code/E023.py) Check the sharpness construction by enumerating all possible deterministic response tuples for up to nine first-setting outcomes. This is independent of the cited frame theorem.
+- [E024](../entries/PC-IP-01-024/code/E024.py) Build the full 24-edge orthogonality graph, then delete an edge and test the 23-edge witness. Eight star centers give 31 promises. This checks a witness and leaves global minimality to the classification.
+- [E025](../entries/PC-IP-01-025/code/E025.py) Exhaust balanced signs on the three-dimensional cube. Check the Fourier-tail relation and identify every equality case using rational correlation.
+- [E026](../entries/PC-IP-01-026/code/E026.py) Compare Pauli and affine-cube evaluations at seven occupied labels. This independent identity check is separate from the 210 rational reductions.
+- [E027](../entries/PC-IP-01-027/code/E027.py) Check the leakage polynomial by exact computation for projections onto a binary coordinate code in a three-qubit register. Inputs need not be positive. Enumerate the three-bit syndrome cubes and test the sharp order-two estimate, including equality and the compression margin. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.
+- [E028](../entries/PC-IP-01-028/code/E028.py) Test the mixed-list Cauchy bound directly on signed vector pairs. The eighth-root norm proof uses the inequality on arbitrary complex vectors.
+- [E029](../entries/PC-IP-01-029/code/E029.py) Check monotonicity in integer order and the endpoint normalization by exact Pauli enumeration for signed vectors on three qubits. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.
+- [E030](../entries/PC-IP-01-030/code/E030.py) Test the code leakage bound at orders two through five. The projection removes a full syndrome and the zero-leakage case is included. Enumerate the three-bit syndrome cubes and test the sharp order-two estimate, including equality and the compression margin. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.
+- [E031](../entries/PC-IP-01-031/code/E031.py) For each possible fourfold position verify the orthogonal projection identity for block averaging and check the resulting sorted fourth moment by a second formula.
+- [E032](../entries/PC-IP-01-032/code/E032.py) Check projection loss and two moment evaluations on an eleven-label one-register example. This tests the support calculation only. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.
+- [E033](../entries/PC-IP-01-033/code/E033.py) Check the commutator identity for a non-diagonal rational state using a diagonal Pauli. Pinching changes the state by half the commutator norm.
+- [E034](../entries/PC-IP-01-034/code/E034.py) Compare dyadic staircase vectors with the single-sign perturbation. The strict loss in this example is separate from the asymptotic stability exponent.
+- [E035](../entries/PC-IP-01-035/code/E035.py) Test the two-level projection error at every nontrivial drop on sixteen labels. This identity applies before the comparison hypotheses are checked.
+- [E036](../entries/PC-IP-01-036/code/E036.py) Split every drop of a sorted list among three lists and check exact reconstruction. Each group still needs its own admissibility test.
+- [E037](../entries/PC-IP-01-037/code/E037.py) Check sharpness for matching trace pairs. Use diagonal contractions with rational traces and compute the four-linear XOR sum without a Pauli transform. Check unequal half-integral traces against the sufficient dyadic packing condition.
+- [E038](../entries/PC-IP-01-038/code/E038.py) Check the chord inequality on four equal-sized blocks at two flat dyadic endpoints. Both endpoint eighth-root norms are rational for the chosen vectors.
+- [E039](../entries/PC-IP-01-039/code/E039.py) Evaluate the strengthened compression coefficient exactly and independently check the special four-block amplitude pattern by two moment formulas. Enumerate the three-bit syndrome cubes and test the sharp order-two estimate, including equality and the compression margin. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.
+- [P001](../entries/PC-IP-01-001/code/P001.js) Positivity, integrality and parity
+- [P002](../entries/PC-IP-01-004/code/P002.js) Rational comparison of the two weights
+- [P003](../entries/PC-IP-01-004/code/P003.js) Interval bounds in order two
+- [P004](../entries/PC-IP-01-004/code/P004.js) Bernstein coefficients in order six
+- [P005](../entries/PC-IP-01-004/code/P005.js) Isolating negative roots
+- [P006](../entries/PC-IP-01-004/code/P006.js) Interval bounds for an integral density
+- [P007](../entries/PC-IP-01-004/code/P007.js) The left tail in order seven
+- [P008](../entries/PC-IP-01-004/code/P008.js) Cumulants in order seven
+- [P009](../entries/PC-IP-01-006/code/P009.js) The central cell in dimension five
+- [P010](../entries/PC-IP-01-006/code/P010.js) Finite search for covers
+- [P011](../entries/PC-IP-01-006/code/P011.js) Low-dimensional covering tests
+- [P012](../entries/PC-IP-01-006/code/P012.js) Local topology and the boundary
+- [P013](../entries/PC-IP-01-004/code/P013.js) A strict comparison for a negative weight
+- [P014](../entries/PC-IP-01-004/code/P014.js) Positive polynomials and low-order examples
+- [P015](../entries/PC-IP-01-007/code/P015.js) Dual templates and equality matrices
+- [P016](../entries/PC-IP-01-005/code/P016.js) Supports on ten vertices
+- [P017](../entries/PC-IP-01-005/code/P017.js) Colorings of cross-polytopes
+- [P018](../entries/PC-IP-01-004/code/P018.js) Negative weight at order 359
+- [P019](../entries/PC-IP-01-004/code/P019.js) Scanning for the first negative site
+- [P020](../entries/PC-IP-01-006/code/P020.js) Section homology and a rank increment
+- [P021](../entries/PC-IP-01-004/code/P021.js) Coefficients of derivative polynomials
+- [P022](../entries/PC-IP-01-009/code/P022.js) Lattice tests for hypersimplices
+- [P023](../entries/PC-IP-01-008/code/P023.js) Edge graphs, covers and distance forms
+- [P024](../entries/PC-IP-01-008/code/P024.js) Semicircles, oblique cuts and permanents
+- [P025](../entries/PC-IP-01-008/code/P025.js) Matrices, probability ratios and quadrilaterals
+- [P026](../entries/PC-IP-01-016/code/P026.js) Permanents with two types
+- [P027](../entries/PC-IP-01-016/code/P027.js) Finite checks for Poisson ratios
+- [P028](../entries/PC-IP-01-019/code/P028.js) Gaussian integers for graph covers
+- [P029](../entries/PC-IP-01-016/code/P029.js) Rank-two polynomial certificates
+- [P030](../entries/PC-IP-01-016/code/P030.js) Endpoint slopes and lattice corrections
+- [P031](../entries/PC-IP-01-018/code/P031.js) Poset reductions and weighted examples
+- [P032](../entries/PC-IP-01-018/code/P032.js) Interlacing of algebraic roots
+- [P033](../entries/PC-IP-01-018/code/P033.js) Steps and loss polynomials
+- [P034](../entries/PC-IP-01-018/code/P034.js) Normalized jumps near the golden ratio
+- [P035](../entries/PC-IP-01-020/code/P035.js) Rooted trees and the initial mass box
+- [P036](../entries/PC-IP-01-020/code/P036.js) Uniform constructions and a weighted example
+- [P037](../entries/PC-IP-01-022/code/P037.js) Two measurements in dimension four
+- [P038](../entries/PC-IP-01-022/code/P038.js) A dimension-six game
+- [P039](../entries/PC-IP-01-018/code/P039.js) Support at the golden ratio
+- [P040](../entries/PC-IP-01-024/code/P040.js) Enumeration and coloring of graphs without four-cycles
+- [P041](../entries/PC-IP-01-022/code/P041.js) Elimination for complex hyperplanes
+- [P042](../entries/PC-IP-01-022/code/P042.js) Alternating forms over two prime fields
+- [P043](../entries/PC-IP-01-024/code/P043.js) Decoding, classical scores and obstruction embeddings
+- [P044](../entries/PC-IP-01-025/code/P044.js) Boolean comparisons in small dimensions
+- [P045](../entries/PC-IP-01-022/code/P045.js) Supports of order-five unitaries
+- [P046](../entries/PC-IP-01-022/code/P046.js) Reflection games and a dimension-six cover
+- [P047](../entries/PC-IP-01-025/code/P047.js) Joint moments and the majority upper bound
+- [P048](../entries/PC-IP-01-026/code/P048.js) Rational checks and marginal obstructions at rank seven
+- [P049](../entries/PC-IP-01-022/code/P049.js) Messages and hyperplanes for the Tao matrix
+- [P050](../entries/PC-IP-01-027/code/P050.js) Exterior powers and complement signs
+- [P051](../entries/PC-IP-01-027/code/P051.js) Spectral regions and remainders
+- [P052](../entries/PC-IP-01-027/code/P052.js) Exceptional monomials and projections
+- [P053](../entries/PC-IP-01-027/code/P053.js) Gaussian integer frames and complete Pauli sums
+- [P054](../entries/PC-IP-01-028/code/P054.js) Fifteen rank regimes across scales
+- [P055](../entries/PC-IP-01-028/code/P055.js) Pairings and planes on a single scale
+- [P056](../entries/PC-IP-01-028/code/P056.js) An alternative ordering of bits and planes
+- [P057](../entries/PC-IP-01-029/code/P057.js) Two amplitudes at rank eight
+- [P058](../entries/PC-IP-01-029/code/P058.js) Three exceptional amplitudes at rank eight
+- [P059](../entries/PC-IP-01-029/code/P059.js) Three copies and critical dimension examples
+- [P060](../entries/PC-IP-01-029/code/P060.js) Self-dual code comparisons
+- [P061](../entries/PC-IP-01-030/code/P061.js) Rank-four compressions and partial sums
+- [P062](../entries/PC-IP-01-030/code/P062.js) Two-level spectra and computational-basis equality
+- [P063](../entries/PC-IP-01-030/code/P063.js) Mixed rank-eight certificates
+- [P064](../entries/PC-IP-01-030/code/P064.js) Quartic polynomials and Walsh coefficients
+- [P065](../entries/PC-IP-01-030/code/P065.js) Five-column Gram matrices and equality
+- [P066](../entries/PC-IP-01-031/code/P066.js) Two duals for two high and one low amplitude
+- [P067](../entries/PC-IP-01-030/code/P067.js) Five-dimensional contraction identities
+- [P068](../entries/PC-IP-01-030/code/P068.js) An eighth-degree polynomial for sharpness
+- [P069](../entries/PC-IP-01-031/code/P069.js) The global dual for two high and one low amplitude
+- [P070](../entries/PC-IP-01-031/code/P070.js) Plane counts, affine orders and supports
+- [P071](../entries/PC-IP-01-031/code/P071.js) Integer certificates and relaxation witnesses
+- [P072](../entries/PC-IP-01-031/code/P072.js) Character sampling and subset moments
+- [P073](../entries/PC-IP-01-032/code/P073.js) Fourfold values in two parameter regions
+- [P074](../entries/PC-IP-01-032/code/P074.js) Mixed minors and eleven-point witnesses
+- [P075](../entries/PC-IP-01-032/code/P075.js) Off-diagonal terms on sixteen points
+- [P076](../entries/PC-IP-01-032/code/P076.js) Complex unitaries and interference
+- [P077](../entries/PC-IP-01-032/code/P077.js) Marginals on nine-point sets
+- [P078](../entries/PC-IP-01-032/code/P078.js) Three points outside an eight-point core
+- [P079](../entries/PC-IP-01-032/code/P079.js) An integer fourth-moment witness
+- [P080](../entries/PC-IP-01-033/code/P080.js) Antisymmetric Pauli and plane terms
+- [P081](../entries/PC-IP-01-033/code/P081.js) Product comparisons and endpoints
+- [P082](../entries/PC-IP-01-033/code/P082.js) Seven allocations of labels
+- [P083](../entries/PC-IP-01-034/code/P083.js) Binary self-dual codes and mixed counts
+- [P084](../entries/PC-IP-01-034/code/P084.js) The full signed deficit polynomial
+- [P085](../entries/PC-IP-01-034/code/P085.js) Small sumsets and prefix rectangles
+- [P086](../entries/PC-IP-01-034/code/P086.js) Affine spans and moments
+- [P087](../entries/PC-IP-01-034/code/P087.js) Rational coefficients and slack
+- [P088](../entries/PC-IP-01-034/code/P088.js) Affine and quadratic phase extensions
+- [P089](../entries/PC-IP-01-034/code/P089.js) Interval certificates
+- [P090](../entries/PC-IP-01-035/code/P090.js) Large expectations and centralizers
+- [P091](../entries/PC-IP-01-035/code/P091.js) Four-label prefix sums
+- [P092](../entries/PC-IP-01-035/code/P092.py) Compression polynomials and breakpoints
+- [P093](../entries/PC-IP-01-035/code/P093.js) Probability intervals across group sizes
+- [P094](../entries/PC-IP-01-035/code/P094.py) Positivity of rational polynomials
+- [P095](../entries/PC-IP-01-035/code/P095.js) Rearrangement bounds and cube counts
+- [P096](../entries/PC-IP-01-035/code/P096.py) A rational single-point bound
+- [P097](../entries/PC-IP-01-035/code/P097.js) Hitting sets and ancilla labels
+- [P098](../entries/PC-IP-01-036/code/P098.py) Convolution, plane labels and four blocks
+- [P099](../entries/PC-IP-01-036/code/P099.py) Partitions and rational coefficients
+- [P100](../entries/PC-IP-01-036/code/P100.py) Grouping and discriminants
+- [P101](../entries/PC-IP-01-037/code/P101.py) All thresholds up to four times the block size
+- [P102](../entries/PC-IP-01-037/code/P102.py) Grouped terms up to eight times the block size
+- [P103](../entries/PC-IP-01-037/code/P103.py) Rational failure of a termwise comparison
+- [P104](../entries/PC-IP-01-037/code/P104.py) Ancillary-register estimates
+- [P105](../entries/PC-IP-01-037/code/P105.py) Diagonal Walsh sums and rational constants
+- [P106](../entries/PC-IP-01-037/code/P106.py) Three sets of rational intervals
+- [P107](../entries/PC-IP-01-037/code/P107.py) Diagonal equality tests in dimension eight
+- [P108](../entries/PC-IP-01-037/code/P108.py) Prefix counts for a fixed spectrum
+- [P109](../entries/PC-IP-01-037/code/P109.py) Rational convolution deficits
+- [P110](../entries/PC-IP-01-038/code/P110.py) Integer certificates for adjacent drops
+- [P111](../entries/PC-IP-01-038/code/P111.py) Six direct prefix counts
+- [P112](../entries/PC-IP-01-038/code/P112.py) Five intervals for measurement tails
+- [P113](../entries/PC-IP-01-038/code/P113.py) Logical systems and four-point Bernstein coefficients
+- [P114](../entries/PC-IP-01-038/code/P114.py) Affine maps and four-block counts
+- [P115](../entries/PC-IP-01-038/code/P115.py) A parameter box for eight distinct amplitudes
+- [P116](../entries/PC-IP-01-021/code/P116.py) The sharp weighted simplex threshold and density bounds
+- [P117](../entries/PC-IP-01-017/code/P117.py) Exclude all stationary boxes for the sharp square-root constant and check the scalar inequalities.
+- [P118](../entries/PC-IP-01-017/code/P118.py) Repeat the finite exclusion using failure counts and bilinear interpolation.
+- [P119](../entries/PC-IP-01-017/code/P119.py) Enclose the squared gap over the full central strip without using stationarity.
+- [birman-order2-certificate](../entries/PC-IP-01-004/code/birman-order2-certificate.js) Birman Order2 Certificate
+- [check-adjacent](../entries/PC-IP-01-038/code/check-adjacent.py) Check Adjacent
+- [check-affine](../entries/PC-IP-01-034/code/check-affine.py) Check Affine
+- [check-concentration](../entries/PC-IP-01-038/code/check-concentration.py) Check Concentration
+- [check-convolution](../entries/PC-IP-01-036/code/check-convolution.py) Check Convolution
+- [check-cosets](../entries/PC-IP-01-034/code/check-cosets.py) Check Cosets
+- [check-dyadic](../entries/PC-IP-01-034/code/check-dyadic.py) Check Dyadic
+- [check-finite-blocks](../entries/PC-IP-01-037/code/check-finite-blocks.py) Check Finite Blocks
+- [check-grouping](../entries/PC-IP-01-036/code/check-grouping.py) Check Grouping
+- [check-leading-sums](../entries/PC-IP-01-037/code/check-leading-sums.py) Check Leading Sums
+- [check-mixed-moment](../entries/PC-IP-01-037/code/check-mixed-moment.py) Check Mixed Moment
+- [check-multiple](../entries/PC-IP-01-035/code/check-multiple.py) Check Multiple
+- [check-occupation](../entries/PC-IP-01-032/code/check-occupation.py) Check Occupation
+- [check-prefixes](../entries/PC-IP-01-035/code/check-prefixes.py) Check Prefixes
+- [check-subgroups](../entries/PC-IP-01-035/code/check-subgroups.py) Check Subgroups
+- [check-symmetry](../entries/PC-IP-01-033/code/check-symmetry.py) Check Symmetry
+- [pauli-sum](../entries/PC-IP-01-032/code/pauli-sum.py) Pauli Sum
+- [verify-fourfold](../entries/PC-IP-01-032/code/verify-fourfold.py) Verify Fourfold
+- [verify-hardy](../entries/PC-IP-01-001/code/verify-hardy.js) Verify Hardy
+- [verify-mixed](../entries/PC-IP-01-030/code/verify-mixed.py) Verify Mixed
+- [verify-paired](../entries/PC-IP-01-031/code/verify-paired.py) Verify Paired
+- [verify-quartic](../entries/PC-IP-01-031/code/verify-quartic.py) Verify Quartic
+- [verify-triple](../entries/PC-IP-01-031/code/verify-triple.py) Verify Triple

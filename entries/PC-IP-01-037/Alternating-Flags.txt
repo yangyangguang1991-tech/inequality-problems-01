@@ -1,0 +1,2 @@
+Paths verified 21
+All pair overlaps and discrete undo costs match

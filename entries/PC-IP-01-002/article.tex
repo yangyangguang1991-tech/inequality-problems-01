@@ -1,0 +1,64 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A002}
+\hypersetup{pdftitle={Integrality and parity of a discrete weight}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Integrality and parity of a discrete weight}
+\paperheading{Question}
+What denominator clears the quadratic coefficients in Remark 6 of the earlier expansion problem?\par
+\paperheading{Result and approach}
+Use the convention of the cited expansion for the signed Stirling numbers of the first kind. For $\ell\ge2$ and $k\ge2\ell$, the proposed arithmetic refinement is\par
+\formula{4^{k-\ell}r_k\in\mathbb Z_{>0},\qquad
+4^{k-\ell}r_k\equiv[t^k]\left(\sum_{h\ge1}t^{2^h}\right)^\ell\pmod 2 .}
+The half-integer binomial series excludes odd primes from the denominators. The coefficient of degree $2j$ in $\sinh^2t$ has 2-adic valuation $s_2(2j)-1$, where $s_2$ is binary digit sum. After scaling, only the highest summation index can contribute to parity. In particular the leading rescaled coefficient is odd.\par
+\paperheading{Scope and attribution}
+The expansion and positivity are inputs from the source. The arithmetic statement concerns only its specified normalization.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://arxiv.org/html/2405.07742v1\#S1}{Optimal discrete Hardy--Rellich--Birman inequalities, Remark 6 / arXiv 2405.07742v1\#S1}\par}
+
+\clearpage
+\paperheading{3. Integrality of a rescaled weight}
+Theorem 5 and Remark 6(b) of the earlier preprint \textit{R3} concern a different quadratic weight. Set \formula{X_m=\sum_{j=-\ell}^{\ell}(-1)^j\binom{2\ell}{\ell+j}j^m} and let $s_1(\ell,J)$ denote a signed Stirling number of the first kind. Equation (24) there gives $r_k=\sum_{m=2\ell}^k\binom{J-1/2}{m}s_1(\ell,J)X_m$, where $J=\ell+m-k$. It suffices to sum over even $m$ with $1\le J\le\ell$. The cited paper proves $r_k>0$ ( $\ell\ge2,\ k\ge2\ell$).\par
+\subhead{Theorem 2}
+In the above range, $4^{k-\ell}r_k$ is a positive integer. The proof is as follows. $4^m\binom{J-1/2}{m}$ is the coefficient of $(1+4z)^J(1+4z)^{-1/2}$, and the coefficient of the latter factor is the signed central binomial coefficient. Therefore, the denominator contains at most the prime factor 2. On the other hand, $[t^m](-1)^\ell(\sinh t)^{2\ell}=2^{m-2\ell}X_m/m!$. By $\sinh^2t=(\cosh(2t)-1)/2$, the 2-adic valuation of the $t^{2j}$ term is $2j-1-v_2((2j)!)=s_2(2j)-1\ge0$, and $s_2$ is the binary digit sum. Thus every coefficient is a 2-adic integer. Multiplying the indicated coefficient by the odd integer $\prod_{v=0}^{m-1}(2J-1-2v)$, we obtain $4^{m-\ell}\binom{J-1/2}{m}X_m$. Thus the number is integral at every prime, hence is an integer. Summation after multiplying by $4^{k-m}s_1(\ell,J)$ yields the result.\par
+The same proof also gives \formula{4^{k-\ell}r_k\equiv[t^k](\sum_{h\ge1}t^{2^h})^\ell\pmod2.} Only the term with $m=k$ can be odd, while the coefficient of $\sinh^2 t$ is a 2-adic unit precisely when the positive degree is $2^h,\ h\ge1$. In particular, $k=2\ell$ always yields an odd number. The cited source supplies the expansion, its positivity and optimality of the weight. The argument here treats the denominator and parity in that normalization.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

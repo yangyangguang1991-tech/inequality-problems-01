@@ -1,0 +1,3 @@
+Dimension 2 square root 1 fourth root 0
+Dimension 4 square root 14 fourth root 2
+Dimension 8 square root 1912 fourth root 2184

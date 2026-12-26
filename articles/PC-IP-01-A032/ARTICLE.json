@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-A032",
+  "title": "Sparse Schmidt support and exceptional spectral blocks",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Daegeon Kang, three qubits per party",
+      "identifier": "github.com/d3741141-arch/e27-stabilizer-entropy",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "At rank nine the ordered maximum and equality orbit hold through a last squared amplitude ratio of 1907/3342. The direct argument reaches 311/557. For a specified orthonormal pair and a perpendicular seven-dimensional subspace the unweighted pair mass is strictly less than 3.187939.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O032"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-032",
+      "result": "Partial result",
+      "location": "Article and Sections 41–45 of Rank-Eight-Proof.md",
+      "note": "A bound on the number of coordinates in a stabilizer basis is stronger than a rank bound. The signed dual witnesses only address the systems specified in the proofs."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-032/article.pdf",
+  "tex": "entries/PC-IP-01-032/article.tex"
+}

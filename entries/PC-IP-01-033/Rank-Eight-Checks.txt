@@ -1,0 +1,5 @@
+Trace identity 8 T, V, L, scaled J and scaled Y squared: 1035 270831 26558 35257216 13247360
+Trace identity 16 T, V, L, scaled J and scaled Y squared: 10099 19717015 1403031 12575977984 4991026688
+Retained defect and endpoint inequalities verified.
+Rank-nine absorption, coordinate fourth and eighth terms: 122808 1
+Plane counts, 30 labeled systems, 128 tie patterns and prefix maps verified.

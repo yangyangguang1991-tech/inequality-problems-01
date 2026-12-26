@@ -1,0 +1,1 @@
+Spectral drop comparisons passed: 9096

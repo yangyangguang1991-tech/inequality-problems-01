@@ -1,0 +1,4 @@
+Skew labels with nullity one: 120
+Squared area: 4998
+Exchange interval in units of 1/10^12: -4895129684 -4895115818
+Pair mass: 156704195/102364038

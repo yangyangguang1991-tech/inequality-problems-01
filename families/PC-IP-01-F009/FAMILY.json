@@ -1,0 +1,16 @@
+{
+  "id": "PC-IP-01-F009",
+  "title": "Finite perfect communication games",
+  "type": "Problem family",
+  "disciplines": [
+    "Computer Science",
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "summary": "Compare classical messages with quantum preparations and measurements on a fixed space.",
+  "sources": [],
+  "path": "README.md"
+}

@@ -1,0 +1,11 @@
+locator,section,kind,heading,path,formula_count,role
+S113-00,113,Introduction,Thirteen preparations for a three-dimensional separation,proof.md#s113-00,2,Main
+S113-01,113,Argument,Twelve-Point Obstacle,proof.md#s113-01,22,Main
+S113-02,113,Argument,The prior literature also provides an independent proof,proof.md#s113-02,8,Main
+S114-00,114,Introduction,Minimum conflict graphs and a setting bound,proof.md#s114-00,9,Main
+S114-01,114,Argument,The rigidity of rays,proof.md#s114-01,7,Main
+S114-02,114,Argument,Number of settings,proof.md#s114-02,8,Main
+S115-00,115,Introduction,A sharp communication inequality with 31 input pairs,proof.md#s115-00,21,Main
+S115-01,115,Note,Equality at 23 edges and 31 promises,proof.md#s115-01,8,Main
+S115-02,115,Note,Perfect quantum strategies for the minimal game,proof.md#s115-02,2,Main
+S115-03,115,Argument,Completeness of finite enumeration,proof.md#s115-03,7,Main

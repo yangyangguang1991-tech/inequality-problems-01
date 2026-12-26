@@ -1,0 +1,3 @@
+Fourier calculation of the stationary slope and cubic displacement: 20 formal inputs, 60 offsets OK
+Central coefficient identities and bounds: 1620
+These rational checks sample the algebra. The continuous statements use the proof.

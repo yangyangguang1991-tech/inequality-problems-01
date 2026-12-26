@@ -1,0 +1,46 @@
+{
+  "id": "PC-IP-01-014",
+  "title": "What sharp remainder survives in the three-root reciprocal Fisher information inequality?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "First Proof, first batch",
+      "identifier": "1stproof.org/first-batch.html",
+      "url": "https://1stproof.org/first-batch.html"
+    },
+    {
+      "name": "First Proof, research report",
+      "identifier": "arXiv 2602.15822",
+      "url": "https://arxiv.org/abs/2602.15822"
+    }
+  ],
+  "summary": "For centered cubics the deficit is a sum of two squares with a sharp coefficient in the chosen normalization.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Worked example"
+  ],
+  "object_ids": [
+    "PC-IP-01-O014"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A014"
+  ]
+}

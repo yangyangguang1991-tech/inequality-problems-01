@@ -1,0 +1,89 @@
+locator,section,kind,heading,path,formula_count,role
+S197-01,197,Theorem,Theorem 24.6 (Computer-Assisted),proof.md#s197-01,5,Main
+S197-02,197,Argument,Symbols,proof.md#s197-02,17,Main
+S197-03,197,Argument,Joint bounds for binary types,proof.md#s197-03,47,Main
+S198-00,198,Introduction,A common missing direction near saturation,proof.md#s198-00,40,Main
+S198-01,198,Argument,The second form replaces the third form,proof.md#s198-01,46,Main
+S198-02,198,Argument,Convert to the projection boundary,proof.md#s198-02,23,Main
+S199-01,199,Argument,A stabilizer direction in the support,proof.md#s199-01,37,Main
+S199-02,199,Argument,Complete specifications of the finite part,proof.md#s199-02,23,Main
+S199-03,199,Argument,Uncovered cases,proof.md#s199-03,3,Main
+S200-01,200,Argument,Quantifiers for Public Issues,proof.md#s200-01,3,Main
+S200-02,200,Note,Prior results and the present argument,proof.md#s200-02,4,Main
+S200-03,200,Argument,Integer and real orders,proof.md#s200-03,0,Main
+S200-04,200,Note,Reusable verification,proof.md#s200-04,0,Main
+S200-05,200,Conclusion,Scope of the conclusions,proof.md#s200-05,0,Main
+S201-01,201,Argument,Abstract,proof.md#s201-01,18,Main
+S201-02,201,Theorem,Theorem 25.1 (Including computer-assisted parts),proof.md#s201-02,8,Main
+S202-00,202,Introduction,Decomposition with three exceptions,proof.md#s202-00,45,Main
+S202-01,202,Argument,Public constraints,proof.md#s202-01,14,Main
+S203-00,203,Study,A rectangular contraction identity in dimension five,proof.md#s203-00,26,Main
+S204-00,204,Introduction,Cross terms between adjacent types,proof.md#s204-00,17,Main
+S204-01,204,Argument,The first type of contraction,proof.md#s204-01,14,Main
+S204-02,204,Argument,The second type of contraction,proof.md#s204-02,22,Main
+S204-03,204,Argument,Connect the two contractions,proof.md#s204-03,20,Main
+S205-00,205,Study,One deficit for three adjacent types,proof.md#s205-00,69,Main
+S206-00,206,Study,Linear constraints in three parameter regions,proof.md#s206-00,35,Main
+S207-00,207,Study,Certificates for the optimal value,proof.md#s207-00,16,Main
+S208-00,208,Introduction,From anticommutation error to a commuting Pauli algebra,proof.md#s208-00,9,Main
+S208-01,208,Lemma,Lemma 25.2 · From anticommutation error to a commuting Pauli algebra,proof.md#s208-01,47,Main
+S209-00,209,Study,When eight support labels must be affine,proof.md#s209-00,17,Main
+S210-00,210,Study,An exact gap in two-sided pairing,proof.md#s210-00,19,Main
+S211-01,211,Lemma,Lemma 25.3 · A Clifford criterion on three qubits,proof.md#s211-01,27,Main
+S212-00,212,Study,Optimal states and dimension-independent stability,proof.md#s212-00,56,Main
+S213-00,213,Study,Sharpness of the quarter-power exponent,proof.md#s213-00,30,Main
+S214-00,214,Study,An obstruction to a linear relaxation,proof.md#s214-00,10,Main
+S215-01,215,Argument,Relation to the original problem,proof.md#s215-01,0,Main
+S215-02,215,Argument,Finite and unrestricted spectra,proof.md#s215-02,0,Main
+S215-03,215,Note,Limits of the comparison,proof.md#s215-03,1,Main
+S216-01,216,Argument,Abstract,proof.md#s216-01,0,Main
+S216-02,216,Argument,Problem,proof.md#s216-02,16,Main
+S216-03,216,Theorem,"Theorem 26.1 (Any local unitary, proof involves finite computations)",proof.md#s216-03,9,Main
+S216-04,216,Theorem,"Theorem 26.2 (Any rank-8 positive spectrum, restricted support)",proof.md#s216-04,1,Main
+S216-05,216,Lemma,Lemma 26.3 (From pairing upper bound to stability),proof.md#s216-05,11,Main
+S217-00,217,Introduction,Sixteen classes of exterior coordinates,proof.md#s217-00,27,Main
+S217-01,217,Argument,The plane position determines the count,proof.md#s217-01,7,Main
+S218-00,218,Introduction,Constraints after forgetting a label,proof.md#s218-00,5,Main
+S218-01,218,Argument,"Direct constraints, 170 lines in total",proof.md#s218-01,18,Main
+S218-02,218,Argument,"Merge constraints, each forgotten tag: 64 rows",proof.md#s218-02,26,Main
+S219-00,219,Introduction,A partition preserving boundary values,proof.md#s219-00,34,Main
+S219-01,219,Note,How to use the boundary,proof.md#s219-01,17,Main
+S220-00,220,Study,A counterexample for the semidefinite relaxation,proof.md#s220-00,14,Main
+S221-00,221,Introduction,Strict loss on nonaffine supports,proof.md#s221-00,6,Main
+S221-01,221,Argument,Control $a$ first,proof.md#s221-01,7,Main
+S221-02,221,Argument,Bounding the individual pair sums in seven columns,proof.md#s221-02,37,Main
+S221-03,221,Argument,Return from seven columns to eight columns,proof.md#s221-03,6,Main
+S222-00,222,Introduction,Full-dimensional comparison and affine ordering,proof.md#s222-00,8,Main
+S222-01,222,Argument,The three-qubit comparison,proof.md#s222-01,20,Main
+S222-02,222,Lemma,Lemma · Affine Order Lemma,proof.md#s222-02,7,Main
+S223-00,223,Introduction,Mass outside the support and the anticommutation deficit,proof.md#s223-00,21,Main
+S223-01,223,Argument,The interior and exterior are distinguished by translation,proof.md#s223-01,20,Main
+S223-02,223,Argument,Orthogonalization and purity cost,proof.md#s223-02,38,Main
+S224-00,224,Study,Clustering close eigenvalues and testing equality,proof.md#s224-00,38,Main
+S225-00,225,Study,Two-sided Clifford alignment,proof.md#s225-00,19,Main
+S226-01,226,Argument,Public status,proof.md#s226-01,0,Main
+S226-02,226,Argument,Contribution of the equality conditions,proof.md#s226-02,0,Main
+S226-03,226,Note,Integer certificates and analytic reductions,proof.md#s226-03,0,Main
+S226-04,226,Note,Scope of the support argument,proof.md#s226-04,1,Main
+S133-01,133,Note,Problem and conventions,proof.md#s133-01,8,Supporting
+S133-02,133,Theorem,Theorem A,proof.md#s133-02,10,Supporting
+S133-03,133,Theorem,Theorem B,proof.md#s133-03,1,Supporting
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,proof.md#s134-00,61,Supporting
+S179-01,179,Theorem,Theorem 23.4 · One high and two low amplitudes in rank eight,proof.md#s179-01,3,Supporting
+S179-02,179,Argument,Grouping and Objectives,proof.md#s179-02,25,Supporting
+S179-03,179,Argument,Additional inequalities for mixed groups,proof.md#s179-03,12,Supporting
+S180-00,180,Study,A common direction from two near-extremal three-forms,proof.md#s180-00,99,Supporting
+S181-00,181,Introduction,A mixed inequality from a common direction,proof.md#s181-00,42,Supporting
+S181-01,181,Note,Integer certificates,proof.md#s181-01,31,Supporting
+S167-01,167,Theorem,Theorem,proof.md#s167-01,0,Supporting
+S167-02,167,Argument,Grouping,proof.md#s167-02,25,Supporting
+S167-03,167,Argument,The complete 80-line constraints,proof.md#s167-03,36,Supporting
+S167-04,167,Note,Parameter domain and precise verification,proof.md#s167-04,26,Supporting
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,proof.md#s131-00,16,Supporting
+S131-01,131,Argument,Finite Spectrum Inequality,proof.md#s131-01,22,Supporting
+S135-00,135,Study,Paying for overlap in dimension seven,proof.md#s135-00,53,Supporting
+S138-00,138,Study,A determinant correction with inexact triple marginals,proof.md#s138-00,56,Supporting
+S136-00,136,Study,Explicit constants in the full-dimensional regime,proof.md#s136-00,21,Supporting
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,proof.md#s137-00,45,Supporting
+S139-00,139,Study,Two exceptional amplitudes,proof.md#s139-00,25,Supporting
+S140-00,140,Study,Signed affine decompositions for real frames,proof.md#s140-00,26,Supporting

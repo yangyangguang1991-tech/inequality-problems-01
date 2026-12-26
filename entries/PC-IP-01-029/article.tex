@@ -1,0 +1,682 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A029}
+\hypersetup{pdftitle={Real orders and the limits of universal sorting}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Real orders and the limits of universal sorting}
+\paperheading{Question}
+For which entropy orders and fixed spectra does a sorted state remain optimal?\par
+\paperheading{Result and approach}
+For real $\alpha>1$ put $F_\alpha=2^{-N}\sum_P|\langle P\rangle|^{2\alpha}$ and $M_\alpha=-\log_2(F_\alpha)/(\alpha-1)$. The high-order result fixes the spectrum first. A threshold depending on that spectrum has a different quantifier order from a uniform threshold over all spectra.\par
+Three copies of a two-term state permit joint local transformations of the copies. Permuting the eight labels changes the plane-count polynomial. This provides a test for a single ordering that is meant to optimize several orders at once. The sharp leakage envelope for arbitrary stabilizer codes holds at every real order above one.\par
+\paperheading{Scope and attribution}
+The base of the logarithm, moment normalization and whether copies share an optimizer matter. Nistal gives paired permutations disproving universal sorted optimality at every positive nonintegral order and at order one. His positive result for integer orders at least two under such permutations leaves arbitrary local unitaries to consider.\par
+\paperheading{A dimension-free comparison along arcs}
+For a unit vector $\psi$ on a qubit register of dimension $d$, write $a_P=\langle\psi,P\psi\rangle$ for Hermitian Pauli strings and $F_\alpha=d^{-1}\sum_P|a_P|^{2\alpha}$ for real $\alpha>1$. Then\par
+\formula{\left|\arcsin\sqrt{F_\alpha(\psi)}-\arcsin\sqrt{F_\alpha(\phi)}\right|
+\le \sqrt2\,\alpha\arccos|\langle\psi,\phi\rangle|.}
+\textbf{Proof.} Align the global phase and follow the unit-speed great circle between the two vectors. Its tangent is complex-orthogonal to the state. Apply Pauli orthogonality to the pure density matrix and its derivative. With normalized summation $E=d^{-1}\sum_P$ this gives $E a^2=1$, $E a a'=0$, $E(a')^2=2$. Put $F=F_\alpha$. Removing a multiple of $a$ before Cauchy--Schwarz gives\par
+\formula{|F'|=2\alpha |E[(a|a|^{2\alpha-2}-Fa)a']|
+\le 2\alpha\sqrt{2(E|a|^{4\alpha-2}-F^2)}
+\le 2\alpha\sqrt{2F(1-F)} .}
+Integrate the derivative of $\arcsin\sqrt F$. To include the endpoints one may first integrate with denominator $2\sqrt{(F+\epsilon)(1-F+\epsilon)}$, then use dominated convergence for the primitive on $[0,1]$. Since the derivative of squared sine has modulus at most one, the same bound holds for differences of the moments.\par
+\subhead{Transport in order and spectrum}
+For fixed $\alpha$ the bound also applies to the maximum over local unitaries when the angle is that between the two nonnegative unit amplitude lists. Use the same pair of Schmidt frames and take suprema in both directions. To vary the order at a fixed state, write $s_P=a_P^2$ and note that $E s=1$. For $1<\alpha\le\beta$,\par
+\formula{0\le F_\alpha-F_\beta\le e^{-1}\log\frac{\beta-1}{\alpha-1}.}
+Indeed $\max_{0\le s\le1}s^{t-1}|\log s|=1/(e(t-1))$ with the value at zero taken by continuity. Differentiate in $t$ and integrate. This also controls the maximum over the orbit. In particular if the sorted comparison holds at $(u,\alpha)$, the excess of an arbitrary competing moment over the sorted one at $(v,\beta)$ is at most\par
+\formula{2\sqrt2\,\alpha\arccos(u\cdot v)+e^{-1}\log\frac{\beta-1}{\alpha-1}.}
+Only the sorted moment needs the order error since all competing moments decrease. The estimate controls the moment gap without implying exact optimization at the new order. A tighter order term is available. For $c=(\beta-1)/(\alpha-1)>1$ replace the logarithmic error by $(1-1/c)c^{-1/(c-1)}$. Indeed use probability weights $a_P^2/d$ and maximize $x-x^c$ on $[0,1]$ for $x=|a_P|^{2\alpha-2}$. The formula gives the optimum for this scalar step. It does not require the optimizing scalar to come from a pure state.\par
+\paperheading{Sharp leakage for every real order at least two}
+\textbf{Theorem.} Let $\Pi$ project onto a nonzero proper stabilizer code in a qubit register of dimension $d$. Write $x=\Pi\psi$, $y=\psi-x$, $\|\psi\|=1$, $A=\|x\|^2=1-\delta\ge1/2$. For real $s=2\alpha\ge4$ set $F_\alpha(v)=d^{-1}\sum_P|\langle v,Pv\rangle|^s$ over the Hermitian tensor Paulis. Then the sharp bound is\par
+\formula{F_\alpha(\psi)-F_\alpha(x)
+\le \frac{1+(1-2\delta)^s+(4A\delta)^{s/2}}2-A^s .}
+One can subtract $(2/3-\delta^2)D$ on the right, where $D$ is the sum of products of the weights of ordered distinct nonzero syndromes. In particular equality at positive leakage requires a single occupied nonzero syndrome. No optimality of a sorted Schmidt state is assumed.\par
+\textbf{Coordinates.} By a Clifford conjugation take the code to be zero on a string of syndrome qubits. For this reduction, rotate a nontrivial generator to a product of $Z$ operators, use controlled additions to reduce it to a single $Z$ and correct its sign. Commuting generators have only identity or $Z$ there. Clear that position by multiplication and iterate. Write $\psi=\sum_z|z\rangle v_z$ in the resulting coordinates and $w_z=\|v_z\|^2$, so $w_0=A$. All syndrome labels are binary vectors. Set\par
+\formula{D=\delta^2-\sum_{z\ne0}w_z^2,\qquad
+T=\sum_{a,b\ne0,\ a\ne b}w_aw_bw_{a+b},\qquad
+U=\sum_{a,b,c\ {\rm independent}}w_aw_bw_c .}
+Then $3T+U\le\delta D$. For each ordered independent pair the excluded third labels in the nonzero sum are $a,b,a+b$. Grouping by their plane gives $2(pq+pr+qr)(p+q+r)\ge18pqr$ for the three weights $p,q,r$. We may assume $\delta>0$.\par
+\textbf{Zero shift.} Let $P$ now run over Paulis of the remaining register of dimension $l$. Set $a=\langle v_0,Pv_0\rangle$, $b_z=\langle v_z,Pv_z\rangle$ and $c=\sum_{z\ne0}(-1)^{t\cdot z}b_z$, with $t$ uniform on syndrome labels. The contribution with zero syndrome shift, after subtracting $F_\alpha(x)$, is the sum with factor $1/l$ over $P$ of $\mathbb E_t(|a+c|^s-|a|^s)$. Here $|a|\le A$, $|c|\le\delta$, and $\mathbb E_t c=0$.\par
+For $f(u)=|u|^s$ put\par
+\formula{g(a,c)=s(s-1)\int_0^1(1-h)|a+hc|^{s-2}\,dh .}
+It is nonnegative and jointly convex, and $f(a+c)=f(a)+cf'(a)+c^2g(a,c)$. Bound $g(a,c)$ by its chord in $c$ on $[-\delta,\delta]$. The average of its two endpoint values is even and convex in $a$ and hence at most\par
+\formula{B=\frac{1+(A-\delta)^s-2A^s}{2\delta^2}.}
+The absolute half-difference also is at most $B$. Consequently the expected remainder is at most $B(\mathbb E_t c^2+|\mathbb E_t c^3|/\delta)$. By character orthogonality the second moment is $\sum b_z^2$ over nonzero labels and the third is the corresponding sum of $b_i b_j b_{i+j}$ over ordered distinct nonzero pairs $(i,j)$. Pauli orthogonality gives $l^{-1}\sum_P b_z^2=w_z^2$. Using $|b_z|\le w_z$ on one factor and Cauchy--Schwarz on the other two bounds the normalized sum of absolute third moments by $T$. Thus the zero-shift contribution is at most\par
+\formula{B(\delta^2-D+T/\delta)\le B\delta^2-\tfrac23D .}
+Indeed $B\ge1$. It is the second divided difference of $u^s$ at $1,A,A-\delta$. This difference equals the integral of the second derivative over the unit two-simplex evaluated at convex combinations of the three nodes, using ordinary area in the two free barycentric coordinates. This follows by two integrations. Since the derivative of order two is increasing on $[0,1]$, replacing the last two nodes by zero gives the lower bound $f[1,0,0]=1$.\par
+\textbf{Nonzero shifts at order two.} For a fixed nonzero shift $a$ the expectation, up to phase, is $\sum_z(-1)^{t\cdot z}\langle v_{z+a},Pv_z\rangle$. In the fourth power averaged over $t$, the four ordered indices have XOR zero. They are $z,z+b,z+c,z+b+c$ for unique $z,b,c$. Together with their translates by $a$ they form an affine binary cube. The normalized sum over $P$ of each product is bounded in absolute value by the product of the eight vector norms. Use Hölder and $l^{-1}\sum_P|\langle u,Pv\rangle|^4\le\|u\|^4\|v\|^4$, which follows from the second moment and the maximum.\par
+Count cubes meeting zero. A line through zero has eight maps with first direction nonzero, since the other two directions and the translation each have two choices. For a plane there are $4(7\cdot6-3\cdot2)=144$ maps, subtracting surjections whose first direction vanishes. Divide by six ordered bases per plane. An independent triple gives eight translations. For this last sum use $\|v_{b+c}\|\le\sqrt\delta$ and Cauchy--Schwarz on the products for $(a,b,c)$ and $(a+b,a+c,a+b+c)$. The latter change of basis is invertible. These three ranks contribute at most\par
+\formula{8 A^2(\delta^2-D)+24 A T+8\sqrt{A\delta}\,U .}
+Cubes avoiding zero contribute the nonzero shifts of $y$. All such expectations are at most $\delta$ in modulus. Their normalized sum of squares is $D$, since the total is $\delta^2$ and the zero shifts contribute $\sum_{z\ne0}w_z^2$. Using $\delta\le A$ and $3T+U\le\delta D$, the complete nonzero-shift fourth moment is at most\par
+\formula{8A^2\delta^2+(\delta^2+8A\delta-8A^2)D
+\le 8A^2\delta^2+\delta^2 D .}
+\textbf{Real powers.} If a Pauli shifts the syndrome, its expectation on $x/\sqrt A$ is zero. Its two eigenspaces therefore have equal weights on this vector. If its expectation on $\psi$ is $q$, projection onto the eigenspaces and Cauchy--Schwarz give\par
+\formula{\sqrt A\le (\sqrt{1+q}+\sqrt{1-q})/2 .}
+Since $A\ge1/2$, this implies $|q|\le2\sqrt{A\delta}$. Multiply the fourth-moment bound by $(2\sqrt{A\delta})^{s-4}\le1$ and add the zero-shift bound. This proves the theorem. Put one syndrome qubit in $\sqrt A|0\rangle+\sqrt\delta|1\rangle$ and every other qubit in $|0\rangle$. The four single-qubit expectations are $1,2\sqrt{A\delta},0,A-\delta$. Moments multiply over tensor products, proving sharpness.\par
+\paperheading{Extending the sharp leakage estimate down to order three halves}
+Keep the stabilizer projection, $A=1-\delta\ge1/2$, and $D$ defined above. For $3\le s=2\alpha\le4$ we have\par
+\formula{F_\alpha(\psi)-F_\alpha(x)
+\le \frac{1+(1-2\delta)^s+(4A\delta)^{s/2}}2-A^s-D/24 .}
+The envelope obtained by dropping the last term is sharp, by the same one-qubit example. Together with the higher-order proof this gives the sharp envelope for all real $\alpha\ge3/2$. The argument below for smaller orders uses a separate concavity estimate.\par
+\textbf{Proof.} Assume $\delta>0$. The zero-shift proof still gives $B\delta^2-2D/3$. Indeed $|u|^{s-2}$ is convex even at $s=3$, and the second derivative of $u^s$ on the nonnegative axis is increasing. Let $M_j$ denote the normalized sum of absolute $j$th powers over the nonzero shifts. Orthogonality at power two, subtracting the zero-shift sum $\sum_z w_z^2$, and the preceding fourth-power count give\par
+\formula{M_2=2A\delta+D,\qquad M_4\le 8A^2\delta^2+\delta^2D .}
+Set $t=(s-2)/2$ and $b=4A\delta\le1$. Hölder gives $M_s\le M_2^{1-t}M_4^t$. Apply weighted arithmetic-geometric mean after dividing the two factors by $b/2$ and $b^2/2$, respectively. This yields\par
+\formula{M_s\le b^{s/2}/2+b^t(1-t+t\delta/(4A))D
+\le b^{s/2}/2+5D/8}
+since $1/2\le t\le1$. The difference $2/3-5/8=1/24$ proves the assertion. In particular the sharp envelope at positive leakage requires all leaked weight to have a single syndrome.\par
+\paperheading{The sharp leakage envelope for every real order above one}
+\textbf{Theorem.} For the stabilizer projection and syndromes above, put $s=2\alpha>2$, $A=1-\delta\ge1/2$ and $D=\delta^2-\sum_{z\ne0}w_z^2$. Then\par
+\formula{F_\alpha(\psi)-F_\alpha(x)\le
+\frac{1+(1-2\delta)^s+(4A\delta)^{s/2}}{2}-A^s-\kappa_s D ,}
+where one may take $\kappa_s=(s-2)(7-2s)/8$ for $2<s\le3$, $1/24$ for $3<s<4$ and $2/3-\delta^2$ for $s\ge4$. It is the envelope obtained by deleting the spread penalty that is sharp. No optimality of $\kappa_s$ is asserted.\par
+For $\delta>0$, equality in that envelope holds exactly as follows. In the decoded stabilizer coordinates there is just one other occupied syndrome. The unit logical vector of the zero syndrome is a stabilizer state. The other unit logical vector is obtained from it by a Hermitian logical Pauli and a phase in $\{1,-1,i,-i\}$. The phase is relative to the first vector, using Hermitian Pauli representatives in a fixed Clifford decoding. At zero leakage every state in the code gives equality.\par
+\textbf{A two-variable estimate.} It remains to prove the bound for $2<s\le3$. Define\par
+\formula{H(a,b)=\tfrac12(|a+b|^s+|a-b|^s)-|a|^s .}
+It is nonnegative and even in both arguments. For $0<w\le A$ let $G(X,Y)=H(A\sqrt X,w\sqrt Y)$ and $h=G(1,1)$. There is a real $\gamma$ for which\par
+\formula{G(X,Y)\le\gamma X+(h-\gamma)Y\qquad(0\le X,Y\le1).}
+Only the two outer edges require concavity. For $0<b<a$ expand\par
+\formula{H(a,b)=\sum_{j\ge1}\binom{s}{2j}a^{s-2j}b^{2j}.}
+The first term is concave in each squared variable separately. All subsequent coefficients are nonpositive, the powers of $a^2$ are negative, and the powers of $b^2$ are integers at least two. Thus each term is separately concave. For $0<a<b$ use the expansion with $a,b$ interchanged and include $b^s-a^s$. This gives concavity in $a^2$ on that interval. The derivatives agree at $a=b>0$ directly from the defining formula. Continuity extends the edge inequalities to their endpoints. Hence $G(X,1)$ and $G(1,Y)$ are concave, the latter because $w\le A$.\par
+At $(1,1)$ homogeneity gives $G_X+G_Y=sh/2\ge h$. Choose $h-G_Y\le\gamma\le G_X$. The two tangent inequalities prove the claim on the edges. Scale to the whole square using nonnegativity and homogeneity of degree $s/2>1$.\par
+\textbf{Zero shift.} Assume $\delta>0$ and choose a heaviest nonzero syndrome of weight $w$. Put $R=\sum w_z^2$ over the remaining nonzero syndromes. For the real logical expectations $a_P,b_P$ on the unnormalized zero and chosen components, Pauli orthogonality gives\par
+\formula{l^{-1}\sum_P a_P^2=A^2,\qquad l^{-1}\sum_P b_P^2=w^2}
+in logical dimension $l$. Applying the square estimate at $X=a_P^2/A^2$, $Y=b_P^2/w^2$ bounds the normalized sum of $H(a_P,b_P)$ by $H(A,w)$.\par
+Condition on the Walsh sign of the chosen syndrome. The residual signed sum has conditional mean zero because any two distinct nonzero binary labels are linearly independent. Along the Taylor segment the modulus of the total expectation is at most one by the sum of the weights. The second derivative of $|u|^s$ is bounded by $s(s-1)$ there. Averaging the conditional Taylor bound and then applying Walsh and Pauli orthogonality costs at most $s(s-1)R/2$. Pairwise sign independence suffices.\par
+For $0<b\le\delta$,\par
+\formula{\frac{dH(A,b)}{d(b^2)}
+=\frac{s}{4b}\big((A+b)^{s-1}-(A-b)^{s-1}\big)\ge s/2 .}
+Indeed the interval average of the concave function $(s-1)u^{s-2}$ on $[A-b,A+b]$ decreases with $b$ by comparing the integral with the endpoint trapezoid. At $b=\delta$ it equals $(1-(1-2\delta)^{s-1})/(2\delta)\ge1$. Since $R\le w(\delta-w)\le D/2$ and $\delta^2-w^2=D+R$, the zero-shift gain is at most\par
+\formula{H(A,\delta)-sD/2+s(s-2)R/2
+\le H(A,\delta)-\big(1-(s-2)^2/4\big)D .}
+\textbf{Nonzero shifts.} Put $t=(s-2)/2$ and $b=4A\delta$. Use the preceding second and fourth moment bounds $M_2=b/2+D$ and $M_4\le b^2/2+\delta^2D$. Interpolation and the weighted arithmetic-geometric mean inequality give\par
+\formula{M_s\le b^{s/2}/2+b^t(1-t+t\delta/(4A))D
+\le b^{s/2}/2+(1-3t/4)D .}
+Subtracting yields the stated positive coefficient. The higher powers were proved above.\par
+\textbf{Equality.} All coefficients are positive, so equality without the penalty forces $D=0$. At positive leakage only two syndrome components remain. Denote their unit logical vectors by $u,v$. The zero-shift and nonzero-shift bounds must each be attained. In the latter, the sum of squares is $2A\delta$ in normalized measure and the modulus bound is $2\sqrt{A\delta}$. Therefore every nonzero-shift expectation has modulus zero or $2\sqrt{A\delta}$, since $s>2$. After a binary change of syndrome coordinates the two labels differ in just the first bit. The $X$ and $Y$ couplings there read the real and imaginary parts of $\langle u,Pv\rangle$ up to sign and the common factor $2\sqrt{A\delta}$. Each overlap is thus zero or a fourth root of unity.\par
+Exactly $l$ overlaps have modulus one by Parseval. Choose one corresponding Pauli $P_0$. Every contributing $P$ takes $v$ to a phase times $u$, so the $l$ distinct labels $P P_0$ modulo phase stabilize the line of $u$. They commute because anticommuting operators have no common eigenvector. They form the full stabilizer label group of a pure stabilizer state, since a commuting Pauli group modulo phase has at most $l$ labels. Also $v=i^jP_0u$ for some integer $j$. Conversely in this configuration the overlaps have precisely the required values. Logical diagonal expectations are supported on the same $l$ labels for both vectors, with modulus one on that support. Their symmetric sign average therefore realizes $H(A,\delta)$. This proves both directions.\par
+\paperheading{Stability of the equality description}
+Fix $0<\delta\le1/2$ and $s>2$. Let $\Delta$ be the deficit from the sharp envelope for $F_\alpha(\psi)-F_\alpha(x)$ before the spread penalty. Write\par
+\formula{C_s=2s/\sqrt\delta+2s(2s-1),\quad
+T=\delta-\max_{z\ne0} w_z,\quad
+\eta=\frac{2(\Delta+C_s T)}
+{\min(1,(s-2)/2)(4A\delta)^{s/2}} .}
+Then $T\le\Delta/(\kappa_s\delta)$ and the distance in vector norm from $\psi$ to an equality state at this same leakage is at most\par
+\formula{\sqrt{2T}+64\sqrt\eta .}
+In particular the squared distance is at most a constant depending only on $s,\delta$ times $\Delta$, independent of the logical and syndrome dimensions. The constants need not stay bounded at zero leakage or order one.\par
+\textbf{Removing the tail.} The first inequality follows from $\delta^2-D\le\delta\max w_z$. Keep the zero component and the largest other component, increasing the latter's norm to $\sqrt\delta$ to form $\psi_0$. Then $\|h\|^2\le2T$ for $h=\psi-\psi_0$. The projection $x$ is unchanged. The component of $h$ inside the two retained syndromes has norm at most $T/\sqrt\delta$. On the straight segment of vectors of norm at most one joining these states the first and second directional derivatives of $F_\alpha$ in any direction $k$ are bounded in absolute value by $2s\|k\|$ and $2s(2s-1)\|k\|^2$. Indeed for a Pauli expectation $a$ the normalized sums of $a^2,(a')^2,(a'')^2$ are at most $1,4\|k\|^2,4\|k\|^4$ by matrix orthogonality. Apply the chain rule and Cauchy-Schwarz using $|a|\le1$. At $\psi_0$ the first derivative against the omitted syndromes is zero. Each Pauli with nonzero expectation there maps the two retained syndromes to themselves as a set. Taylor's inequality now bounds the deficit of $\psi_0$ by $\Delta+C_s T$. Keeping the vanishing first variation is important for the rate.\par
+\textbf{Finding a common stabilizer.} Let $u,v$ be the normalized logical vectors of $\psi_0$ and $l$ their dimension. For each Hermitian logical Pauli $P$ put $c_P=\langle u,Pv\rangle$. The nonzero-shift contribution of this state is exactly\par
+\formula{\frac{(4A\delta)^{s/2}}{2l}
+\sum_P (|\operatorname{Re} c_P|^s+|\operatorname{Im} c_P|^s).}
+The zero-shift estimate holds separately. By Parseval $\sum_P|c_P|^2=l$. Since $1-t^{(s-2)/2}\ge\min(1,(s-2)/2)(1-t)$ on $[0,1]$, we obtain\par
+\formula{\sum_{P}\sum_{a\in\{\operatorname{Re},\operatorname{Im}\}}
+(a(c_P))^2(1-(a(c_P))^2)\le l\eta .}
+Here the inner sum uses the two coordinate projections. We can suppose $\eta<1/1000$, since otherwise the asserted bound exceeds two. Call a label good if its larger squared coordinate is $1-e_P>0.99$. The total squared mass of coordinates at most $0.99$ is at most $100l\eta$. Hence more than $0.9l$ labels are good and $\sum_{\rm good}e_P\le l\eta/0.99$. Some good $P_0$ has $e_{P_0}\le2\eta$. For each good label, a fourth root of unity times $Pv$ lies within $\sqrt{2e_P}$ of $u$.\par
+The label of $P P_0$ therefore has squared expectation at $u$ at least $1-4(e_P+e_{P_0})$, by the triangle inequality and $1-|\langle u,w\rangle|^2\le\|u-w\|^2$ for unit vectors. These squared expectations exceed $1/2$. The labels must commute pairwise, since the sum of squared expectations for anticommuting Hermitian Paulis is at most one by squaring their real linear combinations. The subgroup generated modulo phases is isotropic in the binary symplectic space, so it has at most $l$ labels. Since its order is a power of two exceeding $l/2$, it has exactly $l$ labels.\par
+In the simultaneous eigenbasis let $p_i$ be the squared amplitudes of $u$. The average squared expectation on this group equals $\sum_i p_i^2$ by Walsh orthogonality, after Clifford diagonalization. The missing labels and the estimates on good labels give\par
+\formula{1-\max_i p_i\le1-\sum_i p_i^2
+\le(100+4/0.99+8)\eta<113\eta .}
+Thus $u$ is within $\sqrt{226\eta}$ of a unit stabilizer vector $u_0$ with appropriate phase. The vector $v$ is within $\sqrt{226\eta}+2\sqrt\eta$ of a fourth root of unity times $P_0u_0$. Substitution in the two components gives an equality state at distance less than $64\sqrt\eta$ from $\psi_0$ when $\eta>0$. At $\eta=0$ equality already holds. Adding the tail cost proves the assertion.\par
+
+\paperheading{Stability as the leakage tends to zero}
+Let $s>2$ be fixed. For $0<\delta\le1/2$ define $T_0$ to be the total weight outside syndrome zero and a heaviest remaining syndrome. Let $u,v$ be the unit vectors on these two syndromes, without changing their relative phase. Let $\Delta_0$ be the loss from the sharp envelope without the spread penalty. Uniformly in register size and leakage,\par
+\formula{\begin{aligned}
+T_0/\delta &\le C(s)\Delta_0/\delta^{s/2},\\
+\|u-u_0\|^2+\|v-v_0\|^2 &\le C(s)\Delta_0/\delta^{s/2}
+\end{aligned}}
+for a logical stabilizer pair $u_0,v_0$ satisfying the equality conditions above. The constant need only depend on $s$. In the second inequality the exponent $s/2$ cannot be decreased when distance is measured on the two normalized components.\par
+\textbf{A stronger spread estimate at small leakage.} Write $b=4A\delta$ and retain the negative term from the fourth-power count for the nonzero shifts. With $D=\delta^2-\sum_{z\ne0}w_z^2$ and $M_j$ the normalized moment of the nonzero shifts,\par
+\formula{M_2=b/2+D,\qquad
+M_4\le b^2/2+(\delta^2+8A\delta-8A^2)D .}
+For $\delta\le1/8$ the last coefficient is at most $-4$. If $s\ge4$, use $M_s\le b^{(s-4)/2}M_4$. If $2<s<4$, put $q=(s-2)/2$. Interpolation and the weighted arithmetic-geometric mean give\par
+\formula{M_s\le b^q[(1-q)M_2+qM_4/b]
+\le b^{s/2}/2+b^q(1-q-4q/b)D .}
+For $b\le2q$ the last coefficient of $D$ is at most $-2q b^{q-1}$. In both cases the zero-shift gain is separately bounded by its two-syndrome benchmark, by the estimates above. Thus for sufficiently small $\delta$,\par
+\formula{\Delta_0\ge b^{s/2}/2-M_s\ge c(s)\delta^{s/2-2}D .}
+For larger $\delta$ up to $1/2$ the earlier positive spread penalty gives the last bound with a possibly smaller positive constant. Since $D\ge\delta T_0$, this proves the first assertion.\par
+\textbf{Restoring the second component.} Transfer the omitted weight to the heaviest nonzero syndrome to form $\psi_0$ as above. We compare only the nonzero shifts. On the straight segment from $\psi_0$ to $\psi$ the norm is at most one, the zero component is fixed, and the remaining norm is at most $\sqrt\delta$. Each nonzero-shift expectation $a$ has magnitude at most $2\sqrt\delta+\delta$, by expanding around the zero component. The normalized sum of $a^2$ over these labels is at most $3\delta$ by Parseval applied to the density matrix minus the rank-one matrix formed from the zero component. The squared Hilbert-Schmidt norm of this difference is at most $2A\delta+\delta^2$.\par
+Consequently the first and second directional derivatives of $M_s$ in any unit direction are bounded by $C(s)\delta^{(s-1)/2}$ and $C(s)\delta^{(s-2)/2}$, respectively. Indeed factor out the supremum of $|a|^{s-2}$ and use Cauchy-Schwarz, with the normalized sums of squared first and second derivatives of $a$ each at most four by matrix orthogonality. At $\psi_0$ the first derivative vanishes in the omitted components. The change on the retained components has norm at most $T_0/\sqrt\delta$ and the full squared change is at most $2T_0$. Taylor's theorem yields\par
+\formula{|M_s(\psi)-M_s(\psi_0)|\le C(s)\delta^{s/2-1}T_0\le C(s)\Delta_0 .}
+The zero-shift estimate for the original vector gives $b^{s/2}/2-M_s(\psi_0)\le C(s)\Delta_0$. Apply the overlap argument above to this two-component deficit, dividing by $b^{s/2}$ as in the real and imaginary coordinate estimate. That argument approximates each normalized vector separately, with squared error bounded by a constant times the normalized deficit. If this ratio is large, a fixed equality pair suffices by the trivial distance bound. This proves the second assertion.\par
+Finally take a one-dimensional logical space, two occupied syndromes and relative phase $\pi/4$. The zero-shift term is exact and the deficit equals\par
+\formula{b^{s/2}(1-2^{1-s/2})/2 .}
+The normalized pair has distance bounded away from every pair with fourth-root relative phase, even allowing a common phase. This proves sharpness for the stated metric. The comparison imposes no prescribed Schmidt spectrum on the replacement.\par
+
+\paperheading{The entropy endpoint and stability at order one}
+For a possibly unnormalized vector $z$ define\par
+\formula{H(z)=-d^{-1}\sum_P |\langle z,Pz\rangle|^2\log|\langle z,Pz\rangle|^2}
+using $0\log0=0$ and natural logarithms. For a unit vector this is the Shannon entropy of the Pauli probability list minus $\log d$. In the projection comparison $x=\Pi\psi$ is left unnormalized. Put $a=1-2\delta$, $b=4A\delta$ and\par
+\formula{E=H(\psi)-H(x)+
+\frac{a^2\log a^2+b\log b}{2}-A^2\log A^2 .}
+Then $E\ge3D/4$. The bound $E\ge0$ is sharp. At $0<\delta\le1/2$ equality holds exactly for the same two-syndrome stabilizer pairs with fourth-root relative phase as at real orders above one. At zero leakage the difference is identically zero.\par
+There is an absolute constant $C$ such that with the same notation for the heaviest other syndrome and its unit vectors,\par
+\formula{T_0\le CE,\qquad
+\|u-u_0\|^2+\|v-v_0\|^2\le CE/\delta}
+for some equality pair. The factor $1/\delta$ is of optimal order for the normalized vectors.\par
+\textbf{Proof.} Put $\alpha=1+q$. The real-order envelope deficit vanishes at $q=0$ because $F_1(\psi)=1$ and $F_1(x)=A^2$. Its right derivative is $E$ by finite summation. The spread coefficient divided by $q$ tends to $3/4$. This already gives the first inequality. To avoid losing phase information at the endpoint, keep $M_4$ in the interpolation. Write $L=M_2-M_4/b\ge0$ for positive leakage, using the nonzero-shift modulus bound. For $0<q\le1/2$ the nonzero shifts contribute at most\par
+\formula{b^q[(1-q)M_2+qM_4/b]=b^q(b/2+D-qL).}
+The zero-shift bound above saves $(1-q^2)D$. After subtraction and division by $q$, passage to zero gives\par
+\formula{E\ge L-D\log b\ge L.}
+When $D=0$ and $L=0$ exactly two components remain and every nonzero-shift squared expectation is zero or $b$. The overlap argument in the equality proof now applies without taking a derivative of any eigenvector. Conversely every such pair achieves equality at all orders.\par
+For $\delta\le1/8$ the stronger fourth-moment bound gives $L\ge D+4D/b\ge D/\delta$. Otherwise use $D\le4E/3$. Since $D\ge\delta T_0$, this proves the first stability estimate uniformly. Transfer the omitted mass to the heaviest other component as in the proof for $s=4$, obtaining $\psi_0$. The fourth-moment cost on the nonzero shifts is at most $C\delta T_0$. Thus\par
+\formula{b^2/2-M_4(\psi_0)\le b(L-D)+C\delta T_0\le C'\delta E.}
+Divide by $b^2\ge4\delta^2$ and apply the normalized two-vector overlap estimate at fourth power. This proves the second estimate, including the range of large normalized error where the trivial bound suffices. For a logical space of dimension one and relative phase $\pi/4$, direct differentiation gives $E=b\log(2)/2$. The distance of the normalized pair from the equality pairs stays bounded below. This proves the claimed order. The result controls comparison with the projection at the Shannon endpoint. A separate argument is required to optimize the projected state at a given Schmidt spectrum.\par
+
+\paperheading{Entropy of the distribution outside the code}
+For $0<\delta\le1/2$ let $h$ be the ordinary Shannon entropy of the list $(w_z/\delta)_{z\ne0}$, with natural logarithms. Then the projection excess satisfies\par
+\formula{E\ge 2A\delta h-4\sqrt{(2A\delta+D)D}-D\log b .}
+In particular the error below $2A\delta h$ is at most $4\sqrt2\,\delta^{3/2}$ regardless of the number of syndromes. At each fixed positive $\delta$ the coefficient $2A\delta$ of $h$ cannot be increased with any additive error bounded independently of dimension.\par
+\textbf{Proof.} For a nonzero shift $z$ write $f$ for the Pauli expectation, ignoring a common phase. It is the Walsh transform of the list of overlaps between components at $y$ and $y+z$, with a logical Pauli inserted. Let $g$ retain only the terms $y=0,z$. Use the average over Walsh characters and the sum over logical Paulis divided by the logical dimension, denoted together by brackets. By Walsh and Pauli orthogonality,\par
+\formula{\begin{aligned}
+\langle |g|^2\rangle &=2Aw_z,\qquad
+\langle |f|^2\rangle=2Aw_z+\langle |f-g|^2\rangle,\\
+\sum_{z\ne0}\langle |f-g|^2\rangle&=D .
+\end{aligned}}
+Indeed each ordered pair contributes its product of weights to the squared norm. Here $|g|\le r_z=2\sqrt{Aw_z}$ and $|f|\le\sqrt b$. Differentiating the zero-shift estimate as in the endpoint argument, but retaining the actual shifted expectations, gives\par
+\formula{E\ge \sum_{z\ne0}\langle |f|^2\log(b/|f|^2)\rangle-D\log b.}
+The zero-shift deficit is at least $D$ up to an error of order $q^2D$ at order $1+q$, and the second moment of the shifted terms is $b/2+D$. This explains the last term and its sign.\par
+For $w_z>0$ put $L_z=\log(b/r_z^2)$. Pointwise,\par
+\formula{|f|^2\log(b/|f|^2)\ge
+L_z(|f|^2-|f-g|^2)-4|f||f-g|.}
+For $|f|\le r_z$ this is immediate. Otherwise set $v=|f|/r_z>1$. Use $L_z\ge2\log v$ and $|f-g|\ge r_z(v-1)$. After division by $r_z^2$ the possible shortfall before the error term is at most\par
+$(2v-1)2\log v\le4v(v-1)$.\par
+Shifts with $w_z=0$ have nonnegative left side and can be discarded. Sum the pointwise inequalities and apply Cauchy-Schwarz to the error. Since $L_z=\log(\delta/w_z)$ this proves the bound.\par
+\textbf{Sharp growth.} Take the code to consist of the zero basis vector in dimension $d$, with amplitude $\sqrt A$ there and amplitude $\sqrt w$ at all other points, $w=\delta/(d-1)$. Then $h=\log(d-1)$. For each nonzero shift, the trivial character gives $2\sqrt{Aw}+(d-2)w$. Among the other characters, $d/2-1$ give $2\sqrt{Aw}-2w$ and the rest give zero by cancellation. The latter nonzero values therefore contribute $2A\delta\log(d-1)+O_\delta(1)$ after normalized summation over all nonzero shifts. The trivial-character terms and the zero-shift contribution are bounded for fixed $\delta$. Hence $E/h\to2A\delta$. This argument permits zero logical qubits, or one may tensor a fixed stabilizer state onto every component.\par
+
+\paperheading{Cancellation of the linear entropy error}
+There is a stronger dimension-free estimate under the same hypotheses:\par
+\formula{E\ge 2A\delta h-(3+\log b)D .}
+Since $D\le\delta^2$, the negative error is at most $3\delta^2$. For $b\le\exp(-3)$ the estimate gives the full entropy term without any loss. A more local form uses\par
+\formula{d_z=\sum_{y\ne0,z}w_yw_{y+z},\qquad
+m_z=\sum_y\sqrt{w_yw_{y+z}},
+\qquad w_0=A.}
+Then\par
+\formula{E\ge 2A\delta h-\sum_{z\ne0,\ d_z>0}(3+\log m_z^2)d_z .}
+If no two distinct nonzero occupied syndromes have an occupied sum, one can omit the $3$ in every summand of this last estimate.\par
+\textbf{Proof.} In the previous logarithmic estimate subtract $D\log b$ shift by shift. With $\varphi(v)=-|v|^2\log |v|^2$ continuously extended at zero this gives\par
+\formula{E\ge 2A\delta\log b+\sum_{z\ne0}\langle\varphi(f)\rangle .}
+Fix a logical Pauli and a nonzero $z$, removing the common phase from the expectations. On each of the two classes of Walsh characters with prescribed value at $z$, the conditional average of $f$ is exactly $g$. Indeed only the frequencies $0,z$ survive this average. The squared distance from $f$ to $g$, averaged over characters and summed over logical Paulis with the prescribed normalization, is $d_z$. Moreover $|f|\le m_z$ by the triangle inequality and $|f|\le\sqrt b$ by the earlier cap. These bounds pass to $g$ by averaging.\par
+On a disk of radius $M>0$ the function\par
+\formula{v\longmapsto\varphi(v)+(3+\log M^2)|v|^2}
+is convex on the real plane. Away from zero the radial and tangential second derivatives of $\varphi$ in unit directions are $-6-2\log |v|^2$ and $-2-2\log |v|^2$. The gradient extends continuously across zero, so the line restrictions are convex there too. Conditional Jensen therefore gives\par
+\formula{\langle\varphi(f)\rangle\ge
+\langle\varphi(g)\rangle-(3+\log M^2)d_z .}
+Use $M=\sqrt b$ or $m_z$. A zero radius gives a zero shift contribution and needs no logarithm. Since $|g|\le2\sqrt{Aw_z}$, its contribution is at least $-2Aw_z\log(4Aw_z)$ with the zero convention. Summing proves both estimates. In the last case $d_z>0$ forces $w_z=0$, so $g=0$ there and the direct inequality $\varphi(f)\ge-|f|^2\log m_z^2$ suffices. This cancellation concerns the conditional average at each fixed logical Pauli. Orthogonality after summing over all labels alone would not justify it.\par
+
+\paperheading{The best disk bound at a prescribed conditional mean}
+A local improvement retains the size of the constant term on each character class. For $0<t<1$ define\par
+\formula{C(t)=\frac{-(2t-t^2)\log t^2-2t(1-t)}{(1-t)^2},
+\qquad C(0)=0,\quad C(1)=3 .}
+In the preceding entropy bound, for each $z$ with $d_z>0$ put\par
+\formula{M_z=\min(m_z,\sqrt b),\qquad t_z=2\sqrt{Aw_z}/M_z .}
+Then $M_z>0$, $0\le t_z\le1$ by the two leading summands of $m_z$ and the cap $4Aw_z\le b$, and\par
+\formula{E\ge 2A\delta h-\sum_{z\ne0,\ d_z>0}
+\big(\log M_z^2+C(t_z)\big)d_z .}
+This recovers the zero-mean improvement and reduces the curvature cost strictly whenever $t_z<1$.\par
+\textbf{Proof.} For a random vector $X$ in the complex disk of radius $M>0$ with mean $g$ and $t=|g|/M$, one has\par
+\formula{\mathbb E\varphi(X)\ge\varphi(g)-
+\big(\log M^2+C(t)\big)\mathbb E|X-g|^2 .}
+Indeed on the segment from $g$ to $X$ the radius at fraction $s$ is at most $M(t+(1-t)s)$. The smaller Hessian eigenvalue from the previous calculation gives the stated lower Taylor bound after averaging the linear term to zero, with\par
+\formula{C(t)=\int_0^1(1-s)\big(6+4\log(t+(1-t)s)\big)\,ds .}
+The logarithmic singularity on a nonconstant line through zero is integrable and the first derivative is continuous there. Constant segments need no Taylor bound. Integration gives the formula and shows strict increase. Equivalently, for $M=1$ the integral is the tangent deficit at the point one divided by $(1-t)^2$, using the real tangent at $t$.\par
+For each $0<t<1$ this constant cannot decrease for general disk laws of that mean. Normalize to $M=1$ and put the mean at $t$ on the real axis. Use values $1,t-\epsilon$ with probabilities $\epsilon/(1-t+\epsilon)$ and $(1-t)/(1-t+\epsilon)$. In the ratio of the tangent deficit to the variance the contribution of the second point is of order $\epsilon^2$ before division, whereas the first is of order $\epsilon$. The limit is $C(t)$. At zero take the two opposite unit points. At one the law is constant and the endpoint value is a continuous convention.\par
+Apply the disk estimate conditionally as in the cancellation proof. Each conditional mean has modulus at most $2\sqrt{Aw_z}$. Monotonicity permits the common cost $C(t_z)$, and the normalized sum of conditional variances is exactly $d_z$. This proves the claim. Optimality for unrestricted disk laws does not imply optimality among Pauli data.\par
+
+\paperheading{The sharp scalar bound with both conditional moments fixed}
+The disk estimate admits a further improvement when the second moment on a character class is retained. This also gives an exact scalar optimization problem with a two-point solution in the interior.\par
+For a complex random variable $X$ in the unit disk put $t=|\mathbb E X|$ and $s=\mathbb E|X|^2$. On $t^2\le s\le1$ the least possible value of $\mathbb E\varphi(X)$ is\par
+\formula{J(t,s)=
+\begin{cases}
+(1-t)\varphi(u)/(1-u),\quad u=(t-s)/(1-t),&s<t,\\
+0,&s\ge t.
+\end{cases}}
+Here $\varphi(v)=-|v|^2\log |v|^2$ with its continuous value at zero. When $s<t$, the optimizing law is unique at a fixed complex mean. It is supported on the ray of the mean, at radii $u$ and one. When $s\ge t$, all optimizing laws are supported at zero and on the unit circle, subject to the stated moments.\par
+\textbf{Proof.} On the positive real interval let $G(y)=\varphi(y)/(1-y)$ with continuous endpoint values. It is strictly convex. Indeed\par
+\formula{G(y)=-\int_0^1\varphi'(y+(1-y)v)\,dv,\qquad
+\varphi'''(x)=-4/x}
+in the interior. Thus $G''(y)\ge4/3$. Also $G(0)=0$. Write $R=|X|$ and $a=\mathbb E R$. Unless $a=1$, tilt the probability measure by $(1-R)/(1-a)$. Jensen gives\par
+\formula{\mathbb E\varphi(X)\ge(1-a)G((a-s)/(1-a)).}
+Here $a\ge\max(t,s)$ and $a^2\le s$. At fixed $s<1$ the right side increases strictly for $a>s$. Its derivative is $(1+u)G'(u)-G(u)>0$ at $u=(a-s)/(1-a)>0$, by convexity and positivity. The case $a=1$ has $s=1$.\par
+When $s<t$, equality requires $a=t$, so all nonzero values have the same argument. Strict convexity forces a single radius below one. Give it probability $(1-t)/(1-u)$ and put the rest at one. This realizes both moments, including the constant case. For $s\ge t$ take mass $1-s$ at zero and masses $(s+t)/2,(s-t)/2$ at opposite unit points in the direction of the mean, choosing any direction at zero mean. Necessity of the support condition follows from the zero set of $\varphi$.\par
+\subhead{Consequence for the entropy comparison}
+For each nonzero shift with $M=M_z>0$ work on each character class at each fixed logical Pauli. Set $t=|g|/M$ and $s=\mathbb E(|f|^2\mid\text{class})/M^2$ there. Replace the lower estimate of the conditional contribution of $\varphi(f)$ by\par
+\formula{M^2\big(J(t,s)-s\log M^2\big).}
+Sum with exactly the same weights as in the cancellation argument and keep $2A\delta\log b$. A class of radius zero contributes zero. This follows by scaling $X=f/M$. The estimate dominates the preceding mean-only disk inequality because the scalar minimum is attained. In particular it does not require estimating a conditional second moment by a global maximum.\par
+More explicitly, when $t^2\le s\le t<1$, the gain over the bound using the actual mean and $C(t)$ is at least\par
+\formula{\frac{2M^2(s-t^2)^2}{3(1-t)} .}
+Indeed $G'(t)=C(t)$ by differentiation. At fixed $t$, the derivative of $J$ from the formula below $s=t$ is $-G'(u)$ and the second derivative is at least $4/(3(1-t))$. Expand at $s=t^2$ and use continuity at $s=t$. Above this threshold $J$ is zero. Optimality here is over scalar disk laws. The finite Pauli data can impose additional restrictions.\par
+At the Shannon endpoint this gives the exact entropy contribution permitted by the two scalar moments alone on each class. In particular the normalized cost can vanish at $s\ge t$ even for a nonzero mean. An argument using only these moments cannot force positivity in that region. The logarithms here are natural, with division by $\log 2$ for entropy in bits.\par
+
+\paperheading{The exact minimum on an equally weighted character class}
+The two-moment disk problem can also be solved at a prescribed finite class size. Keep the normalization $|X|\le1$ and use natural logarithms. Write $S=Ns$, $T=Nt$ for a uniform law on $N$ samples, allowing repeated samples. We determine the exact minimum of the sum of their costs. Divide by $N$ for the expectation. This conclusion is sharp over disk samples. Character classes can have further algebraic constraints.\par
+Let $f(r)=-r^2\log(r^2)$ with $f(0)=0$. If $N=1$, take the unique radius $\sqrt S=T$. For $N\ge2$ assume $0\le S\le N$ and $0\le T\le\sqrt{NS}$. Every such pair is feasible by taking equal radii and varying the phases. A list of radii with sum $L$ and largest radius $x$ gives exactly the resultant lengths\par
+\formula{[\max(0,2x-L),L].}
+This follows by adding segments successively. If the old interval is $[l,h]$, adding length $b$ gives lower endpoint $\max(0,l-b,b-h)$ and upper endpoint $h+b$. There are no gaps by connectedness of the phase torus. A common rotation gives any specified direction.\par
+\textbf{First test.} Put $j=\lfloor S\rfloor$. Form a list with $j$ ones, one entry $\sqrt{S-j}$ if $S>j$, and zeros to complete the list. Write $L_0,x_0$ for its sum and maximum. If $T$ is in its interval the answer is $f(\sqrt{S-j})$. These are the only optimal radii up to permutation. Indeed the cost is strictly concave in the squared radius and this list of squares majorizes every other feasible one by the unit cap. This also follows by successively moving mass between two fractional squares toward the more unequal endpoint.\par
+\subhead{Large resultant}
+For $T>L_0$ use the following finite list. For each possible number $j$ of ones take $n=N-j\ge2$, $A=T-j$, $B=S-j$ and form\par
+\formula{b=\frac{A+\sqrt{(n-1)(nB-A^2)}}{n},
+\qquad c=\frac{A-b}{n-1}.}
+Keep only real values with $0<c\le b<1$. The answer is the minimum of $f(b)+(n-1)f(c)$ over these tests. The samples are aligned. The rule also describes the auxiliary optimization with fixed sum of radii $T$ whenever $T>L_0$.\par
+\textbf{Proof.} Since $L_0\ge\sqrt S$, the lower resultant bound is automatic. An optimum must have $L=T$. Otherwise one may separate two interior squared radii slightly at fixed sum of squares and strictly decrease the cost while retaining feasibility. There are at least two interior radii since otherwise this is the first list.\par
+On the free positive radii the method of multipliers gives $f'(r)=\alpha+\beta r$ unless all are equal. The constraint gradients are independent at two unequal radii. Since $f'''(r)=-4/r<0$, at most two distinct interior values occur. At the larger of two values $b>c$ one has $f''(b)<\beta$. Two copies of $b$ are impossible by the second-order necessary condition applied to the tangent vector increasing one copy and decreasing the other. The constraint map has full rank there, so this vector is tangent to an actual smooth constraint curve.\par
+There are no zeros. If two unequal interior values occur then\par
+\formula{\alpha=4bc\log(b/c)/(b-c)>0 .}
+Increase a zero to $h>0$ and adjust those two values smoothly to preserve both sums. The derivative of the cost at zero from the right is $-\alpha<0$. If all interior values are equal to $r$, change two of them to\par
+\formula{r-h/2\ \pm\sqrt{rh-3h^2/4}}
+while raising a zero to $h$. The sums are preserved and the first-order cost change is $(rf''(r)-f'(r))h+o(h)=-4rh+o(h)$. Thus all nonunit entries are positive, with at most one larger value. Solving the two constraints gives the list above.\par
+\subhead{Small resultant}
+Suppose $T<2x_0-L_0$. Then $0<S<2$ and $T<\sqrt S$. Put $m=N-2$ and let\par
+\formula{x_-=\frac{T+\sqrt{2S-T^2}}2 .}
+For $N=2$ the optimal radii are $x_-,x_- - T$. For $N\ge3$ define $x_+$ as the lesser of one and the root above $T$ of\par
+\formula{x^2+(x-T)^2/(N-1)=S .}
+For $x\in[x_-,x_+]$ put $A=x-T$, $B=S-x^2$ and use the preceding formulas with $n=N-1$ to define $b,c$, now allowing zero and boundary values. The answer is the least value of\par
+\formula{f(x)+f(b)+m f(c)}
+at the two endpoints and at all interior roots of\par
+\formula{\frac{c(x+b)}{x(b-c)}\log(b/c)-\log(x/b)=0 .}
+This set is finite. At a minimizing list the smaller radii point opposite the largest. Zero radii have no phase condition.\par
+\textbf{Proof.} The upper resultant bound is automatic. If $2x-L<T$ strictly, separating two fractional squares would again improve the objective. Thus the remaining radii sum to $x-T$. Their squared sum must satisfy\par
+\formula{(x-T)^2/(N-1)\le S-x^2\le(x-T)^2.}
+These inequalities give exactly the interval stated, collapsing to one point at $N=2$. The smaller radii are automatically at most $x$ by their sum. For $x>x_-$ their sum exceeds the square root of their squared sum and is at most one. Thus the fixed-sum argument above applies, with no unit entry in the interior. At $x_-$ the remaining squared sum is concentrated on one entry. The displayed lists extend continuously to both endpoints and are feasible, proving the reduction.\par
+In the open interval $0<c<b$. Differentiation of $b+mc=x-T$ and $b^2+mc^2=S-x^2$ gives derivative of the objective equal to $f'(x)+\alpha-\beta x$, with the multipliers from the large-resultant proof. Division by $4x$ gives the stated equation. Near $x_-$, $c$ tends to zero. For $T>0$ the expression tends to $-\log(x_-/(x_- - T))<0$. For $T=0$, write $z=c/b$. Then $\log(x/b)=\log(1+mz)\le mz$, whereas the first term is at least $z\log(1/z)$, which dominates for small $z$. There is no accumulation of roots at this endpoint. At the other endpoint the logarithmic divided difference extends analytically for positive arguments, including equal ones. The radii extend analytically in $\sqrt{x_+-x}$ there since any vanishing discriminant has a simple zero. The expression is analytic on the interior and not identically zero by the first endpoint. Hence the root set is finite.\par
+For a class scaled by a radius $M>0$ the normalized answer contributes $M^2$ times its average, minus $M^2s\log M^2$ for the unnormalized entropy. The formulas are exact variational characterizations. Root isolation for inexact input data is a separate numerical task.\par
+\paperheading{An external rank-eight theorem and its scope}
+The \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{rank-eight preprint by Saturnboots} states optimality at order two on arbitrary qubit registers for Schmidt rank at most eight. In its notation $p_i=\mu_i^2$, padding the amplitudes to eight, the optimal fourth moment is\par
+\formula{7\left(\sum_i p_i^2\right)^2-6\sum_i p_i^4+
+168\sum_{I\in\mathcal P}\prod_{i\in I}p_i+
+1344\prod_i\mu_i ,}
+where $\mathcal P$ consists of the fourteen four-subsets of the first eight binary labels with sum zero. This statement includes arbitrary zero padding of the local registers. It subsumes the value comparison for rank eight under additional support or spectral assumptions. It gives neither a general rank-nine theorem nor a comparison at noninteger orders.\par
+The \href{https://openquantumproblems.com/p/E27}{E27 catalogue} distinguishes this AI-written preprint from Kang's two-register result in local dimensions at most eight. The preprint uses Sierant's sector and occupation bounds and Xiao's two-probe method. Its Sections 3 and 4--16 address different inequalities. The determinant correction alone is insufficient because the weighted plane term may have a positive excess. The companion Rank-Eight-Proof.pdf reconstructs the complete value argument and gives a separate proof of the equality orbit. The restricted comparisons retain their own hypotheses.\par
+
+\paperheading{Consequences of the unrestricted rank-eight comparison}
+At order two the allowed registers are arbitrary through rank eight. The equality classification includes repeated amplitudes. No monotonicity argument here transfers the comparison to every higher integer order.\par
+The accompanying \textit{proof and equality cases} give a self-contained verification of the order-two theorem of \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{Saturnboots}. The file Rank-Eight-Proof.pdf also contains the quantitative comparison, the equality argument and a separate rank-nine result. The rank-nine condition uses amplitudes proportional to a unit eight-vector followed by a positive entry at most $10^{-7}$ times the product of its eight coordinates. General rank nine remains open.\par
+
+\paperheading{The two smallest amplitudes at rank nine}
+Sections 15 to 45 of the \textit{companion proof} give a stronger sufficient condition independent of the size of the first seven amplitudes. Let $t$ be the ninth amplitude and $\nu_7$ the eighth, in decreasing order. The ordered state maximizes the order-two moment if $3342t^2\le1907\nu_7^2$. Section 45 proves this uniform bound. The same comparison holds at every last ratio when amplitudes two through eight coincide. There is no gap requirement if each support contains an eight-dimensional stabilizer code. In these cases the maximizing states form one local Clifford orbit up to phase. Arbitrary rank nine is unresolved here.\par
+\paperheading{A uniform comparison by short binary translations}
+For every integer $\alpha\ge2$ put $m=2\alpha$. For the entropy gap on arbitrary qubit registers,\par
+\formula{0\le M_\alpha(\mathrm{CB})-M_{\alpha,\mathrm{NL}}
+\le\frac{\log_2(2m/(1-2^{-m}))}{\alpha-1}.}
+Here $\mathrm{CB}$ uses the nonincreasing Schmidt amplitudes on matching computational labels, and the minimum in $\mathrm{NL}$ permits arbitrary local unitaries. This improves the factor $8(m-1)$ in \textit{Section 164}. The separate order-two bound there remains stronger. The proof below uses neither a spectral gap nor a simultaneous-relabeling restriction.\par
+\subhead{Reduction to counts}
+Pad the registers to equal dimension $D=2^n$ with zero qubits. For the coefficient matrix $T=U\Lambda V^{\mathsf T}$ let $K=D^{-1}\sum_P P^{\otimes m}$ with one Hermitian Pauli per label. Summing first over the binary modulations shows that $K$ has entries one precisely on the words\par
+\formula{y_i=x_i\oplus v,\qquad \bigoplus_i x_i=(\alpha\bmod2)v ,}
+and zero elsewhere. Indeed the Hermitian phases in the tensor power give the modulation character at $(\alpha\bmod2)v$. Thus $K$ is real symmetric. Expanding the Pauli moment gives $\operatorname{tr}(KT^{\otimes m}K(T^*)^{\otimes m})$, where the star is the adjoint. Conjugate by $U^{\otimes m}$ on one side and $\bar V^{\otimes m}$ on the other. With $L=\Lambda^{\otimes m}$ this is the trace of a product of two Hermitian matrices, each of the form $L^{1/2}K' L^{1/2}$ for one rotated $K'$. Its upper bound by the mean of the two squared Hilbert-Schmidt norms does not require positivity of $K$.\par
+Expand each squared norm by writing the rotated diagonal amplitude matrix as a nonnegative linear combination of prefix projections with coefficients equal to successive amplitude drops. By vectorization each term is the expectation of $2m$ tensor projections in the unnormalized sum of the displayed words, transposing projections on one side. The corresponding coordinate term counts words with labels below the respective ranks. All ranks in a nonzero term are positive.\par
+At each binary digit the word space has dimension $m$. It is self-dual because the inner product of two words with translations $v,w$ is the sum of two identical products $(\alpha\bmod2)vw$ and the even multiple $mvw$. Thus if $m$ positions determine a word, the complementary positions do too. Indeed a word supported on the determining positions is orthogonal to every restriction there, and these restrictions exhaust the space. The reduced operator on the determining positions is consequently the identity. Replacing the remaining projections by identities gives the product of the determining ranks as an upper bound on the term.\par
+\subhead{Counting translations}
+Order each pair of ranks as $a_i\le b_i$, and reorder pairs so that $a_i\le a_m=A$. Interchanging the members of a pair merely toggles the bit $\sigma$ on the right in $\bigoplus_i x_i=\sigma v$. Let $C$ be the least of the $b_i$ for $i<m$ and one further rank, $A$ if $\sigma=1$ and $b_m$ otherwise. Clearly every $b_i\ge C$. The positions $x_i$ for $i<m$ together with a position of this least rank determine the word. Indeed one extra $y_i$ for $i<m$ reveals $v$, as does $x_m$ for $\sigma=1$ or $y_m$ for $\sigma=0$. Hence the upper bound on the term is $C\prod_{i<m}a_i$.\par
+Take \textbf{every integer} $0\le v<C/2$. For $i<m$ choose $x_i$ independently and uniformly among the integers below $a_i$ with $x_i\oplus v<b_i$. The number of choices is at least\par
+\formula{\min(a_i,b_i-v)\ge a_i(1-v/C).}
+The first inequality uses $x_i\oplus v\le x_i+v$. For the second use $b_i\ge C$ if $a_i\le C$ and $b_i\ge a_i$ otherwise.\par
+Let $H$ be the largest power of two at most $A$. If $v<H$, the bit of value $H$ of each chosen number has probability at most one half of being one. In fact for $a_i>H$ all integers below $H$ are allowed, and $a_i<2H$. The same probability bound holds for their XOR by independence, since the expected signs multiply. No higher bit occurs. Thus with probability at least one half both forced labels $x_m,y_m$ lie below $H$.\par
+If $v\ge H$, then $C>2v\ge2H>A$, so $\sigma=0$. All $b_i-v>H$ and the entire lower block is still available whenever $a_i>H$. The same bit argument gives $x_m<H$ with probability at least one half, and then $y_m\le x_m+v<C$. Thus in either case the coordinate count is at least\par
+\formula{\frac12\prod_{i<m}a_i\sum_{0\le v<C/2}(1-v/C)^{m-1}
+\ \ge\ \frac{C(1-2^{-m})}{2m}\prod_{i<m}a_i .}
+The sum dominates the integral from zero to $C/2$ by monotonicity, including a fractional last interval. Compare the two bounds term by term, sum with the common nonnegative coefficients and take logarithms. The lower entropy gap bound follows by feasibility of the coordinate state. This completes the proof.\par
+\paperheading{The contribution of longer translations}
+In the preceding comparison the factor $2m/(1-2^{-m})$ inside the logarithm can be replaced by\par
+\formula{\left(\frac{1-2^{-m}}{2m}+\frac{2^{-m-1}}{4(m+1)}\right)^{-1}.}
+This refinement concerns the same unrestricted local unitaries. It is small at high order.\par
+We use the following dyadic probability fact. For independent uniform integers on initial intervals of lengths at most $2H$ with $H$ a power of two, their XOR $X$ satisfies\par
+\formula{\Pr(X<h)\ge h/(2H)}
+for every dyadic $h\le2H$. For $h\le H$ the top bit of the XOR is zero with probability at least one half, since the individual expected signs are nonnegative. Given any possible pattern of those individual bits with XOR zero, the lower bits are still independent uniforms on initial intervals of lengths at most $H$. Induct down the bits, starting with the trivial case $h=2H$.\par
+For $C/2\le v<C$ choose $x_i$ for $i<m$ uniformly on the shorter initial interval of length $\min(a_i,b_i-v)$. Each is admissible, and the product of the lengths is at least $(1-v/C)^{m-1}\prod_{i<m}a_i$. As above let $H$ be the largest power of two at most $A$. If $v<H$, the event $X<H$ makes both forced labels admissible. If $v\ge H$, take $h$ to be the largest power of two at most $\min(H,C-v)$. On $X<h$ we have $X<A$ and $X\oplus v\le X+v<C$. This suffices in either orientation of the last pair, since $C\le A$ when $\sigma=1$. If $C-v\ge H$, then $h=H$ and the event has probability at least $1/2$. If $C-v<H$, its probability is at least $h/(2H)>(C-v)/(4H)\ge(1-v/C)/4$, since $C>v\ge H$.\par
+Thus over all translations $0\le v<C$ we may count with the decreasing weight\par
+\formula{f(s)=
+\begin{cases}
+(1-s)^{m-1}/2 & 0\le s<1/2,\\
+(1-s)^m/4 & 1/2\le s\le1 .
+\end{cases}}
+Here $s=v/C$. Use the single left sum over the full interval, so no integer rounding at $C/2$ is needed. The sum is at least $C\int_0^1 f(s)\,ds$. The integral is the displayed reciprocal factor before inversion. This proves the refinement.\par
+\paperheading{A bound at every integer cutoff}
+The comparison factor can be reduced further to\par
+\formula{\left(\frac{1-2^{-m}}{2m}+\frac{2^{-m-1}}{2(m+1)}\right)^{-1}.}
+In fact the dyadic probability fact holds for every integer $0\le h\le2H$. Induct on the block size, starting at size one. Conditional on any possible pattern of top bits, the lower parts are independent uniforms on initial intervals of lengths at most $H$. If $q$ is the probability of a zero top bit in the XOR, then $q\ge1/2$. For $h\le H$ the probability is at least $qh/H$. For $h>H$ it is at least $q+(1-q)(h-H)/H$. Both bounds are at least $h/(2H)$.\par
+For $C/2\le v<C$ with $v\ge H$, take $h=\min(H,C-v)$. On $X<h$ one still has $X<A$ and $X\oplus v<C$. The required probability is at least $h/(2H)\ge(1-v/C)/2$, since $C>v\ge H$. For $v<H$ use the earlier half probability. The same left sum thus works with $(1-s)^m/2$ on the second half. Integrating gives the stated factor. This changes the lower count alone, so the comparison with arbitrary local unitaries has the same hypotheses.\par
+\paperheading{A comparison using the largest initial interval}
+Keep the notation of the binary translation count, with $m=2\alpha\ge4$. The entropy gap for arbitrary local unitaries satisfies\par
+\formula{0\le M_\alpha(\mathrm{CB})-M_{\alpha,\mathrm{NL}}
+\le\frac{\log_2(2(m+1)/(1+t_m))}{\alpha-1},
+\qquad
+t_m=\left(\frac{1-t_m}{1+t_m}\right)^{m-1},\quad 0<t_m<1 .}
+The equation has one solution by strict monotonicity on the two sides. One can take the smaller of this factor inside the logarithm and any of the preceding valid factors. As $m$ tends to infinity,\par
+\formula{2(m+1)/(1+t_m)=2m-\log m+\log\log m+O(1),}
+with natural logarithms in the asymptotic formula.\par
+\textbf{Proof.} For every integer $0\le v<C$ put $s=v/C$. Choose the first $m-1$ coordinates independently on the initial intervals of lengths $\min(a_i,b_i-v)$. Their product of lengths is at least $(1-s)^{m-1}\prod_{i<m}a_i$. Put $X=\bigoplus_{i<m}x_i$, let $H$ be the largest power of two at most $A$, and set $a=A/H$. The remaining pair consists of $X,X\oplus v$ in the orientation specified by $\sigma$.\par
+If $a\ge1+t_m$, it suffices that $X<A(1-s)$. For $\sigma=0$ this ensures $X<A$ and\par
+\formula{X\oplus v\le X+v<(1-s)A+sC\le b_m .}
+For $\sigma=1$ we have $C\le A$, so the same estimate places $X\oplus v$ below $A$ and $X$ below $b_m$. Apply the integer cutoff estimate with $\lceil A(1-s)\rceil$, valid because $X$ is integral. The probability is at least $a(1-s)/2$. Integrating the decreasing lower bound for the left sum gives the fraction $(1+t_m)/(2(m+1))$ of $C\prod_{i<m}a_i$.\par
+If $a<1+t_m$, the bit of value $H$ for each of the chosen coordinates has expected sign at least $2/a-1$. Indeed every initial interval has length at most $A$, and if its length exceeds $H$ it contains the full lower block. Thus\par
+\formula{\Pr(X<H)\ge(1+(2/a-1)^{m-1})/2\ge(1+t_m)/2 .}
+For $v<C/2$ this event suffices. If $v<H$, both labels are below $H$. Otherwise $C>2H>A$ forces $\sigma=0$, and $X\oplus v\le X+v<2v<C$. Integrating on the first half now gives the fraction $(1+t_m)(1-2^{-m})/(2m)$, at least the required fraction since $2^m\ge m+1$. The alternatives depend on the ranks of the term and are valid before summing the nonnegative spectral coefficients.\par
+Finally put $w=2(m-1)t_m$. Taking logarithms gives\par
+\formula{\log(2(m-1))=w+\log w+O(w^3/m^2).}
+Indeed $\log((1+t)/(1-t))\ge2t$ first gives $w=O(\log m)$, justifying the expansion. Substitution and the derivative bound $1+1/w\ge1$ yield $w=\log m-\log\log m+O(1)$. Expanding the factor gives the stated asymptotic. The argument compares counts and does not establish exact optimality.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://openquantumproblems.com/p/E27}{Open Quantum Problems}\par}
+\noindent {\small \href{https://arxiv.org/html/2609.13106v2}{Sierant, nonlocal stabilizer entropy / arXiv 2609.13106v2}\par}
+\noindent {\small \href{https://github.com/heming-xiao/rank-seven-stabilizer-entropy}{Heming Xiao, rank seven}\par}
+
+\clearpage
+\paperheading{154. Optimality at high orders and a dimension threshold}
+We consider two questions related to Open Quantum Problems E27 \textit{R230}. For fixed Schmidt amplitudes, how large must the order be for the ordered computational basis to be optimal under arbitrary complex local unitaries? For two registers of $d$ qubits each, which orders work for every spectrum under simultaneous relabeling? We also return to the second order, and from \textit{Section 166}, we consider the rank-8 spectrum in the larger register.\par
+Let $N=n_A+n_B$ and let $G=2^N$ be the total Hilbert space dimension. Let $P$ range over the Hermitian Pauli representatives with phases omitted. Put $s_P=|\langle\psi,P\psi\rangle|^2$. Pure states are normalized unless specified otherwise. Orthogonality of the Pauli basis gives $\sum_P s_P=G$. We use\par
+\formula{F_\alpha(\psi)=G^{-1}\sum_P s_P^\alpha,\qquad
+ M_\alpha(\psi)=\frac{\log_2 F_\alpha(\psi)}{1-\alpha},\qquad
+ M_1(\psi)=-G^{-1}\sum_P s_P\log_2 s_P .}
+Take $0\log 0=0$. $M_{\alpha,\rm NL}$ is the minimum value on the entire complex unitary orbit. CB refers to states with decreasing non-negative Schmidt amplitudes assigned by binary labels $0,1,\ldots$. Both the pure zero state and the Bell pair have $F_\alpha$ equal to 1, and the tensor product results in $F_\alpha$ being multiplied. The following distinguishes the order of the two quantifiers.\par
+\subhead{Theorem 22.1}
+For each fixed finite positive Schmidt amplitude table $\mu$, under a given exact weight and certified spectral gap, there exists a computable $\alpha_0(\mu)$ such that all registers capable of holding it also satisfy the condition.\par
+\formula{M_{\alpha,\rm NL}(\mu)=M_\alpha(\mathrm{CB}_\mu)
+ \qquad\text{ for each real  }\alpha\ge\alpha_0(\mu).}
+\textit{Sections 160}--162 provide the proofs and thresholds. For integer $\alpha\ge2$, even though the spectrum and registers vary with the order, the entropy difference converges to zero. For the specific bound, see \textit{Section 164}.\par
+\subhead{Theorem 22.2}
+Fix $d$ qubits on each side. Consider only simultaneous permutations of the labels in $\sum_x a_x|xx\rangle$, with $a_x\ge0$. Sorting minimizes the entropy for every spectrum exactly at the following orders.\par
+{\footnotesize  Number of qubits on each side / All valid real-order $\alpha>0$ \par}
+{\footnotesize  $d\le2$ / All of them \par}
+{\footnotesize  $d=3$ / $\alpha\ge1/2$ \par}
+{\footnotesize  $d\ge4$ / Integers $\alpha\ge2$ or $\alpha\ge(d-1)/2$ \par}
+For orders excluded by the table there are strictly positive, full-rank counterexamples. The first failure at $\alpha=5/2$ occurs with seven qubits on each side. For the Shannon entropy it occurs with four on each side. \textit{Sections 158}--159 prove this table. Nistal's earlier results \textit{R236} classify the orders that work simultaneously in every dimension and give explicit counterexamples. The table gives necessary and sufficient conditions in each fixed dimension. The spectrum witnessing failure may depend on the order.\par
+\paperheading{155. Pauli partial sums from stabilizer fidelity}
+Let $F$ be the maximum squared overlap between $\psi$ and any pure stabilizer state, and let\par
+$\lambda=\max\{1/2,[2F-1]_+^2\}$. When $N\ge1$, the following majorization inequality holds. The symbol $v^{[k]}$ denotes $k$ consecutive values $v$.\par
+\formula{(s_P)_P\ \prec\
+ \left(1^{[G/2]},\lambda^{[G/2]},(1-\lambda)^{[G/2]},0,\ldots,0\right). \quad \text{(T1)}}
+That is, after the two sides are arranged in a non-increasing order, any left prefix sum does not exceed the right one, and the sums are equal.\par
+\subhead{Proof}
+The squared expectations of two anticommuting Paulis sum to at most one. Indeed a real linear combination with coefficients $a,b$ has square $(a^2+b^2)I$. Therefore, the labels with $s_P>1/2$ commute pairwise. Treating the Pauli labels as a binary space with a standard symplectic form, commutation is equivalent to a zero symplectic inner product. The commuting set can be extended to a maximal commuting subgroup $H$ with $G$ labels. The phase of the group element multiplication has no effect on the modulus square.\par
+Select $k$ tags, write $x=k/G$. Only $1/2\le x\le3/2$ needs to be processed. The prefix on the right divided by $G$ is\par
+\formula{g_\lambda(x)=
+ \begin{cases}
+ 1/2+(x-1/2)\lambda,&x\le1,\\
+ (1+\lambda)/2+(x-1)(1-\lambda),&x\ge1 .
+ \end{cases}}
+It is at least $1/4+x/2$. If $1/2$ values are selected, at most $G/2$ of them, then estimate directly based on this baseline. Therefore, assuming strict violations, the selected high values exceed $G/2$. Take $H$ as the set containing all high values. Select $hG$ within the group and $tG$ outside the group, thus $h>1/2$, $h+t=x$. All values outside the group are at most $1/2$.\par
+Let the measurement probabilities of the joint eigenspaces of $H$ be $p_i$, and the maximum value be $p$. Each eigenspace vector is a stabilizer state, hence $p\le F$. Orthogonality of characters is established.\par
+$Q=G^{-1}\sum_{P\in H}s_P=\sum p_i^2\le p$. Due to strict violations,\par
+$Q>g_\lambda(x)-t/2\ge1/4+h/2>1/2$. Therefore $p>1/2$. Let $u=(2p-1)^2\le\lambda$, and there is $Q\le p^2+(1-p)^2=(1+u)/2$. The absolute value of an element within each group is expected to be at least $2p-1$. Every element outside the group is anticommutation with some element within the group, so its value is at most $1-u$. After excluding the unselected group elements, the sum of the selected elements divided by $G$ is at most\par
+\formula{\tfrac12+(h-\tfrac12)u+t\min(1/2,1-u).}
+When $u\le1/2$, it does not exceed the baseline. When $u\ge1/2$, use $h\le\min(x,1)$, resulting in at most $g_u(x)\le g_\lambda(x)$. Contradiction. $\square$\par
+\subhead{Sharpness and equality}
+When $F\ge(1+1/\sqrt2)/2$, taking $\sqrt F|0\rangle+\sqrt{1-F}|1\rangle$ plus a pure zero state yields exactly the above fidelity, and equality is achieved. For a single bit, only comparison with six Pauli eigenstates is required. Adding a zero state does not change the fidelity, because projecting several bits of the stabilizer state to zero yields a zero vector or a subnormal stabilizer state. This latter fact can also be obtained by eliminating terms one by one using the generators of the stabilizer state. When $F\le(1+1/\sqrt2)/2$, (T1) gives\par
+\formula{M_\alpha\ge\frac1{1-\alpha}\log_2\frac{1+2^{1-\alpha}}2 .}
+The Shannon limit is $1/2$ and the order-two value is $\log_2(4/3)$. For a strictly convex or strictly concave separable sum, equality requires identical vectors in decreasing order. When $\lambda<1$ exactly $G/2$ entries equal 1. A Clifford operation maps the $N-1$ independent stabilizers to $Z$ on the first $N-1$ qubits. The squared Bloch coordinates of the remaining qubit must be a permutation of $\lambda,1-\lambda,0$, and conversely. Thus in the second range equality holds precisely on the Clifford orbit of a one-qubit $T$ state with stabilizer ancillas.\par
+Every pure nonstabilizer state has at least $3G/2$ nonzero Pauli expectations. If equality holds and there are at most $G/2$ high values, the total forces $G/2$ ones. If the number of high values exceeds $G/2$, select every nonzero term. Then $Q\ge1-t/2>1/2$ still holds. In this case $u>0$, all of $H$ is selected and $t=1/2$. By $1\le Q+(1-u)/2\le1$ the measurement distribution has exactly one nonzero term besides its largest one. Mapping $H$ to the computational basis and permuting affinely again leaves a single nontrivial qubit. Thus equality in the support bound holds precisely when one logical qubit has two nonzero Bloch components and the remaining qubits are stabilizer factors, up to a global Clifford operation.\par
+\paperheading{156. Rank two at every order}
+Let $a\ge b>0$, $a^2+b^2=1$. More generally, the amplitude $a/\sqrt L,b/\sqrt L$ may appear $L=2^\ell$ times. On arbitrary registers the squared Pauli expectations of the ordered computational-basis state majorize those of every state in the local unitary orbit. In particular, let\par
+\formula{\lambda_0=\max\{(a^2-b^2)^2,4a^2b^2\}.}
+Then the minimum entropy of all $\alpha>0$ is\par
+\formula{\frac1{1-\alpha}\log_2\left(\frac{1+\lambda_0^\alpha+(1-\lambda_0)^\alpha}{2}\right)}
+and the continuous limit at one. The order-zero statement in terms of support size holds as well.\par
+Indeed, the Schmidt amplitude of a stabilizer state must be a constant of length equal to a power of two, which can be obtained from the canonical form in \textit{Section 160} or the stabilizer state fidelity formula \textit{R238}. For this state of rank $q$, by the singular value inequality of the trace, the overlap modulus square does not exceed $(\sum_{i<q}\mu_i)^2/q$, and the spectrum ends with zeros. For the power of two $q$, the maximum is merely compared to $q=L,2L$, yielding $F\le\max(a^2,(a+b)^2/2)=(1+\sqrt{\lambda_0})/2$. Meanwhile $(a^2-b^2)^2+4a^2b^2=1$. Substituting (T1), the right-hand side becomes more concentrated when the parameter is increased to $\lambda_0$. The computational ground state is a tensor product of $\ell$ Bell pairs, one $a|00\rangle+b|11\rangle$, and zero, and the resulting ordering vector exactly equals this upper bound. The Karamata inequality is proven.\par
+Conversely, consider a pure nonstabilizer state attaining equality in the strictly convex sum of (T1). Across every bipartition its positive Schmidt amplitudes either have the two equal-multiplicity values above or form a flat spectrum of power-of-two rank. Write the state as $a'|S\rangle+b'P|S\rangle$ with $S$ a stabilizer state and with orthogonal summands. Under local Clifford operations $S$ is a product of a maximally entangled state of dimension $L$ and qubits fixed at zero. If both sides of $P$ are flipped, the coefficient matrix has two orthogonal blocks, each containing $L$ equal singular values. If only one side is flipped, the other side remains flat in the reducible state. When neither side is flipped, the matrix is proportional to $a'I+b'\omega Q$; $Q$ is a non-identity Hermitian Pauli matrix; $\omega$ represents the phase. Each eigenvalue pair occupies $L/2$ dimensions, and the zero singular values are directly removed. This also indicates what kind of spectrum may cause the majorization bound to be saturated.\par
+\paperheading{157. Three copies without a universal optimizer}
+The one-copy rank-two conclusion does not extend to arbitrary collective processing. Consider $(a|00\rangle+b|11\rangle)^{\otimes3}$, $a>b>0$, with three elements on each side, allowing three copies of the transformation to be combined on each side. Let $A=a^2$, $x=b^2/a^2$. The Hamming weight of the original eight labels is $(0,1,1,2,1,2,2,3)$. Meanwhile, swapping 3 and 4 on both sides results in sorting. For the fourteen planes, adding the weights of four elements each yields two generating polynomials.\par
+\formula{3x^4+8x^6+3x^8,\qquad x^3+3x^5+6x^6+3x^7+x^9 .}
+According to the computed diagonal formula in \textit{Sections 133}--134, the sorted $F_2$ increment is\par
+$168A^{12}x^3(1-x)^3(1-x^3)>0$.\par
+\subhead{Proposition}
+Take $b/a=1/4$. This orbit lacks the Pauli modulus components that dominate all states in the majorization, and even lacks the states that are optimal for all finite real-order $\alpha>0$.\par
+\subhead{Proof}
+If such a common optimal state exists, let $\alpha\to\infty$ compare with $F_\alpha$, then the number of Pauli modules with value 1 is at least 8, which is equal to that of the original state. Let $\alpha\downarrow0$, since $F_\alpha$ needs to be minimized at low orders, $6^3=216$ can support at most the original state. The dominant order maximal element also satisfies these two necessary conditions.\par
+Any $P\otimes Q$ stabilizing the state up to a phase preserves the reduced density matrix on each side. Full Schmidt rank makes the projection of the stabilizer label group onto either side injective. Since the largest Schmidt amplitude is simple, the projected Paulis have a common eigenvector on each side and hence commute pairwise. Each side has at most eight labels. So there are exactly 8. Applying the Clifford transformation on each side respectively turns the corresponding generator into $Z_i\otimes Z_i$, and local flipping is used to correct the sign. The state becomes $\sum_x c_x|xx\rangle$, with any phase retained.\par
+With the modulus fixed, phase removal does not reduce $F_2$. This is evident from \textit{Section 159} or the fourth Walsh moment expansion. If weight 0 and three weight 1 labels do not form a plane, then the total weight of each plane is at least 4. The corresponding polynomial is at most $14x^4<x^3$, and cannot reach the $F_2$ state of ordering. Therefore, the first four points must be coplanar. An affine isomorphism can be used to move this plane to the first half, with the weight 0 point sent to 0 and the weight 3 point sent to 7. This type of transformation is implemented by Clifford, so the sorting positions can be retained.\par
+Let $r=b/a$. For the displacement $v$, the Pauli expectation modulus is the Walsh coefficient modulus of $x\mapsto\bar c_x c_{x\oplus v}$. Each frequency has 8 upward transitions on both sides. When the displacement is 0, the largest term exceeds the sum of the remaining terms, so all 8 frequencies are non-zero. Non-zero displacements pair up into four pairs. For $v=1,2,3$, the moduli of the four pairs, after removing the common factor, yield $r,r^2,r^4,r^5$. For $v=4,5,6$, $r^2,r^3,r^3,r^4$. The ratio of the sum of the three smallest terms to the largest term in each group is $r+r^3+r^4$ and $2r+r^2$, both being less than $1/\sqrt2$. The modulus of the real or imaginary part of the largest term is at least $1/\sqrt2$ of its modulus. Depending on whether the character is positive or negative at $v$, the four pairs are added or subtracted, resulting in twice the real or imaginary part. Therefore, at least one class has all four frequencies non-zero. Displacement 7 has at least one non-zero frequency. The total support is at least $8(8+6\cdot4+1)=264$, which is contradictory. $\square$\par
+This resolves the issue of whether the general primary order conclusion holds when entanglement between copies is allowed. It does not deny the primary order theorem that the tensor product is obtained by locally rotating each copy separately, nor does it rule out the possibility that a strategy is optimal for all integer orders $\alpha\ge2$.\par
+\paperheading{158. A critical exponent for unsigned Walsh coefficients}
+For $V=\mathbb F_2^k$, write $\chi_y(x)=(-1)^{y\cdot x}$, $\widehat a(y)=\sum_x a_x\chi_y(x)$, $L_p(a)=\sum_y|\widehat a(y)|^p$. We first isolate the underlying Walsh inequality.\par
+\subhead{Theorem 22.3}
+If $k\ge2$, for all real vectors $a$, the positive exponents of $L_p(a)\le L_p(|a|)$ are exactly positive even integers or $p\ge k$. If $k\le1$, all positive exponents yield equalities. Here, the absolute values are taken per coordinate.\par
+\subhead{Preservation of nonnegative Fourier coefficients}
+If $f$ is a real function at $\mathbb F_2^m$ and has non-negative Fourier coefficients, then for $s>0,\ s\ge m-1$, both of the following functions have non-negative Fourier coefficients.\par
+\formula{|f|^s,\qquad \operatorname{sgn}(f)|f|^s.}
+The same conclusion applies to $(f_+)^s$. By induction over dimensions. In one dimension, it is immediately obtained from $f(0)\ge|f(1)|$. Constants 1 and the sign function at exponent 0 are also allowed, as stipulated in $\operatorname{sgn}(0)=0$. When the dimension is fixed, induction over the number of positive Fourier coefficients follows, with at most one term being obvious. Otherwise, write $f=\sum a_j\chi_j$, select two positive terms $g,h$, set $b=\min(a_g,a_h)$, and combine them.\par
+$f_t=f-(b-t)(\chi_g+\chi_h)$, $0\le t\le b$. The starting point has one or more missing positive terms. For any function to be proved, taking the derivative with respect to $t$ yields a result almost everywhere.\par
+\formula{2s\,\mathbf1_K\chi_g\,\Phi_{s-1}(f_t|_K),\qquad
+ K=\ker\chi_{g+h},}
+Here, the absolute power and signed power are exchanged in $\Phi$. By restricting to subgroups, only the original coefficients are added, hence the dimension induction holds. After complementing the subgroup function to zero, each Fourier coefficient is a positive multiple of the corresponding restricted character coefficient. Multiplying by $\chi_g$ merely rearranges the coefficients. Thus, all coefficients of the derivative are non-negative. The function is absolutely continuous on the interval at each point, and integration follows. Averaging the two powers yields the power of the positive part.\par
+$\widehat{|a|}$ and $\widehat a$ are placed in the two layers of the $k+1$-dimensional group. Their Fourier coefficients are given by $(|a_x|\pm a_x)/2$. After taking absolute powers, the character coefficient of the last digit is read, leading to the conclusion of $p\ge k$. Positive even powers are directly preserved by convolution.\par
+\subhead{Necessity}
+For $0<p<2$ take $(1,1,1,-1)$ on the two-bit group and compare $4\cdot2^p$ with $4^p$. In higher dimensions append zeros. Suppose $2<p<k$ and $p$ is not even. Take $m=\lfloor p\rfloor+2\le k+1$ and on the group of dimension $m$ use\par
+\formula{f=1+\delta\sum_{i=1}^m\chi_{e_i},\qquad w=e_1+\cdots+e_m .}
+If $p$ is not an integer, a sufficiently small $\delta>0$ makes $f>0$. $|f|^p$ has a normalized Fourier coefficient at the character $w$ with a first term of $p(p-1)\cdots(p-m+1)\delta^m<0$. If $p$ is an odd integer, take $1/m<\delta<1/(m-2)$. Only the point where every coordinate character is negative has $f<0$. The polynomial $f^p$ has no $w$ term. Taking the absolute power increases the value at that single point, where that character is negative since $m$ is odd.\par
+Choosing the appropriate dual basis makes $w$ the last axis. In the original support $\{0,e_1,\ldots,e_m\}$, no two points differ by $w$, and no collision occurs when placed at $m-1$. Therefore, the two-layer values are precisely $\widehat{|a|}$ and $\widehat a$ of a real vector, and the proven negative coefficients yield a strict failure. Extending by zero to higher dimensions preserves the strict sign. $\square$\par
+\subhead{Low-dimensional reverse bounds}
+When $k=2$ and $1\le p\le2$, there is $L_p(|a|)\le L_p(a)$. If the negative signs in the four terms are an even number, the sign difference is only one character different from the overall sign. Otherwise, let the modulus be $a,b,c,d$ and define $D_a f(t)=f(t+a)-f(t-a)$. Then the difference between the two moments equals half of $D_aD_bD_cD_d|t|^p(0)$. For $1<p<2$, first perform two differences to obtain two symmetric interval indicator functions, which are convolved with $p(p-1)|t|^{p-2}$. This function is an even function and decreases on the positive half-axis. The latter point allows the decreasing function to be decomposed into positive sums over symmetric intervals, verified by the intersection length of the two intervals. Further two-point differences are non-positive at 0. The endpoints are obtained from continuity.\par
+\paperheading{159. Two-point sorting and complex phases}
+\subhead{Exact moment formula}
+Let there be $d$ qubits on each side, $a=(a_x)_{x\in\mathbb F_2^d}$. For $|a\rangle_{\rm corr}=\sum a_x|xx\rangle$, let $p=2\alpha$, then\par
+\formula{F_\alpha(|a\rangle_{\rm corr})=2^{-d}\sum_v L_p\big((\bar a_x a_{x+v})_x\big). \quad \text{(T2)}}
+The translation on both sides of Pauli must be identical, and the sum of the phase characters on both sides gives the Walsh frequency. Each frequency occurs with multiplicity $2^d$. This formula also applies to unnormalized vectors. For the normalized state divide by $\|a\|_2^{2p}$.\par
+\subhead{Positive ordering}
+Assume first that $a$ is non-negative. Pair the labels along any nonzero direction. As representatives take the subspace where the highest set bit of that direction is zero. Denote these two values as $g_x+h_x,g_x-h_x$, where $x$ represents the $d-1$-dimensional representation group, and $g_x\ge|h_x|$. Sorting this direction transforms $h$ into $|h|$. Fix the representative component $u$ of the displacement. Sum over the remaining displacement bit and the characters of the representative group. Taking positive or negative values for each character in the pairing direction, the two parts are respectively $L_p$ multiplied by $2^p$ of the following arrays.\par
+\formula{A=(g_xg_{x+u},h_xh_{x+u}),\qquad
+ B=(h_xg_{x+u},g_xh_{x+u}).}
+Parentheses indicate a two-dimensional array. In fact, for the last element of the displacement $\tau$, the real products are added together at this point to obtain $2(g_xg_{x+u}+(-1)^\tau h_xh_{x+u})$, and the difference yields $2(h_xg_{x+u}+(-1)^\tau g_xh_{x+u})$.\par
+$B$ remains unchanged under translation $(u,1)$. $A$ remains unchanged under translation $(u,0)$ when $u\ne0$, and $u=0$ is non-negative. Arrays that are invariant under translation can be subjected to Walsh transform in the quotient group. Only the trivial characters in that direction contribute, and their value is twice the quotient group transformation. Therefore, only the $d-1$-dimensional real sign-free inequality is required. According to \textit{Section 158}, when $p>2$ and ($p$ is even or $p\ge d-1$), the ordering ensures non-decreasing moments. If $d=3$ and $1\le p<2$, the moments are non-increasing. In both cases, the entropy does not increase, and the Shannon boundary is determined by continuity. By repeatedly applying the difference of reverse labels, the sum of labels multiplied by amplitudes strictly decreases. There are finitely many arrangements, so the process terminates in nonincreasing order. For $d\le2$ all permutations of labels are affine and preserve the moments.\par
+\subhead{Counterexample  /  Construct an example showing the opposite}
+Let $k=d-1$. In $\mathbb F_2^k$, take the real vectors $h$, $\|h\|_\infty\le1$, and form points based on the least significant bit.\par
+\formula{a_{x,0}=g_x+\epsilon h_x,\qquad a_{x,1}=g_x-\epsilon h_x,\qquad
+ g_x=1-3\epsilon\,\mathrm{index}(x),}
+Here, $\mathrm{index}$ is a binary integer starting from 0. For a sufficiently small positive $\epsilon$, all values are strictly positive, and the order across pairs is arranged properly. The complete sorting involves replacing $h$ with $|h|$. In the above two arrays, $h$ should be replaced by $\epsilon h$. Each $u$'s $B$ divided by $\epsilon$ tends to $(h_x,h_{x+u})$. Its $L_p$ equals $2^p L_p(h)$, as each representative group frequency retains only one term in the two last characters. Therefore, common positive constants are ignored. The sorted moment minus the original moment has a dominant term proportional to\par
+$\epsilon^p[L_p(|h|)-L_p(h)]$. Now, verify the error of $A$.\par
+When $2<p<k$ and $p$ is not an even integer, construct $h$ using $m=\lfloor p\rfloor+2$ from \textit{Section 158}. If $m\ge5$, its support has no four distinct points where XOR equals zero. Since the sum of the four points in the original support is neither zero nor equal to the weight $m$ for $w$, the kernel of the projection is precisely $\{0,w\}$. Therefore, at $u\ne0$, $h_xh_{x+u}$ is at most non-zero on a pair. Removing the sign can only exchange the contributions of the two last bit frequencies, and the moments of $A$ remain completely unchanged.\par
+In the case $m=4$ with exponent above two, we have $p<3$. The frequency contribution of $A$ is expressed as $|z+v|^p+|z-v|^p$, where $z$ comes from $g_xg_{x+u}$ and $v=O(\epsilon^2)$. At the trivial frequency, $z$ stays bounded away from zero. The symmetric perturbation has size $O(\epsilon^4)$. At every other frequency $z=O(\epsilon)$. For $p\ge1$, the change is $O(\epsilon^{p+1})$. When $p<1$, it yields $O(\epsilon^{2p})$ via Hölder continuity. This also applies to $m=3$ below. The total error is $o(\epsilon^p)$. Therefore, when $p>2$, if replacing the real vector by its absolute values decreases the Walsh moment, the entropy increases strictly.\par
+For $0<p<1,\ d\ge3$, take $m=3$. For $1<p<2,\ d\ge4$, take $m=4$. Both use the two-layer construction described in \textit{Section 158}. At this point, the leading coefficient is positive, and the sign removal yields a strictly increasing moment, thus increasing entropy. For $p=1$, take $m=4$ and $1/4<\delta<1/2$. At the point where all four characters are negative, the product character is positive. Passing to absolute values gives a positive coefficient. For the Shannon case, use $m=4$ and a sufficiently small $\delta$. Differentiating the coefficient at $w$ with respect to the exponent at $p=2$ gives leading term $-2\delta^4$. The logarithmic term arising from differentiating $\epsilon^p$ in $B$ cancels out strictly according to the Parseval identity, and the remaining coefficients converge to a positive multiple of the above negative difference through continuity at zero via $|z|^2\log|z|$. For $A$ the derivative error at the trivial frequency is $O(\epsilon^4)$, while other frequencies are $O(\epsilon^3(1+|\log\epsilon|))$, derived from the first derivative boundary of $|z|^2\log|z|$. The normalized derivative term also vanishes due to identical quadratic moments. Entropy is equal to the normalized moment derivative at $p=2$ multiplied by $-2/\ln2$, thus strictly increasing. All counterexamples can be filled with the remaining dimensions, and the positive $g_x$ in the above formula ensures full rank of the spectrum. Theorem 22.2 is proved.\par
+\subhead{Lemma  /  Complex Phase Lemma}
+If $p>2$ and $p\ge d$, or $p$ is a positive even number, then removing all phases and sorting (T2) does not reduce the moment. For odd integers, expand the Walsh even moment, sum the characters, and keep only the product of zero XOR terms. Simply take the absolute value of each term. In general cases, non-zero displacements pair $\bar a_xa_{x+v}$ into conjugate pairs. Take the real part $b$ and the imaginary part $c$ of the wavefunction space. This displacement yields $2^p(L_p(b)+L_p(c))$, and the zero displacement is independent of phase.\par
+Write $k=d-1$. Define $\Phi(y)=L_p(y^{1/p})$ in the non-negative orthogonal quadrant, and take the powers term by term. It is homogeneous of degree one, non-decreasing per coordinate, and concave. Indeed, the interior value is $z=y^{1/p}$. The sign of the first-order partial derivative is determined by the corresponding Walsh coefficients in $\operatorname{sgn}(\widehat z)|\widehat z|^{p-1}$, while the sign of the non-diagonal second-order partial derivative is determined by the coefficient at the sum of the two labels in $|\widehat z|^{p-2}$. Due to $p-2\ge k-1$, the positive preservation lemma ensures that both are non-negative. Homogeneity gives $\nabla^2\Phi(y)y=0$. Hence, the row sum of $\mathrm{diag}(y)\nabla^2\Phi(y)\mathrm{diag}(y)$ is zero, and the off-diagonal elements are non-negative. The quadratic form is a non-positive weighted sum of the squares of the coordinates. Continuity handles the boundary. $k=0$ holds directly.\par
+Therefore, due to the real negative sign boundary, concavity, and first-order homogeneity,\par
+\formula{L_p(b)+L_p(c)
+ \le \Phi(|b|^p)+\Phi(|c|^p)
+ \le\Phi(|b|^p+|c|^p)
+ \le L_p\big((b^2+c^2)^{1/2}\big).}
+This yields phase cancellation, followed by the application of two-point ordering. In fact, there is another implication for the same concavity. For a general $k$-dimensional complex array $z$, there is also $L_p(z)\le L_p(|z|)$ at $p>2,\ p\ge k+1$. By averaging $\Re(e^{i\theta}z)$ over uniform angles, first using the real part with a sign change, then applying the Jensen inequality of $\Phi$, and finally eliminating the common $\mathbb E|\cos\theta|^p$ at both ends.\par
+\paperheading{160. Perfect Pauli correlations at fixed Schmidt spectrum}
+Write $r$ for the rank and let $U=2^{\lceil\log_2 r\rceil}$. Take the greatest common divisor of the multiplicities of all distinct positive amplitudes. Let $L$ be the largest power of two dividing this integer. Set\par
+\formula{f=L/U,\qquad d_0=\log_2(U/L).}
+\subhead{Proposition}
+In fixed-spectrum orbits, the number of Pauli labels satisfying $|\langle P\rangle|=1$ is at most $fG$, which is the maximum for CB. Any state reaching this number can be locally transformed into a pure zero state, a $\log_2L$ Bell pair, and a tensor product of a $d_0$ qubit pair and a $d_0$ qubit state $\sum_z c_z|zz\rangle$.\par
+First, review the local standard form of the binary stabilizer code. See Wilde--Fattal Section 3 \textit{R239} and Audenaert--Plenio \textit{R240}. Given the alternating label subgroup $H$ and a joint eigenspace, the independent generators are adjustable symbols. First localize generators supported on one side to single-site $Z$ and multiply other rows by these rows to clear the corresponding components. The span of the remaining rows projects injectively onto each side. The two restricted symplectic forms coincide. Symplectic elimination gives $c$ hyperbolic pairs and $d$ basis vectors for the radical. On each side extend this partial basis to a full symplectic basis and implement the change by a Clifford operation. Specifically, for any group cyclic alkyl, starting from the common primitive vector of the corresponding $Z$ type generator, the paired $X$ type generators are sequentially flipped, and the resulting orthogonal basis transforms accordingly to conjugate Pauli operators. Thus, the hyperbolic pair becomes $XX,ZZ$, and the root space row becomes $ZZ$. After the local Pauli flip adjusts the eigen symbol, the entire eigen space consists of fixed zero positions, $c$ fixed Bell pairs, $d$ pairs of free positions with common labels, and $u,v$ free positions on each side.\par
+So\par
+\formula{q:=|H|/G=2^{-d-u-v}.}
+After removing the fixed factors, every eigenvector has the form $\sum_z|zz\rangle|\phi_z\rangle$, where $|\phi_z\rangle$ belong to two registers of $u,v$ qubits each. Including the Bell factors, the coefficient matrix has rank at most $2^{c+d+\min(u,v)}$ and all positive singular values have multiplicities divisible by $2^c$. Thus the original spectrum satisfies\par
+\formula{2^c\le L,\qquad U\le 2^{c+d+\min(u,v)}
+ =\frac{2^c}{q\,2^{\max(u,v)}}. \quad \text{(T3)}}
+The exact stabilizer labels form a commuting subgroup, so this formula gives $q\le f$. CB splits each positive amplitude into equal-length blocks on the low $\log_2L$ bits, factoring out these Bell pairs and padding the high bits with zeros. The remaining $d_0$ pairs have common labels, giving $q\ge f$. Equality forces $u=v=0,\ 2^c=L,\ d=d_0$. In particular, only the rank and multiplicities determine the maximum number of stabilizers, independently of amplitude ratios.\par
+\paperheading{161. From nearly fixed labels to a code}
+All the following use $p=2\alpha>2$. If $f=1$, then the spectrum is a flat dyadic spectrum, and CB is a stabilizer state. All orders are optimal. Let $f<1$. Take the minimum distance between two distinct numbers in the finite set $\{0\}\cup\{\pm\mu_i:0\le i<r\}$ as $\gamma>0$. In \textit{Section 160}, the standard subgroup of CB is denoted as $H_0$. Let $\rho<1$ be the maximum expected absolute value of CB outside $H_0$. It suffices to compute this quantity on the remaining $d_0$ pairs of qubits because fixed stabilizer factors only repeat absolute values or contribute zeros. Take\par
+\formula{\eta=\min\{1/64,\gamma^2/64,(1-\rho)\gamma/(16\sqrt U)\},\qquad
+ \epsilon=f\eta/12.}
+Assume that a same-spectrum state satisfies $F_\alpha(\psi)\ge F_\alpha(\mathrm{CB})\ge f$ and $(1-\epsilon)^{p-2}<f/2$. Let\par
+$S=\{P:|\langle P\rangle|>1-\epsilon\}$. By Parseval the contribution of all terms outside the set to the normalized moment is at most $(1-\epsilon)^{p-2}$, giving $|S|>fG/2$. These Pauli operators commute pairwise and generate the label group $H$, with $|H|\le G$.\par
+Each $h\in H$ is a sum of fewer than $6/f$ elements of $S$. Along a shortest path mark every third vertex from the starting point. The translates of $S$ by these vertices are disjoint. Otherwise at least three steps could be replaced by at most two. If the length is $j$, then $(\lfloor j/3\rfloor+1)|S|\le|H|$. In joint eigen measurements, the probability that each $S$ element deviates from its most likely eigenvalue is less than $\epsilon/2$. Using the union bound for the short representation, the expected modulus of each $h$ is at least $1-6\epsilon/f$, and the multiplicative phase disappears after modulo operation.\par
+Let the mass of each combined eigenspace be $p_\omega$. By the Parseval identity of the commuting group,\par
+\formula{\max_\omega p_\omega\ge\sum_\omega p_\omega^2
+ =|H|^{-1}\sum_{h\in H}|\langle h\rangle|^2
+ \ge 1-12\epsilon/f=1-\eta .}
+Take the projection vector of the maximum mass space $\psi_0$, and denote it as $e=\|\psi-\psi_0\|^2\le\eta$. $\|\psi_0\|^2=1-e$ is retained here.\par
+The Frobenius norm that changes the coefficient matrix due to the projection is $\sqrt e$, and the change in each ordered singular value does not exceed $\sqrt e\le\gamma/8$. Therefore, the rank of the projection is at least $r$, and the number of new singular values in the interval of radius $\gamma/4$ around each original positive singular value equals the original multiplicity. According to the canonical form in \textit{Section 160}, each such number is a multiple of $2^c$, so (T3) remains true. Now $q>f/2$ and $q,f$ are both powers of two, forcing $q=f$. Thus $\psi_0$ factors as a fixed state times a correlated state, with no additional free qubits. This argument does not assume that approximate stabilizers are exact.\par
+\paperheading{162. Quadratic projection error and high real orders}
+\subhead{Quadratic Error}
+Apply $\psi,\psi_0$ to the above local Clifford transformation, with the coefficient matrix being $T,T_0$. Let the singular values in the projected order be $\nu_i$, and the two spectra be padded to $U$ positions.\par
+\formula{|\nu_i-\mu_i|\le4e/\gamma,\qquad
+ \|\nu-\mu\|_2\le4\sqrt U\,e/\gamma. \quad \text{(T4)}}
+Here, the transition from the general $\sqrt e$ improvement to $e$ is the step required to control all adjacent strategies.\par
+In the block of each common label $z$ the matrix $T_0$ is a complex multiple of the identity of order $L$. Orthogonal projection makes the trace of $T-T_0$ in that block zero. This controls only the sum of the diagonal entries, so we average over the whole block. For the singular value $\nu_i$ of this block, take $L$ for the left and right coordinate vectors $u_j,v_j$, absorb the phase of the absorption vector, resulting in $T_0v_j=\nu_i u_j$ and $T_0^\dagger u_j=\nu_i v_j$. The zero block can arbitrarily adopt the same phase. Thus, $\sum_j u_j^\dagger(T-T_0)v_j=0$.\par
+Let \formula{\mathscr H(T)=\left(\begin{smallmatrix}0&T\\ T^\dagger&0\end{smallmatrix}\right).} With equal probability, select $w_j=(u_j,v_j)/\sqrt2$ and measure $\mathscr H(T)$. The mean of the obtained spectral distribution is $\nu_i$. Since each $w_j$ is an $\nu_i$ eigenvector of $\mathscr H(T_0)$, and $\|\mathscr H(T)-\mathscr H(T_0)\|_{\rm op}\le\sqrt e$, the variance around this mean does not exceed $e$. Its spectrum belongs to $\{0,\pm\mu_j\}$. The spectral values other than $\mu_i$ are at least $\gamma/2$ away from $\nu_i$, hence the sum of corresponding weights is at most $4e/\gamma^2$, and the contribution to the absolute first-order deviation is at most $2e/\gamma$. The mean deviation is zero, therefore\par
+$(1-4e/\gamma^2)|\nu_i-\mu_i|\le2e/\gamma$, that is (T4).\par
+\subhead{Threshold}
+Take $p_0$ large enough so that each $p\ge p_0$ satisfies the condition.\par
+\formula{\begin{gathered}
+ p\ge\max(6,d_0),\qquad (1-\epsilon)^{p-2}<f/2,\\
+ \frac p f\left[(1-\epsilon/2)^{p-1}
+ +\frac{8\sqrt U}{\gamma}\left(\frac{1+\rho}2\right)^{p-1}\right]
+ +4(2\sqrt\eta)^{p-4}< f .
+ \end{gathered} \quad \text{(T5)}}
+For each base $0<b<1$, $p b^{p-1}$ decreases after $p>1/|\ln b|$ and approaches zero. Therefore, these inflection points can be passed first, and then the value is doubled successively until it passes through. Take $\alpha_0=p_0/2$.\par
+\subhead{Compare each part individually}
+For the competitive state in \textit{Section 161}, on $H$, all items in $H_0$ corresponding to CB are equal to 1, while the normalized contribution of the competitive state is at most $f\sum p_\omega^2\le f(1-e)$. The following proof shows that the remaining parts compensate for amounts strictly less than $fe$, unless $e=0$.\par
+\textbullet\ For a Pauli operator failing to commute with all of $H$, choose an anticommuting $h$. The mass $1-e$ in the principal subspace gives $|\langle h\rangle|\ge1-2e$, so the absolute expectations are at most $2\sqrt e$. Since the sum of squared moduli is $G$, their normalized contribution is at most $4e(2\sqrt\eta)^{p-4}$.\par
+\textbullet\ For the centralized sub $H^\perp$, excluding the $H$ part, there are at most $G/f$ terms. The original expectation norm is at most $1-\epsilon$. Since these operators preserve the principal space, the difference between the original expectation and the unnormalized projection expectation is at most $e$. The projection expectation norm is also at most $1-e$, thus at most $\min(1-e,1-\epsilon+e)\le1-\epsilon/2$. Replacing this part with the projection expectation, the error in the normalized moment is at most $pe(1-\epsilon/2)^{p-1}/f$.\par
+\textbullet\ The projected state has zero expectations outside the centralizer. By the complex-phase lemma of \textit{Section 159} its moment is at most that of the equally unnormalized $\mathrm{CB}_\nu$. On their respective designated stabilizer groups the absolute expectations are all $1-e$. The comparison survives deletion of these terms.\par
+\textbullet\ $\mathrm{CB}_\nu$ and $\mathrm{CB}_\mu$ can use the same $H_0$, as $\nu$ is arranged in blocks according to $L$. The expectation modulus outside the group is at most $1-e$, and also at most $\rho+8\sqrt U\,e/\gamma$. Here, (T4) and the norm of the two vectors are at most 1. Due to the choice of $\eta$, both modulus values do not exceed $(1+\rho)/2$. Only $H_0^\perp$ up to $G/f$ terms need to be compared, and the normalization error is at most $(8\sqrt U/\gamma)pe((1+\rho)/2)^{p-1}/f$.\par
+Combining the four terms, (T5) forces $e=0$ for every competitive state. \textit{Section 159} now proves optimality of CB. In fact every optimizer has $fG$ exact stabilizer labels, hence the normal form of \textit{Section 160} with the maximum stabilizer count. This proves Theorem 22.1. $\square$\par
+\paperheading{163. Binary self-dual codes at integral orders}
+In this section and the next assume that $\alpha\ge2$ is an integer, and put $m=2\alpha$. First, fill in the missing zeros on the shorter side. Assume both sides have $n$ digits, $D=2^n$. Use the Pauli notation from \textit{Section 144}, and let\par
+\formula{K=D^{-1}\sum_{\gamma}W_\gamma^{\otimes m}.}
+Its matrix entries satisfy\par
+\formula{K_{x,y}=\mathbf1\{\exists v,\ y_i=x_i+v\ \text{ for all  }i,\quad
+             \textstyle\sum_i x_i=(\alpha\bmod2)v\}. \quad \text{(T6)}}
+Here $x_i,y_i,v\in\mathbb F_2^n$, the sum within the group is computed using XOR. $v$ is determined by Pauli translation; $m$ raised to the power of phases yields $(-1)^{\alpha v\cdot\eta}$, and the character sum results in (T6). In particular, $K$ is real symmetric, and for odd orders, it is not required to be semipositive.\par
+For the coefficient matrix $T=U\Lambda V^{\mathsf T}$, the purity is\par
+\formula{\operatorname{tr}(K T^{\otimes m}K(T^\dagger)^{\otimes m}).} \textit{Section 144}: The Cauchy--Schwarz step only requires the self-adjointness of the two rotated operators, so it can still be reduced to paired values. Expanded in terms of the adjacent difference of amplitudes, all coefficients are non-negative. Each term to be compared is\par
+\formula{\operatorname{tr}\big(K(\otimes_{i=1}^m P_i)K(\otimes_{i=1}^m Q_i)\big)
+ =\langle C_n|\bigotimes_{i=1}^{2m}L_i|C_n\rangle ,}
+Here the list $L$ consists of the $P_i$ and the $Q_i^{\mathsf T}$, and $|C_n\rangle$ is the sum of all valid $(x,y)$ basis vectors of (T6), without normalization. The equation is derived from expanding the trace or vectorization.\par
+At each position, a valid word constitutes a binary-length $2m$ and dimension-$m$ self-dual linear code $C$. The dimension is determined by $m+1$ variables and one equation. The inner product of the two codewords $(x,x+v)$ and $(z,z+w)$ is $w\sum x_i+v\sum z_i+mvw=0$, hence they are self-dual. Any $m$ coordinates that uniquely determine the codeword form an information set $I$, and its complement is also an information set. Otherwise, non-zero codewords are supported only on $I$, but are orthogonal to any value on $I$. Hence, the unnormalized reduction matrix of $|C_n\rangle$ on $I$ is the identity matrix. By replacing the remaining projections with the identity matrix, we obtain\par
+\formula{B\le\prod_{i\in I}r_i,\qquad r_i=\operatorname{rank}L_i .}
+The computational base reference $N_{\rm CB}$ equals the number of valid words with every coordinate below the corresponding rank.\par
+\subhead{Conclusion}
+If the prefix length corresponding to each strictly decreasing position of the ordering amplitude is a perfect square, including the position where the last positive term decreases to zero, then any complex local unitary optimal solution of all integer orders $\alpha\ge2$ can be taken as CB. In fact, all ranks of non-zero terms in the expansion are perfect squares. By traversing the coordinates from smallest to largest rank, the information set is included only when they are linearly independent. The omitted coordinates are the XOR of previously selected coordinates. Labels less than a dyadic form a subspace, so the valid values of each selected coordinate group automatically satisfy the omitted thresholds. The benchmarks reach the upper bounds term by term. This conclusion applies to Sierant's second-order ladder spectrum case \textit{R209}, and there is no need to interpret odd-order operators as projections.\par
+\paperheading{164. A uniform entropy gap estimate at integral orders}
+\subhead{Theorem 22.4}
+For every integer $\alpha\ge2$ and any spectrum, and any register,\par
+\formula{0\le M_\alpha(\mathrm{CB})-M_{\alpha,\rm NL}
+ \le\frac{\log_2(8(2\alpha-1))}{\alpha-1}.}
+The second-order case uses the $0.848$ bit bound in \textit{Section 143}, which is stronger. The estimate gives uniform convergence as the order increases, without imposing a lower bound on amplitudes or spectral gaps.\par
+\subhead{Proof}
+For each pair of coordinates of (T6), let the smaller threshold come first, denoted as $a_i\le b_i$, and then arranged according to $a_1\le\cdots\le a_m=A$. Swapping the labels in a pair only toggles the coefficient on the right of the parity equation. Thus\par
+$y_i=x_i+v,\ \sum x_i=\sigma v,\ \sigma\in\{0,1\}$. Let\par
+\formula{C_*=\min\big(\min_{i<m}b_i,\ \text{ if  }\sigma=1\text{  take  }A,\ \text{ otherwise take  }b_m\big).}
+After selecting the first $m-1$ $x_i$, then any $y_i$ ( $i<m$) can be chosen to determine $v$. Also, $x_m$ can be selected at $\sigma=1$, and $y_m$ at $\sigma=0$. This yields\par
+$B\le C_*\prod_{i<m}a_i$. All $b_i\ge C_*$.\par
+Let $k$ be the smallest power of two not less than $(m-1)/2$. If $C_*\ge k$, let $h$ be the largest power of two not greater than $C_*/k$. Only $v<h$ is considered. For $i<m$, select independently.\par
+\formula{x_i\in S_i(v)=[0,a_i)\cap(v+[0,b_i)),\qquad f_i(v)=|S_i(v)|.}
+Let $M$ be the largest power of two not exceeding $A$. When $h\le M$, within each $S_i(v)$, the numbers less than $M$ are at least as many as those equal to or greater than $M$. This is immediate for $a_i\le M$. For $a_i>M$ the full lower block is available. The bit at this power of two is biased towards zero or fair. Independent bits with this property have an XOR with the same property because the expected signs multiply. Therefore, the forced value of $x_m=\sum_{i<m}x_i+\sigma v$ has probability at least one half of lying below $M$. In this case, $y_m<M$ can also be taken. When $h>M$, we necessarily have $\sigma=0$, since otherwise the last smaller rank would constrain the translation. We also have $a_i\le A<2M\le h\le b_i$, so each $S_i(v)=[0,a_i)$. There is still at least half a probability for $x_m<M$, and then $y_m<h\le b_m$. Hence\par
+\formula{N_{\rm CB}\ge\tfrac12\sum_{v<h}\prod_{i<m}f_i(v).}
+Due to the convolution monotonicity in \textit{Section 147}, $f_i$ decreases monotonically. For nonnegative sequences ordered in the same direction, the mean of their pointwise product is at least the product of their means. For two sequences this follows by summing the products of paired differences over all pairs of indices. Induct by noting that the product of two nonnegative decreasing sequences is decreasing. If $a_i<kh$, then $v<h$ retains the initial segment $[0,kh)$, hence $f_i=a_i$. Otherwise, write $a_i=h(l+t)$, $l\ge k$ is an integer, $0\le t<1$. Reduce $b_i$ to $a_i$, intersect with a complete $h$ block and a tail block, and the average is at least $h(l+t^2)$. Therefore\par
+\formula{\frac{\mathbb E f_i}{a_i}\ge1-\frac{t(1-t)}{l+t}\ge1-\frac1{4k}.}
+Thus \formula{N_{\rm CB}\ge(h/2)(1-1/(4k))^{m-1}\prod_{i<m}a_i\ge(h/4)\prod_{i<m}a_i,} the final step uses Bernoulli's inequality. From $C_*<2kh$, we obtain $B/N_{\rm CB}\le8k$. If $C_*<k$, simply take $v=0$. The same highest-bit argument yields a ratio at most $2C_*$. Finally $k\le m-1$. Summing the term-by-term estimates with non-negative coefficients and taking the logarithm proves the result. $\square$\par
+\paperheading{165. Quotient compression and a second-order constraint}
+To further tighten the probability upper limit in \textit{Section 147}, let $P$ be a rank $r$ projection in the $D=2^n$-dimensional space, and $f_x=\operatorname{tr}(PW_x)/r$, $L=D/r$, $\pi_P(x)=f_x^2/L$. Let $E(r)$ represent the XOR zero count when all four thresholds in \textit{Section 151} equal $r$.\par
+\formula{\sum_x [\pi_P(x)-1/(2L)]_+\le E(r)/(2r^3).}
+In fact, for the mixed state $P/r$, the two expectation squared sum bounds given by anticommutation still hold. Therefore, all terms of $f_x^2>1/2$ lie within a certain maximal commuting group $H$. In their common eigenbasis, $f_x$, after each term changing sign, is the Walsh transform of the probability vector $q=\operatorname{diag}(P)/r$. Using $(z-1/2)_+\le z^2/2$, the left-hand side is at most $\sum_{x\in H}f_x^4/(2L)$. This expression is convex with respect to $q$, $q_i\le1/r$, and has a total sum of 1. The poles are uniformly distributed on a subset of size $r$, as the two components that do not reach the endpoints can be perturbed oppositely. At this point, the fourth-order sum equals $D/r^4$ multiplied by the four-bit XOR zero count of that subset. This count is maximal in the initial phase, and can be obtained via the same-direction pairing sorting in \textit{Section 147}. The even checksum of the four hypercubes remains equal to the product of the sums of each pair plus the product of the differences between the pairs, divided by two. This can be substituted in. This additional constraint is not used to claim a smaller universal second-order constant than that in \textit{Section 143}.\par
+\paperheading{166. Rank-eight spectra with two amplitudes}
+\subhead{Theorem}
+The two registers may each have any number of at least three qubits. If the eight non-zero Schmidt amplitudes of the pure state have at most two distinct values, then the ordering calculation of the ground state achieves the minimum order-two stabilizer entropy for all complex local unitary transformations, and the exact value is given by the formula in \textit{Section 133}. The following proof uses the projection and edge inequalities in \textit{Section 134}, as well as the five-plane bound in \textit{Section 131} and Sierant Appendix C.\par
+\textit{Section 139} covers at least six cases with equal amplitudes, which are also directly covered by the next section. The remaining two types of amplitudes have counts of $5+3$ or $4+4$. Let $U$ be the group with the lower count, and $n=|U|=3$ or $4$ be the group with equal counts. In case of equal counts, the group with the smaller amplitude is chosen. $S$ represents the other group, and these two letters also denote the corresponding orthogonal subspaces. Let $t$ be the ratio of small amplitude to large amplitude, $0<t<1$. Define $x_A=\prod_{j\in A}\mu_j$ and $D=\prod_j\mu_j$ according to \textit{Section 134}. Take the four-element set $A$, and define the layer numbers.\par
+\formula{k(A)=
+ \begin{cases}
+ |U\cap A|,&U\text{  has smaller amplitude in the pair },\\
+ n-|U\cap A|,&U\text{  has larger amplitude in the pair }.
+ \end{cases}}
+The first is called forward, and the second is called reverse. If the large amplitude is $a_0$, then $x_A=c\,t^{k(A)}$. In the forward direction, $c=a_0^4$, and in the reverse direction, $c=a_0^4 t$. Both cases have $D=c^2 t^n$.\par
+Let $P_i$ be the projection on the coordinate of the layer number $i$ quadrivector set, and denote as\par
+\formula{Y_i=TP_iT^*,\qquad w_i=\operatorname{tr}Y_i,\qquad d_{ij}=\operatorname{tr}(Y_iY_j),\qquad 0\le i,j\le n .}
+Here, $T$ is the normalized exterior power mapping in \textit{Section 134}. $w_i,d_{ij}$ is non-negative, and $d_{ij}=d_{ji}$. The fourteen affine planes under the ordering computational basis are counted by layers as\par
+\formula{(M_i)_{i=0}^n=
+ \begin{cases}
+ (1,6,6,1),&n=3,\\
+ (1,0,12,0,1),&n=4 .
+ \end{cases}}
+Three specified points uniquely determine a plane. Using complement symmetry, the first row is obtained. In the second row, the ordering makes the two sets respectively parallel affine planes, with two points taken from each plane. According to the decomposition in \textit{Section 134}, after removing the non-positive terms $-\mathcal D(N)$ and canceling out $24c^2$, only the proof remains.\par
+\formula{F_n(t)=7\sum_i M_i t^{2i}+56t^n-3\sum_i w_i t^{2i}-4\sum_{i,j} d_{ij}t^{i+j}\ \ge\ 0. \quad \text{(1)}}
+\subhead{General linear constraints}
+First $w_0,w_n\le1$. For $n=3$, one side consists of sums over a fixed three-element set, and the other side consists of sums within a fixed five-element set. For $n=4$, each side contains exactly one four-element set, as determined by the three-element edges. There are also the following constraints, as stipulated in $w_{n+1}=0$: the binomial coefficients for out-of-range indices are zero.\par
+\formula{\begin{aligned}
+ L_i&:\quad \sum_j(n-j)d_{ij}\le n w_i,\qquad
+ R_i:\quad \sum_j j d_{ij}\le n w_i,\\
+ T_i&:\quad(4-i)w_i+(i+1)w_{i+1}
+        \le \binom{n}{i}\binom{8-n}{3-i}.
+ \end{aligned}}
+In \textit{Section 134}, the point-inclusion and point-avoidance projection bounds respectively sum the coordinates in $U$, yielding $\sum_j jY_j\preceq nI$ and $\sum_j(n-j)Y_j\preceq nI$. Using $Y_i$ for testing, the first two formulas are obtained. For a ternary set containing $i$ elements of $U$, the sum gives $T_i$. For a pentagonal set containing $n-i$ elements of $U$, the pentagonal plane bound is used for summation. The number of ways for a $i$-layer quinary set to add an element from $S$ is $4-i$. The number of ways for a $i+1$-layer quinary set to add an element from $U$ is $i+1$. The total number of quinary sets equals the same right-hand side when taking the complement.\par
+\subhead{Additional cross-layer constraints}
+If $n=3$, then\par
+\formula{K:\qquad d_{11}+6d_{00}\ \le\ w_1+6. \quad \text{(2)}}
+Let $\lambda=\|Y_0\|_{\mathrm{op}}$. Then $d_{00}\le\lambda w_0\le\lambda\le1$. And $P_0T^*TP_0$ is restricted such that the largest eigenvalue of the zero layer is exactly $\lambda$. Every non-zero vector in the zero layer is a decomposable wedge. In the forward direction, this is because the layer has a fifth-dimensional $S$ fourth exterior power, and in the reverse direction, because the layer is $(\Lambda^3 U)\wedge S$. Therefore, an orthonormal basis can be chosen in $S$ so that a certain four-element set $A_*$ satisfies $m_{A_*}=\lambda$. Such rotation does not change $Y_i$, as each layer is a whole subspace defined by the particle number in $U,S$.\par
+In the forward direction, $A_*$ is composed of four basis vectors in $S$, and $y$ is the residual. $Y_1$ is divided into a part containing $y$, $B$, and a part excluding $y$, $E$. By using the point-inclusion projection bound, $B\preceq I$. The first layer of the four-element set without $y$ contains three elements from $A_*$ and one element from $U$. Apply the marginal bound to each of the four triples in $A_*$. After removing $m_{A_*}$, $\operatorname{tr}E\le4(1-\lambda)$ is obtained.\par
+During the reverse process, $A_*=U\cup\{y\}$. Now, the part excluding $y$ is denoted as $B$, while the part including $y$ is denoted as $E$. The point-avoiding projection bound still gives $B\preceq I$. The first layer of quadruples containing $y$ consists of $y$, two elements of $U$, and another element of $S$. Applying the same reasoning to a triple containing $y$ and two $U$ elements yields $\operatorname{tr}E\le3(1-\lambda)$.\par
+In both cases, $Y_1\preceq(3/2)I$ is obtained from $\sum_j(3-j)Y_j\preceq3I$. Thus\par
+\formula{d_{11}=\operatorname{tr}(Y_1B)+\operatorname{tr}(Y_1E)
+ \le w_1+\tfrac32\operatorname{tr}E\le w_1+6(1-\lambda)\le w_1+6(1-d_{00}).}
+This step avoids the relaxation counterexample in \textit{Section 152}. There, the array has $d_{00}=1,\ d_{11}=9,\ w_1=6$ under forward grouping, violating (2).\par
+\subhead{Integer certificates}
+When $n=3$, take $(l,r)=(0,1),(1,2)$. When $n=4$, take $(l,r)=(0,2)$. Substitute $t=(l+rs)/(2+2s)$ and $s\ge0$ in each segment, and consider the polynomial.\par
+\formula{(2+2s)^{2n}F_n\!\left(\frac{l+rs}{2+2s}\right).}
+Each segment, together with the upper boundary limits, covers the entire $[0,1]$. Each coefficient is a constant, a linear combination of $w_i$ and upper triangular $d_{ij}$. The appendix program provides, item by item, a positive integer denominator and a non-negative integer multiplier. By multiplying the denominator by the coefficient and subtracting the right-hand side minus the left-hand side corresponding to each constraint indicated by the multiplier, the constant term of the remainder is zero, and the coefficients of each variable are non-negative. The program then sets the homogeneousized constants and variables into unit vectors to verify this conclusion. In the list of multipliers, w0, w3 and w4 denote the unit upper bounds at the ends. The other names are as above. There are $2\cdot7+9=23$ coefficient certificates and $14\cdot15+9\cdot21=399$ integer checks. This proves (1), and the paired reduction in \textit{Section 134} gives the theorem. $\square$\par
+\paperheading{167. Three exceptional amplitudes on the same side}
+\subhead{Theorem}
+Let the maximum or minimum value among the eight positive Schmidt amplitudes appear at least five times. Then no restrictions are required on the ratios between the remaining three amplitudes. The ordering calculation of the ground state remains perfectly optimal for all complex local unitary transformations. The purity and entropy are given by the formulas in \textit{Section 133}. This conclusion allows for four different positive amplitudes.\par
+\subhead{Grouping}
+Select five identical extreme amplitudes $\nu$, denote their corresponding label set as $S$, and the remaining label set as $U$. Continue using the notation from \textit{Section 134}. If $\nu$ is the maximum value, let the type of the four-element set $A$ be $I=A\cap U$, and take $t_j=\mu_j/\nu$ and $c=\nu^4$. If $\nu$ is the minimum value, let $I=U\setminus A$, take $t_j=\nu/\mu_j$, $c=\nu\prod_{j\in U}\mu_j$. Name the three elements of $U$ appropriately, so that $0<t_1\le t_2\le t_3\le 1$. In both cases\par
+\formula{x_A=c\,x_I',\qquad x_I'=\prod_{j\in I}t_j,\qquad D=c^2t_1t_2t_3.}
+For each $I\subseteq U$ let $P_I$ be the coordinate projection of this type, with $Y_I=TP_IT^*$, $w_I=\operatorname{tr}Y_I$ and $d_{IJ}=\operatorname{tr}(Y_IY_J)$. Each $Y_I\preceq I_{\rm op}$ because the four-element sets of that type all agree on whether a specified element of $U$ is present. The computational-basis plane count $M_I$ is one when $I=\varnothing,U$ and two otherwise. In fact, three points determine a unique plane, while there are three planes determined by two points. Therefore, there are two planes containing exactly two specified points, and the remaining ones use complementation. According to \textit{Section 134}, only verification is required.\par
+\formula{4\sum_{I,J}d_{IJ}x_I'x_J'+3\sum_Iw_I(x_I')^2
+ \le7\sum_I M_I(x_I')^2+56x'_\varnothing x'_U. \quad \text{(3)}}
+\subhead{The complete 80-line constraints}
+There are a total of 44 variables, namely 8 $w_I$ and 36 upper triangular $d_{IJ}$, all of which are non-negative. For each $I$ and each $j\in U$, there is\par
+\formula{\sum_{J\ni j}d_{IJ}\le w_I,\qquad
+ \sum_{J\not\ni j}d_{IJ}\le w_I.}
+These 48 lines come from the point-containing and point-avoiding projection bounds. Another $p=|I|$, there are 16 lines as follows:\par
+\formula{\begin{aligned}
+ (4-p)w_I+\sum_{j\in U\setminus I}w_{I\cup\{j\}}&\le\binom5{3-p},\\
+ (1+p)w_I+\sum_{j\in I}w_{I\setminus\{j\}}&\le\binom5{5-p}.
+ \end{aligned}}
+In cases where the maximum value occurs five times, the first row applies the upper bound to all triples that exactly intersect $U$ at $I$, and the second row applies the five-plane bound to five-element sets under the same conditions. In cases where the minimum value occurs five times, swap the two rows according to $I\mapsto U\setminus I$. The complement symmetry of the binomial yields the same formula.\par
+Each $I$, $V=\varnothing$, or $U$ should also be subject to a cross-type inequality.\par
+\formula{\sum_{j\in U}d_{I,V\triangle\{j\}}
+       \le w_I+4(1-d_{VV}). \quad \text{(4)}}
+Here, $\triangle$ denotes the symmetric difference. Fix $V$, and set $\lambda=\|Y_V\|_{\mathrm{op}}$. The types at both ends each satisfy $w_V\le1$, hence $d_{VV}\le\lambda\le1$. The operators corresponding to the three adjacent types are added together. According to the same decomposition used in proving (2) in the previous section, this sum is written as $B+E$, where $0\preceq B\preceq I_{\rm op}$, $E\succeq0$, and $\operatorname{tr}E\le4(1-\lambda)$ appear. Indeed, if the endpoint is $\Lambda^4 S$, then in $S$ the missing direction of the maximum outer product of features is taken $y$. The part that does not contain $y$ in adjacent types is included in $E$. If the endpoint is $(\Lambda^3 U)\wedge S$, then the direction of the maximum outer product of features in $S$ is taken $y$, and the part containing $y$ is included in $E$. It only rotates within $S$, so each type remains unchanged. $\operatorname{tr}[Y_I(B+E)]\le w_I+\operatorname{tr}E$ can be obtained from $Y_I\preceq I_{\rm op}$. The remaining 16 lines are proven. There is no need to average the three exceptional amplitudes here.\par
+\subhead{Parameter domain and precise verification}
+Homogenize $x'_I$ into $\prod_{j\in I}t_j\cdot h^{3-|I|}$, and verify (3) on $0\le t_1\le t_2\le t_3\le h$. The homogeneous coordinates are written as $(t_1,t_2,t_3,h)$. Take\par
+\formula{O=(0,0,0,1),\quad A_1=(0,0,1,1),\quad A_2=(0,1,1,1),\quad
+ A_3=(1,1,1,1),\quad B_i=A_i+O.}
+Divided into the following four cones formed by non-negative combinations.\par
+\formula{(O,B_1,B_2,B_3),\quad(B_1,A_1,A_2,A_3),\quad
+ (B_1,B_2,A_2,A_3),\quad(B_1,B_2,B_3,A_3).}
+Indeed, the combination coefficient $a_0=h-t_3,\ a_1=t_3-t_2,\ a_2=t_2-t_1,\ a_3=t_1$ of the original four columns corresponds to $O,A_1,A_2,A_3$. The mass of $a_0$ is paired with $a_1,a_2,a_3$ in turn, and each pair is replaced by a $B_i$. If $a_0$ is exhausted on the $i$ th time, the remaining generator is $B_1,\ldots,B_i,A_i,\ldots,A_3$. If there is still a remainder, only the first cone is needed.\par
+Each cone substitutes four non-negative coefficients, and equation (3) becomes a sixth-degree homogeneous polynomial comparison involving $\binom93=84$ monomials. The 80 rows are written as $Az\le b$, and $z$ represents the aforementioned 44 variables. If a particular monomial has the target $c_0^T z\le t_0$, only positive integers $D_0$ and non-negative integer vectors $y$ need to be found, and each coordinate must be verified individually.\par
+\formula{A^T y\ge D_0 c_0,\qquad b^T y=D_0t_0.}
+The appendix assigns the three elements the numbers 1, 2, and 4 in one-bit form, and 0 and 7 represent the two endpoints. The integer simplex table is expressed with a common denominator, and divisibility is checked during each division. All obtained multipliers are independently substituted back into the above formula, and the proof depends solely on these substitutions. During expansion, each input coordinate is at most 2, and each monomial coefficient is at most $8^6$. Subsequent linear combinations are also strictly below $2^{53}$. The simplex table and substitution checks use integers of arbitrary precision. Four cones contain 336 coefficient certificates. The maximum common denominator is 4320. There are $336\cdot45=15\,120$ coefficients and right-hand comparisons, all of which pass. Summing the non-negative coefficients proves (3). Then setting $h=1$, the theorem is established. $\square$\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

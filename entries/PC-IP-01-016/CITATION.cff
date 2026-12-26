@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-016 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-016 — Permanent bounds beyond the Gyires ratio"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At every rank, the one-sided permanent comparisons hold for squared second singular value at most 5309/25600. The proof uses a joint lower bound for diagonal and off-diagonal row energies and rational certificates. A positive four-cycle family gives an upper obstruction."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-016"

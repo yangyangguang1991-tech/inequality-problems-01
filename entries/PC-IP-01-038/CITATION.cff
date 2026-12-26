@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-038 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-038 — Four blocks and adjacent spectral drops"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Four-block comparisons hold under dimension or amplitude conditions. At order two four blocks of size at most two require no amplitude condition. Concentration in a common Pauli basis improves the scalar curvature estimate at noninteger exponents."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-038"

@@ -1,0 +1,25 @@
+{
+  "id": "PC-IP-01-O001",
+  "title": "Optimal discrete weight",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Remark 2.14",
+      "identifier": "arXiv 2605.25238v1#S2.E15",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.E15"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    }
+  ],
+  "summary": "Does the optimal Hardy–Rellich–Birman weight have a positive expansion at every admissible lattice point?",
+  "path": "README.md"
+}

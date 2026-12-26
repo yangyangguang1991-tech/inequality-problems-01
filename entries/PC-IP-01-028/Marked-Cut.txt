@@ -1,0 +1,2 @@
+Deficit coefficients 359/3093 175/3093
+Direct weight 279/500 increment 3/250 total 57/100

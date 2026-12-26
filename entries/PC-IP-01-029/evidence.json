@@ -1,0 +1,119 @@
+[
+  {
+    "id": "P048",
+    "title": "Rational checks and marginal obstructions at rank seven",
+    "file": "P048.js",
+    "sha256": "27e57d3451beb99b686feb8dded0e8c51cd574ee8b443a64f90994fb25425266",
+    "inputs": {},
+    "stdout_sha256": "76a2cc19d0bc0ce5c7bb22a97f54e5ad41c6b6520a220ec7abe5e4330f106985",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P050",
+    "title": "Exterior powers and complement signs",
+    "file": "P050.js",
+    "sha256": "1dd142c7a78bb884f3f3d69551e4a14c5d7dfd6c70755f4c5661f3220407f52e",
+    "inputs": {},
+    "stdout_sha256": "daad95f22ebd7233d73e8327eac9cd86254eda190180d9c55c1fb68524215be9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P051",
+    "title": "Spectral regions and remainders",
+    "file": "P051.js",
+    "sha256": "b882ea4ac5f3150966d5772794b04e8f23d964a674eeebd586be41944c9867d3",
+    "inputs": {},
+    "stdout_sha256": "ccf1d09dd69ee1abddc5c1b960038e3fbe0400e44cf3e82106e371c967dcae02",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P052",
+    "title": "Exceptional monomials and projections",
+    "file": "P052.js",
+    "sha256": "3e298182aa1b8ce58604a3ea75613a83b78c753e27f42667590f20646b91012c",
+    "inputs": {},
+    "stdout_sha256": "492fed485e6097b942f7c74bd0a726cf53eaa6cc470652ecc1a60db7e771feb3",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P053",
+    "title": "Gaussian integer frames and complete Pauli sums",
+    "file": "P053.js",
+    "sha256": "8da8696fae032e95be2917d7e30f0166c3d742e68fb5362beae1ad3539533755",
+    "inputs": {},
+    "stdout_sha256": "5a95a6674242358b41339eb84fede668fa3f466df765106e6692ed2333d05c5e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P054",
+    "title": "Fifteen rank regimes across scales",
+    "file": "P054.js",
+    "sha256": "1ace4c42ffdb8cd577faeb48db87149a98c78fcd8b54ff520a5c08e44115e1f0",
+    "inputs": {},
+    "stdout_sha256": "1256281633c876e1a16439ad75dceb0096f2f908dc0607c1dcf882770ae2715a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P055",
+    "title": "Pairings and planes on a single scale",
+    "file": "P055.js",
+    "sha256": "a92fc1164b71e262d4e767330970bdc61b8ad8ef3f72c1ab83b6b96a27a356cf",
+    "inputs": {},
+    "stdout_sha256": "24ef90d3f3a3ab5217547492196f39d3832823047af3712cab3080065fc3f939",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P056",
+    "title": "An alternative ordering of bits and planes",
+    "file": "P056.js",
+    "sha256": "b47514a5c3800269de9cdefe9ca115d372c259978004a0898350654bebb1e293",
+    "inputs": {},
+    "stdout_sha256": "e6b264d8ec6b955d1375c9ce65f2f18c3b91c06d64974a01e2bf3519dd7927d8",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P057",
+    "title": "Two amplitudes at rank eight",
+    "file": "P057.js",
+    "sha256": "9341ecd09578eee9fb891fe7cf6b196969115f95fc3cf3c2af7daea6be2209d1",
+    "inputs": {},
+    "stdout_sha256": "e94613375141b09bb42803ad20b52b99c9856729b11797eb853145181e25a3ac",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P058",
+    "title": "Three exceptional amplitudes at rank eight",
+    "file": "P058.js",
+    "sha256": "d879f21662b51e264b2e7550a4c31c30ea531a6ada14ef36ffb685583843271a",
+    "inputs": {},
+    "stdout_sha256": "f728c2ab0f7455d0254e9c113baf7fa7efe40ac41ccc6394fd9fdd04fcc87a65",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P059",
+    "title": "Three copies and critical dimension examples",
+    "file": "P059.js",
+    "sha256": "f01c36043b32e07cec56037ca9c3a00087bc2bc56e3839f115bf5829c9594420",
+    "inputs": {},
+    "stdout_sha256": "ea1c4ec913726111ea325f9d29aee19f6e72f501dd411f37fc6347c0cebfdf70",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P060",
+    "title": "Self-dual code comparisons",
+    "file": "P060.js",
+    "sha256": "1deb0beb2d567b85f6f26c901757e96503b8ab5d29567381b0e4d796cecd1f2f",
+    "inputs": {},
+    "stdout_sha256": "eae0558cc4adc977405a9d71ef549861d9f57d6fc070ab7c5caa866bf56da540",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E029",
+    "file": "E029.py",
+    "inputs": {},
+    "title": "Check monotonicity in integer order and the endpoint normalization by exact Pauli enumeration for signed vectors on three qubits. Check leakage with complex amplitudes and both odd and even powers of absolute Pauli expectations.",
+    "sha256": "3e6a29bca7a6dc49d57d83c77a9d8e58d1a6c4c8d3d4a6adb30084e787ddabf5",
+    "stdout_sha256": "4058199af8b2bc6b59bbcedbf9c0ab9d5c3c78937e1500a679289856b2eca490",
+    "invoke": "script"
+  }
+]

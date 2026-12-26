@@ -1,0 +1,23 @@
+{
+  ".gitattributes": "87281b7fc1b6a009744ead7122bc753822fe7b0ea26bd7a9dd06fe4e83dcfc85",
+  "CITATION.cff": "2cd04070329f243f7472f86e17e7ec2f3bc7d14ad4bae0c42b54437b0fca5e2c",
+  "ENTRY.json": "32883728f93082da0acbc093df9f0376223ee564909a196d654bdfe7dc1d3eed",
+  "INDEX.md": "ed80ad51c898f1954879be337f548f22a3029a64b9b9fab8131ebaafbcb31de9",
+  "LICENSE.md": "345d0e79c805c5d644c6652893c75293eb1d028e2ad18af0bcb6e88c24bce4f8",
+  "LICENSES/CC-BY-4.0.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+  "LICENSES/MIT.txt": "403c71a26cd611fad2f1dbbc8ee7e95fe1160a468fd66a9efedbd9b3171d876b",
+  "LOCATORS.csv": "29e2b3057f9cb4a19f0fc6c699ed24bbfd35c3921ed6a7ab1d3674e9049cd57c",
+  "README.md": "c50fef97f1ef4f306c9cbb5da10e9a2ab228e22fa329b5b4c99df49b1228d80c",
+  "REPRODUCE.md": "9314aae6203b1f927b7f05efc29bc8b4322888ff457a2d441671856f7e3fcdc2",
+  "RIGHTS.md": "07386590129c525081c3cb9f55898a6e67916b33d073b296dc86ed22e3ecc7d3",
+  "THIRD_PARTY.md": "102732d16a215199bc49867861e56dfb19411092eb38592dd429a6e732bf9494",
+  "article.md": "53d38dcdb7b7029620dd5a97b91daef1176dd42d7cb470eb6660a1bac66d7f01",
+  "article.pdf": "26d95485357e4ec6c464eb1dcb6e3d8e7213f0b16fbd2d60ef0b8bb26a8c517d",
+  "article.tex": "84a014aa7211564de501e98d3404e841f47b4999ef2df8a6c8a9bf44ad16e185",
+  "code/E013.py": "7b228e3a234d05a5feb20c22b46fc5ddb6518c628a8be8e4cb3acd759868efee",
+  "evidence.json": "0ac7444bdc1571e0bd3888ac0d3ed008ed17597200d9776444b964489e6aa08a",
+  "proof.md": "2a5027558a8a9bced4a742095e203c9d089ad5cedd5220a48c12326e96625779",
+  "references.bib": "9bebc3e9c35568ef9bc2820e5853e806198a2b72bfbae97ae18057b0676f4d13",
+  "references.md": "3ffb5bde475513c913ab771db6e51a472d02e2cdc3acc9920a2030bbb98f5f7c",
+  "verify.py": "d68191893fdcf646befee0854269acd3e04f35d3cdc0429262880a858e7e10a8"
+}

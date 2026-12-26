@@ -1,0 +1,109 @@
+locator,section,kind,heading,path,formula_count,role
+S009-00,9,Introduction,Integral exponents and lower bounds for the alternative weight,proof.md#s009-00,10,Main
+S009-01,9,Theorem,Theorem 5 (Integer Exponent),proof.md#s009-01,7,Main
+S009-02,9,Argument,Centered formula,proof.md#s009-02,19,Main
+S009-03,9,Argument,Proof in the integer case,proof.md#s009-03,16,Main
+S009-04,9,Theorem,Theorem 6 (Optimality and pointwise improvement),proof.md#s009-04,9,Main
+S009-05,9,Lemma,Lemma · Comparison Lemma,proof.md#s009-05,12,Main
+S009-06,9,Argument,Higher orders,proof.md#s009-06,12,Main
+S009-07,9,Argument,Low-order positive measure representations,proof.md#s009-07,25,Main
+S009-08,9,Note,A fourth-moment certificate,proof.md#s009-08,20,Main
+S009-09,9,Argument,The tail of all parameters,proof.md#s009-09,8,Main
+S010-01,10,Theorem,Theorem 7 · An obstruction on the negative real axis,proof.md#s010-01,10,Main
+S010-02,10,Argument,"Fix the analytic bud, and do not take negative numbers as fractional powers",proof.md#s010-02,33,Main
+S010-03,10,Note,Boundary comparison,proof.md#s010-03,33,Main
+S010-04,10,Theorem,Theorem 8 (There is a failure interval for any even-order polynomial),proof.md#s010-04,45,Main
+S014-01,14,Theorem,Theorem 10 · Real exponents for the alternative Rellich weight,proof.md#s014-01,16,Main
+S014-02,14,Argument,Double secant integral,proof.md#s014-02,42,Main
+S014-03,14,Argument,Back to the original weights,proof.md#s014-03,10,Main
+S014-04,14,Argument,Cross 2 from the left side,proof.md#s014-04,39,Main
+S014-05,14,Argument,The tail of the coefficients,proof.md#s014-05,12,Main
+S015-01,15,Argument,All computational sufficient conditions for all orders,proof.md#s015-01,15,Main
+S015-02,15,Argument,An independent sharp threshold value,proof.md#s015-02,9,Main
+S015-03,15,Note,Proof,proof.md#s015-03,28,Main
+S015-04,15,Note,A rational certificate for small moments,proof.md#s015-04,31,Main
+S015-05,15,Argument,Determine the critical point,proof.md#s015-05,10,Main
+S016-01,16,Theorem,Theorem 11 · The fifth-order alternative Birman weight,proof.md#s016-01,5,Main
+S016-02,16,Argument,Reduce the specific nucleus to third order,proof.md#s016-02,49,Main
+S016-03,16,Argument,The fifth-order logarithmic derivative of the third-order kernel,proof.md#s016-03,21,Main
+S017-01,17,Argument,Two independent calculations,proof.md#s017-01,9,Main
+S017-02,17,Argument,Another Proof of Large Exponent,proof.md#s017-02,25,Main
+S017-03,17,Note,Two discrete generators,proof.md#s017-03,0,Main
+S017-04,17,Note,Scope of the tests,proof.md#s017-04,7,Main
+S018-01,18,Theorem,Theorem 12 · Two exact thresholds at order two,proof.md#s018-01,8,Main
+S018-02,18,Argument,Allowing sign changes,proof.md#s018-02,38,Main
+S018-03,18,Argument,Two secants,proof.md#s018-03,33,Main
+S018-04,18,Argument,Infinite tail,proof.md#s018-04,13,Main
+S018-05,18,Note,The continuous parameter certificate for the first hundred items,proof.md#s018-05,12,Main
+S018-06,18,Argument,The third order will also lose positivity,proof.md#s018-06,10,Main
+S019-01,19,Theorem,Theorem 13 · The sixth-order alternative Birman weight,proof.md#s019-01,4,Main
+S019-02,19,Argument,Third-order generalized Stieltjes representation,proof.md#s019-02,32,Main
+S019-03,19,Argument,Third-order kernel to sixth-order logarithmic derivative,proof.md#s019-03,34,Main
+S023-01,23,Theorem,Theorem 17 · Failure at large even orders below exponent two,proof.md#s023-01,8,Main
+S023-02,23,Argument,Locatable zero point,proof.md#s023-02,16,Main
+S023-03,23,Argument,Precise integration,proof.md#s023-03,15,Main
+S023-04,23,Argument,Unified estimation of the middle and tail segments,proof.md#s023-04,30,Main
+S023-05,23,Argument,Existence and uniqueness of roots,proof.md#s023-05,23,Main
+S023-06,23,Argument,Two asymptotic and critical positions,proof.md#s023-06,27,Main
+S023-07,23,Argument,From root to expansion,proof.md#s023-07,20,Main
+S024-01,24,Theorem,Theorem 18 · A coefficient range for each fixed order,proof.md#s024-01,51,Main
+S024-02,24,Argument,The effective bound for order three,proof.md#s024-02,16,Main
+S024-03,24,Argument,What remains of the third order?,proof.md#s024-03,20,Main
+S025-01,25,Theorem,Theorem 19 · The seventh-order alternative Birman weight,proof.md#s025-01,4,Main
+S025-02,25,Argument,Integral representation,proof.md#s025-02,30,Main
+S025-03,25,Note,Proof $q_{1/2}\ge0$,proof.md#s025-03,30,Main
+S025-04,25,Argument,Seventh-order interleaved logarithmic derivative,proof.md#s025-04,9,Main
+S030-01,30,Theorem,Theorem 22 · The first lattice point of convergence,proof.md#s030-01,14,Main
+S030-02,30,Argument,Convergence radius,proof.md#s030-02,20,Main
+S030-03,30,Argument,Outside the first circle,proof.md#s030-03,33,Main
+S030-04,30,Argument,Back to the short interval,proof.md#s030-04,38,Main
+S030-05,30,Argument,Zero points in the opposite direction,proof.md#s030-05,14,Main
+S030-06,30,Argument,"In another circular region, all shifts are taken into account",proof.md#s030-06,36,Main
+S030-07,30,Argument,Returning from the kernel to the power series,proof.md#s030-07,32,Main
+S031-01,31,Theorem,"Theorem 23 · Complex zeros, transitions and eventual signs",proof.md#s031-01,4,Main
+S031-02,31,Argument,Several roots along the imaginary direction,proof.md#s031-02,54,Main
+S031-03,31,Argument,The outermost zero point and coefficients,proof.md#s031-03,58,Main
+S031-04,31,Argument,The final value of the coefficients greater than 2 is positive,proof.md#s031-04,16,Main
+S031-05,31,Argument,Critical transition,proof.md#s031-05,50,Main
+S034-01,34,Theorem,Theorem 24 · Negative values of the alternative Birman weight,proof.md#s034-01,4,Main
+S034-02,34,Counterexample,Counterexample · A finite counter-example that can be verified independently,proof.md#s034-02,8,Main
+S034-03,34,Argument,How to prove on finite intervals,proof.md#s034-03,15,Main
+S034-04,34,Argument,Nuclear and difference equations,proof.md#s034-04,22,Main
+S034-05,34,Argument,Sign of the limiting expression,proof.md#s034-05,63,Main
+S034-06,34,Argument,The limit is strictly negative,proof.md#s034-06,31,Main
+S034-07,34,Argument,Visible quantifier differences,proof.md#s034-07,3,Main
+S043-01,43,Theorem,Theorem 32 (First failing order at a fixed exponent and offset),proof.md#s043-01,9,Main
+S043-02,43,Note,Recurrence of certificates,proof.md#s043-02,24,Main
+S043-03,43,Argument,The limit as the exponent decreases to one,proof.md#s043-03,20,Main
+S043-04,43,Argument,The differences between the higher-order and the innermost and outermost cells,proof.md#s043-04,37,Main
+S043-05,43,Argument,Real parameter transition near $p=2$,proof.md#s043-05,26,Main
+S043-06,43,Argument,Supplementary calculations for taking the limit in the opposite direction,proof.md#s043-06,27,Main
+S043-07,43,Argument,Another remote limit,proof.md#s043-07,12,Main
+S051-01,51,Theorem,Theorem 39 · A unique critical exponent at each interior lattice site,proof.md#s051-01,12,Main
+S051-02,51,Argument,Difference kernel and real function,proof.md#s051-02,16,Main
+S051-03,51,Argument,Each offset kernel is negative,proof.md#s051-03,42,Main
+S051-04,51,Argument,Real parameter consistency estimation and uniqueness,proof.md#s051-04,74,Main
+S052-01,52,Theorem,Theorem 40 · Width of the first negative region,proof.md#s052-01,11,Main
+S052-02,52,Argument,The large shift of the limit difference kernel,proof.md#s052-02,26,Main
+S052-03,52,Argument,The unified error between real differences and limits,proof.md#s052-03,22,Main
+S052-04,52,Argument,Baseline,proof.md#s052-04,17,Main
+S052-05,52,Argument,Determination of crossing,proof.md#s052-05,18,Main
+S052-06,52,Argument,$p>2$ One side,proof.md#s052-06,19,Main
+S057-01,57,Theorem,Theorem 44 · An inverse kernel at a large offset,proof.md#s057-01,18,Main
+S057-02,57,Argument,Normalization,proof.md#s057-02,22,Main
+S057-03,57,Argument,Unified high-frequency expansion,proof.md#s057-03,37,Main
+S057-04,57,Argument,Coefficient error,proof.md#s057-04,29,Main
+S057-05,57,Argument,Low-frequency and inverse nucleus,proof.md#s057-05,69,Main
+S058-01,58,Argument,A uniform lower bound at large offsets,proof.md#s058-01,16,Main
+S058-02,58,Argument,Compare with classical values point by point,proof.md#s058-02,30,Main
+S058-03,58,Conclusion,The optimality conditions of the original problem,proof.md#s058-03,18,Main
+S001-00,1,Introduction,An expansion for the optimal discrete weight,proof.md#s001-00,9,Main
+S001-01,1,Theorem,Theorem 1 · An expansion for the optimal discrete weight,proof.md#s001-01,8,Main
+S002-00,2,Introduction,Removing alternating signs in the binomial basis,proof.md#s002-00,33,Main
+S002-01,2,Argument,Normalization,proof.md#s002-01,7,Main
+S002-02,2,Argument,Radius and the first correction,proof.md#s002-02,18,Main
+S002-03,2,Corollary,Corollary · Coefficient growth,proof.md#s002-03,8,Main
+S002-04,2,Argument,Independent arithmetic verification,proof.md#s002-04,9,Main
+S002-05,2,Note,Distinguishing the two weights,proof.md#s002-05,3,Main
+S012-00,12,Introduction,Exact checks for the alternative Birman weight,proof.md#s012-00,6,Supporting
+S012-01,12,Argument,Scope of the argument,proof.md#s012-01,5,Supporting

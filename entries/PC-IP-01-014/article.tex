@@ -1,0 +1,63 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A014}
+\hypersetup{pdftitle={A cubic remainder for finite free convolution}}
+\begin{document}
+\front{RESEARCH ARTICLE}{A cubic remainder for finite free convolution}
+\paperheading{Question}
+What sharp remainder survives in the three-root reciprocal Fisher information inequality?\par
+\paperheading{Result and approach}
+For simple real roots of a centered monic cubic with parameters $a,b$ in the convention of the proof, the reciprocal information is $\frac23(a-b^2/a^2)$. Put $\theta=a_1/(a_1+a_2)$, $u=b_1/a_1$, $v=b_2/a_2$. The convolution deficit is\par
+\formula{\frac23\left(2\theta(1-\theta)(u^2+v^2)+((1-\theta)u-\theta v)^2\right).}
+The formula follows by canceling the three mixed reciprocal root differences and using the discriminant. For $(u,v)$ proportional to $(\theta,1-\theta)$ the last square vanishes. Small nonzero multiples stay in the simple-root regime, proving sharpness of the coefficient $4/3$ of the first weighted sum.\par
+\paperheading{Scope and attribution}
+First Proof problem 4 has an existing solution. This calculation concerns its degree-three stability refinement.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://1stproof.org/first-batch.html}{First Proof, first batch}\par}
+\noindent {\small \href{https://arxiv.org/abs/2602.15822}{First Proof, research report / arXiv 2602.15822}\par}
+
+\clearpage
+\paperheading{7. A cubic remainder for finite free convolution}
+\subhead{First Proof problem 4 and cubic stability}
+The problem and the authors' solution are available in \textit{R16}. For the centered cubic $x^3-3a_ix-2b_i$ with simple real roots we have $a_i>0,b_i^2<a_i^3$. Finite free additive convolution adds the two pairs of parameters. Put $\Phi=\sum_i(\sum_{j\ne i}1/(\lambda_i-\lambda_j))^2$. Partial fractions cancel the three cross terms, leaving twice the sum of the reciprocal squared differences. The sum of pairwise products of the three squared root differences is $81a^2$. Their product is the discriminant $108(a^3-b^2)$. This gives $\Phi^{-1}=\frac23(a-b^2/a^2)$.\par
+Let $\theta=a_1/(a_1+a_2),u=b_1/a_1,v=b_2/a_2$. From this equation, the $\Phi^{-1}$ after convolution minus the sum of the two original values equals \formula{\frac23\{2\theta(1-\theta)(u^2+v^2)+[(1-\theta)u-\theta v]^2\}.} Therefore, the constant $4/3$ is optimal. Take $(u,v)=t(\theta,1-\theta)$ and $|t|$ small enough so that the square term becomes zero. The original inequality is an equality when $b_1=b_2=0$. This is a special case of the solved problem. See also the accompanying First Proof material in \textit{R17}.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

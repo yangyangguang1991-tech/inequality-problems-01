@@ -1,0 +1,51 @@
+{
+  "id": "PC-IP-01-004",
+  "title": "For which orders, exponents and lattice sites is the alternative weight positive or larger than the classical weight?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Section 5",
+      "identifier": "arXiv 2605.25238v1#S5",
+      "url": "https://arxiv.org/html/2605.25238v1#S5"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    },
+    {
+      "name": "František Štampach, Jakub Waclawek. Optimal discrete p-Hardy-Rellich-Birman inequalities",
+      "identifier": "arXiv 2605.25238v1#S2.D1",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.D1"
+    }
+  ],
+  "summary": "The alternative discrete weight is eventually negative for fixed exponents between one and two. When phase exponents coincide, we prove a uniform oscillatory estimate. Its decay exponent is optimal for the stated amplitude norm and freely chosen coefficients.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O004"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A004"
+  ]
+}

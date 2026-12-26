@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O029",
+  "title": "Even Pauli moments",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    }
+  ],
+  "summary": "For which entropy orders and fixed spectra does a sorted state remain optimal?",
+  "path": "README.md"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "PC-IP-01-A004",
+  "title": "Sign changes in the alternative Birman weight",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Section 5",
+      "identifier": "arXiv 2605.25238v1#S5",
+      "url": "https://arxiv.org/html/2605.25238v1#S5"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    },
+    {
+      "name": "František Štampach, Jakub Waclawek. Optimal discrete p-Hardy-Rellich-Birman inequalities",
+      "identifier": "arXiv 2605.25238v1#S2.D1",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.D1"
+    }
+  ],
+  "summary": "The alternative discrete weight is eventually negative for fixed exponents between one and two. When phase exponents coincide, we prove a uniform oscillatory estimate. Its decay exponent is optimal for the stated amplitude norm and freely chosen coefficients.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O004"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-004",
+      "result": "Partial result",
+      "location": "Article and Section 9 and the linked proof index",
+      "note": "A prior counterexample addresses a series expansion. Failure of an expansion alone does not imply a negative lattice value. The order 359 is conditional on the exponent and offset."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-004/article.pdf",
+  "tex": "entries/PC-IP-01-004/article.tex"
+}

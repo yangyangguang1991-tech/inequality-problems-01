@@ -1,0 +1,74 @@
+[
+  {
+    "id": "P037",
+    "title": "Two measurements in dimension four",
+    "file": "P037.js",
+    "sha256": "c20c19beadd93425583c4307f14bf647eacad838f317675034fc94ba1e2d6a40",
+    "inputs": {},
+    "stdout_sha256": "de4d6abb10647a6246c336fbd5bb60ee812dd812051cfd618f7a2216b18ad301",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P038",
+    "title": "A dimension-six game",
+    "file": "P038.js",
+    "sha256": "a368951ede8df1e62f3c7b25eba814b2dbbb8bdc4e2210942b1650bd638e3692",
+    "inputs": {},
+    "stdout_sha256": "9dcbb66a5810c6622be1326b8d214db46148c7e50541b48ee940001634bd3af4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P041",
+    "title": "Elimination for complex hyperplanes",
+    "file": "P041.js",
+    "sha256": "4fb2118fb8f3b81bf6d5046d6480d471601e41739821dc5b7bcc0e4b09cf51b7",
+    "inputs": {},
+    "stdout_sha256": "93fb26720709c2ea2218fa09f12a089b132e24d535f3ef96200a81b80a7ceef0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P042",
+    "title": "Alternating forms over two prime fields",
+    "file": "P042.js",
+    "sha256": "a3dabe6eab837a7a62f291aba58d3d8555c2a6454bbcad4487c88d690fd30600",
+    "inputs": {},
+    "stdout_sha256": "604ab8cf7a8c12765714373d7f63dab23f61ab6576a8514b32a183654f7c54a9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P045",
+    "title": "Supports of order-five unitaries",
+    "file": "P045.js",
+    "sha256": "daa6130e4e48df75a328ed5d9aaad206316ba19bf60baf65390eebd345a422b1",
+    "inputs": {},
+    "stdout_sha256": "7aa394ab74055f3f14eda940e98fb045a17f184cd279aaefd913066358824087",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P046",
+    "title": "Reflection games and a dimension-six cover",
+    "file": "P046.js",
+    "sha256": "88d93f66519d154981226d402a7eff7af4a39029c3ec11726f529a7ff325b91c",
+    "inputs": {},
+    "stdout_sha256": "220f3f174b67f3c0f91c4de78e54bcecf8784f4bc8b6d0bfba54214ecc2f68ea",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P049",
+    "title": "Messages and hyperplanes for the Tao matrix",
+    "file": "P049.js",
+    "sha256": "a011b84192c72e94a6d70c3ce5be06ab3241681c4a3f0bc4a96bb23e2ffae747",
+    "inputs": {},
+    "stdout_sha256": "f0d3364bac3dab57aa67b36d2fb8e5d8ceeb7c24ae7ade1ac8e26107687f6baa",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E023",
+    "file": "E023.py",
+    "inputs": {},
+    "title": "Check the sharpness construction by enumerating all possible deterministic response tuples for up to nine first-setting outcomes. This is independent of the cited frame theorem.",
+    "sha256": "f506df48cf7076a92f9f28091078dac28ac08dd0739220a08c16208ca294ebf1",
+    "stdout_sha256": "5800f2decfdbab1b5313b6da82955432b419f8d1cdbbab1f64c644505e344950",
+    "invoke": "script"
+  }
+]

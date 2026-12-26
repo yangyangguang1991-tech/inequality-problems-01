@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-016",
+  "title": "When is the permanent of a stochastic Gram matrix bounded by that of its doubly stochastic factor?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Matrix analysis"
+  ],
+  "sources": [
+    {
+      "name": "Minc problem list, Gyires question",
+      "identifier": "yair-lavi.com/mincs-list/conjecture-20/index.html",
+      "url": "https://yair-lavi.com/mincs-list/conjecture-20/index.html"
+    },
+    {
+      "name": "itsdavis.com",
+      "identifier": "itsdavis.com/solved-conjectures/docs/gyires-ratio-research/",
+      "url": "https://itsdavis.com/solved-conjectures/docs/gyires-ratio-research/"
+    },
+    {
+      "name": "Cinna Davis, Gyires's inequality under rank, moment or spectral bounds",
+      "identifier": "itsdavis.com/solved-conjectures/results/gyires-rank-two/",
+      "url": "https://itsdavis.com/solved-conjectures/results/gyires-rank-two/"
+    },
+    {
+      "name": "Peter McCullagh, determinant approximation for permanents",
+      "identifier": "arXiv 1205.5723",
+      "url": "https://arxiv.org/abs/1205.5723"
+    },
+    {
+      "name": "Brice Pouly, singular values and the cost of sampling without replacement",
+      "identifier": "hexagonmath.org/2612.02156v1",
+      "url": "https://hexagonmath.org/2612.02156v1"
+    }
+  ],
+  "summary": "At every rank, the one-sided permanent comparisons hold for squared second singular value at most 5309/25600. The proof uses a joint lower bound for diagonal and off-diagonal row energies and rational certificates. A positive four-cycle family gives an upper obstruction.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O016"
+  ],
+  "family_ids": [
+    "PC-IP-01-F005"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A016"
+  ]
+}

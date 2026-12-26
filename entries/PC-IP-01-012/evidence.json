@@ -1,0 +1,11 @@
+[
+  {
+    "id": "E012",
+    "file": "E012.py",
+    "inputs": {},
+    "title": "Check the stationary-point identity for the arithmetic to harmonic ratio, then compare the maximum on a rational grid with the endpoint maximum.",
+    "sha256": "5668838dcedfa870d51ab11814c0a3f4c90c4429498c2e599fd5dd15b5b6bbcd",
+    "stdout_sha256": "cdd801cb3b97b0e38b81b84a2be595e5f3d6a3b9780811e87c593b726638f53b",
+    "invoke": "script"
+  }
+]

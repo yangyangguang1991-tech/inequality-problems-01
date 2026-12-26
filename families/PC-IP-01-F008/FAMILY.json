@@ -1,0 +1,15 @@
+{
+  "id": "PC-IP-01-F008",
+  "title": "Stable facets of simplices",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Discrete geometry"
+  ],
+  "summary": "Vary dimension or the center of mass. Stability requires contact in the relative interior.",
+  "sources": [],
+  "path": "README.md"
+}

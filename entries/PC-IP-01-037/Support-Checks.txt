@@ -1,0 +1,12 @@
+All binary pairs 1 4
+All binary pairs 2 16
+All binary pairs 4 256
+All binary pairs 8 65536
+Rank reflection and block bounds 2 OK
+Rank reflection and block bounds 4 OK
+Rank reflection and block bounds 8 OK
+Rank reflection and block bounds 16 OK
+Rank reflection and block bounds 32 OK
+Coordinate triples and 80 integer samples 2 OK
+Coordinate triples and 80 integer samples 4 OK
+Coordinate triples and 80 integer samples 8 OK

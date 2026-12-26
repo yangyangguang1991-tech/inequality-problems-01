@@ -1,0 +1,2 @@
+Padded sampling endpoint 27/250 and both interpolation endpoints OK
+Rank-two endpoint 3/8 for orders at least 200 OK

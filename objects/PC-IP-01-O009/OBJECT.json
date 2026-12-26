@@ -1,0 +1,45 @@
+{
+  "id": "PC-IP-01-O009",
+  "title": "Fractional covering cost",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Signed covering costs",
+      "identifier": "arXiv 2201.08823#page=6",
+      "url": "https://arxiv.org/pdf/2201.08823#page=6"
+    },
+    {
+      "name": "DOI 10.7146",
+      "identifier": "DOI 10.7146/math.scand.a-10456",
+      "url": "https://doi.org/10.7146/math.scand.a-10456"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1212.2544",
+      "url": "https://arxiv.org/abs/1212.2544"
+    },
+    {
+      "name": "Alon Schejter, illumination of complex convex bodies",
+      "identifier": "hexagonmath.org/2611.00007v1",
+      "url": "https://hexagonmath.org/2611.00007v1"
+    },
+    {
+      "name": "Rotem, Schejter and Slomka, the complex illumination problem",
+      "identifier": "DOI 10.1007/s00493-025-00195-7",
+      "url": "https://doi.org/10.1007/s00493-025-00195-7"
+    },
+    {
+      "name": "Alon Schejter, Counterexamples to the complex illumination conjectures",
+      "identifier": "arXiv 2612.09159",
+      "url": "https://arxiv.org/abs/2612.09159"
+    }
+  ],
+  "summary": "When is a vertex or torus measure optimal for bounding a fractional covering cost?",
+  "path": "README.md"
+}

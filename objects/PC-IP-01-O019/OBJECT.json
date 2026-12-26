@@ -1,0 +1,31 @@
+{
+  "id": "PC-IP-01-O019",
+  "title": "Split-vertex transfer matrix",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Statistical mechanics"
+  ],
+  "sources": [
+    {
+      "name": "Watanabe, cyclic covers",
+      "identifier": "arXiv 2612.02542v1#S3.SS1.SSS3",
+      "url": "https://arxiv.org/html/2612.02542v1#S3.SS1.SSS3"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2612.02542v1#S2.SS2",
+      "url": "https://arxiv.org/html/2612.02542v1#S2.SS2"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2612.02542v1#S1.SS4",
+      "url": "https://arxiv.org/html/2612.02542v1#S1.SS4"
+    }
+  ],
+  "summary": "What can the trace formula for a split-vertex Ising cell tell us about the first zero and the other passbands?",
+  "path": "README.md"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P048",
+    "title": "Rational checks and marginal obstructions at rank seven",
+    "file": "P048.js",
+    "sha256": "27e57d3451beb99b686feb8dded0e8c51cd574ee8b443a64f90994fb25425266",
+    "inputs": {},
+    "stdout_sha256": "76a2cc19d0bc0ce5c7bb22a97f54e5ad41c6b6520a220ec7abe5e4330f106985",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E026",
+    "file": "E026.py",
+    "inputs": {},
+    "title": "Compare Pauli and affine-cube evaluations at seven occupied labels. This independent identity check is separate from the 210 rational reductions.",
+    "sha256": "eb77dc02dae6d730517513b86fc29332df1c73d4df745b717c61e216e5c63985",
+    "stdout_sha256": "3a4a46a0277d0c2124fd5388e77a7eb608a434bfee462b4dc42cecfc61834886",
+    "invoke": "script"
+  }
+]

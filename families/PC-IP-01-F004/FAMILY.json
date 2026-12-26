@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F004",
+  "title": "Moment and variational inequalities",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "summary": "Find extrema at fixed moments, support, location or prescribed weights.",
+  "sources": [],
+  "path": "README.md"
+}

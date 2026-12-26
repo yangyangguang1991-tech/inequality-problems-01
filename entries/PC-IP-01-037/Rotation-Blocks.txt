@@ -1,0 +1,2 @@
+All 27 overlap comparisons passed.
+Squared cost of the best repair among the eight assignments: 1910016/222745883

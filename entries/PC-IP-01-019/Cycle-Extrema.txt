@@ -1,0 +1,3 @@
+Strict five-edge selections: 66
+Connected two-type lifts: 11519 single cycles: 66
+Spin sum versus transfer recurrence: 16 cases

@@ -1,0 +1,2 @@
+Normalized face laws 84 including zero coordinates and vertices
+Binomial face-size weights checked through dimension 7

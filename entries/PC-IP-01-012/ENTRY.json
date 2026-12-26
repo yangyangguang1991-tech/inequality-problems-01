@@ -1,0 +1,41 @@
+{
+  "id": "PC-IP-01-012",
+  "title": "Which data minimize and maximize a power-mean ratio at fixed weights and range?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Cargo and Shisha",
+      "identifier": "nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf"
+    }
+  ],
+  "summary": "For the minimum, assign the two smallest weights to opposite endpoints in both possible orders. All remaining arguments take a common value. The maximum reduces to endpoint assignments.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Worked example"
+  ],
+  "object_ids": [
+    "PC-IP-01-O012"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A012"
+  ]
+}

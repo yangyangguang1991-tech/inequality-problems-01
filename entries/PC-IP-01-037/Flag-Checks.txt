@@ -1,0 +1,5 @@
+Dimension 2 patterns 2 tuples 1 mobile terms 0
+Dimension 4 patterns 5 tuples 81 mobile terms 8
+Dimension 8 patterns 26 tuples 2401 mobile terms 648
+Dimension 16 patterns 677 tuples 50625 mobile terms 19208
+Block counts, parity reversals and rotation coefficients verified.

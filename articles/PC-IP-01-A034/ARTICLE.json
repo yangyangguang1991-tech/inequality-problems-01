@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-A034",
+  "title": "Dyadic spectral steps and stability",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Sierant, Section 4",
+      "identifier": "arXiv 2609.13106v2#S4",
+      "url": "https://arxiv.org/html/2609.13106v2#S4"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "At order two we classify all maximizing states through rank eight and in a rank-nine neighborhood up to local Clifford operations. For fixed majority overlap with a stabilizer vector we determine the Shannon minimum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O034"
+  ],
+  "family_ids": [
+    "PC-IP-01-F012"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-034",
+      "result": "Partial result",
+      "location": "Article and Section 263 and the linked proof index",
+      "note": "Uniform exponents require the rank and entropy-order hypotheses in the proof. Bernstein coefficients are checked in the local polynomial normalization."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-034/article.pdf",
+  "tex": "entries/PC-IP-01-034/article.tex"
+}

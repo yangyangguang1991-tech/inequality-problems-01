@@ -1,0 +1,2 @@
+Joint comparisons and mixed residual norms: 256 exact checks
+Dimension four, fixed leading labels: optimal cases 64566 of 331776

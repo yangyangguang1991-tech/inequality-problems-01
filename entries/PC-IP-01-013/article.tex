@@ -1,0 +1,65 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A013}
+\hypersetup{pdftitle={A Nesbitt sum at fixed total variation}}
+\begin{document}
+\front{RESEARCH ARTICLE}{A Nesbitt sum at fixed total variation}
+\paperheading{Question}
+What is the least excess of the normalized Nesbitt sum at a given distance from the uniform vector?\par
+\paperheading{Result and approach}
+Set $u=1/n$, $B=1-u$, and let $t$ be total variation from the uniform probability vector. For $0<t<B$ choose the feasible integer $k$ nearest to $n/2+t/B$, subject to $1\le k<n$, $n-k\ge nt$ and $Bk>t$. The minimum excess is\par
+\formula{\min_y\left(\sum_i\frac{y_i}{1-y_i}-\frac n{n-1}\right)
+ =\frac{nt^2}{B(Bk-t)(B(n-k)+t)} .}
+Strict convexity allows averaging separately above the mean and on the remaining coordinates. The resulting entries are $u+t/k$ and $u-t/(n-k)$. The denominator is a concave quadratic in $k$, giving the nearest-integer rule including ties. The uniform law gives zero excess. A vertex gives a divergent sum.\par
+\paperheading{Scope and attribution}
+The feasibility restrictions and possible ties between adjacent integers matter. The singular vertex is interpreted separately.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://files.ele-math.com/articles/jmi-05-02.pdf}{files.ele-math.com}\par}
+
+\clearpage
+\paperheading{7. A Nesbitt sum at fixed total variation}
+\subhead{The exact deficit at fixed distance}
+For a probability vector $y$ of length $n\ge2$ set $u=1/n$, $B=1-u$ and $t=\tfrac12\sum_i |y_i-u|$. For $0<t<B$ the least possible value of $\sum_i y_i/(1-y_i)-n/(n-1)$ is\par
+\formula{\frac{n t^2}{B(Bk-t)(B(n-k)+t)} .}
+Choose a nearest integer to $n/2+t/B$ among those satisfying $1\le k\le n-1$, $n-k\ge nt$ and $Bk>t$. Both feasible choices in a tie give equality.\par
+\textbf{Proof.} Let $k$ count the entries greater than $u$. Their sum is $ku+t$ and the remaining sum is $(n-k)u-t$. By strict convexity of $x/(1-x)$, both groups must be constant at equality. The two values are $u+t/k$ and $u-t/(n-k)$, with feasibility exactly as stated. Substitution gives the displayed fraction. Its denominator is a concave quadratic in $k$ with maximum at the indicated real number. When $t=0$ the gap vanishes. At $t=B$ the vector is a point mass and the sum diverges. Compare \textit{the earlier Nesbitt bound}.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

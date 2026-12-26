@@ -1,0 +1,30 @@
+{
+  "id": "PC-IP-01-O004",
+  "title": "Alternative discrete weight",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Štampach and Waclawek, Section 5",
+      "identifier": "arXiv 2605.25238v1#S5",
+      "url": "https://arxiv.org/html/2605.25238v1#S5"
+    },
+    {
+      "name": "TrureTuring, alternative-weight counterexample",
+      "identifier": "www.trureturing.org / ",
+      "url": "https://www.trureturing.org/research/stampach-waclawek-2026-birman-weight-expansion/"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2605.25238v1#S2.D1",
+      "url": "https://arxiv.org/html/2605.25238v1#S2.D1"
+    }
+  ],
+  "summary": "For which orders, exponents and lattice sites is the alternative weight positive or larger than the classical weight?",
+  "path": "README.md"
+}

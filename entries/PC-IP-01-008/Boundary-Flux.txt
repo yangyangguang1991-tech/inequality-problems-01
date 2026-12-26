@@ -1,0 +1,3 @@
+Beta integrals: 6
+First-order cancellation at 51 rational parameters.
+Reciprocal-product remainders: 5040

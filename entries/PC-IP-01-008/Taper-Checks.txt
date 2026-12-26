@@ -1,0 +1,2 @@
+Taper, dyadic rounding and normalized variance checks passed.
+Binomial reweighting and both directions of switching passed.

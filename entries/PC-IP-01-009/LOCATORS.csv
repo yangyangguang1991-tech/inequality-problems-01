@@ -1,0 +1,41 @@
+locator,section,kind,heading,path,formula_count,role
+S046-00,46,Introduction,"Products, joins and pyramids",proof.md#s046-00,6,Main
+S046-01,46,Theorem,Theorem 33 (Exact constants of simplex direct sums),proof.md#s046-01,20,Main
+S046-02,46,Theorem,Theorem 34 (Affine joins),proof.md#s046-02,7,Main
+S046-03,46,Note,Proof,proof.md#s046-03,30,Main
+S046-04,46,Argument,"One factor is an ellipsoid, and the other factor is arbitrary",proof.md#s046-04,14,Main
+S047-01,47,Theorem,Theorem 35 · Integral versus fractional covering costs,proof.md#s047-01,30,Main
+S047-02,47,Argument,General upper bound for fractions,proof.md#s047-02,19,Main
+S048-01,48,Theorem,Theorem 36 · The covering cost of a hypersimplex,proof.md#s048-01,12,Main
+S048-02,48,Argument,Unified lower bound,proof.md#s048-02,19,Main
+S048-03,48,Argument,Near-optimal coverage,proof.md#s048-03,36,Main
+S048-04,48,Note,Why finite coverage cannot be equalized,proof.md#s048-04,19,Main
+S048-05,48,Note,The lower bound of the strict intermediate range also has gaps,proof.md#s048-05,18,Main
+S049-01,49,Theorem,Theorem 37 · Hanner polytopes and convex bodies defined by graphs,proof.md#s049-01,9,Main
+S049-02,49,Argument,Graph bodies and their covering functionals,proof.md#s049-02,27,Main
+S053-01,53,Argument,Graph bodies and illumination,proof.md#s053-01,0,Main
+S053-02,53,Argument,Problem statements and prior work,proof.md#s053-02,0,Main
+S053-03,53,Argument,The comparison class,proof.md#s053-03,0,Main
+S053-04,53,Argument,Limits of the argument,proof.md#s053-04,2,Main
+S055-01,55,Theorem,Theorem 42 · Ordinary and fractional costs for the Birkhoff polytope,proof.md#s055-01,7,Main
+S055-02,55,Argument,Edges and coordinates,proof.md#s055-02,28,Main
+S055-03,55,Argument,Fractional cost,proof.md#s055-03,14,Main
+S055-04,55,Argument,The gap in ordinary coverage,proof.md#s055-04,25,Main
+S055-05,55,Argument,Fixed relative gap,proof.md#s055-05,10,Main
+S055-06,55,Argument,Characterization of fractional optimal measures,proof.md#s055-06,39,Main
+S056-01,56,Theorem,Theorem 43 · Fractional cost for complex graph bodies,proof.md#s056-01,40,Main
+S062-01,62,Theorem,Theorem 47 · Products of smooth centrally symmetric disks,proof.md#s062-01,7,Main
+S062-02,62,Note,Measure on the planar boundary,proof.md#s062-02,32,Main
+S062-03,62,Argument,Integrate over a coordinate circle,proof.md#s062-03,12,Main
+S062-04,62,Argument,Remove one illuminating direction,proof.md#s062-04,9,Main
+S063-01,63,Theorem,Theorem 48 · Complex graph bodies and sums of two planar factors,proof.md#s063-01,10,Main
+S063-02,63,Argument,Lower bound,proof.md#s063-02,14,Main
+S063-03,63,Argument,Upper bound,proof.md#s063-03,10,Main
+S063-04,63,Argument,Exactly solvable elements of the second family,proof.md#s063-04,32,Main
+S040-01,40,Theorem,Theorem 29 (Simplex case of Fejes Tóth conjecture),proof.md#s040-01,7,Supporting
+S040-02,40,Lemma,Lemma · Sign lemma,proof.md#s040-02,13,Supporting
+S040-03,40,Argument,Loss of scale on a facet,proof.md#s040-03,28,Supporting
+S040-04,40,Argument,The contrapositive gives a strict margin,proof.md#s040-04,13,Supporting
+S040-05,40,Argument,Choosing a segment for each remaining copy,proof.md#s040-05,35,Supporting
+S040-06,40,Conclusion,Optimality and Countable Extensions,proof.md#s040-06,25,Supporting
+S040-07,40,Corollary,Corollary · Prisms with either sign of homothety,proof.md#s040-07,23,Supporting

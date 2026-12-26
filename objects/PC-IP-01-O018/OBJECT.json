@@ -1,0 +1,45 @@
+{
+  "id": "PC-IP-01-O018",
+  "title": "Independent-sum extremal function",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "sources": [
+    {
+      "name": "Bellec and Fritz",
+      "identifier": "arXiv 2412.15179",
+      "url": "https://arxiv.org/abs/2412.15179"
+    },
+    {
+      "name": "Zaytsev and Bellec",
+      "identifier": "arXiv 2611.29223",
+      "url": "https://arxiv.org/abs/2611.29223"
+    },
+    {
+      "name": "Zaytsev and Bellec, flag algebras and i.i.d. inequalities",
+      "identifier": "arXiv 2611.29223v1#S7",
+      "url": "https://arxiv.org/html/2611.29223v1#S7"
+    },
+    {
+      "name": "Peiwei Wu and Qian Peng, the endpoint constant",
+      "identifier": "hexagonmath.org/2611.01339v1",
+      "url": "https://hexagonmath.org/2611.01339v1"
+    },
+    {
+      "name": "Douglas A. Lind, entropies of topological Markov shifts",
+      "identifier": "DOI 10.1017/S0143385700002443",
+      "url": "https://doi.org/10.1017/S0143385700002443"
+    },
+    {
+      "name": "Blanc and van Santen, Theorem 3.2.4 on weak Perron numbers",
+      "identifier": "algebra.dmi.unibas.ch/blanc/articles/dyndegafftriang.pdf#page=19",
+      "url": "https://algebra.dmi.unibas.ch/blanc/articles/dyndegafftriang.pdf#page=19"
+    }
+  ],
+  "summary": "How does the maximum probability that a scaled observation exceeds the sum of independent copies depend on support and scale?",
+  "path": "README.md"
+}

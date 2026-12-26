@@ -1,0 +1,46 @@
+{
+  "id": "PC-IP-01-015",
+  "title": "Which perturbations preserve negative definiteness for signed groups at fixed locations?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Peter Graham, Section 3",
+      "identifier": "hexagonmath.org/pdf/2612.00247v1#page=4",
+      "url": "https://hexagonmath.org/pdf/2612.00247v1#page=4"
+    },
+    {
+      "name": "hexagonmath.org",
+      "identifier": "hexagonmath.org/2612.00247v1",
+      "url": "https://hexagonmath.org/2612.00247v1"
+    }
+  ],
+  "summary": "A one-dimensional Dirichlet quotient determines the best universal coefficient at a fixed multiplicity cap and the optimal perturbation size.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A015"
+  ]
+}

@@ -1,0 +1,7 @@
+Skew labels with nullity one: 120
+Squared area: 4998
+Exchange interval in units of 1/10^12: -4895129684 -4895115818
+First moment, second moment and the correction
+Lower endpoint in units of 1/10^12: -4895122745
+Lower endpoint in units of 1/10^12: 144655442389
+Lower endpoint in units of 1/10^12: 43323358052

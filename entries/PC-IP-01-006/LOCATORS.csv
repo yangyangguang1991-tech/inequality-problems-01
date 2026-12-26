@@ -1,0 +1,80 @@
+locator,section,kind,heading,path,formula_count,role
+S022-01,22,Theorem,Theorem 16 · Covering a cross-polytope and the second conjecture of Joós,proof.md#s022-01,8,Main
+S022-02,22,Argument,Why this copy count is critical,proof.md#s022-02,16,Main
+S022-03,22,Argument,The sign graph is not three-colorable,proof.md#s022-03,19,Main
+S022-04,22,Argument,The right endpoint of the plateau,proof.md#s022-04,14,Main
+S028-01,28,Theorem,Theorem 21 · The third conjecture of Joós in all dimensions,proof.md#s028-01,9,Main
+S028-02,28,Argument,Convert geometry into coloring,proof.md#s028-02,24,Main
+S028-03,28,Argument,"Meanwhile, keep both sets of colors",proof.md#s028-03,60,Main
+S028-04,28,Argument,Key three-dimensional tests,proof.md#s028-04,17,Main
+S028-05,28,Argument,Apply local inspection to any dimension,proof.md#s028-05,31,Main
+S029-01,29,Argument,Direct Proof of Five Dimensions,proof.md#s029-01,6,Main
+S029-02,29,Argument,Points to be covered,proof.md#s029-02,13,Main
+S029-03,29,Argument,Capacity of a single copy,proof.md#s029-03,25,Main
+S029-04,29,Note,Independent Graph Theory Certificate,proof.md#s029-04,1,Main
+S029-05,29,Note,Why the five-dimensional certificate cannot be directly promoted,proof.md#s029-05,1,Main
+S032-01,32,Argument,The finite witness itself reaches the optimal value,proof.md#s032-01,4,Main
+S032-02,32,Argument,Two additional lower bound paths,proof.md#s032-02,24,Main
+S032-03,32,Argument,Can a single ball cover the marks on one sign facet?,proof.md#s032-03,1,Main
+S032-04,32,Counterexample,Counterexample · A counterexample to off-center rounding in dimension three,proof.md#s032-04,9,Main
+S032-05,32,Note,Consistency of the large exponent range,proof.md#s032-05,18,Main
+S033-00,33,Introduction,References on convergence and covering constants,proof.md#s033-00,4,Main
+S033-01,33,Argument,Scale and cardinality,proof.md#s033-01,0,Main
+S033-02,33,Note,Attribution and scope,proof.md#s033-02,0,Main
+S038-01,38,Theorem,Theorem 28 · One or two additional copies of a cross-polytope,proof.md#s038-01,11,Main
+S038-02,38,Argument,The function of the first extra ball,proof.md#s038-02,23,Main
+S038-03,38,Argument,What can this set of witness points prove?,proof.md#s038-03,12,Main
+S038-04,38,Note,Constraints of isothermal topology,proof.md#s038-04,11,Main
+S038-05,38,Argument,Explicit construction of six additional balls,proof.md#s038-05,15,Main
+S039-01,39,Argument,Discrete Inequalities,proof.md#s039-01,3,Main
+S039-02,39,Argument,Geometric problems,proof.md#s039-02,0,Main
+S039-03,39,Note,Splitting a coordinate,proof.md#s039-03,0,Main
+S039-04,39,Note,Scope of the repair problem,proof.md#s039-04,0,Main
+S039-05,39,Argument,Further covering questions,proof.md#s039-05,0,Main
+S044-00,44,Introduction,A finite reduction for five extra balls,proof.md#s044-00,11,Main
+S044-01,44,Argument,At most four free coordinates,proof.md#s044-01,15,Main
+S044-02,44,Argument,A carrier argument for arrows in a face,proof.md#s044-02,22,Main
+S044-03,44,Argument,Obstructions to extending the carrier,proof.md#s044-03,7,Main
+S030-01,30,Theorem,Theorem 22 · The first lattice point of convergence,proof.md#s030-01,14,Supporting
+S030-02,30,Argument,Convergence radius,proof.md#s030-02,20,Supporting
+S030-03,30,Argument,Outside the first circle,proof.md#s030-03,33,Supporting
+S030-04,30,Argument,Back to the short interval,proof.md#s030-04,38,Supporting
+S030-05,30,Argument,Zero points in the opposite direction,proof.md#s030-05,14,Supporting
+S030-06,30,Argument,"In another circular region, all shifts are taken into account",proof.md#s030-06,36,Supporting
+S030-07,30,Argument,Returning from the kernel to the power series,proof.md#s030-07,32,Supporting
+S009-00,9,Introduction,Integral exponents and lower bounds for the alternative weight,proof.md#s009-00,10,Supporting
+S009-01,9,Theorem,Theorem 5 (Integer Exponent),proof.md#s009-01,7,Supporting
+S009-02,9,Argument,Centered formula,proof.md#s009-02,19,Supporting
+S009-03,9,Argument,Proof in the integer case,proof.md#s009-03,16,Supporting
+S009-04,9,Theorem,Theorem 6 (Optimality and pointwise improvement),proof.md#s009-04,9,Supporting
+S009-05,9,Lemma,Lemma · Comparison Lemma,proof.md#s009-05,12,Supporting
+S009-06,9,Argument,Higher orders,proof.md#s009-06,12,Supporting
+S009-07,9,Argument,Low-order positive measure representations,proof.md#s009-07,25,Supporting
+S009-08,9,Note,A fourth-moment certificate,proof.md#s009-08,20,Supporting
+S009-09,9,Argument,The tail of all parameters,proof.md#s009-09,8,Supporting
+S010-01,10,Theorem,Theorem 7 · An obstruction on the negative real axis,proof.md#s010-01,10,Supporting
+S010-02,10,Argument,"Fix the analytic bud, and do not take negative numbers as fractional powers",proof.md#s010-02,33,Supporting
+S010-03,10,Note,Boundary comparison,proof.md#s010-03,33,Supporting
+S010-04,10,Theorem,Theorem 8 (There is a failure interval for any even-order polynomial),proof.md#s010-04,45,Supporting
+S023-01,23,Theorem,Theorem 17 · Failure at large even orders below exponent two,proof.md#s023-01,8,Supporting
+S023-02,23,Argument,Locatable zero point,proof.md#s023-02,16,Supporting
+S023-03,23,Argument,Precise integration,proof.md#s023-03,15,Supporting
+S023-04,23,Argument,Unified estimation of the middle and tail segments,proof.md#s023-04,30,Supporting
+S023-05,23,Argument,Existence and uniqueness of roots,proof.md#s023-05,23,Supporting
+S023-06,23,Argument,Two asymptotic and critical positions,proof.md#s023-06,27,Supporting
+S023-07,23,Argument,From root to expansion,proof.md#s023-07,20,Supporting
+S001-00,1,Introduction,An expansion for the optimal discrete weight,proof.md#s001-00,9,Supporting
+S001-01,1,Theorem,Theorem 1 · An expansion for the optimal discrete weight,proof.md#s001-01,8,Supporting
+S018-01,18,Theorem,Theorem 12 · Two exact thresholds at order two,proof.md#s018-01,8,Supporting
+S018-02,18,Argument,Allowing sign changes,proof.md#s018-02,38,Supporting
+S018-03,18,Argument,Two secants,proof.md#s018-03,33,Supporting
+S018-04,18,Argument,Infinite tail,proof.md#s018-04,13,Supporting
+S018-05,18,Note,The continuous parameter certificate for the first hundred items,proof.md#s018-05,12,Supporting
+S018-06,18,Argument,The third order will also lose positivity,proof.md#s018-06,10,Supporting
+S012-00,12,Introduction,Exact checks for the alternative Birman weight,proof.md#s012-00,6,Supporting
+S012-01,12,Argument,Scope of the argument,proof.md#s012-01,5,Supporting
+S014-01,14,Theorem,Theorem 10 · Real exponents for the alternative Rellich weight,proof.md#s014-01,16,Supporting
+S014-02,14,Argument,Double secant integral,proof.md#s014-02,42,Supporting
+S014-03,14,Argument,Back to the original weights,proof.md#s014-03,10,Supporting
+S014-04,14,Argument,Cross 2 from the left side,proof.md#s014-04,39,Supporting
+S014-05,14,Argument,The tail of the coefficients,proof.md#s014-05,12,Supporting

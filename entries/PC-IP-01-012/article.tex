@@ -1,0 +1,68 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A012}
+\hypersetup{pdftitle={Power-mean ratios with prescribed weights}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Power-mean ratios with prescribed weights}
+\paperheading{Question}
+Which data minimize and maximize a power-mean ratio at fixed weights and range?\par
+\paperheading{Result and approach}
+Fix positive weights summing to one, and require both endpoints of $[1,h]$ to occur, with $h>1$. For $r>s$ let $P_t$ denote the weighted power mean, with the geometric mean at zero. For each ordering $p,q$ of the two smallest weights, put those weights at $1,h$ and set every remaining argument to\par
+\formula{c=\left(\frac{p+qh^r}{p+qh^s}\right)^{1/(r-s)}.}
+The smaller of the two ratios $P_r/P_s$ is the minimum. For the maximum it suffices to use endpoints and enumerate the attainable nonempty proper subset sums of the weights. Varying a single free coordinate gives a derivative with at most one sign change from negative to positive. Varying an endpoint weight then gives the ordering rule.\par
+\paperheading{Scope and attribution}
+The weights are fixed individually. A continuous optimization over the total endpoint weight would give a different discrete problem.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf}{Cargo and Shisha}\par}
+
+\clearpage
+\paperheading{7. Power-mean ratios with prescribed weights}
+\subhead{Extremal power-mean ratios at fixed weights}
+Let $n\ge2$, $w_i>0$, $\sum w_i=1$ and impose $\min x_i=1$, $\max x_i=h>1$. Write $S_t=\sum w_i x_i^t$, $P_t=S_t^{1/t}$, with $P_0=\exp(\sum w_i\log x_i)$. Fix real $r>s$.\par
+For the minimum of $P_r/P_s$ take the two smallest weights at the two endpoints, testing both assignments. If the endpoint weights are $p,q$ in order, all remaining coordinates equal\par
+\formula{c=\left(\frac{p+qh^r}{p+qh^s}\right)^{1/(r-s)} .}
+Take the smaller resulting ratio. Every minimizing assignment, including ties and permutations of equal weights, is obtained this way. For the maximum use endpoints only. Maximize $M_r(T)/M_s(T)$ over nonempty proper subsets $J$, with $T=\sum_{i\in J}w_i$, $M_t(T)=(1+T(h^t-1))^{1/t}$ and $M_0(T)=h^T$. The indices in $J$ take value $h$.\par
+\textbf{Proof.} Fix one coordinate at each endpoint. For a free coordinate $z=x_i$ the derivative of $\log(P_r/P_s)$ has the sign of $z^{r-s} S_s^{(-i)}-S_r^{(-i)}$, where the superscript deletes that coordinate. The derivative is negative at one, positive at $h$ and changes sign once. Thus every maximum has only endpoint coordinates. At a minimum every free coordinate is interior and equals $(S_r/S_s)^{1/(r-s)}$. Cancellation of the common interior contribution gives the stated formula for $c$. If $n=2$, there are no free coordinates and only the two assignments need comparison.\par
+To compare endpoint masses move weight from the interior value to one or the other endpoint, keeping the other endpoint mass fixed and reoptimizing $c$. The partial derivatives of the minimized log ratio are $V(1),V(h)$ where\par
+\formula{V(z)=\frac{z^r-c^r}{rS_r}-\frac{z^s-c^s}{sS_s}.}
+Use the logarithmic limit at exponent zero. The implicit derivative through $c$ vanishes by stationarity. Since $V(c)=0$ and $V'(z)=z^{s-1}(z^{r-s}-c^{r-s})/S_r$, $V$ decreases up to $c$ and increases thereafter. In particular both endpoint values of $V$ are strictly positive. Replacing either endpoint mass by a smaller unused weight therefore lowers the optimum. This proves the assertion. See \textit{Cargo and Shisha} for background.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

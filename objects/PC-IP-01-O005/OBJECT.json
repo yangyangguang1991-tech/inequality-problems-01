@@ -1,0 +1,30 @@
+{
+  "id": "PC-IP-01-O005",
+  "title": "Retained cube corners",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Aiger, Har-Peled and Žužić",
+      "identifier": "arXiv 2611.32334v3",
+      "url": "https://arxiv.org/abs/2611.32334v3"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2611.32334v3#S4",
+      "url": "https://arxiv.org/html/2611.32334v3#S4"
+    },
+    {
+      "name": "msp.org",
+      "identifier": "msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf",
+      "url": "https://msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf"
+    }
+  ],
+  "summary": "Which retained vertices of a cube force six or seven smaller positive homothets to cover a body?",
+  "path": "README.md"
+}

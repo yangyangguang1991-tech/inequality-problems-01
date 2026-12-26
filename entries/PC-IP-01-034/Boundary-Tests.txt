@@ -1,0 +1,6 @@
+005 facet cuts and coordinate bounds 3528
+006 prescribed reversed sets 66
+008 periodic coefficient identities 25
+019 recovery under matched cosine errors 2422
+027,029,030,032,034,039 entropy and phase samples 2112
+028,031,035,036,038 compression triangle vertices 360

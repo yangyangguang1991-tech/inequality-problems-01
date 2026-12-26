@@ -1,0 +1,20 @@
+{
+  "id": "PC-IP-01-O002",
+  "title": "Rescaled quadratic coefficient",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Optimal discrete Hardy–Rellich–Birman inequalities, Remark 6",
+      "identifier": "arXiv 2405.07742v1#S1",
+      "url": "https://arxiv.org/html/2405.07742v1#S1"
+    }
+  ],
+  "summary": "What denominator clears the quadratic coefficients in Remark 6 of the earlier expansion problem?",
+  "path": "README.md"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-A029",
+  "title": "Real orders and the limits of universal sorting",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "A comparison at integer orders uses the largest rank in a pair of initial intervals to improve the count of binary translations. The comparison applies to unrestricted local unitaries. It does not imply exact optimality.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O029"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-029",
+      "result": "Partial result",
+      "location": "Article and Section 154 and the linked proof index",
+      "note": "The base of the logarithm, moment normalization and whether copies share an optimizer matter. No universal assertion for nonintegral orders follows."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-029/article.pdf",
+  "tex": "entries/PC-IP-01-029/article.tex"
+}

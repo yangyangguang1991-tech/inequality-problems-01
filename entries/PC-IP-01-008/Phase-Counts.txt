@@ -1,0 +1,2 @@
+Sample sizes 2048 threshold pairs 2098176
+Both sides verified using integer arithmetic.

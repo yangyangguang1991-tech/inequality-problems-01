@@ -1,0 +1,47 @@
+{
+  "id": "PC-IP-01-O023",
+  "title": "Two measurements on a ququart",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Left to Solve, two-input ququart advantage",
+      "identifier": "lefttosolve.com/physics/p/two-input-perfect-ququart-advantage",
+      "url": "https://lefttosolve.com/physics/p/two-input-perfect-ququart-advantage"
+    },
+    {
+      "name": "Cruzeiro, two measurement settings",
+      "identifier": "arXiv 2608.05092v2#S4.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S4.SS3"
+    },
+    {
+      "name": "Cruzeiro, finite communication games",
+      "identifier": "arXiv 2608.05092",
+      "url": "https://arxiv.org/abs/2608.05092"
+    },
+    {
+      "name": "Yi Yu, negative ququart result as cited by Peng",
+      "identifier": "DOI 10.5281/zenodo.25110949",
+      "url": "https://doi.org/10.5281/zenodo.25110949"
+    },
+    {
+      "name": "Liuning Peng, Lean 4 formalization report, aiXiv 2612.04335",
+      "identifier": "aixiv.online/abs/2612.04335",
+      "url": "https://aixiv.online/abs/2612.04335"
+    },
+    {
+      "name": "Liuning Peng, ququart formalization preprint",
+      "identifier": "DOI 10.5281/zenodo.25140599",
+      "url": "https://doi.org/10.5281/zenodo.25140599"
+    }
+  ],
+  "summary": "Can two arbitrary measurements on a ququart beat four classical messages in a perfect communication game?",
+  "path": "README.md"
+}

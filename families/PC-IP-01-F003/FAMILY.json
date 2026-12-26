@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F003",
+  "title": "Signed and fractional covering costs",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "summary": "Minimize the total absolute scale under restrictions on signs and multiplicity.",
+  "sources": [],
+  "path": "README.md"
+}

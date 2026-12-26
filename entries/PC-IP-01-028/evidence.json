@@ -1,0 +1,38 @@
+[
+  {
+    "id": "P054",
+    "title": "Fifteen rank regimes across scales",
+    "file": "P054.js",
+    "sha256": "1ace4c42ffdb8cd577faeb48db87149a98c78fcd8b54ff520a5c08e44115e1f0",
+    "inputs": {},
+    "stdout_sha256": "1256281633c876e1a16439ad75dceb0096f2f908dc0607c1dcf882770ae2715a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P055",
+    "title": "Pairings and planes on a single scale",
+    "file": "P055.js",
+    "sha256": "a92fc1164b71e262d4e767330970bdc61b8ad8ef3f72c1ab83b6b96a27a356cf",
+    "inputs": {},
+    "stdout_sha256": "24ef90d3f3a3ab5217547492196f39d3832823047af3712cab3080065fc3f939",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P056",
+    "title": "An alternative ordering of bits and planes",
+    "file": "P056.js",
+    "sha256": "b47514a5c3800269de9cdefe9ca115d372c259978004a0898350654bebb1e293",
+    "inputs": {},
+    "stdout_sha256": "e6b264d8ec6b955d1375c9ce65f2f18c3b91c06d64974a01e2bf3519dd7927d8",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E028",
+    "file": "E028.py",
+    "inputs": {},
+    "title": "Test the mixed-list Cauchy bound directly on signed vector pairs. The eighth-root norm proof uses the inequality on arbitrary complex vectors.",
+    "sha256": "7c8bebea5f03c8e15cef9ce5c83467b18c57fc1bdd780d951bcef7b6f382e6fa",
+    "stdout_sha256": "fb4e58356f73cf3de4961de051cc18f06fccb51bd9d326131a4e3c655c0cd3df",
+    "invoke": "script"
+  }
+]

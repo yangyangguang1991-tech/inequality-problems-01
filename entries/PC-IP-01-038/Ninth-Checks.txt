@@ -1,0 +1,4 @@
+Gap constants verified
+Pointwise four-block checks 26244
+Coordinate nine-sets by internal planes and three-spaces [((9, 0), 4480), ((10, 0), 6720), ((14, 1), 240)]
+Signed coefficient identities 3780

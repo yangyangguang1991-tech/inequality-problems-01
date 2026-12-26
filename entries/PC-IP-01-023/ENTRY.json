@@ -1,0 +1,69 @@
+{
+  "id": "PC-IP-01-023",
+  "title": "Can two arbitrary measurements on a ququart beat four classical messages in a perfect communication game?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Left to Solve, two-input ququart advantage",
+      "identifier": "lefttosolve.com/physics/p/two-input-perfect-ququart-advantage",
+      "url": "https://lefttosolve.com/physics/p/two-input-perfect-ququart-advantage"
+    },
+    {
+      "name": "Cruzeiro, two measurement settings",
+      "identifier": "arXiv 2608.05092v2#S4.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S4.SS3"
+    },
+    {
+      "name": "Cruzeiro, finite communication games",
+      "identifier": "arXiv 2608.05092",
+      "url": "https://arxiv.org/abs/2608.05092"
+    },
+    {
+      "name": "Yi Yu, The minimum dimension of a perfect prepare-and-measure separation with two receiver inputs is five",
+      "identifier": "DOI 10.5281/zenodo.25110949",
+      "url": "https://doi.org/10.5281/zenodo.25110949"
+    },
+    {
+      "name": "Liuning Peng, Lean 4 formalization report, aiXiv 2612.04335",
+      "identifier": "aixiv.online/abs/2612.04335",
+      "url": "https://aixiv.online/abs/2612.04335"
+    },
+    {
+      "name": "Liuning Peng, ququart formalization preprint",
+      "identifier": "DOI 10.5281/zenodo.25140599",
+      "url": "https://doi.org/10.5281/zenodo.25140599"
+    }
+  ],
+  "summary": "Yi Yu is credited with the negative answer for general measurements. Liuning Peng reports a Lean 4 formalization. Assuming the frame theorem, an error below an absolute constant divided by the outcome count already implies perfect classical feasibility.",
+  "status": "Resolved in cited work",
+  "verification": [
+    "External result",
+    "Conditional derivation",
+    "Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O023"
+  ],
+  "family_ids": [
+    "PC-IP-01-F009"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A023"
+  ]
+}

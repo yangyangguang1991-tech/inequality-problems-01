@@ -1,0 +1,39 @@
+{
+  "id": "PC-IP-01-A012",
+  "title": "Power-mean ratios with prescribed weights",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Cargo and Shisha",
+      "identifier": "nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf"
+    }
+  ],
+  "summary": "For the minimum, assign the two smallest weights to opposite endpoints in both possible orders. All remaining arguments take a common value. The maximum reduces to endpoint assignments.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O012"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-012",
+      "result": "Proof proposed",
+      "location": "Section 7 and the linked proof index",
+      "note": "The weights are fixed individually. A continuous optimization over the total endpoint weight would give a different discrete problem."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-012/article.pdf",
+  "tex": "entries/PC-IP-01-012/article.tex"
+}

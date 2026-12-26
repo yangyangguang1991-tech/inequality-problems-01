@@ -1,0 +1,11 @@
+locator,section,kind,heading,path,formula_count,role
+S104-01,104,Theorem,Theorem 84 · Stable facets of a uniform simplex in dimension nine,proof.md#s104-01,3,Main
+S104-02,104,Argument,Center of mass and pure simplex,proof.md#s104-02,23,Main
+S104-03,104,Argument,Projection Criterion,proof.md#s104-03,9,Main
+S104-04,104,Argument,The published results yield a negative answer,proof.md#s104-04,3,Main
+S105-01,105,Theorem,Theorem 85 · An exhaustive set of 719 integer certificates,proof.md#s105-01,14,Main
+S105-02,105,Argument,A theorem of alternatives for fixed weights and a fixed tree,proof.md#s105-02,12,Main
+S106-01,106,Theorem,Theorem 86 · An integer seed in dimension ten,proof.md#s106-01,22,Main
+S107-01,107,Theorem,Theorem 87 · A rational bracket and a weighted construction,proof.md#s107-01,7,Main
+S107-02,107,Argument,Exclusion of the entire mass range,proof.md#s107-02,22,Main
+S107-03,107,Example,Nine-dimensional weight distribution example,proof.md#s107-03,12,Main

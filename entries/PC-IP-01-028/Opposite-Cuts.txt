@@ -1,0 +1,15 @@
+Seven gap comparisons: 467/1587 33889/42849 8824 353103872/250047 1868/14283 142894609/174900625 168164089/204004089
+Dimension 1 derangements 0 sign tests 0
+Complex wedge checks 1 21
+Dimension 3 derangements 2 sign tests 16
+Complex wedge checks 3 21
+Dimension 5 derangements 44 sign tests 1408
+Complex wedge checks 5 21
+Dimension 7 derangements 1854 sign tests 237312
+Complex wedge checks 7 21
+Pair mass 0 3 two deficits 0 2
+Pair mass 1 27/16 two deficits 175/32 57/32
+Pair mass 2 207/128 two deficits 379/64 103/64
+Pair mass 3 13/8 two deficits 375/64 105/64
+Pair mass 4 101/64 two deficits 23/4 31/16
+Pair mass 5 87/64 two deficits 317/64 231/64

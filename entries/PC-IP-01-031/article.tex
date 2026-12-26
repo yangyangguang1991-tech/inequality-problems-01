@@ -1,0 +1,827 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A031}
+\hypersetup{pdftitle={Repeated Schmidt amplitudes and equality cases}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Repeated Schmidt amplitudes and equality cases}
+\paperheading{Question}
+How much multiplicity suffices for the sorted state to optimize the rank-eight fourth moment?\par
+\paperheading{Result and approach}
+Number the eight amplitudes from one in decreasing order. In addition to the case of five equal entries, the spectral conditions include a constant run in positions 1 through 4, 3 through 6 or 5 through 8. The remaining amplitudes may be distinct.\par
+Boundary spectra can be reduced to higher multiplicities. In the interior the proof separates the four exceptional labels into configurations and checks their coefficient inequalities by rational duality. The polynomial certificates rely on the ordering inequalities imposed before the reduction. The moment error between two eligible multiplicity patterns has a quadratic estimate. Repeated-amplitude spectra can serve as anchors for a local real-order interpolation bound when their order-specific errors are known.\par
+\paperheading{Scope and attribution}
+The location of a repeated block in the sorted list is essential. A fourfold value at an arbitrary location with no other restriction is a different claim.\par
+\paperheading{A norm for integral moments}
+For integral $k\ge2$ on a qubit register of dimension $d$, put\par
+\formula{N_k(x)=\left(d^{-1}\sum_P|\langle x,Px\rangle|^{2k}\right)^{1/(4k)} .}
+The sum ranges over Hermitian Pauli strings. This defines a norm on vectors, with $N_k(x)\le\|x\|_2$. For a proof put $R_x=(xx^*)^{\otimes k}$ and let $T$ be the uniform average of conjugation by $P^{\otimes k}$. It is a Hilbert--Schmidt orthogonal projection, since phases cancel and the conjugations form a finite group action. Therefore\par
+\formula{d^{-1}\sum_P|\langle x,Py\rangle|^{2k}
+=d\,\langle T R_x,T R_y\rangle_{\rm HS}
+\le N_k(x)^{2k}N_k(y)^{2k}.}
+Expand the expectations for $x+y$ and apply the triangle inequality for the normalized list norm of order $2k$. The diagonal terms contribute $N_k(x)^2$ and $N_k(y)^2$, while each mixed term contributes at most $N_k(x)N_k(y)$. Taking square roots proves the triangle inequality. The identity Pauli gives definiteness. Homogeneity is immediate. The Euclidean bound follows from Pauli orthogonality and $|\langle x,Px\rangle|\le\|x\|_2^2$.\par
+For fixed local dimensions let $G_k(u)$ maximize this norm over bipartite vectors with Schmidt amplitudes $|u_i|$. Equivalently take the supremum over fixed pairs of orthonormal frames of $N_k(\sum_i u_i e_i\otimes f_i)$. Hence $G_k$ is a permutation-invariant, sign-invariant norm and is bounded by the Euclidean norm. All these arguments permit unnormalized vectors.\par
+\subhead{Testing a nearly repeated block}
+At order two, fix any contiguous block of a sorted unit spectrum $u$ and replace all its amplitudes by their arithmetic mean, giving $v$. This does not reverse the order. If $v$ satisfies a proved multiplicity pattern in this paper after normalization, write $C_2(v)$ for the norm of its unnormalized sorted state. Then\par
+\formula{G_2(u)\le C_2(v)+\sqrt{\sum_{i\ \mathrm{in\ block}}(u_i-\bar u)^2}.}
+Indeed the normalized comparison passes to $v$ by homogeneity. Apply the triangle inequality to $v+(u-v)$. The arithmetic mean minimizes the Euclidean residual for this fixed block, by the sum-of-squares identity. Taking the minimum of the bounds for every eligible block is valid. A candidate counterexample exceeding the sorted eighth-root moment by $\epsilon$ must have residual at least $\epsilon/2$ for each such block, by applying the same norm inequality on fixed sorted labels. The eligibility check includes the position and all auxiliary hypotheses of the multiplicity theorem.\par
+\paperheading{A quadratic estimate from several known spectra}
+Let $k\ge2$ be an integer, $p=4k$, and take ordered amplitude lists $u_j$ in common registers, with weights $t_j\ge0$ summing to one. Put $w=\sum_j t_ju_j$ and $R=\max_j\|u_j\|_2$. Write $C_k(v)=N_k(\phi_v)$ for the sorted computational state with amplitudes $v$. If each endpoint satisfies $G_k(u_j)=C_k(u_j)$, then\par
+\formula{0\le G_k(w)^p-C_k(w)^p
+\le \sum_j t_j C_k(u_j)^p-C_k(w)^p
+\le \binom p2 R^{p-2}\sum_j t_j\|u_j-w\|_2^2 .}
+The first estimate uses convexity of the power of a norm. For the last one work on the common sorted frame. In a second directional derivative of $C_k(v)^p$ in direction $h$, two of the $p$ vector positions in the product of $2k$ Pauli matrix elements are replaced by $h$. Each of the $p(p-1)$ terms has absolute value at most $\|v\|_2^{p-2}\|h\|_2^2$. Indeed apply Hölder with exponent $2k$ and use\par
+\formula{d^{-1}\sum_P|\langle x,Py\rangle|^{2k}
+\le\|x\|_2^{2k}\|y\|_2^{2k}}
+by orthogonality at the second power and the trivial maximum for the other factors. Integrate twice along each segment from $w$ to $u_j$. The first derivatives cancel after weighting. The vanishing list is allowed by homogeneity. For a unit target, divide the moment difference by $C_k(w)^{p-1}$ to obtain a valid, possibly weaker, norm difference bound.\par
+For example suppose a single amplitude $z$ lies between two adjacent levels $a>b$, and moving it to either endpoint gives a proved multiplicity pattern in the same registers. The two interpolation weights are $(z-b)/(a-b)$ and $(a-z)/(a-b)$. The variance sum is exactly $(a-z)(z-b)$. Thus at order two the fourth-moment excess is at most $28R^6(a-z)(z-b)$. Both endpoint patterns must meet their position restrictions.\par
+\paperheading{Quadratic interpolation for arbitrary real orders}
+Fix real $s=2\alpha>2$. For a unit list $v$ of sorted nonnegative amplitudes in common registers let $\mathcal E(v)$ denote the maximum of $F_\alpha$ over the Schmidt frames minus the sorted computational moment, with $F_\alpha=d^{-1}\sum_P|\langle P\rangle|^s$ in total dimension $d$. This is a moment difference, without taking a root. Take finitely many unit sorted lists $u_j$ with known upper bounds $E_j$ for $\mathcal E(u_j)$. Suppose $v$ is the normalization of $\sum_j t_j u_j$, with nonnegative weights summing to one. Set\par
+\formula{\omega=\sqrt{2s},\qquad \theta_j=\arccos(v\cdot u_j),\qquad
+d_j=t_j\frac{\omega\sin\theta_j}{\sin(\omega\theta_j)}}
+with $d_j=t_j$ at zero angle. If every angle is less than $\pi/(2\omega)$, then\par
+\formula{\mathcal E(v)\le
+\frac{\sum_j d_j\{E_j+s(1-\cos(\omega\theta_j))\}}
+{\sum_j d_j\cos(\omega\theta_j)} .}
+For exact anchors the small-angle coefficient is $s^2$ times the weighted mean squared angle, to leading order. For example at order two the coefficient is sixteen. This estimate requires no restriction on register sizes beyond those for the anchor bounds themselves.\par
+\textbf{Proof.} Fix an arbitrary competing pair of frames at $v$ and transport it along the great circle from $v$ to each anchor. Do the same in the computational frames. In either case write $\psi$ for the state, $\xi$ for its unit tangent and $a,b$ for the expectations of a Hermitian Pauli on these two vectors. With $E=d^{-1}\sum_P$, orthogonality of the Pauli basis and $\langle\psi,\xi\rangle=0$ give\par
+\formula{Ea^2=Eb^2=1,\qquad Eab=0,\qquad E(a')^2=2,\qquad a''=2b-2a .}
+The derivative identity at power two follows by taking the squared Hilbert-Schmidt norm of $|\xi\rangle\langle\psi|+|\psi\rangle\langle\xi|$. For $F=E|a|^s$,\par
+\formula{F''+2sF=s(s-1)E|a|^{s-2}(a')^2+2s E(a|a|^{s-2}b).}
+The absolute value of the last average is at most $\sqrt{E|a|^{2s-2}-F^2}\le\sqrt{F-F^2}\le1/2$, by subtracting $Fa$ inside the pairing with $b$. Thus $-s\le F''+2sF\le 2s^2-s$. Differentiation is valid at zero since $s>2$.\par
+Write $f$ for the moment of the competitor minus that of the computational frame on the arc. We have $f''+\omega^2 f\ge-2s^2$. Integration against $\sin(\omega(\theta_j-t))/\omega$ from zero to $\theta_j$ gives\par
+\formula{E_j\ge f(\theta_j)\ge f(0)\cos(\omega\theta_j)
++f'(0)\sin(\omega\theta_j)/\omega-s(1-\cos(\omega\theta_j)).}
+The kernel is nonnegative. Multiply by $d_j$ and sum. The initial derivatives cancel because they are values of the same differential on tangents whose weighted sum with coefficients $t_j\sin\theta_j$ is $\sum_j t_j(u_j-v\cos\theta_j)=0$. A zero angle contributes no derivative. Divide by the positive denominator and maximize over the fixed frames. Expanding the elementary functions yields the stated local coefficient.\par
+At order two the proved runs of repeated amplitudes supply exact anchors. The target may have all amplitudes distinct, provided the positive combination and angle conditions hold. The estimate gives an error bound at that target.\par
+\paperheading{Interpolation without an angular cutoff}
+Use the same fixed frames, sorted amplitudes, moment exponent $s>2$, anchors $u_j$ and positive mixture as above. A bound valid for every such mixture is\par
+\formula{\mathcal E(v)\le
+\frac{\sum_j w_j(E_j+s(s-1+\sqrt2)\theta_j^2)}
+{\sum_j w_j},\qquad
+w_j=t_j\frac{\sin\theta_j}{\theta_j}.}
+Use continuous values at zero and omit weights $t_j=0$. All angles are below $\pi/2$ since nonnegative sorted unit lists share a positive first coordinate. The bound is applicable even when some anchors are outside the preceding short-arc range.\par
+More generally choose $0<\nu\le\sqrt{2s}$ with $\nu\theta_j<\pi$ for every active anchor. Put\par
+\formula{C_\nu=2s(s-1)+2\sqrt{s^2+(s-\nu^2/2)^2},\qquad
+w_j=t_j\nu\sin\theta_j/\sin(\nu\theta_j).}
+If $\sum_j w_j\cos(\nu\theta_j)>0$, then\par
+\formula{\mathcal E(v)\le
+\frac{\sum_j w_j[E_j+C_\nu(1-\cos(\nu\theta_j))/\nu^2]}
+{\sum_j w_j\cos(\nu\theta_j)} .}
+Individual cosines may be negative.\par
+\textbf{Proof.} In the preceding second-derivative computation keep $\sqrt{F(1-F)}$ in place of its upper bound $1/2$. Write $h=2s-\nu^2$. The terms in $F''+\nu^2 F$ other than the nonnegative derivative-square term lie between $-hF\pm2s\sqrt{F(1-F)}$. Their full range is contained in\par
+\formula{[-h/2-\sqrt{s^2+h^2/4},-h/2+\sqrt{s^2+h^2/4}]}
+by the unit circle identity $(2F-1)^2+4F(1-F)=1$. The remaining term ranges from zero to $2s(s-1)$. Thus the difference of the two moments satisfies $f''+\nu^2 f\ge-C_\nu$. The same positive integration kernel and cancellation of the initial derivatives prove the formula. Only the final weighted sum of cosines must be positive. Sending $\nu$ to zero proves the unrestricted estimate.\par
+For a fixed finite list of available anchors the best bound of either displayed form at a fixed frequency can be sought on mixtures with at most $\dim\operatorname{span}\{u_j\}$ active terms. Indeed write $v=\sum_j c_j u_j$ with $c_j\ge0$ by absorbing the normalization. The feasible set is compact by positivity of $v\cdot u_j$. Both numerator and denominator are linear in $c$. The numerators are nonnegative because the sorted frame itself is a competitor. In any convex decomposition into extreme points, removing summands with nonpositive denominator can only improve the ratio. Among the rest some extreme point is at least as good. Its active columns are independent, since a linear dependence would permit a small variation in both directions.\par
+\paperheading{A one-sided estimate using odd Pauli powers}
+There is another way to use the anchor data, retaining the exact values of the computational moment. Write $B(u)$ for that moment at the sorted unit amplitude list $u$. For $s>2$ choose a positive integer $k$ and define\par
+\formula{\rho=\max_{0\le x\le1}|x^{(s-2)/2}-x^k|.}
+For $s$ even choose $k=(s-2)/2$, giving $\rho=0$. Otherwise one may minimize over the two nearest positive integers bracketing $(s-2)/2$, or use $k=1$ if this exponent is below one. For distinct positive exponents $p<q$ the maximum difference on the unit interval is $(1-p/q)(p/q)^{p/(q-p)}$ by differentiation.\par
+Use the preceding weights $w_j=t_j\nu\sin\theta_j/\sin(\nu\theta_j)$ and hypotheses on angles and denominator for $0<\nu\le\sqrt{2s}$. Then\par
+\formula{\begin{aligned}
+\mathcal E(v)&\le
+\frac{\sum_j w_j[B(u_j)+E_j+
+C(1-\cos(\nu\theta_j))/\nu^2]}
+{\sum_j w_j\cos(\nu\theta_j)}-B(v),\\
+C&=2s-\nu^2+s\rho .
+\end{aligned}}
+At $\nu=0$ take the continuous limit, with the quotient of trigonometric functions in the numerator replaced by $\theta_j^2/2$. This case has no angle restriction for sorted nonnegative lists. In particular at order two and $\nu=\sqrt8$ the additive term inside the numerator vanishes. The proof works with any collection of certified anchors on the same registers.\par
+\textbf{Proof.} For the arc notation above, the normalized Pauli average satisfies\par
+\formula{E(a^{2k+1}b)\ge0 .}
+Indeed for positive semidefinite $X,Y,Z$ in dimension $d$ the matrix\par
+\formula{\frac1d\sum_P\operatorname{tr}(XPYP)\,PZP}
+is positive semidefinite. Its trace against $Q$ is the product of the three input traces against $Q$. To see this, expand $Y$ in Hermitian Paulis, write $PQP$ as $Q$ times the commutation sign, and use orthogonality of these signs as functions of $P$. Distinct columns of signs are orthogonal because some Pauli anticommutes with the nonidentity product of the two labels. Start with the pure state of the vector on the arc, and use two copies of that state as the next inputs $k$ times. The output has coefficients $a^{2k+1}$. Testing on the pure state of the tangent proves the inequality. This is the odd convolution operation in the framework of \href{https://arxiv.org/abs/2306.09292}{Bu, Gu and Jaffe}, written here directly in the Hermitian basis.\par
+The difference $x^{(s-2)/2}-x^k$ has one sign and range of length $\rho$. Subtract the midpoint of this range inside its pairing with $ab$, since $Eab=0$. By $E|ab|\le1$ this gives\par
+\formula{E(a|a|^{s-2}b)\ge-\rho/2.}
+Dropping the nonnegative square term therefore gives $F''+\nu^2F\ge-C$ since $F\le1$. Apply the positive sine kernel to the competing moment alone, and cancel its initial derivatives with the same mixture. At each endpoint its moment is at most $B(u_j)+E_j$. Divide by the positive denominator and subtract the exact $B(v)$. The argument controls the unrestricted excess without requiring that a single frame be optimal along any arc.\par
+There is also a bound depending only on the anchor errors. At $\nu=\sqrt{2s}$ use $F''+2sF\le 2s(s-1)+s$ on the computational arc and the preceding lower bound on the competitor. Thus in the error-only numerator at this frequency the coefficient $2s^2$ can be replaced by $2s^2-s+s\rho$. At order two this reduces the leading local coefficient from sixteen to fourteen.\par
+
+\paperheading{A sharper curvature bound at order two}
+At $s=4$ the preceding error-only interpolation bound at frequency $\sqrt8$ holds with $28/\sqrt3$ in place of $28$ in the numerator, multiplying $(1-\cos(\sqrt8\,\theta_j))/8$. In particular its leading local coefficient is at most $14/\sqrt3$. There is also an estimate without angle restrictions. With $w_j=t_j\sin(\theta_j)/\theta_j$,\par
+\formula{\mathcal E(v)\le
+\frac{\sum_j w_j[E_j+(4+14/\sqrt3)\theta_j^2]}
+{\sum_j w_j}.}
+\textbf{Proof.} Along a unit-speed great circle write $u$ for the current vector, $v_1$ for its unit tangent, and for each Hermitian Pauli $P$ set\par
+\formula{a=\langle u,Pu\rangle,\quad b=\langle v_1,Pv_1\rangle,\quad
+c=\langle u,Pv_1\rangle,\quad t=\operatorname{Re}c .}
+Write $E$ for summation over all Pauli labels divided by the Hilbert space dimension. Orthogonality gives $Ea^2=Eb^2=1$, $Eab=0$ and $Et^2=1/2$, the last by expanding the Hermitian part of the matrix $v_1u^*$. Put\par
+\formula{F=Ea^4,\qquad S=E(a^2t^2),\qquad R=E(a^3b).}
+The threefold convolution identity just proved, with three copies of $uu^*$ tested against $v_1v_1^*$, gives $R=E(a^2|c|^2)\ge S$. By Bessel's inequality on the orthonormal pair, $1-a^2\ge |c|^2$. Subtract the projection onto $a$ in the coefficient space to obtain\par
+\formula{\begin{aligned}
+R^2&=(E[(a^3-Fa)b])^2\le Ea^6-F^2,\\
+F-Ea^6&\ge E(a^4t^2)\ge 2S^2 .
+\end{aligned}}
+The second line uses Cauchy-Schwarz with weight $t^2$. Thus $R^2+2S^2\le F(1-F)\le1/4$. Since $a'=2t$ and $a''=2(b-a)$,\par
+\formula{0\le F''+8F=48S+8R\le28/\sqrt3 .}
+Indeed $6S+R\le7(2S+R)/3$ by $R\ge S$, and $2S+R\le\sqrt{3(2S^2+R^2)}$. This argument applies to both frames at each point of their respective arcs.\par
+The difference of competitor and sorted moments therefore satisfies $f''+8f\ge-28/\sqrt3$ and $f''\ge-8-28/\sqrt3$ since $f\le1$. Integrate the first inequality with the sine kernel under the same angle and denominator hypotheses. Integrate the second with the linear kernel on arbitrary arcs. Cancellation of the weighted initial derivatives gives the stated bounds. The argument estimates the gap between tested spectra and does not imply that the gap vanishes there.\par
+
+\paperheading{The sharp bound for a single fourth-moment arc}
+In the preceding interpolation the constant $28/\sqrt3$ can be replaced by $14$. The leading quadratic coefficient consequently drops to $7$. For arbitrary angles the coefficient $4+14/\sqrt3$ can be replaced by $11$. The underlying inequality\par
+\formula{0\le F''+8F\le14}
+has both constants sharp on single arcs. This sharpness statement does not require that two prescribed Schmidt frames attain the opposite extremes on the same arc.\par
+\textbf{Proof.} Keep $a,b,c,t,S,R,E$ from the preceding argument. Write $w=|c|^2$. We claim the pointwise inequality\par
+\formula{a^2(1-ab)+2t^2\ \ge\ 6a^2t^2+a^2 w .}
+After multiplying the Pauli by a sign take $0\le a\le1$. Compression to the span of the vector and its tangent gives a Hermitian contraction. Hence $0\le w\le1-a^2$ and $w\le(1-a)(1-b)$ by positivity of identity minus that compression. At $a=1$ the assertion follows immediately. Otherwise the worst allowed upper bound on $b$ is $1-w/(1-a)$. Substitute this value into the left side. The resulting difference is affine on the triangle $0\le t^2\le w\le1-a^2$. At the three vertices $(w,t^2)=(0,0),(1-a^2,0),(1-a^2,1-a^2)$ it equals, respectively,\par
+\formula{a^2(1-a),\qquad 2a^4,\qquad 2(1-2a^2)^2 .}
+All are nonnegative.\par
+Summation uses $Ea^2=1$, $Et^2=1/2$ and the convolution identity $E(a^3b)=E(a^2w)=R$. It yields $6S+2R\le2$. Since $R\ge S$, we have $6S+R\le7/4$. Multiplication by eight proves the upper bound. For the real single-qubit arc $(\cos\theta,\sin\theta)$ the moment is $1-\sin^2(4\theta)/4$. At $\theta=0$ the expression $F''+8F$ vanishes and at $\theta=\pi/8$ it equals fourteen. This also verifies the normalization of the frequency.\par
+For the difference of two arcs the upper bound for one and the lower bound for the other give $f''+8f\ge-14$. The same sine-kernel argument applies with the original positivity hypotheses. On arbitrary arcs $f\le1$ gives $f''\ge-22$, leading to the coefficient eleven by two integrations. These inequalities apply to every permissible anchor family in this study.\par
+
+\paperheading{Curvature at higher orders}
+Let $F_s=E|a|^s$ on a unit-speed arc, $s\ge4$. Define\par
+\formula{h_s=\max_{0\le x\le1}x^{(s-4)/2}(1-x),\qquad
+m_s=\min(1/4,h_s)}
+using $h_4=1$. Take any integer $k\ge1$ and let $\rho_k$ be the maximum on $[0,1]$ of $|x^{(s-2)/2}-x^k|$. Then\par
+\formula{-s\rho_k\le F_s''+2sF_s
+\le U_s=\min\{s^2-s/2+s\rho_1,\ s+4s(s-1)m_s\}.}
+In particular the error-only estimate at frequency $\sqrt{2s}$ may use the coefficient $U_s+s\rho_k$. The unrestricted quadratic coefficient is $(2s+U_s+s\rho_k)/2$. At even $s$ choose $k=(s-2)/2$ so that $\rho_k=0$. The upper bound is then linear in $s$ for large $s$.\par
+\textbf{Proof.} The exact expression is\par
+\formula{4s(s-1)E(|a|^{s-2}t^2)+2sE(|a|^{s-2}ab).}
+The first average is at most $S\le1/4$ by the triangle argument, and at most $h_s Ea^2=h_s$ by $t^2\le1-a^2$. For the second average, subtract the midpoint of the range of $|a|^{s-2}$ before pairing with $ab$. This gives an upper bound $1/2$ since $Eab=0$ and $E|ab|\le1$. The same reasoning compares it with $E(a^{2k+1}b)\ge0$ to within $\rho_k/2$, since the difference of the two powers has constant sign. Taking $k=1$ gives the upper bound $R+\rho_1/2$. Now $6S+2R\le2$ gives\par
+\formula{4s(s-1)S+2sR\le 2s+(4s^2-10s)S\le s^2-s/2 .}
+This proves both bounds. Subtract the two arc estimates and use the same kernel with the stated positivity conditions, or integrate the ordinary second derivative twice using that the difference of moments is at most one. Finally $h_s\le2/(s-2)$ by maximizing the scalar function. The large-order improvement needs no restriction on the ambient register dimensions beyond the hypotheses on the anchors.\par
+
+\paperheading{A factor of two from the compressed Pauli matrix}
+In the higher-order estimate one may replace $m_s$ by\par
+\formula{\widetilde m_s=\min(1/4,h_s/2).}
+In particular one may take the minimum of the preceding upper curvature bound and $s+2s(s-1)h_s$. At $s=6$ the underlying estimate $E(a^4t^2)\le1/8$ is sharp on a single arc.\par
+\textbf{Proof.} Again change the Pauli sign so $0\le a\le1$, set $w=|c|^2$ and use $w\le1-a^2$ and $w\le(1-a)(1-b)$. We claim\par
+\formula{2w\le (1-a^2)(1-ab+w).}
+When $a=1$ this holds since $w=0$. Otherwise substitute the upper bound $b\le1-w/(1-a)$. The right side minus the left is at least\par
+$(1-a)(1-a^2-w)\ge0$. Consequently\par
+\formula{2|a|^{s-2}t^2\le h_s\,a^2(1-ab+w).}
+The average of the factor $a^2(1-ab+w)$ is exactly one by the identity $E(a^3b)=E(a^2w)$ and $Ea^2=1$. This proves the improvement. At angle $\pi/8$ on the real single-qubit arc the two real nonconstant Pauli expectations have squares $1/2$ and their squared tangent matrix elements are $1/2$. The identity and the remaining Pauli contribute zero to the weighted average. Thus $E(a^4t^2)=1/8$, as claimed. This is sharpness of the weighted derivative term only. The same comparison of two arcs and integration apply without changing the angle or denominator conditions.\par
+
+\paperheading{Interpolating adjacent positive moments}
+The lower curvature error can be made of order $1/s$ even at nonintegral orders. Set $q=(s-2)/2$, $k=\lfloor q\rfloor\ge1$ and $\theta=q-k$. Define\par
+\formula{D_s=\max_{0\le x\le1}
+\big((1-\theta)x^k+\theta x^{k+1}-x^q\big).}
+In the lower bound and the resulting two-arc estimates one may replace $\rho_k$ by the smaller of $\rho_k$ and $D_s$, where\par
+\formula{0\le D_s\le\frac{2\theta(1-\theta)}{\exp(2)k^2}.}
+The upper curvature estimate and the requirements on the arc and on its endpoints are unchanged.\par
+\textbf{Proof.} Both neighboring odd mixed moments $E(a^{2k+1}b)$ and $E(a^{2k+3}b)$ are nonnegative by the positive moment argument above. The convexity of $v\mapsto x^v$ puts the interpolation error in $[0,D_s]$. Center it by subtracting $D_s/2$ and use $Eab=0$, $E|ab|\le1$. With $x=a^2$ the mixed term therefore satisfies\par
+\formula{E(|a|^{s-2}ab)\ge-D_s/2 .}
+The nonnegative squared tangent term now gives $F_s''+2sF_s\ge-sD_s$. For $0<x<1$ the scalar second derivative on the interpolation interval is at most $x^k(\log x)^2$, whose maximum occurs at $x=\exp(-2/k)$ and equals $4/(\exp(2)k^2)$. The error of linear interpolation is at most half this bound times $\theta(1-\theta)$, by subtracting a quadratic of that constant second derivative and using concavity. The endpoints follow by continuity.\par
+The explicit bound even gives the leading scale of this particular error. For $0<\theta<1$, evaluate at $x=\exp(-2/k)$. The minimum second derivative on the interpolation interval there is $\exp(-2/k)$ times the maximum just used. The same quadratic comparison from below gives\par
+\formula{\frac{2\theta(1-\theta)}{\exp(2)k^2}\exp(-2/k)\le D_s .}
+This is an estimate of the scalar approximation error. The mixed moments need not attain it.\par
+
+\paperheading{Optimal uniform approximation using all the positive mixed moments}
+In the interpolation argument take $q=k+\theta$, $k\ge1$ an integer and $0<\theta<1$. The constant $D_s$ can be replaced by a strictly smaller number $D_*$. It is optimal for the relaxation that uses only the positive integer moments of a signed measure of total mass zero and total variation at most one.\par
+Set\par
+\formula{L(x)=x^k(1-\theta+\theta x-x^\theta).}
+There is a unique critical point $r$ in $(0,1)$, and $L(r)=D_s$. Indeed the sign of $L'$ is that of\par
+\formula{k(1-\theta)+(k+1)\theta x-(k+\theta)x^\theta .}
+This function is strictly convex, positive at zero and zero at one with positive derivative there. It has precisely one other zero, and is positive beyond one. There is a unique $v\in(0,1)$ satisfying\par
+\formula{(1-\theta)v^\theta+\theta v^{\theta-1}-1=v^qD_s.}
+The left side decreases strictly from infinity to zero and the right side increases. Put $D_*=v^qD_s$, $u=vr$. Then\par
+\formula{\begin{aligned}
+P(x)&=(1-\theta)v^\theta x^k+\theta v^{\theta-1}x^{k+1},\\
+P(x)-x^q&=v^qL(x/v)\in[0,D_*]\qquad(0\le x\le1).
+\end{aligned}}
+The extrema alternate at $0,u,v,1$. Centering the error and using $Eab=0$, $E|ab|\le1$ gives $E(|a|^{s-2}ab)\ge-D_*/2$ and hence $F_s''+2sF_s\ge-sD_*$. At integral $q$ the error is zero.\par
+\textbf{A matching dual measure.} Put\par
+\formula{A=(1-v)/u^k,\qquad B=(1-u)/v^k,\qquad C=v-u.}
+Form the signed measure\par
+\formula{\sigma=A\delta_u-B\delta_v+C\delta_1-(A-B+C)\delta_0 .}
+The coefficient $A-B+C$ is positive by strict convexity of $x^{-k}$ on the three positive nodes. In fact for any real $j>0$ the moment is\par
+\formula{(1-v)u^{j-k}-(1-u)v^{j-k}+(v-u).}
+It is nonnegative for every positive integer $j$, since the power with exponent $j-k$ is then convex or affine. It vanishes at $k$ and $k+1$. The moment at $q$ is negative. Normalize $\sigma$ by $2(A+C)$, its total variation. The normalized measure integrates $P$ to zero and $P-x^q$ to $D_*/2$ by the four extremal values. Thus it attains the lower bound in the relaxation.\par
+Consequently no finite nonnegative linear combination of any positive integer powers, even with an arbitrary constant, approximates $x^q$ on $[0,1]$ with uniform error less than $D_*/2$. The centered polynomial above attains that error. The signed measure used in the curvature estimate is obtained by pushing the weights $ab$ in the normalized sum onto $a^2$. Whether such Pauli weights can realize the scalar dual measure is a separate question.\par
+For a path between two certified multiplicity patterns the substitution is legitimate separately on both arcs. Their mixed signed measures need not have the same support. The endpoint hypotheses for the two patterns must still hold at the order used.\par
+
+\paperheading{A uniform gap between Pauli data and the scalar extremum}
+The four-point measure in the approximation theorem cannot even be approached by the Pauli data as the number of qubits grows. We give a quantitative proof. Fix a nonintegral $q=k+\theta>1$ as in that theorem. Write $c=D_*/2$, let $P$ be its uncentered approximant and let $p_k,p_{k+1}>0$ be the two coefficients. Then there is $\delta_q>0$, independent of the register, such that\par
+\formula{E(|a|^{2q}ab)\ge -c+\delta_q,\qquad
+F_s''+2sF_s\ge -sD_*+2s\delta_q,\quad s=2q+2.}
+The second conclusion uses only nonnegativity of the other term in the curvature identity. This gives a strict improvement at fixed nonintegral exponent. It does not assert that the improved coefficient is optimal.\par
+\subhead{Incompatibility of the two endpoints}
+Use a qubit space of dimension $d$, two orthogonal unit vectors $\psi,\phi$, their real Pauli expectations $a_T,b_T$, and $E=d^{-1}\sum_T$. Put $x_T=a_T^2$. We show that if the weight $E(|ab|\mathbf 1_{x\ge1-\epsilon})$ is at least $m>0$, with $0<\epsilon<1/2$, then\par
+\formula{E(|ab|\mathbf 1_{x\le\epsilon})\le (4/m+2)\sqrt\epsilon .}
+The set $S$ of labels in the first region has at least $md$ elements since $|ab|\le1$. They commute pairwise, because squared expectations of two anticommuting Paulis sum to at most one, as follows by squaring their real linear combinations. Extend their labels to a maximal commuting space over the binary field, by adjoining orthogonal labels until the space equals its symplectic orthogonal. It has $d$ elements. The binary generator signs label a joint orthonormal basis, since the projection onto each sign choice has trace one by expansion in the independent generators.\par
+Sample two basis coordinates independently from the squared moduli of $\psi$. The expected fraction of labels in $S$ where their signs disagree is at most $\epsilon/2$, by the formula $(1-a_T^2)/2$ for each label. Thus there is a reference coordinate such that all but mass at most $2\epsilon$ of the coordinates disagree with it on fewer than a quarter of $S$. These good coordinates are at most $4d/|S|$ in number. Indeed the sign products are the binary characters evaluated at the coordinate difference. The mean character on $S$ exceeds $1/2$ for each good difference, and the sum of its squared values over all differences is $d/|S|$ by character orthogonality.\par
+Truncate $\psi$ to these coordinates and normalize. Its pure projection changes by at most $2\sqrt{\epsilon}$ in Frobenius norm. By Pauli orthogonality this is also the change in the expectation list in the norm $(E|a|^2)^{1/2}$. The truncated list is supported on at most $(4/m)^2d$ labels. Each Pauli acts by a fixed binary displacement in the joint basis, there are $d$ labels per displacement, and a contributing displacement must be a difference of two retained coordinates. On this support the original list restricted to $x\le\epsilon$ has norm at most $(4/m)\sqrt\epsilon$. Off the support use the truncation error. Cauchy-Schwarz with $Eb^2=1$ proves the bound.\par
+\subhead{An explicit choice of the gap}
+Let $(x_i)=(0,u,v,1)$ be the alternating nodes, $(\sigma_i)=(-1,1,-1,1)$ the signs, and $w_i>0$ the absolute masses of the normalized dual measure. Write $B$ for the matrix with columns\par
+\formula{(1,\sigma_i,\sigma_i x_i^k,\sigma_i x_i^{k+1})^\top .}
+It is invertible. After multiplying columns by their signs, its last three rows span the evaluations of $1,x^k,x^{k+1}$. A nonzero linear combination has at most two distinct zeros by Rolle's theorem. Thus they are independent and their span cannot contain the alternating first row. Put $L=\|B^{-1}\|_\infty$ in the maximum row-sum norm and $m=\min(w_0,w_3)/2$, using indices from zero.\par
+Choose $\epsilon$ as above so that the four closed $\epsilon$-neighborhoods in the unit interval are disjoint,\par
+\formula{L(k+1)\epsilon<m/2,\qquad (4/m+2)\sqrt\epsilon<m .}
+Put $g=P-x^q-c$. Define $\gamma$ as the minimum of $c-\sigma g(x)$ over $x\in[0,1]$, $\sigma=\pm1$ with distance at least $\epsilon$ from every node of sign $\sigma$. It is positive by the exact extremal set. If necessary shrink $\epsilon$ first so this set is nonempty for either sign. Set\par
+\formula{J=c^{-1}+\gamma^{-1}+p_k^{-1}+p_{k+1}^{-1},
+\qquad \delta_q=m/(2LJ).}
+Indeed write $M_j=E(x^jab)$, so that $M_0=0$ and $M_k,M_{k+1}\ge0$. The difference $\Delta=M_q+c$ is exactly\par
+\formula{p_k M_k+p_{k+1}M_{k+1}+c(1-E|ab|)
++E\big[|ab|(c-\operatorname{sign}(ab)g(x))\big].}
+All terms are nonnegative. Assign the weight $|ab|/d$ to a node if the sign agrees and the distance is less than $\epsilon$, obtaining masses $w'_i$. Terms of weight zero are immaterial. The unassigned weight is at most $\Delta/\gamma$. Since $Bw=(1,0,0,0)^\top$, each entry of $B(w'-w)$ has modulus at most $J\Delta+(k+1)\epsilon$ by the derivative bounds for the two integer powers. If $\Delta<\delta_q$, both endpoint masses must therefore exceed $m$. The endpoint estimate makes this impossible. This proves the uniform gap without assuming that individual mixed terms in a grouped comparison have a sign.\par
+\paperheading{An external rank-eight theorem and its scope}
+The \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{rank-eight preprint by Saturnboots} states optimality at order two on arbitrary qubit registers for Schmidt rank at most eight. In its notation $p_i=\mu_i^2$, padding the amplitudes to eight, the optimal fourth moment is\par
+\formula{7\left(\sum_i p_i^2\right)^2-6\sum_i p_i^4+
+168\sum_{I\in\mathcal P}\prod_{i\in I}p_i+
+1344\prod_i\mu_i ,}
+where $\mathcal P$ consists of the fourteen four-subsets of the first eight binary labels with sum zero. This statement includes arbitrary zero padding of the local registers. It subsumes the value comparison for rank eight under additional support or spectral assumptions. It gives neither a general rank-nine theorem nor a comparison at noninteger orders.\par
+The \href{https://openquantumproblems.com/p/E27}{E27 catalogue} distinguishes this AI-written preprint from Kang's two-register result in local dimensions at most eight. The preprint uses Sierant's sector and occupation bounds and Xiao's two-probe method. Its Sections 3 and 4--16 address different inequalities. The determinant correction alone is insufficient because the weighted plane term may have a positive excess. The companion Rank-Eight-Proof.pdf reconstructs the complete value argument and gives a separate proof of the equality orbit. The restricted comparisons retain their own hypotheses.\par
+
+\paperheading{Consequences of the unrestricted rank-eight comparison}
+No repeated entry is required at rank eight. The restricted arguments give alternative proofs on their stated families. For the general statement the determinant correction and the two probes are both needed in the proof presented here.\par
+The accompanying \textit{proof and equality cases} give a self-contained verification of the order-two theorem of \href{https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf}{Saturnboots}. The file Rank-Eight-Proof.pdf also contains the quantitative comparison, the equality argument and a separate rank-nine result. The rank-nine condition uses amplitudes proportional to a unit eight-vector followed by a positive entry at most $10^{-7}$ times the product of its eight coordinates. General rank nine remains open.\par
+
+\paperheading{The two smallest amplitudes at rank nine}
+Sections 15 to 45 of the \textit{companion proof} give a stronger sufficient condition independent of the size of the first seven amplitudes. Let $t$ be the ninth amplitude and $\nu_7$ the eighth, in decreasing order. The ordered state maximizes the order-two moment if $3342t^2\le1907\nu_7^2$. Section 45 proves this uniform bound. The same comparison holds at every last ratio when amplitudes two through eight coincide. There is no gap requirement if each support contains an eight-dimensional stabilizer code. In these cases the maximizing states form one local Clifford orbit up to phase. Arbitrary rank nine is unresolved here.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://openquantumproblems.com/p/E27}{Open Quantum Problems}\par}
+\noindent {\small \href{https://arxiv.org/html/2609.13106v2}{Sierant, nonlocal stabilizer entropy / arXiv 2609.13106v2}\par}
+\noindent {\small \href{https://github.com/heming-xiao/rank-seven-stabilizer-entropy}{Heming Xiao, rank seven}\par}
+\noindent {\small \href{https://github.com/d3741141-arch/e27-stabilizer-entropy}{Daegeon Kang, three qubits per party}\par}
+
+\clearpage
+\paperheading{197. Two high and one low amplitude in rank eight}
+\subhead{Theorem 24.6 (Computer-Assisted)}
+On two registers of at least three qubits each, suppose the eight positive Schmidt amplitudes are proportional to\par
+\formula{(a,b,1,1,1,1,1,c),\qquad a\ge b\ge1\ge c>0.}
+Any of the following conditions provides an upper bound for the second-order ordered computational basis.\par
+\textbullet\ When $b\ge12$ and $c\le1/12$, it holds for all complex local unitaries.\par
+\textbullet\ For all such $a,b,c$, if the frames on the two sides each satisfy $w_{\{x,y\}}\le2$ below, then the second moment is at most its ordered computational-basis value. It suffices that on each side the first two Schmidt vectors span a plane containing a stabilizer vector. The two directions may differ.\par
+The computational basis satisfies the constraint of the second term, hence the maximum purity and minimum entropy within the corresponding range are given by the formula in \textit{Section 133}. The condition of the second term applies only to the competitive state, and it cannot be universally extended to all spectra without further assumptions.\par
+\subhead{Symbols}
+Same as \textit{Section 179}, with $U=\{x,y,r\}$ as the special position and the mask being $1,2,4$. $S$ represents the five other equal-amplitude directions. $I$ denotes the intersection of the quaternary set and $U$, and $Y_I=TP_I T^*$ and \formula{w_I=\operatorname{tr}Y_I,\ d_{IJ}=\operatorname{tr}(Y_IY_J)} represent other values. In \textit{Section 134}, $T=q^{-1/2}\Pi_{\rm F}\Lambda^4V$, $q=4/d_{\rm amb}$, and $d_{\rm amb}$ represent the complemented local dimensions. Each type has $Y_I\preceq I_{\rm op}$. Let $v=\{x,y\}$, $\mathcal N=\{\{x\},\{y\},U\}$, $Y_{\mathcal N}=\sum_{I\in\mathcal N}Y_I$. Divide the product of the four terms by $ab$ to obtain\par
+\formula{z_I=\prod_{j\in I\triangle v}t_j,\qquad
+ (t_1,t_2,t_4)=(1/a,1/b,c).}
+Canceling the common factor leaves exactly (M1) of \textit{Section 179}, namely\par
+\formula{4\sum_{I,J}d_{IJ}z_I z_J+3\sum_I w_I z_I^2
+ \le7\sum_I M_I z_I^2+56z_\varnothing z_U,\quad
+ M_\varnothing=M_U=1,\quad M_I=2\ \text{ for the other six types }. \quad \text{(V13)}}
+\subhead{Joint bounds for binary types}
+Let $w=w_v$, $d_2=d_{vv}$. Compress $T^*T$ into $x\wedge y\wedge\Lambda^2 S$, and identify it as $H$ on $\Lambda^2 S$ based on the remaining two factors. There is \formula{0\preceq H\preceq I,\operatorname{tr}H=w,\operatorname{tr}H^2=d_2.} In any standard orthonormal basis of $S$, place\par
+\formula{\rho=\sum_i a_i H a_i^\dagger,\qquad E=I_S-\rho,\qquad
+ \mathcal U H=\sum_i a_i^\dagger H a_i .}
+$a_i$ is an internal contraction. The triple marginal bound in \textit{Section 134} holds under any basis, hence $\rho\preceq I_S,\ \operatorname{tr}\rho=2w$. By Proposition 9, equation (207) in Sierant Appendix C, \textit{R223}, $\mathcal U H\preceq I_{\Lambda^3 S}$. Specifically, set $A_2=a_y a_x|_{W_{\rm F}}$ on $\{x,y\}^\perp$. $H$ is a compression of $A_2 A_2^\dagger/q$, so $\mathcal U H$ is a compression of $C_2 C_2^\dagger/q$ in this paper. When the basis vector is taken outside $S$, the internal contraction for $\Lambda^3 S$ is zero.\par
+Taking the complement $J:\Lambda^2 S\to\Lambda^3 S$ of the anti-linear Hodge of the five-dimensional $S$ yields\par
+\formula{J^{-1}(\mathcal U H)J=wI-d\Gamma_2(\rho)+H .}
+Here $d\Gamma_2(A)(u\wedge v)=Au\wedge v+u\wedge Av$. It can be verified at $H=|\xi\rangle\langle\xi|$. Write $L_\xi$ as the outer product $\xi$. Then $\mathcal U H=L_\xi L_\xi^\dagger$ acts on ternary forms. After taking the complement, it becomes $L_\xi^\dagger L_\xi$ acting on binary forms. Using the anticommutator relation, the two contractions are moved through the two outer products. The double paired term is $\|\xi\|^2 I$, the single paired term is $-d\Gamma_2(\rho)$, and the unpaired term is $H$. The spectral decomposition gives the general case.\par
+Therefore $H\preceq(3-w)I-d\Gamma_2(E)$. Tested with $H$ and taking the trace, we obtain\par
+\formula{d_2\le w(3-w)-\operatorname{tr}(E\rho).}
+If $w=2+t,\ 0\le t\le1/2$, then $\operatorname{tr}E=1-2t$, hence $\operatorname{tr}(E\rho)\ge2t(1-2t)$. Therefore\par
+\formula{d_2\le2-3t+3t^2\le 2-\tfrac32t.}
+If $w\le2$, then $d_2\le w$. Both cases are given.\par
+\formula{3w+2d_2\le10,\qquad R=4-w-d_2\ge0. \quad \text{(V14)}}
+The same applies to the other two binary types. For different special tags $i,j$, it can also be used\par
+\formula{2w_{\{i\}}+3w_{\{i,j\}}\le10.}
+In $S\cup\{i,j\}$, remove one $S$ direction at a time, and use the upper bound of 2 for six frames containing $i$ each. The multiplicities of the two types of four-element sets are 2 and 3, respectively, yielding this formula.\par
+\paperheading{198. A common missing direction near saturation}
+It is necessary to prove the following two sets of estimates, denoted as $R'=2-d_2$. Unconditionally, use $(L,\Delta)=(32,R)$. When $w\le2$ is known, $(15,R')$ can be used.\par
+\formula{\operatorname{tr}(Y_I Y_{\mathcal N})\le w_I+L\Delta,\qquad
+ \operatorname{tr}(Y_{\mathcal N}^2)\le\operatorname{tr}Y_{\mathcal N}+2L\Delta .
+ \quad \text{(V15)}}
+The three projection bounds containing $x$, $y$, and avoiding $r$ are added together, with each adjacent type appearing twice, thus $Y_{\mathcal N}\preceq(3/2)I$. Also $w_I\le5/2,\operatorname{tr}Y_{\mathcal N}\le5$. Therefore, when $R\ge1/25$ or under condition $R'\ge1/10$, they hold directly respectively.\par
+Take the top two eigenvalues $Y_v$, $\lambda_1,\lambda_2$, and its orthonormal eigenvectors $f_1,f_2$. If the next largest eigenvalue is zero, then $d_2\le1$, as already shown in the above direct case. Set\par
+\formula{s=2-\lambda_1-\lambda_2,\qquad
+ \eta=\sum_{i=1}^2(\lambda_i^{-1}-1)\le s/(1-s)}
+Use the last expression when $s<1$. If $w\le2,\ R'<1/10$, the proof of (M4) in \textit{Section 180} gives $s<0.053,\ \eta<0.056,\ R'\ge2(1-s)s$.\par
+In the unconditional case, let $R<1/25$, and still let $t=w-2$, with a negative sign allowed. If $t\ge0$, the derivation of (V14) gives $R\ge2t-3t^2$, thus $t<0.021$. This uses the fact that the quadratic function has both endpoints at $[0.021,1/2]$ greater than $1/25$. If $t<0$, $d_2\le w$ give $t\ge-R/2$. Since\par
+\formula{d_2\le\lambda_1^2+(w-\lambda_1)\lambda_2\le1+(w-1)\lambda_2,}
+Obtain $s\le2(2t+R)/(1+t)<0.164$. Also $\lambda_i\le1-t$, thus $t\le s/2$. The sum of the eigenvalues at the tail is $s+t$. From now on\par
+\formula{R\ge2s-t-s^2-(s+t)^2\ge1.5s-3.25s^2.}
+First, substitute $s<0.164$ to get $s<0.042$. Then, substitute it again to get $s<0.03$. Thus, $s\le0.75R,\ \eta<0.031$.\par
+\subhead{The second form replaces the third form}
+Put $F_x=q^{-1/2}a_x|_{W_{\rm F}}$ and apply the exchange identity (M3) of \textit{Section 180}. Decompose $F_x f_i/\sqrt{\lambda_i}$ as $y\wedge\alpha_i+u_i$, where the first term is the orthogonal projection onto $y\wedge\Lambda^2 S$. The two-forms $\alpha_i$ are orthonormal and $\sum\|u_i\|^2=\eta$. If $Z_i$ are the skew-symmetric coefficient matrices of $\alpha_i$, then $K=\sum Z_i Z_i^*$ satisfies\par
+\formula{\operatorname{tr}K=4,\qquad K\preceq(1+\eta)I .}
+Since $H$ contains two spectral terms, $\sum_i\lambda_i|\alpha_i\rangle\langle\alpha_i|$ and $\lambda_2 K\preceq\rho\preceq I$, and $1/\lambda_2\le1+\eta$.\par
+For the unit combination $\alpha$ use the integration over the complex sphere following (M5) in \textit{Section 180}. Specifically the squared singular values of $Z$ are $\gamma,\gamma,\beta,\beta,0$ with $\gamma\ge\beta,\ \gamma+\beta=1$. The spherical average satisfies \formula{\mathbb E\operatorname{tr}((Z^*Z)^2)=\operatorname{tr}(K^2)/3,} so $\mathbb E\beta\ge(1-\sqrt{(1+4\eta)/3})/2$. The error combination $u$ has mean squared norm $\eta/2$. We may choose $\beta>0$ with\par
+\formula{\epsilon/\beta\le\eta/(1-\sqrt{(1+4\eta)/3}),\qquad \epsilon=\|u\|^2 .}
+Let $z\in S$ be the unit missing direction of $\alpha$, that is $a_z\alpha=0$. Take the orthogonal unit combination $\alpha'$ and the error $u'$, and let $\rho_0=\|a_z\alpha'\|^2$.\par
+For every unit $h\in S\ominus\mathbb C z$, (M3) gives\par
+\formula{|\langle a_h\alpha,a_z\alpha'\rangle|
+ \le \sqrt{\epsilon}\left(\sqrt{1+\eta}+\sqrt\eta\right).}
+In fact, after replacing the two vectors with $y\wedge\alpha+u,y\wedge\alpha'+u'$, the contraction along $S$ makes the cross term zero, and the error term is at most $\sqrt{\epsilon\eta}$. After the exchange, the first factor contracts along $\bar z$, and its norm is equal to the norm of the first vector before the exchange, which contracts along $z$, at most $\sqrt\epsilon$. The norm of the second factor is at most $\sqrt{1+\eta}$. Take the supremum of $h$. The left side is at least $\sqrt{\beta\rho_0}$. Therefore\par
+\formula{\rho_0\le
+ \frac{(\sqrt{1+\eta}+\sqrt\eta)^2\eta}
+      {1-\sqrt{(1+4\eta)/3}} .}
+The unconditional branch is represented by $\eta<0.031$. The three square roots can be controlled by $1.016,0.177,0.613$ respectively, yielding $\rho_0\le4s$. The conditional branch is estimated using rational numbers in \textit{Section 181}, resulting in $\rho_0\le4.682s$.\par
+\subhead{Convert to the projection boundary}
+Let $H_0=S\ominus\mathbb C z$. Define $m$ as the sum of all four-element sets containing $x,y$ and two additional elements in $H_0$. Only the first two spectral terms remain, which is $m\ge2-s-\rho_0$. In $Y_{\mathcal N}$, the terms that do not contain $z$ are denoted as $E_0$, while the remaining terms contain point boundaries at most up to $I$. Among the four basis vectors in $H_0$, three are selected each time to form a five-element set with $x,y$. The sum of the four five-element sets includes the $x,y$ term twice. Therefore, the total weight consists only of $x$ or only of $y$ without $z,r$, and the maximum value is $4-2m$. Then, by summing the four $\{x,y,h_i\}$ triple marginal bounds, the part containing $x,y,r$ and excluding $z$ is also at most $4-2m$. Thus\par
+\formula{\operatorname{tr}E_0\le4(s+\rho_0)\le L\Delta .}
+It can be obtained by testing with $Y_I\preceq I$ and $Y_{\mathcal N}\preceq(3/2)I$ (V15).\par
+\paperheading{199. Two geometric branches and exact certificates}
+\subhead{A stabilizer direction in the support}
+A orthonormal basis can be chosen in the plane of $x,y$ without changing the trace of $H$ or $w$. If the plane contains a stabilizer direction, take it as $x$. Using Clifford, $x$ can be transformed into a computational label 0 without affecting $m_A$, since $\sum_P P^{\otimes4}$ remains invariant under simultaneous Clifford operations. Now $F_x F_x^\dagger$ is the coordinate projection of $\Lambda^3(x^\perp)$. Select all trios whose XOR is zero. This is directly obtained from the plane expansion in \textit{Section 134}: each linear plane direction passes through the point 0 exactly once. Exactly one such trio appears for every pair of non-zero distinct points.\par
+Let $P_S$ and $P_T$ project onto $S$ and $T=S+\mathbb Cy$ respectively. Since $\Lambda^3 T$ has $y\wedge\Lambda^2 S$ more than $\Lambda^3 S$, there is\par
+\formula{w=\sum_{J:\,|J|=3,\ \oplus J=0}
+       \left(\det P_T[J,J]-\det P_S[J,J]\right). \quad \text{(V16)}}
+For any $k$-dimensional subspace $W$, the probability is distributed according to the squared norm of the volume wedge $\omega_W$ on a $k$-element subset $A$ per unit volume. By Cauchy--Binet, the probability involving the fixed subset $J$ is exactly $\det P_W[J,J]$. Equivalently, it is the square of the norm after contraction with the volume wedge along $J$.\par
+Couple the two samples so that the five-element set is contained in the six-element set. For a family $\mathcal B$ of five-element sets write $\mathcal C$ for its upper shadow. Contracting along $y$ sends $\omega_T$ to $\omega_S$ up to phase. Only coordinates in $\mathcal C$ contribute to the contraction into $\mathcal B$. The contraction has norm at most one, giving $\Pr_S(\mathcal B)\le\Pr_T(\mathcal C)$. The max-flow min-cut theorem on a finite bipartite graph supplies the required coupling. Each draw adds a single point. Each new zero-XOR triple uses a pair of old points, and these pairs are disjoint. Thus (V16) is at most $\lfloor5/2\rfloor=2$. The same argument for any $m$-dimensional $S$ gives $\lfloor m/2\rfloor$. This verifies the stabilizer sufficient condition in Theorem 24.6.\par
+\subhead{Complete specifications of the finite part}
+Use the eight $w_I$ and the 36 upper triangular entries of $d_{IJ}$ as nonnegative variables. Both branches start with the 80 linear inequalities of \textit{Section 167}. Append the three individual bounds and six aggregate two-type bounds of \textit{Section 179}, followed by the three inequalities (V14) and six inequalities $2w_i+3w_{ij}\le10$ from \textit{Section 197}. In the conditional branch add $w_v\le2$. Finally add the nine inequalities (V15). Therefore, there are 107 unconditional branches and 108 conditional branches. The dual check uses only these constraints.\par
+$z_I$ is homogeneousized to degree three, and the unused factors are replaced by the scale coordinate $h$. Using the cone segmentation from \textit{Section 181}, they are classified according to the relative position in $t_4$ among three parameters, and the other two can be interchanged. In the unconditional branch, only $0\le t_j\le h/12$ needs to be covered. For ascending coordinates, use $O=(0,0,0,1)$ and $A_1(12),A_2(12),A_3(12)$, where $A_i(l)$ has the last $i$ parameters equal to 1, and all others are zero. The scale coordinates are vectors of $l$. The conditional branches use all intervals in \textit{Section 181}. Each cone contains $\binom93=84$ sextic monomials, and the verification results are as follows.\par
+{\footnotesize  branches / cone / Coefficient position / Number of certificates / Integer Comparison / Maximum denominator \par}
+{\footnotesize  Unconditional strong separation / 3 / 252 / 196 / 8,820 / 37,888 \par}
+{\footnotesize  $w_v\le2$ / 48 / 4,032 / 2,296 / 103,320 / 145,152 \par}
+Appendix V3 only reuses the certificate when all $z_Iz_J$ coefficient tables are identical. All input coordinates do not exceed 12, the expansion coefficients are at most $48^6$, and multiplying by the fixed integer of the target and summing still remains less than $2^{53}$. For each coefficient of the target $c^T z\le t$, the constraint $Az\le b$. The program verifies each term with any precision integer.\par
+\formula{D_0>0,\quad y\ge0,\quad A^{\mathsf T} y\ge D_0c,\quad b^{\mathsf T}y=D_0t .}
+Here, $z$ denotes a column consisting of 44 non-negative variables. By summing the non-negative weights on each cone, we obtain (V13). Finally, through pairing reduction, two local frames are estimated separately, which proves Theorem 24.6. $\square$\par
+\subhead{Uncovered cases}
+The complement method provides the joint constraints for $d_2$ and $w$, but still allows $2<w\le5/2$. This section neither proves that such a range can be achieved by a quantum frame, nor excludes it. In the general case of two large and one small, a certificate using conditional branches cannot be used, and assumptions are omitted.\par
+\paperheading{201. Five equal amplitudes in rank eight}
+\subhead{Abstract}
+Fix a Schmidt spectrum across two qubit registers with at least five equal entries among its eight positive amplitudes. We determine the minimum order-two stabilizer entropy over all complex local unitaries, characterize the optimizers and prove a stability estimate independent of the number of ancillary qubits. The case requiring special care has two amplitudes above the common value and one below it. The proof shows that in five-dimensional space, the cross term between two and three forms is controlled by the same deficit estimate for three adjacent types, and the comparison is completed using precise rational certificates. The stability part transforms Pauli anti-commutation errors into distances in the exchange algebra. Finally, an example demonstrating fourth-power optimality is provided.\par
+Let $d_A=2^{n_A},d_B=2^{n_B}$, $n_A,n_B\ge3$ be the local Hermitian Pauli representations, respectively, and $\mathcal P_A,\mathcal P_B$ be the tensor product of $I,X,Y,Z$. Define it for the unit vector $\psi$.\par
+\formula{F(\psi)=\frac{1}{d_A d_B}\sum_{P\in\mathcal P_A,Q\in\mathcal P_B}
+ |\langle\psi,(P\otimes Q)\psi\rangle|^4,\qquad M_2(\psi)=-\log_2 F(\psi).}
+Set $\mu_0\ge\cdots\ge\mu_7>0$, $\sum_i\mu_i^2=1$, $t_i=\mu_i^2$, $\lambda=\mu_7$ and $D=\prod_i\mu_i$. Let $C(t)$ denote the sum over the fourteen affine planes of $\mathbb F_2^3$, writing each plane as $A$ and the summand as $\sum_A\prod_{i\in A}t_i$ with binary labels. Define\par
+\formula{\phi_\mu=\sum_{i=0}^7\mu_i|i\rangle_A|i\rangle_B,\qquad
+ F_* =7\left(\sum_i t_i^2\right)^2-6\sum_i t_i^4+168 C(t)+1344D.
+ \quad \text{(W1)}}
+High-order zero filling. Define $\mathcal O_\mu$ as the orbit of $\phi_\mu$ under the local Clifford group on both sides and the global phase. The Clifford unitary maps the Pauli group onto itself under conjugation.\par
+\subhead{Theorem 25.1 (Including computer-assisted parts)}
+If at least five of the $\mu_i$ coincide, every bipartite pure state with positive Schmidt amplitudes $\mu$ satisfies\par
+\textbullet\ $F(\psi)\le F_*=F(\phi_\mu)$. The corresponding minimum entropy equals $-\log_2 F_*$.\par
+\textbullet\ Equality holds if and only if $\psi\in\mathcal O_\mu$.\par
+\textbullet\ Under the Euclidean distance of vectors,\par
+\formula{\operatorname{dist}(\psi,\mathcal O_\mu)
+ \le 2\cdot10^9\,\lambda^{-9}\,[F_*-F(\psi)]^{1/4}.
+ \quad \text{(W2)}}
+The constants and powers of the minimum amplitude are only sufficiently estimated. Even if only three qubits on each side are required, $\lambda\ge1/4$, it is not possible to replace the exponent $1/4$ with a larger exponent while maintaining a unified finite constant.\par
+This solves the optimization and selection problems in the above spectral family of Open Quantum Problems E27 \textit{R230}. The environment can be arbitrarily large or unequal, and five equal values are counted only in the positive amplitude. Studying stronger stability indices for fixed spectra separately is another issue. Below, we first prove the first term and a strengthened form that retains the deficit, and then prove the latter two terms.\par
+\paperheading{202. Decomposition with three exceptions}
+The pure state $\sum_{i,j}Z_{ij}|i,j\rangle$ is represented by the matrix $Z$. The same notation as in $F$ is used for the matrix. Write $Z=U\Lambda V^\dagger$, where $\Lambda=\operatorname{diag}(\mu)$. Each of the two frames $U,V$ has eight columns. The second frame on the physical side is $\bar V$. The pairing matrices are denoted as $U\Lambda U^\dagger$ and $V\Lambda V^\dagger$ respectively. \textit{Section 210} will directly prove that the original value is no greater than the arithmetic mean of these two quantities.\par
+Take either side below. The dimension is $d$, the frame is denoted as $V$, $N=V\Lambda V^\dagger$. Use the pairing decomposition of Sierant's Second Edition Proposition 2 and Appendix B \textit{R222}. Let $q=4/d$ and $\Pi_{\rm F}=d^{-2}\sum_P\Lambda^4(P)$ be the orthogonal projections on the fourth exterior power, $W_{\rm F}$ be its image, and $\Lambda^4$ represent the fourth exterior power functor. Use the normalization in \textit{Section 134}.\par
+\formula{T=q^{-1/2}\Pi_{\rm F}\Lambda^4 V,\qquad M=T^\dagger T,\quad
+ m_A=M_{AA},\quad x_A=\prod_{i\in A}\mu_i .}
+The four-element indicator is taken from eight frame columns. Set $\mathcal I=7(\sum t_i^2)^2-6\sum t_i^4$, then\par
+\formula{F(N)+\mathcal D(N)
+ =\mathcal I+96\sum_{A,B}|M_{AB}|^2 x_Ax_B+72\sum_A m_Ax_A^2 .
+ \quad \text{(W3)}}
+Here $\mathcal D(N)\ge0$, which is zero on the diagonal matrix. \textit{Section 208} uses its specific lower bound. The reference calculation is given in \textit{Section 134}. The strengthened formula we prove is\par
+\formula{F(N)+\mathcal D(N)\le F_* . \quad \text{(W4)}}
+Select five columns of equal amplitude to form a five-dimensional space $S$. The remaining three columns are denoted as $x,y,r$, also labeled as $1,2,4$ and $U_0=\{x,y,r\}$. For now, $I$ represents the intersection of the quaternary set and $U_0$, using bit-level labels or codes. The empty set is 0, and the full set is 7. Let $P_I$ be the projection onto the wedge coordinates of this type.\par
+\formula{Y_I=TP_I T^\dagger,\qquad w_I=\operatorname{tr}Y_I,\qquad d_{IJ}=\operatorname{tr}(Y_IY_J).}
+The type operators do not change with the orthonormalization basis transformation within $S$. According to the point-containing and point-avoiding bounds in \textit{Section 134}, $0\preceq Y_I\preceq I_{\rm op}$. Each type contains $M_0=M_7=1$ computational basis planes, and the remaining $M_I=2$ planes. This is because three distinct labels precisely define one plane, each pair of labels falls into three planes, and the complement operation preserves the planes.\par
+If all exceptions lie on the same side of the common value, the proof in \textit{Section 167} is directly given (W4). If one is large and the other small, \textit{Sections 179}--181 provide (W4). These proofs first retain the right-hand side of (W3) for comparison. The above cases include equal endpoints. The remaining cases of two large and one small are written proportionally.\par
+\formula{(a,b,1,1,1,1,1,c),\qquad a\ge b\ge1\ge c>0 .}
+Take $x,y$ as the two larger directions, and $r$ as the smaller directions. Let $v=\{x,y\}=3$, $s_x=1/a,s_y=1/b,s_r=c$, and $z_I=\prod_{j\in I\triangle v}s_j$ be defined. Dividing $x_A$ by the fourth power of the common amplitude and then by $ab$ yields $z_I$. $D$ divided by the square of the same total factor gives $z_0 z_7$. Thus, (W4) is equivalent to\par
+\formula{4\sum_{I,J}d_{IJ}z_Iz_J+3\sum_I w_I z_I^2
+ \le 7\sum_I M_I z_I^2+56 z_0 z_7 . \quad \text{(W5)}}
+\subhead{Public constraints}
+Below, we use the 80 lines from \textit{Section 167}, the 9 lines from \textit{Section 179}, and the 9 new lines from \textit{Section 197}. To facilitate verification, write out all these linear inequalities. For each $I$, each $j\in U_0$, there is an $\sum_J d_{IJ}\le w_I$ on $J$ with or without $j$. With $p=|I|$ we have\par
+\formula{(4-p)w_I+\sum_{j\notin I}w_{I\cup\{j\}}\le\binom5{3-p},\qquad
+ (1+p)w_I+\sum_{j\in I}w_{I\setminus\{j\}}\le\binom5{5-p},}
+The summation range is within $U_0$. Also, there is $B=0,7$.\par
+\formula{\sum_{j\in U_0}d_{I,B\triangle\{j\}}\le w_I+4(1-d_{BB}).}
+The third group uses marginal bounds, compression to five-dimensional subspaces and exterior products. For different $i,j\in U_0$, abbreviated as $ij=\{i,j\}$.\par
+\formula{w_i\le2,\quad w_i+w_{ij}\le4,\quad
+ 3w_{ij}+2d_{ij,ij}\le10,\quad 2w_i+3w_{ij}\le10.}
+The third item is counted only once for each unordered pair. Items 1, 2, and 4 derive from the six-column bound in Sierant's Appendix C, Proposition 10 \textit{R223}. The third item can also be derived directly in \textit{Section 204}. The following new evidence does not require $w_v\le2$.\par
+\paperheading{203. A rectangular contraction identity in dimension five}
+An ordered orthonormal basis is chosen for the five-dimensional complex Hilbert space $S$. Let $C:\Lambda^3 S\longrightarrow\Lambda^2 S$, define the $10\times10$ matrix $C_0$, and the contraction from $\Lambda^2 S$ to $S$.\par
+\formula{(C_0)_{P,Q}=\epsilon(Q^c,Q)C_{P,Q^c},\qquad
+ (\mathcal L C)_{i,jk}=\sum_p C_{pi,pjk}.}
+Here, $P,Q$ is an increasing binary indicator, and $\epsilon$ represents the sign relative to the oriented basis after concatenation. Non-increasing indicators are extended in alternation. The index $\mathrm F$ in all matrix norms denotes the Frobenius norm. The following identity uses ordinary transposition.\par
+\formula{\|\mathcal L C\|_{\rm F}^2
+ =\|C_0\|_{\rm F}^2-\langle C_0,C_0^{\mathsf T}\rangle_{\rm F}
+ +\sum_j\left|\sum_{P\sqcup Q=S_{\rm ind}\setminus\{j\}}
+               \epsilon(P,Q,j)(C_0)_{P,Q}\right|^2 . \quad \text{(W6)}}
+Here, $S_{\rm ind}$ is a set of five basis indicators, with inner products taken over ordered two-element sets, \formula{\langle A,B\rangle_{\rm F}=\operatorname{tr}A^\dagger B.} The inner product in the middle is a real number.\par
+If $i\notin\{j,k\}$, exactly two $p$ remain. They correspond to a pair of binary sets $P,Q$ at the common point $i$. The two items have opposite signs in the normalization, thus contributing to $|(C_0)_{P,Q}-(C_0)_{Q,P}|^2$. Each unordered pair at a common point appears exactly once. If $i\in\{j,k\}$, write the binary indicators as $ij$, and consider the remaining four points for a fixed $j$. Place $b_P=\epsilon(P,Q,j)(C_0)_{P,Q}$ on the six edges of these four points, and $Q$ are the complementary opposite edges. The corresponding four contractions are exactly the sum of $b_P$ passing through each point, at most with an overall sign change. The inner product of the association sequences of two edges is $2,1,0$ in the cases of same edge, intersection, and complementarity. Therefore, the sum of the four square modules is\par
+\formula{\left|\sum_P b_P\right|^2+
+ \sum_{\{P,Q\}\ \text{ complementary }}|b_P-b_Q|^2 .}
+Swapping both sides does not change the orientation factor. The diagonal terms cancel out in the first two terms on the right side of (W6). This proves the identity. Appendix W1 checks each of the ten thousand matrix elements of this quadratic form individually.\par
+\paperheading{204. Cross terms between adjacent types}
+Abbreviated as $w=w_v,\ d_2=d_{vv}$. We prove\par
+\formula{d_2+d_{v,i}\le w(3-w),\qquad i=1,2 .
+ \quad \text{(W7)}}
+In particular, $d_2+d_{v,i}+w\le4$. This boundary also involves the use of two outer products in the same frame.\par
+Take $i=1$ first. Let $a_u$ be the adjoint of left wedge multiplication by $u$. According to Theorems 17 and 18 in Sierant's Appendix C, and formula (205) \textit{R223}, $F_x=q^{-1/2}a_x|_{W_{\rm F}}$ is an isometry into $\Lambda^3 x^\perp$. Write $A,B$ for the two components of the map in $y\wedge\Lambda^2 S$ and $\Lambda^3 S$, after removing from the first component its leading factor $y$. In the corresponding basis,\par
+\formula{Y_v=A^\dagger A,\quad Y_1=B^\dagger B,\quad
+ H=AA^\dagger,\quad G=BB^\dagger,\quad C=AB^\dagger .}
+Therefore \formula{w=\operatorname{tr}H,\ d_2=\operatorname{tr}H^2,\ d_{v,1}=\|C\|_{\rm F}^2.} Let $\rho=\sum_{j\in S_{\rm ind}}a_j H a_j^\dagger$, $E=I_S-\rho$, $\mathcal U H=\sum_j a_j^\dagger H a_j$.\par
+\subhead{The first type of contraction}
+$F_xF_x^\dagger$ Full contraction on a position equals the identity matrix on $\Lambda^2 x^\perp$. Indeed, the corresponding matrix elements on the two dual forms $\xi,\zeta$ are\par
+\formula{q^{-1}\sum_p\langle e_p\wedge x\wedge\xi,\Pi_{\rm F}
+                      (e_p\wedge x\wedge\zeta)\rangle
+ =\langle\xi,\zeta\rangle ,}
+Obtained from the triple contraction identity in \textit{Section 134}. Compressing the three-form to $\Lambda^3(\mathbb C y+S)$ and then contracting in that space is equivalent to discarding the positive semidefinite contributions in other directions from the matrix elements of the two-form. Hence, the new contraction matrix $K$ satisfies $0\preceq K\preceq I$. In the blocks of $y\wedge S$ and $\Lambda^2 S$, the upper left corner is $\rho$, and the upper right corner is $-\mathcal L C$. The negative sign arises from moving $y$ to the front. By $K^2\preceq K$,\par
+\formula{0\preceq\rho\preceq I,\qquad
+ \|\mathcal L C\|_{\rm F}^2\le\operatorname{tr}(E\rho).
+ \quad \text{(W8)}}
+\subhead{The second type of contraction}
+There is\par
+\formula{G+\mathcal U H\preceq I_{\Lambda^3 S}.
+ \quad \text{(W9)}}
+To clarify the normalization of external input, consider the mapping $\sum_j e_j\otimes f_j\mapsto\sum_j e_j\wedge F_x f_j$ from $x^\perp\otimes W_{\rm F}$ to $\Lambda^4 x^\perp$. Its norm is at most 1. Expanding the squared norm according to the anticommutator relation yields $\sum_j\|f_j\|^2$ minus\par
+We have $\sum_{j,k}\langle a_{e_k}F_x f_j,a_{e_j}F_x f_k\rangle$. By (M3) of \textit{Section 180} the latter is $\|\sum_j a_{\bar e_j}F_{\bar x} f_j\|^2$. This explains the use of equation (205). Compress the output to $y\wedge\Lambda^3 S$. Choosing $y$ as the first input factor gives $B$, choosing $e_j\in S$ gives $-a_j^\dagger A$ and the remaining orthogonal directions give zero. Multiplying the compressed map by its adjoint proves (W9).\par
+Let $J:\Lambda^2 S\to\Lambda^3 S$ be the inverse linear Hodge complement. By the anticommutative identity in \textit{Section 197},\par
+\formula{J^{-1}(\mathcal U H)J=wI-d\Gamma_2(\rho)+H,\qquad
+ d\Gamma_2(R)(u\wedge z)=Ru\wedge z+u\wedge Rz .}
+$H$ can also be written as a sum of rank terms. For each $|\xi\rangle\langle\xi|$, swap the outer multiplication $\xi$ with its adjoint. The double contraction, single contraction, and non-contraction terms are precisely the three terms in the above formula. Let $G^\#=J^{-1}GJ$. From (W9)\par
+\formula{H+G^\#\preceq (3-w)I-d\Gamma_2(E).}
+Tested with $H$, due to \formula{\operatorname{tr}(H d\Gamma_2(E))=\operatorname{tr}(E\rho),} the result is\par
+\formula{d_2+\operatorname{tr}(H G^\#)+\operatorname{tr}(E\rho)\le w(3-w).
+ \quad \text{(W10)}}
+\subhead{Connect the two contractions}
+Let $B_0$ be the matrix obtained by taking $J^{-1}$ for each column of $B$. Then $G^\#=B_0 B_0^\dagger$, $C_0=AB_0^{\mathsf T}$. Expand the cross terms and denote them as $L=A^\dagger B_0$.\par
+\formula{\langle C_0,C_0^{\mathsf T}\rangle_{\rm F}
+ =\sum_{f,g}L_{fg}\overline{L_{gf}}
+ \le\|L\|_{\rm F}^2=\operatorname{tr}(H G^\#).}
+From (W6), (W8), \formula{d_{v,1}\le\operatorname{tr}(E\rho)+\operatorname{tr}(HG^\#).} Substituting into (W10) yields (W7). Swapping $x,y$ gives another term.\par
+The following still uses $t=w-2$, separated from the spectral probability $t_i$. By $\operatorname{tr}E=5-2w=1-2t$, we obtain $t\le1/2$. When $t\ge0$, then $\operatorname{tr}(E\rho)\ge2t(1-2t)$. Therefore\par
+\formula{d_2\le 2-3t+3t^2,\qquad \|Y_v\|_{\rm op}\le1-t .
+ \quad \text{(W11)}}
+The second one comes from the complement of (W9) operator bound. When $t<0$, then $d_2\le w$. Hence, there is $3w+2d_2\le10$ over the whole domain. Let $R=4-w-d_2\ge0$.\par
+\paperheading{205. One deficit for three adjacent types}
+Let $\mathcal N=\{1,2,7\}$, $Y_{\mathcal N}=\sum_{J\in\mathcal N}Y_J$. The following nine linear bounds hold for any frame.\par
+\formula{\operatorname{tr}(Y_IY_{\mathcal N})\le w_I+4R,\qquad
+ \operatorname{tr}(Y_{\mathcal N}^2)\le\operatorname{tr}Y_{\mathcal N}+8R.
+ \quad \text{(W12)}}
+\textit{Section 198} uses coefficients 32 and 64. The new coefficients are derived from the largest eigenvalue of the five-dimensional edge matrix $E$.\par
+By summing the upper bounds on $x$, $y$, and avoiding $r$ across three projections, we obtain $Y_{\mathcal N}\preceq(3/2)I$. Meanwhile, $w_I\le5/2$ and $\operatorname{tr}Y_{\mathcal N}\le5$. When $R\ge5/16$, it can be substituted directly. If $2/5\le t\le1/2$, then $R\ge2t-3t^2\ge1/4$. Also, $w_1,w_2\le2-3t/2$ and $w_7\le1-2t$, thus $\operatorname{tr}Y_{\mathcal N}\le5(1-t)\le3$. Let $Z_+$ be the positive part of the self-adjoint operator, then\par
+\formula{\operatorname{tr}\big(Y_I(Y_{\mathcal N}-I)\big)
+ \le\operatorname{tr}(Y_{\mathcal N}-I)_+
+ \le\tfrac13\operatorname{tr}Y_{\mathcal N}\le1.}
+The excess of the second item is at most $\operatorname{tr}Y_{\mathcal N}/2\le3/2$, which is also sufficient.\par
+There are $R<5/16$ and $t<2/5$ in the remainder. If $t\ge0$, then $t<1/4$, because $2t-3t^2$ is at least $5/16$ on $[1/4,2/5]$. Hence $R\ge t$. If $t<0$, then $R\ge-2t$. Both contain $|t|\le R$. Let $R'=2-d_2=R+t$. We assert\par
+\formula{\lambda_{\max}(E)\ge1-R'.
+ \quad \text{(W13)}}
+If $R=0$, then $t=0$. From (W10), we obtain $\operatorname{tr}(E-E^2)=0$, and $\operatorname{tr}E=1$. The assertion holds. Suppose instead that $R>0$ and all eigenvalues are at most $1-R'$. The sum of their squares is at most $(1-R')^2+(R'-2t)^2$. Indeed, $1-R'$ and $R'-2t=R-t$ are nonnegative and sum to $1-2t$. Sorted and padded with zeros they majorize the eigenvalue list, since their maximum is at least the assumed cap and their first two entries already exhaust the trace. Thus\par
+\formula{2R-2R^2-2t^2\le\operatorname{tr}(E\rho)
+ \le w(3-w)-d_2=R-t^2 .}
+The left bound exceeds the right by $R-2R^2-t^2\ge R-3R^2>0$, a contradiction.\par
+Choose a unit eigenvector $z$ of $E$ for its largest eigenvalue and extend it to an orthonormal basis of $S$. Write $H_0=S\ominus\mathbb C z$. Let $m$ be the sum of all $m_A$ elements that include $x,y$ and the remaining two points are in $H_0$. Due to $m=w-\langle z,\rho z\rangle$, we obtain $2-m\le R$. Within $Y_{\mathcal N}$ write $z$ for the excluded label and denote the part avoiding it by $E_0$. Choose three of the four basis vectors of $H_0$ and combine them with $x,y$ to get a five-element set. The terms containing $x,y$ occur twice in the four bounds. Thus in types 1 and 2 the total weight avoiding $z$ is at most $4-2m$. Summing the basis vectors $h$ in $H_0$ and the triple marginal bound $\{x,y,h\}$, the total weight in type 7 without $z$ is at most $4-2m$. Thus $\operatorname{tr}E_0\le4(2-m)\le4R$. The remaining part consists of a boundary containing points that is at most an identity matrix. Using $Y_I$ and $Y_{\mathcal N}$, we obtain (W12). The second equation can even be expressed using $6R$ here.\par
+\paperheading{206. Linear constraints in three parameter regions}
+On three intervals, take integer endpoints $(m,n)=(0,1),(1,2),(2,4)$, and set $\ell=m/8,\ u=n/8$. Process $-2\le t\le1/8,\ 1/8\le t\le1/4,\ 1/4\le t\le1/2$ separately. Add them to the corresponding intervals.\par
+\formula{\begin{aligned}
+ d_2 &\le 2-3(1-\ell-u)t-3\ell u,\\
+ d_{v,7}&\le(1-\ell)w_7,\\
+ d_2+2d_{v,7}+d_{77}&\le 3-(2-\ell-u)t-\ell u .
+ \end{aligned}\quad \text{(W14)}}
+For $t\ge0$, the first term uses the chord on $[\ell,u]$ with (W11), and the second term directly uses (W11). For $Y_v+Y_7\preceq I$, the trace is at most $w+1-2t=3-t$. Its eigenvalues lie in $[0,1]$. For $0\le t\le1/2$, the vector $(1,1,1-t,0,\ldots)$ weakly majorizes their decreasing rearrangement by the trace bound. Thus the sum of their squares is at most $2+(1-t)^2$. Taking the chord for this convex function proves the last term. For the $t<0$ part of the first interval, $d_2\le2$, $Y_v\preceq I$, and $\operatorname{tr}(Y_v+Y_7)\le w+1\le3$ can be used respectively. The program only uses three rows of (W14), so no additional interval constraints are required.\par
+In each interval, there are 98 lines in \textit{Section 202}, 9 lines in (W12), 2 lines in (W7), and 3 lines in (W14), totaling 112 lines. Denoted as $Az\le b$, $z$ is a non-negative variable column composed of eight $w_I$ s and thirty-six upper triangular $d_{IJ}$ s, and is separated from $z_I$, the subscripted monomial in (W5). The last three lines are multiplied by $64,8,64$ in order, and substituted with $t=w-2$. In the program, (W12) appears before (W7).\par
+To cover the amplitude parameters, replace $z_I$ in (W5) with\par
+\formula{h^{3-|I\triangle v|}\prod_{j\in I\triangle v}s_j,\qquad 0\le s_j\le h.}
+Due to $s_x\le s_y$, three possible orders are sufficient. For each order, the three numbers arranged in order are denoted as $a'\le b'\le c'$. Let\par
+\formula{O=(0,0,0,1),\qquad A_1(l)=(0,0,1,l),\quad A_2(l)=(0,1,1,l),\quad A_3(l)=(1,1,1,l).}
+Finally, restore the first three coordinates to the label order. If $8c'\le h$, use $O,A_1(8),A_2(8),A_3(8)$. The rest take $(l,r)=(8,5),(5,4),(4,3),(3,2),(2,1)$ in sequence, resulting in $rc'\le h\le lc'$. Each segment uses three generating elements.\par
+\formula{A_1(l),\ldots,A_j(l),A_j(r),\ldots,A_3(r),\quad j=1,2,3.}
+Indeed, take the weight $c'-b',b'-a',a'$ and multiply it by $A_i(r)$. Then transfer the mass to the corresponding $A_i(l)$ in sequence, until the final coordinate reaches $h$. At most one weight needs to be split. Thus, three orders each give sixteen cones, totaling forty-eight. Taking $h=1$ returns to the full parameter range of the problem.\par
+\paperheading{207. Certificates for the optimal value}
+In each cone, four non-negative numbers are multiplied by their respective generators and then added together. Each $z_I z_J$ becomes a sixth-degree homogeneous polynomial, with $\binom93=84$ coefficient positions. The comparison of each position in (W5) is written as $c_0^{\mathsf T}z\le t_0$. After providing the integer $D_0>0$ and the non-negative integer vector $y$, only verification is required.\par
+\formula{A^{\mathsf T}y\ge D_0 c_0,\qquad b^{\mathsf T}y\le D_0t_0 .
+ \quad \text{(W15)}}
+According to $z\ge0$, the required comparison is immediately derived. The comparisons in each segment allow for a strict margin on the right-hand side.\par
+{\footnotesize  $t$ Interval / Rows / Coefficient position / Different objectives / Strict certificates on the right side / Maximum denominator \par}
+{\footnotesize  $[-2,1/8]$ / 112 / 4,032 / 2,296 / 0 / 28,180,480 \par}
+{\footnotesize  $[1/8,1/4]$ / 112 / 4,032 / 2,296 / 1,175 / 4,816,896 \par}
+{\footnotesize  $[1/4,1/2]$ / 112 / 4,032 / 2,296 / 1,175 / 20,447,232 \par}
+Appendix W3 provides the generation and substitution programs. Each input coordinate has at most 8 values, so each expansion coefficient is at most $32^6$. The sum of small integers in the target plus up to 64 terms is still less than $2^{53}$. Both the generation multiplier and the final substitution use arbitrary-precision integers. The program only combines positions with identical $z_Iz_J$ coefficients. When using multipliers across intervals, the new matrix and right-hand side must be rechecked (W15). Independent Python verifier generates all comparisons using sets and exponential vectors, and reconstructs the last three rows from the rational tangent line of quadratic functions to verify all certificates. There are 6,888 documents in three intervals. Calculated based on 44 items per document and the right endpoint, there are 309,960 integer comparisons, along with checks for denominators and non-negativity.\par
+Summing up each monomial, covering all intervals and all cones, proves (W5). (W4) is obtained from \textit{Section 202}, and then theorem 25.1, item 1, is derived through paired comparisons. In particular, this step does not assume that any quantum frame satisfies $w_v\le2$. This separate geometric problem can still be further studied. $\square$\par
+\paperheading{208. From anticommutation error to a commuting Pauli algebra}
+These estimates hold at arbitrary rank. Consider a density matrix $C$ of rank at most $r$ on a qubit system of dimension $d$. View the Pauli labels modulo phases as a binary vector space. Write $P\perp_{\rm a}Q$ for anticommutation and define\par
+\formula{p_P=\frac{|\operatorname{tr}(CP)|^2}{d},\quad
+ s(P)=\sum_{Q\perp_{\rm a}P}p_Q,\quad
+ \epsilon=2\sum_P p_P s(P).}
+Here $\sum_Pp_P=\operatorname{tr}C^2=:u\ge1/r$, $p_P\le1/d$. When $C=N^2$, by Theorem 14 in Appendix B of version two of Sierant's preprint, equations (104) and (175) \textit{R254}\par
+\formula{\epsilon=\frac4{d^2}\sum_{\{P,Q\}:\ P\perp_{\rm a}Q}
+        |\operatorname{tr}(CP)\operatorname{tr}(CQ)|^2
+ \le\frac{\Delta_d(C)}d\le\mathcal D(N).
+ \quad \text{(W16)}}
+The intermediate sum counts each unordered pair once.\par
+\subhead{Lemma 25.2}
+Let $L=16r^2$ and $\sqrt\epsilon\le1/(4rL)$. Then there exists $C_0$ with the same spectrum as $C$ and diagonal in a stabilizer basis, satisfying\par
+\formula{\|C-C_0\|_{\rm F}\le2\sqrt{2L}\,\epsilon^{1/4}. \quad \text{(W17)}}
+If $\epsilon=0$, the labels corresponding to all non-zero coefficients commute pairwise, the conclusion holds directly. Let $\epsilon>0$, take $\tau=\sqrt\epsilon/(2L)$, $S=\{P:s(P)\le\tau\}$. Then\par
+\formula{\sum_{P\notin S}p_P\le L\sqrt\epsilon,\qquad |S|\ge d/(2r).}
+In the modular phase group, denote $H=\langle S\rangle$. We do not assume that $H$ is exchanged in the sense of Pauli operators. Due to Pauli orthogonality,\par
+\formula{\|C-PCP\|_{\rm F}^2=4s(P),\qquad
+ \operatorname{tr}(CPCP)=u-2s(P).}
+By the triangle inequality, the product of lengths up to $L$ satisfies $s(P)\le L^2\tau\le1/(8r)$, hence corresponding to $\operatorname{tr}(CPCP)\ge1/(2r)$. On the other hand, all such traces are non-negative, and the sum over all Pauli operators equals $d$, because $\sum_P PCP=dI$. Therefore, the sphere of radius $L$ has at most $2rd$ labels.\par
+If the shortest word length is at least $L$, select a vertex at a distance $0,3,6,\ldots,12r^2$ along this shortest path, and translate each vertex by $S$. The copies are disjoint and still lie within the radius $L$. They contain at least $(4r^2+1)d/(2r)>2rd$ items, which is a contradiction. Therefore, all $h\in H$ satisfy $s(h)\le L^2\tau$.\par
+Let $H^\perp$ be the set of labels that are complementary to each label in $H$. For $Q\notin H^\perp$, exactly half of the labels in $h\in H$ and $Q$ are complementary. Therefore\par
+\formula{\sum_{Q\notin H^\perp}p_Q=2\mathbb E_{h\in H}s(h)\le L\sqrt\epsilon .}
+According to $S\subset H$, the mass outside $H\cap H^\perp$ is at most $2L\sqrt\epsilon$. This intersection is mutually anti-commuting, and can be simultaneously transformed into a $Z$-type label using Clifford. For example, the first non-identity label is converted into the first position using a single-bit Clifford and a controlled non-inverter $Z$. The remaining labels can only be $I$ or $Z$ in the first position. These are then eliminated and the process is repeated. $\widetilde C$ denotes the matrix with non-diagonal elements removed from the resulting basis, and Pauli orthogonality yields $\|C-\widetilde C\|_{\rm F}^2\le2L\sqrt\epsilon$. The ordered eigenvalues of $C$ arranged in the order of the diagonal elements of $\widetilde C$ yield $C_0$. From the perturbation bound of the square sum of the Hermitian eigenvalues, \formula{\|\widetilde C-C_0\|_{\rm F}\le\|C-\widetilde C\|_{\rm F}.} This proves (W17). $\square$\par
+\paperheading{209. When eight support labels must be affine}
+First, prove a computational basis fact for any eight positive numbers. Let $N_0$ be a non-negative computational diagonal matrix, with non-zero amplitudes given by $\mu_i$, which fall on eight different binary labels. Let $C_{\rm lab}(t)$ denote the probability product of the sum of four-element sets that are zero in XOR only for those labels.\par
+\formula{C_{\rm lab}(t)\le C(t).
+ \quad \text{(W18)}}
+Indeed, let $f$ be a function taking values in $t_i$ and being zero elsewhere. The sum of $\prod f$ for ordered quadruples satisfying $a+b+c+d=0$ yields $3(\sum t_i^2)^2-2\sum t_i^4+24 C_{\rm lab}(t)$. Fix any non-zero direction $v$. Move the maximum value of each pair $\{x,x+v\}$ to the position with the smaller integer label. These positions correspond precisely to the hyperplane where the highest non-zero bit of $v$ is zero. Fix four quotient labels with sum zero. Their lifts have sum zero exactly when the four direction bits have even parity. The corresponding contribution is half the sum of the products of the four pairs and the products of the differences between the four pairs. By replacing the latter product with its absolute value, the total sum remains unchanged. This also applies to the case where the quotient labels are repeated. As long as there are still reverse orders, directions that strictly reduce the weighted sum of the labels $\sum_x x f(x)$ can be selected, and the arrangement is a finite ordered initial segment. This proves (W18).\par
+A distinct and XOR-zero quadruple set is precisely an affine plane. Two different parallel planes do not intersect, and they form an affine three-space. According to the plane expansion in \textit{Section 134}, if the support of the eight labels is not an affine three-space, only the term corresponding to the same plane itself exists in (W3). Thus\par
+\formula{F(N_0)=\mathcal I+168 C_{\rm lab}(t)
+ \le F_*-1344D\le F_*-1344\lambda^8 .
+ \quad \text{(W19)}}
+If the eight labels are indeed an affine three-space, an affine invertible transformation can move them to the first three logical positions, while the remaining positions remain zero. This transformation is implemented by bit flipping, exchange, and controlled-NOT gates, and belongs to the Clifford group. When at least five amplitudes are equal, at most three positions need to be specified. Any ordered set of three distinct points in $\mathbb F_2^3$ can be transformed by the affine transformation into another ordered set of three points, because the two differences relative to the first point are linearly independent. Therefore, the amplitudes can be arranged in the order specified in (W1) simultaneously. These conclusions also apply to the diagonal matrix in the stabilizer basis, since $N\mapsto LNL^\dagger$ corresponds to a locally defined Clifford $L\otimes\bar L$ in the matrix state.\par
+\paperheading{210. An exact gap in two-sided pairing}
+The system equation for $d$-dimensional space\par
+\formula{K_d=d^{-1}\sum_{P\in\mathcal P}P^{\otimes4},\qquad
+ K(U)=(U^{\otimes4})^\dagger K_{d_A}U^{\otimes4},
+ \qquad A_U=(\Lambda^{\otimes4})^{1/2} K(U)(\Lambda^{\otimes4})^{1/2}.}
+$K_d$ is a real self-adjoint matrix, as the signs caused by the transpose disappear at the fourth power. $V$ is defined identically on its own side. Through matrix vectorization, $Z=U\Lambda V^\dagger$\par
+\formula{F(Z)=\operatorname{tr}\big(K_{d_A} Z^{\otimes4} K_{d_B}(Z^\dagger)^{\otimes4}\big)
+ =\langle A_U,A_V\rangle_{\rm F}.}
+Write $N_U=U\Lambda U^\dagger$, $N_V=V\Lambda V^\dagger$. Let $g=F_*-F(Z)$, then\par
+\formula{2g=F_*-F(N_U)+F_*-F(N_V)+\|A_U-A_V\|_{\rm F}^2.
+ \quad \text{(W20)}}
+Due to (W4), each term is non-negative, and $\mathcal D$ on each side is at most $2g$. This also completes the aforementioned pairing reduction. The two registers do not need to be equal in size.\par
+Both of the following Lipschitz bounds are independent of the environment dimension. For any two unit vectors $\xi,\zeta$ of the same system,\par
+\formula{|F(\xi)-F(\zeta)|\le8\|\xi-\zeta\|_2 .
+ \quad \text{(W21)}}
+Under the normalization of the Pauli matrix operation for the entire system, the two expectation arrays have a two-norm of 1. The difference two-norm is the Frobenius norm of the difference between the two density matrices, which is at most $2\|\xi-\zeta\|_2$. The two-norms of the four cubic products after the fourth-power difference decomposition are each at most 1, as proven by Cauchy--Schwarz.\par
+For two eight-column isometric frames on the same side.\par
+\formula{\|K(U)-K(U_0)\|_{\rm F}\le 8^5\|U-U_0\|_{\rm F}.
+ \quad \text{(W22)}}
+Each matrix element is the normalization-sum of the product of four Pauli matrix elements. Any two of them can be expressed using Cauchy--Schwarz and $d^{-1}\sum_P|\langle x,Py\rangle|^2=\|x\|^2\|y\|^2$, while the other two use the operator norm. Therefore, the modulus of the multilinear expression is at most the product of up to eight input norms. By subtracting vectors individually, the difference between each matrix element is at most $8\|U-U_0\|_{\rm F}$, and the side length of the matrix is $8^4$. Hence, (W22) holds.\par
+\paperheading{211. A Clifford criterion on three qubits}
+\subhead{Lemma 25.3}
+If $W$ is an eight-dimensional unitary matrix,\par
+\formula{b=\|K_8-W^{\otimes4} K_8(W^{\otimes4})^\dagger\|_{\rm F}\le1 ,}
+Then there exists a three-qubit Clifford unitary $L$ that allows a global phase, such that $\|W-L\|_{\rm F}\le b/2$.\par
+Take the real orthogonal matrix $R_{PQ}=\operatorname{tr}(PWQW^\dagger)/8$. The matrices $P/\sqrt8$ form a Frobenius-orthonormal basis. Hence\par
+\formula{b^2=128\left(64-\sum_{P,Q}R_{PQ}^4\right).}
+Each column has squared norm one. Its largest squared entry is at least its fourth-power sum, which is at least $1-b^2/128$ since the column deficits are nonnegative and sum to $b^2/128$. Choose the sign of the corresponding Pauli $\sigma(Q)$ to make the overlap positive. The squared distance from $WQW^\dagger$ in the norm $\|A\|_\circ=\|A\|_{\rm F}/\sqrt8$ is at most $2(1-\sqrt{1-b^2/128})\le b^2/64$. Distinct columns select distinct unsigned labels by the unit row norms. Extend $\sigma$ by the Pauli phases. Then $\sigma(QQ')$ and $\sigma(Q)\sigma(Q')$ are within $3b/8$ by the triangle inequality and unitary invariance. Distinct phased Paulis are separated by at least $\sqrt2$, so these two products agree.\par
+The images $\sigma(Z_i)$ are three independent commuting reflections. Multiplicativity preserves the Pauli relations, and the label permutation sends no nonidentity label to the identity. The projection $\prod_{i=1}^3(I+\sigma(Z_i))/2$ has trace one, since only the identity contributes. Choose a unit vector $v$ in its range. For each bit string $x$, put $L|x\rangle=\prod_i\sigma(X_i)^{x_i}v$. These vectors have distinct joint eigenvalue lists $((-1)^{x_i})_i$ for the three reflections. They form an orthonormal basis. Each $\sigma(X_i)$ flips exactly bit $i$ with no extra phase because the images of the $X_i$ commute and square to $I$. Thus $L$ implements $\sigma$ on the generators and is Clifford. For $B=L^\dagger W$, there is $\|B-QBQ\|_\circ\le b/8$. Averaging over the Hermitian Pauli strings $Q$ gives $\|B-\operatorname{tr}(B)I/8\|_\circ\le b/8$. Replacing the scalar by its phase increases the value by at most $\sqrt2$ times, due to $2(1-|z|)\le2(1-|z|^2)$. Restoring the Frobenius norm and absorbing the overall phase proves the result. $\square$\par
+\paperheading{212. Optimal states and dimension-independent stability}
+Write $\eta=g^{1/4}$. If $\eta>\lambda^9/10^9$ then (W2) follows because unit vectors have distance at most 2. We now assume $\eta\le\lambda^9/10^9$ and allow $\eta=0$. Applying (W16) and (W20) on the two sides gives $\epsilon\le2g$, allowing the choice $r=8,L=1024$ in Lemma 25.2. Hence $C=N^2$ admits an isospectral approximation $C_0$ diagonal in a stabilizer basis,\par
+\formula{\|C-C_0\|_{\rm F}\le128\eta,\qquad
+ \|N-N_0\|_{\rm F}\le128\eta/\lambda,\quad N_0=\sqrt{C_0}.
+ \quad \text{(W23)}}
+The latter estimate can be obtained term by term between the two sets of eigenbases in $C,C_0$ using $|\sqrt a-\sqrt b|\le |a-b|/\lambda$, since all non-zero eigenvalues are at least $\lambda^2$, and contribute nothing when they are zero.\par
+By (W20), (W21), $F_*-F(N_0)\le2g+1024\eta/\lambda<1344\lambda^8$. \textit{Section 209} proves that both supports must be affine three-spaces. Now, local Clifford transformations are applied separately, such that $N_0$ on both sides equals the sorted $\Lambda$ on the standard eight-dimensional support, and is zero in the remaining positions. The matrix state $Z$ transforms into $Z\mapsto L_A Z L_B^\dagger$, corresponding to the physical transformation $L_A\otimes\bar L_B$. Here, $U,V$ refers to the transformed frame, and $J_A,J_B$ is the eight-dimensional support standard embedding.\par
+Let $P_0=J_A J_A^\dagger$. Since $C=U\Lambda^2 U^\dagger$, by (W23),\par
+\formula{\|(I-P_0)U\|_{\rm F}\le128\eta/\lambda^2 .}
+Replace each singular value of $J_A^\dagger U$ with 1 to obtain the unitary matrix $U'$. Let $U_0=J_A U'$ be it.\par
+\formula{\|U-U_0\|_{\rm F}\le \sqrt2\|(I-P_0)U\|_{\rm F}
+ \le192\eta/\lambda^2 ,}
+$1-s\le1-s^2$ holds for $s\in[0,1]$. Similarly, $V_0=J_B V'$ yields the same bound.\par
+By (W20), $\|K(U)-K(V)\|_{\rm F}\le\sqrt{2g}/\lambda^4$, since the product of the left and right weights on a matrix element is at least $\lambda^4$. By (W22) and the triangle inequality,\par
+\formula{\|K(U_0)-K(V_0)\|_{\rm F}
+ \le 2\cdot 8^5\cdot192\eta/\lambda^2+\sqrt{2g}/\lambda^4
+ \le 2^{24}\eta/\lambda^4\le1 .}
+On the standard eight-dimensional support, the auxiliary zero state retains only $I,Z$ two Pauli states, and their counts cancel out completely with the dimension factor. Thus $K(U_0)$ is obtained by pulling $K_8$ back by $(U')^{\otimes4}$, and $V_0$ is the same. For $W=U'(V')^\dagger$, using Lemma 25.3 yields\par
+\formula{\|W-L\|_{\rm F}\le 2^{23}\eta/\lambda^4}
+Here, $L$ represents a three-qubit Clifford operator. Compare $Z$ and $J_A\Lambda L J_B^\dagger$. First, replace the two frames with $U_0,V_0$, resulting in a loss of at most $384\eta/\lambda^2$. At this point, the intermediate matrix is $U'\Lambda (U')^\dagger W$. Using (W23) twice for frame error, the distance from $U'\Lambda (U')^\dagger$ to $\Lambda$ is at most $384\eta/\lambda^2+128\eta/\lambda$. Finally, replace $W$ with $L$. Due to $\|\Lambda\|_{\rm op}\le1$, the total distance of the above three steps is less than or equal to $10^7\eta/\lambda^4$. The transposed Clifford is still Clifford, so the target matrix indeed lies within $\mathcal O_\mu$. Reversing the local transformation yields (W2).\par
+When $g=0$, all approximation errors are zero. The reverse inclusion is directly given by the signed permutation of Clifford on Pauli labels, hence the optimal states precisely form the described orbit. The second term and the stability bound of Theorem 25.1 are established. $\square$\par
+\paperheading{213. Sharpness of the quarter-power exponent}
+In the eight-dimensional command $v=(e_0+e_1+e_2)/\sqrt3$, $P_v=vv^\dagger$, $P_0=e_0e_0^\dagger$. Take two normalized coefficient matrices\par
+\formula{Z_s=\frac{I+sP_v}{\sqrt{8+2s+s^2}},\qquad
+ Z_{s,\rm ref}=\frac{I+sP_0}{\sqrt{8+2s+s^2}}\qquad (0<s\le1).}
+Their Schmidt amplitudes are equal, and the minimum amplitude is at least $1/\sqrt{11}>1/4$. There are seven equalities.\par
+For any unit vector $u$, expand $\operatorname{tr}(P(I+sP_u)Q(I+sP_u))$ to the fourth power. If $P\ne Q$, the constant term is zero, so start from $s^4$. If $P=Q$, the quantity to be raised to a power is $8+2s+s^2|\langle u,Pu\rangle|^2$, and only $\sum_P|\langle u,Pu\rangle|^2=8$ is used up to the third term in the summation. Therefore, the purity difference is $O(s^4)$. Appendix W2 is calculated directly using integers, yielding\par
+\formula{F(Z_{s,\rm ref})-F(Z_s)=
+ \frac{20901888s^4+10450944s^5+7257600s^6+2322432s^7+290304s^8}
+ {64\cdot3^8(8+2s+s^2)^4}.
+ \quad \text{(W24)}}
+Integer calculations multiply two unnormalized matrices by 3 first. Ignoring the phase of the four roots of unity in the Hermitian Pauli matrix does not affect the fourth power.\par
+On the other hand, the Clifford group is finite modulo global phase. Indeed, its conjugate action is given by a finite number of signed permutations, and the actions of two identical unitary operators differ by a scalar. For any fixed local Clifford pair, it can be expressed in matrix language as $Z\mapsto A Z B^\dagger$. If $AB^\dagger$ is not a scalar, then at $s=0$ its reference image has a positive distance from the phase orbit of $I/\sqrt8$. By finiteness and continuity such distances have a uniform positive lower bound for small $s$. If $AB^\dagger$ is scalar, the reference image can be written up to phase as $(I+sP_w)/\sqrt{8+2s+s^2}$ with $w$ a stabilizer vector. The vector $v$ is not a stabilizer vector. Its expectation of $Z$ on the lowest qubit is $1/3$, while Pauli expectations of stabilizer vectors belong to $0,1,-1$. The inner product between two positive matrices is positive, so the optimal phase is 1, and the distance is\par
+\formula{s\|P_v-P_w\|_{\rm F}/\sqrt{8+2s+s^2}.}
+Minimizing over the finitely many stabilizer rays bounds the orbit distance below by a positive constant times $s$. In view of (W24) this rules out every uniform exponent strictly greater than $1/4$ and proves Theorem 25.1. $\square$\par
+\paperheading{214. An obstruction to a linear relaxation}
+\textit{Section 199}: The 107 lines of original constraints without frame conditions consist of 98 lines in \textit{Section 202}, plus nine lines after replacing $4R,8R$ in (W12) with $32R,64R$. In this linear system, take\par
+\formula{w_1=5/4,\quad w_3=5/2,\quad
+ d_{33}=d_{13}=d_{31}=5/4}
+Set all other variables to zero to obtain a feasible point. At $(s_x,s_y,s_r)=(0,1/2,0)$ the only nonzero monomials are $z_3=1,z_1=1/2$. The left side of (W5) is $295/16$ and the right side is $35/2$, an excess of $15/16$. The strict violation persists if the two zero parameters are replaced by sufficiently small positive numbers. This point violates a linear consequence of (W7) because $d_{33}+d_{13}+w_3=5>4$. It also violates positive semidefiniteness of the Gram matrix because $d_{13}^2>d_{11}d_{33}$. This refutes the idea of directly proving the full-parameter conclusion using old linear constraints. The verifier multiplies the variables by 4 and by 2, checks each line of the 107 lines, and verifies the above differences with integers.\par
+\paperheading{216. Three rank-eight families and a support criterion}
+\subhead{Abstract}
+Fix the Schmidt spectrum and minimize the order-two stabilizer entropy over local unitaries. For arbitrary register sizes we determine the minimum and all optimizers when the four largest, middle four or four smallest amplitudes are equal. The other four may be distinct, with arbitrary ratios. The proof partitions the four exceptional labels into sixteen classes. It uses the fivefold theorem on the boundary and integer coefficient certificates in the interior. Furthermore, for any eight positive amplitudes, this paper excludes a class of schemes that improve the optimal value using auxiliary qubits. A stability theorem is then established, and the dependence of the constant on the minimum positive amplitude is changed from an inverse ninth power to an inverse fourth power. These two latter conclusions do not require multiple frequencies in the spectrum, but they make clear assumptions regarding the support and pairing values respectively.\par
+\subhead{Problem}
+Let $\psi$ be a unit vector on two registers of qubits, with local dimension $d_A=2^{n_A},d_B=2^{n_B}$ and $n_A,n_B\ge3$. $\mathcal P$ denotes the Hermitian Pauli representation set composed of the tensor product of $I,X,Y,Z$. Let\par
+\formula{F(\psi)=\frac1{d_Ad_B}\sum_{P\in\mathcal P_A,Q\in\mathcal P_B}
+   |\langle\psi,(P\otimes Q)\psi\rangle|^4,\qquad
+ M_2(\psi)=-\log_2 F(\psi).}
+Given $\mu_0\ge\cdots\ge\mu_7>0$, $\sum_i\mu_i^2=1$. Let $t_i=\mu_i^2$, $\lambda=\mu_7$, $D=\prod_i\mu_i$. On three binary bits, four distinct labels have XOR zero if and only if they form an affine plane. Summing up these fourteen planes, denote as\par
+\formula{C(t)=\sum_{A\ {\rm  plane }}\prod_{i\in A}t_i,\quad
+ \mathcal I=7\left(\sum_i t_i^2\right)^2-6\sum_i t_i^4,\qquad
+ F_*=\mathcal I+168C(t)+1344D. \quad \text{(X1)}}
+Let $\phi_\mu=\sum_{i=0}^7\mu_i|i,i\rangle$ be the zero-padding at the high positions, and $\mathcal O_\mu$ be its orbit under local Clifford unitaries and global phases. The Clifford unitary maps the Pauli group onto itself via conjugation. According to \textit{Section 134}, $F(\phi_\mu)=F_*$. Open Quantum Problems E27 \textit{R230} asks whether the sorted computational-basis state always yields the minimum value of $M_2$ under more general ranks and spectra.\par
+\subhead{Theorem 26.1 (Any local unitary, proof involves finite computations)}
+If\par
+\formula{\mu_k=\mu_{k+1}=\mu_{k+2}=\mu_{k+3}
+ \quad\text{ for some  }k\in\{0,2,4\},\quad \text{(X2)}}
+Then, for each $\psi$ with these Schmidt amplitudes, we have $F(\psi)\le F_*$. The minimum entropy is $-\log_2F_*$, and all optimal states form precisely $\mathcal O_\mu$. Moreover,\par
+\formula{\operatorname{dist}_2(\psi,\mathcal O_\mu)
+ \le 2\cdot10^9\lambda^{-4}[F_*-F(\psi)]^{1/4}.\quad \text{(X3)}}
+The distance is calculated using the Euclidean norm of the unit vector. The unified exponent $1/4$ cannot be increased. See \textit{Section 213}. No claim is made that the exponent or numerical constant of $\lambda$ is optimal.\par
+In one-based numbering, the three positions correspond to items 1--4, 3--6, and 5--8. Every run of at least five equal values contains such a block. A new example includes $(9,6,3,3,3,3,2,1)$ before normalization. The fourfold-block argument alone does not cover positions 2--5 or 4--7. \textit{Section 220} describes the difficulty of directly applying the constraints below.\par
+\subhead{Theorem 26.2 (Any rank-8 positive spectrum, restricted support)}
+The Schmidt supports on both sides are formed by eight vectors of a certain stabilizer basis. The bases on both sides may be different, and any complex unitary mixture is allowed within the supports. In such states, the optimal values, equality cases and stability conclusions of Theorem 26.1 hold for any positive spectrum. If the eight labels on either side do not form an affine three-space, there is even $F_*-F(\psi)\ge672D$. Here, the stabilizer basis refers to the orthogonal basis obtained by applying a Clifford unitary operator to the entire computational basis. This conclusion restricts the actual support in comparisons. An arbitrary change of basis can make the support coordinate, but it can also change the Pauli moment. This support argument alone does not yield the unrestricted result.\par
+\subhead{Lemma 26.3 (From pairing upper bound to stability)}
+Write the coefficient matrix of $\psi$ as $Z=U\Lambda V^\dagger$, $\Lambda=\operatorname{diag}(\mu_i)$, and $U,V$ are isometries with eight columns each. The columns on the second physical side are the columns of $\bar V$. Write $F(Z)$ for the moment. Assume the following bound for both $N_U=U\Lambda U^\dagger$ and $N_V=V\Lambda V^\dagger$,\par
+\formula{F(N)+\mathcal D(N)\le F_*,\quad \text{(X4)}}
+Here $\mathcal D$ denotes the nonnegative deficit in \textit{Sections 202} and 208, so $F(Z)\le F_*$ and (X3) follow. The lemma allows all multiplicities and requires (X4) only for the two given frames. It is particularly applicable to any positive spectrum with three qubits on each side.\par
+Below, we first prove that (X2) implies (X4), and then prove the conclusions on coordinate supports and Lemma 26.3. The relevant proofs and codes are reproduced at the end of the independent special paper.\par
+\paperheading{217. Sixteen classes of exterior coordinates}
+Only look at one side. Choose any eight frames $V$, and let the ambient dimension be $d$. According to \textit{Section 134} and Sierant's second edition proposition 2 \textit{R222}, write on the fourth exterior power.\par
+\formula{\Pi_{\rm F}=d^{-2}\sum_{P\in\mathcal P}\Lambda^4(P),\quad
+ T=\sqrt{d/4}\,\Pi_{\rm F}\Lambda^4 V,\quad M=T^\dagger T,\quad
+ m_A=M_{AA},\quad x_A=\prod_{i\in A}\mu_i .}
+Here, $\Lambda^4$ denotes the exterior power functor, and $A$ refers to a four-element subset of the frame column. Let it be\par
+\formula{a=\sum_{A,B}|M_{AB}|^2 x_Ax_B,\qquad b=\sum_A m_Ax_A^2 .}
+By (W3), $F(N)+\mathcal D(N)=\mathcal I+96a+72b$. Thus, (X4) is equivalent to $4a+3b\le7C(t)+56D$.\par
+In (X2), select four columns with equal amplitudes $\nu$ and form a basis $S$. The remaining four columns have a label set $E$, called exceptional labels, and their values can also be equal to $\nu$. The first $k$ larger exceptional labels are denoted as the set $v$. Take\par
+\formula{s_i=\begin{cases}\nu/\mu_i,&i\in v,\\ \mu_i/\nu,& i\in E\setminus v,\end{cases}
+ \qquad z_I=\prod_{i\in I\triangle v}s_i\quad(I\subseteq E).}
+Then $0<s_i\le1$. Let $c=\nu^{4-k}\prod_{i\in v}\mu_i$, and there are $x_A=c z_{A\cap E}$, $D=c^2 z_\varnothing z_E$. Project with $P_I$ onto the wedge coordinates of $A\cap E=I$, and set\par
+\formula{Y_I=TP_I T^\dagger,\qquad w_I=\operatorname{tr}Y_I,\qquad
+ d_{IJ}=\operatorname{tr}(Y_IY_J).}
+These sixteen operators are invariant under the basis transformation in $S$. $w_I,d_{IJ}$ is non-negative, $d_{IJ}=d_{JI}$. If $M_I$ is the planar number of this type for the sorted computation basis, the comparisons required are\par
+\formula{4\sum_{I,J}d_{IJ}z_Iz_J+3\sum_I w_I z_I^2
+ \le 7\sum_I M_I z_I^2+56 z_\varnothing z_E . \quad \text{(X5)}}
+\subhead{The plane position determines the count}
+Among the three even starting points, the labels with four common values have a total XOR of zero, and the complement $E$ is also planar. Except for these two planes, the remaining twelve intersect $E$ at two points. Each pair of points lies on three planes, one of which is $E$. Therefore, $M_I$ follows $|I|=0,1,2,3,4$ in sequence to $1,0,2,0,1$. Among the two odd starting points, $E$ is an affine independent four-point set. Each three-element subset has exactly one plane passing through it. Among the three planes that pass through each subset, exactly two contain the third exceptional point. Additionally, the count of visible subsets that are non-empty and true is 1, and all others are zero. Appendix X1 also directly counts five types of distributions.\par
+\paperheading{218. Constraints after forgetting a label}
+A non-negative column vector $u$ is formed by sixteen $w_I$ followed by a triangular arrangement of 136 $d_{IJ}$. This section presents all 426 rows of $Au\le b_0$. The set is encoded in the program using the sum of four bits of $1,2,4,8$, and is enumerated in increasing order of encoding.\par
+\subhead{Direct constraints, 170 lines in total}
+For each $I$ and each $i\in E$, there is $\sum_Jd_{IJ}\le w_I$ on the two types of $J$ that contain $i$ and avoid $i$. The two projection bounds in \textit{Section 134} are each tested using $Y_I$. There is $p=|I|$\par
+\formula{\begin{aligned}
+ (4-p)w_I+\sum_{i\notin I}w_{I\cup\{i\}}&\le\binom4{3-p} &&(p<4),\\
+ p w_I+\sum_{i\in I}w_{I\setminus\{i\}}&\le\binom4{5-p} &&(p>0).
+ \end{aligned}\quad \text{(X6)}}
+The first one is taken in $E$. For the ternary set that intersects $I$ exactly at $E$, sum the masses of all its four-element extensions to obtain the first formula. For the five-element set under the same conditions, sum the masses of all its four-element subsets to obtain the second formula. The five-element boundary and the next six-element boundary are described in Sierant's Appendix C, Proposition 10 \textit{R223}. Finally, for $|I|=2$ and $i\in I$, a six-frame single-point bound is applied to the four basis vectors of $S$ and $I$, yielding $w_{\{i\}}+w_I\le2$. There are a total of $128+30+12$ rows.\par
+\subhead{Merge constraints, each forgotten tag: 64 rows}
+Fix $a_0\in E$, set $B=E\setminus\{a_0\}$. For $I\subseteq B$, set\par
+\formula{Y'_I=Y_I+Y_{I\cup\{a_0\}},\qquad
+ w'_I=\operatorname{tr}Y'_I,\qquad d'_{IJ}=\operatorname{tr}(Y'_IY'_J).}
+This is the classification after expanding $S$ into a five-dimensional space. Although the combined columns may not be equal in amplitude with the remaining four, the geometric constraints involve only the frame and do not involve amplitude at all. After combination, each $d'$ becomes four terms, including the multiplicity of symmetric positions.\par
+\textbullet\ For $I\subseteq B$ and $L=\varnothing,B$, use the endpoint bound of equation (4) in \textit{Section 167}.\par
+\formula{\sum_{j\in B}d'_{I,L\triangle\{j\}}\le w'_I+4(1-d'_{LL}) .}
+\textbullet\ For $i,j\in B,\ i\ne j$, it is abbreviated as $ij=\{i,j\}$. Using the common constraints in \textit{Section 202} and the inferences of (W7) and (W11),\par
+\formula{\begin{aligned}
+ w'_i+w'_{ij}&\le4,&2w'_i+3w'_{ij}&\le10,\\
+ 3w'_{ij}+2d'_{ij,ij}&\le10,&
+ w'_{ij}+d'_{ij,ij}+d'_{ij,i}&\le4 .
+ \end{aligned}}
+The third item is taken only once per unordered pair. To illustrate the origin of the second item, in the seven columns $S'$ and $i,j$, one label different from $i$ is removed, and for the five deletions that retain $j$, a six-frame single-point bound containing $i$ is obtained. The four-element sets containing $i$ but avoiding $j$ appear twice, while those containing both appear three times.\par
+\textbullet\ For each $|L|=2$ of $L\subset B$, let $\mathcal N=\{L\triangle\{i\}:i\in B\}$ and $R=4-w'_L-d'_{LL}$ be defined. According to \textit{Section 205} (W12),\par
+\formula{\sum_{J\in\mathcal N}d'_{IJ}\le w'_I+4R\quad(I\subseteq B),
+ \qquad \sum_{I,J\in\mathcal N}d'_{IJ}\le\sum_{I\in\mathcal N}w'_I+8R.}
+Each $a_0$ produces $16+21+27=64$ rows. All variables are shifted to the right, forming the system in the above order. The specific enumeration order is fully described in Appendix X2 and the verifier.\par
+\paperheading{219. A partition preserving boundary values}
+Transform $z_I$ into $h^{4-|I\triangle v|}\prod_{i\in I\triangle v}s_i$ and $0\le s_i\le h$. Finally, take $h=1$. In $v$ and $E\setminus v$, name them in descending order according to $s_i$. If $k=0,4$, there is only one order. If $k=2$, there are six orders for interweaving two already sorted binary pairs. The program corresponds $v=0,15,3$ with $k=0,4,2$. The generating elements are written on the four ordered coordinates and the final coordinate $h$, and the original labeling order is restored when substituted.\par
+Let $O=(0,0,0,0,1)$, the first four coordinates of $A_i$ be $4-i$ zeros followed by $i$ ones, and the last coordinate be 1. Abbreviate as $A=A_1,B=A_2,C=A_3,E'=A_4$. Also define $H=O+B,\ K=A+C$. The ordered parameter cone is generated by $O,A,B,C,E'$, with weights being \formula{h-s_{(4)},s_{(4)}-s_{(3)},s_{(3)}-s_{(2)},s_{(2)}-s_{(1)},s_{(1)}.} Parentheses indicate the ordered positions. When dividing along two rays $u_1,u_2$, the smaller value of the two variables is assigned to $u_1+u_2$ each time, and the remainder remains on the larger variable side. Therefore, the following table covers the closed parameter domain.\par
+{\footnotesize  $k$ / The five-element generating sets used in each order \par}
+{\footnotesize  $0,4$ / $(O,A,H,C,E')$, $(H,A,B,C,E')$ \par}
+{\footnotesize  $2$ / $(O,A,B,K,E')$, $(O,K,H,C,E')$, $(H,K,B,C,E')$ \par}
+The first row is divided along $O,B$. The last row is first divided along $A,C$, and then the portion remaining after $C$ is divided along $O,B$.\par
+\subhead{How to use the boundary}
+In each generating group, the right and left sides of the five non-negative weights expansion (X5) are subtracted from each other. $h-s_{(4)}$ is precisely the sum of the weights assigned to both $O,H$. The absent generating elements are set to zero. The entire octal polynomial is divided into two parts based on the presence or absence of these two types of weights.\par
+\textbullet\ The sum of the monomials that contain neither of these two powers equals the boundary value where both are set to zero. If $h>0$, then there is at least one $s_i=h$, so at least five amplitudes are equal. For the positive parameter, remove the homogeneous factor and directly use (W4) proven in \textit{Sections 201}--207. When there is a zero parameter, the smaller parameter can be approached from positive values toward zero, while keeping the largest parameter as $h$, and then use polynomial continuity. When $h=0$, the entire expression is zero. Here, only the boundary values of the entire term are controlled, and no individual coefficients are asserted to be non-negative.\par
+\textbullet\ Any monomial containing $O$ or $H$ should be compared term by term. If there is only one such generating element in the pentagon, the $\binom{12}4-\binom{11}3=330$ term is retained. If both appear, the $\binom{12}4-\binom{10}2=450$ term is retained.\par
+Each retained position is denoted by $c_0^{\mathsf T}u\le t_0$. All 153 integers are divided by the greatest common divisor, and only the identically simplified results are combined for comparison. For each comparison, the attachment provides the positive integer $L$ and non-zero terms of the 426-dimensional non-negative integer multiplier $y$. The validation condition is\par
+\formula{A^{\mathsf T}y\ge Lc_0,\qquad b_0^{\mathsf T}y\le Lt_0 .\quad \text{(X7)}}
+Due to $u\ge0$, multiplying by the left side and adding yields the required comparison. This is similar to the certificate form in \textit{Section 207}, but the parameter domain is handled differently.\par
+{\footnotesize  Location of the common value / Cone Number / Positions retained / Different comparisons / Integer comparisons including right sides / Maximum denominator \par}
+{\footnotesize  Items 1--4 / 2 / 780 / 660 / 100,980 / 379,288,104 \par}
+{\footnotesize  Items 5--8 / 2 / 780 / 660 / 100,980 / 426,346,046 \par}
+{\footnotesize  Items 3--6 / 18 / 6,660 / 4,512 / 690,336 / 5,911,038,693 \par}
+{\footnotesize  Total / 22 / 8,220 / 5,832 / 892,296 /  \par}
+The certificate data is grouped by masks, with 153 target integers, a denominator, and sparse multipliers numbered from zero within each group. Initially, candidates are found using floating-point linear programming, and the multipliers are recovered via rational operations. The proof relies solely on the integer substitution of (X7). Appendix X2 records five exponents and eight linear factors in non-adjacent bases, with each value at the full-one input being at most 10. Thus, the coefficients are at most $10^8$. Additionally, the summation of at most 256 terms and the factor of at most 56 still remain within the safe integer range. The input integers are also checked item by item, and arbitrary-precision integers are used for multiplication. An independent Python program reconstructs all positions using sets, five-exponent indices, and direct counting. Both verification methods ensure no duplicates, no omissions, and non-negativity. All certificates have equal values at the right end.\par
+The sum of the two parts proves (X5). Therefore, there is (X4) under (X2). The matching identity (W20) yields the global optimal value. The equality and stability are proved in \textit{Sections 223}--225. $\square$\par
+\paperheading{220. A counterexample for the semidefinite relaxation}
+Line 426 in \textit{Section 218} plus $d=(d_{IJ})\succeq0$ is still insufficient to derive (X5) for the three large and one small branches. Taking $v=7$, then $M_I=1$ corresponds to $1\le I\le14$, with both ends being zero. Only non-zero weights are taken for the three masks in $5,7,13$, arranged in this order\par
+\formula{w=(6/5,1,3/5),\qquad
+ d=H_0\begin{pmatrix}17/10&23/50\\23/50&7/50\end{pmatrix}H_0^{\mathsf T},
+ \qquad H_0=\begin{pmatrix}6/11&0\\5/11&0\\0&1\end{pmatrix}.}
+The remaining rows and columns are filled with zeros. The determinant of the intermediate matrix is $66/2500>0$. After multiplying by 6,050, all values become integers; Appendix X2 applies this to all 426 rows directly. When $s=(0,1,0,2/5)$, the left side minus the right side equals $81/625$. Taking the true internal point $s=(1,999,2,400)/1000$, the same difference is\par
+\formula{\frac{24212198059713005653}{189062500000000000000}>\frac18 .}
+Therefore, even when dividing the parameter domain into subdomains, the direct proof relying solely on the above linear and semidefinite constraints encounters obstacles. This relaxation point is not a quantum frame. For example, by ignoring mask 2, $w'_5=11/5$ and $d'_{55}=17/10$ are involved, while \textit{Section 204} (W11) gives $d'_{55}\le2-3/5+3/25=38/25$. This indicates an additional constraint that can be utilized. The above positive difference cannot refute E27.\par
+\paperheading{221. Strict loss on nonaffine supports}
+Consider one side. Suppose that the eight columns lie in the span of the computational vectors indexed by $B$. Under either of the two conditions listed below we claim\par
+\formula{F(N)+\mathcal D(N)\ \le\ F_*-1344D. \quad \text{(X8)}}
+\textbullet\ $B$ has exactly eight points and is not an affine three-space.\par
+\textbullet\ For each non-zero binary vector $h$, $|B\cap(B+h)|\le6$. This allows $B$ to have more than eight points.\par
+\subhead{Control $a$ first}
+In both cases, there are no two distinct parallel planes in $B$. Two such planes would form an eight-point affine three-space. Every nonzero direction in that space would give at least eight points in the intersection of $B$ with its translate. According to the plane formula in \textit{Section 134}, after applying the fourth exterior power of $B$ to $(d/4)\Pi_{\rm F}$, we obtain the diagonal projection of the plane coordinates. Thus, $0\preceq M\preceq I$. Denoted as $X=\operatorname{diag}(x_A)$, there is\par
+\formula{a=\operatorname{tr}(M X M X)\le\operatorname{tr}(X M X)=b .}
+\subhead{Bounding the individual pair sums in seven columns}
+Choose any seven columns and fix two of them $x,y$. Here, letters denote unit orthogonal column vectors. Let $p_{xy}$ be the sum of all $m_A$ elements that lie within these seven columns. Define $\xi=x\wedge y$. For each unordered pair $e$ in $B$, let $k_e$ represent the number of planes that contain it and are located within $B$. Complete the seven columns into a set of basis $\mathbb C^B$, use the plane projection formula, and sum the other two positions to obtain\par
+\formula{p_{xy}\le\sum_{e\subset B,\ |e|=2}k_e|\xi_e|^2.\quad \text{(X9)}}
+Specifically, for a single plane $A$, when its unit wedge vector is sequentially contracted along $x,y$, the squared norm in the second form is $\sum_{e\subset A}|\xi_e|^2$, since the corresponding complement pairs are distinct. Reading the same squared norm in the complement basis yields the contribution of this plane to all four-dimensional outer products containing $x,y$.\par
+If $e=\{u,u+h\}$, and every other pair in the same direction uniquely yields a plane passing through $e$, then $k_e=|B\cap(B+h)|/2-1$. Under the second condition (X9), $p_{xy}\le2$ is directly obtained. The eight-point non-affine set has only one aspect that may need to be handled, namely the existence of $h\ne0$ such that $B+h=B$.\par
+At this point, $B$ is the union of four $h$ pairs. The four pairs give affinely independent points in the quotient by the span of $h$. Otherwise their preimage would be an affine three-space. Each plane must be the union of two complete $h$ pairs, since the four distinct quotient labels cannot have XOR zero. Thus, $h$ pairs consist of $k_e=3$, and cross-pairs consist of $k_e=1$. The eighth column, supplemented by $z$, is paired with $\zeta=x\wedge y\wedge z$. Remove all terms containing $z$ from the right end of (X9). Each ternary label can fall on a single plane, and when it contains a complete $h$ pair, it falls on a single plane. Write $\mathcal E_h$ as a set of four $h$ pairs, resulting in\par
+\formula{p_{xy}=1+2\sum_{e\in\mathcal E_h}|\xi_e|^2
+ -\sum_{e\in\mathcal E_h}\ \sum_{J\supset e,\ |J|=3}|\zeta_J|^2
+ \le1+\sum_{e\in\mathcal E_h}|\xi_e|^2\le2 .}
+The intermediate inequality is denoted by $a_z\zeta=\xi$, and on the fixed complement $e$, Cauchy--Schwarz inequality applies. Here, $a_z$ represents interior contraction, and the same holds for complex frames.\par
+\subhead{Return from seven columns to eight columns}
+In $b=\sum_A m_A\prod_{i\in A}t_i$, write $t_i=t_7+s_i$. Terms containing a positive power of $t_7$ involve only marginals of order at most three. For a fixed triple, pair or singleton the sum of the weights of the incident four-sets is at most 1, 3 or 7, respectively. The total weight is at most 14. See \textit{Sections 134}--135. The standard eight columns attain all four bounds. Indeed each triple lies in one affine plane. Counting incidences gives three planes per pair, seven per point and fourteen in total. Thus every term containing a positive power of $t_7$ has nonnegative coefficient in the difference $C(t)-b$ expressed in $s_i$ and $t_7$. The remaining part consists only of the quartic terms in the first seven columns with $s_i$ as the variable. The 105 basic constraints in \textit{Section 131} are given by ternary, penta-, and hexaframe bounds, and the additional 21 binary constraints have just been proved. Thus, the 210 rational certificates in \textit{Section 131} yield $b\le C(t)$. Combined with $a\le b$, we obtain (X8).\par
+Apply the stabilizer-basis conclusion after the corresponding Clifford change of basis. The complex conjugate of the second side also retains Clifford properties. No assumption of basis alignment of computational bases within the support is made here. Appendix X1 enumerates 12,870 eight-element sets over four binary bits, among which 12,000 have no non-zero translation period, 840 have exactly one non-zero period, and 30 are affine three-spaces. The argument for any dimension does not depend on this sampling.\par
+\paperheading{222. Full-dimensional comparison and affine ordering}
+Now, assume that the coordinates of one side of the frame are those of an eight-point affine three-space. By using the Clifford transformation and removing the fixed zero point, it can be transformed into a unitary matrix $W$ of $d=8$. For all positive spectra,\par
+\formula{F_*-F(N)\ \ge\ \mathcal D(N)+168\big(C(t)-b_W(t)\big),\qquad
+ b_W(t)=\sum_A m_A(W)\prod_{i\in A}t_i . \quad \text{(X10)}}
+Moreover, by expanding $C-b_W$ using $e_j=t_j-t_{j+1}$ ($0\le j\le6$) and $t_7$, each coefficient is non-negative, and all coefficients containing $t_7$ are zero.\par
+\subhead{The three-qubit comparison}
+These are two comparisons from Kang's three-qubit results \textit{R237} in the form used under normalization in this paper. A derivation is provided to illustrate the required corrections. All three-edge values are exactly 1, so the binary sum in the seven columns is exactly $3-1=2$. The expansion in \textit{Section 221} transforms the problem into a per-coefficient comparison with \textit{Section 131} and procedure Q4. This also proves the coefficient assertion.\par
+Write $\xi_{AB}=|M_{AB}|^2$. Here $M^2=2M$, and simultaneously take the complement to maintain $\xi_{AB}$ and $m_A$. In fact, the complementary planes on the standard frame form a whole block, and the anti-linear Hodge operator preserves its image. The fourth exterior power of the unitary basis transformation commutes with the Hodge operator to a determinant factor of modulus one, so the conjugate projection still retains this property. According to \textit{Section 134}, for each label $i$, the sum of the weights in row $A$ and excluding $i$ is at most $m_A$, and the total is $2m_A$. Hence, they are respectively $m_A$. Let $z_A=\log(x_A/\sqrt D)$, then $z_{A^c}=-z_A$, $\sum_B\xi_{AB}z_B=0$. By taking the complement,\par
+\formula{(a-b)/D=\sum_{A,B}\xi_{AB}\cosh(z_A+z_B)-\sum_A m_A\cosh(2z_A).}
+Using the scalar inequality at the beginning of \textit{Section 138}, take $f(x)=\sinh(x)/x$ and $f(0)=1$.\par
+\formula{2\cosh(x+y)\le\cosh^2x+\cosh^2y+xy\big(f(x)^2+f(y)^2\big).}
+The row mean is zero, eliminating the cross terms. Thus, the above equation gives $(a-b)/D\le\sum_A m_A=14$. There is no restriction on the magnitude of $z_A$. Substituting into the pairing decomposition yields (X10). For affine support, the planar compression, pairing values, and deficit in the environment are all the same as the values after removing the fixed zero position. Combining (X8) and (W20), the strict difference in Theorem 26.2 is established.\par
+\subhead{Lemma  /  Affine Order Lemma}
+Assign any eight non-negative real numbers to the eight binary labels, allowing repetitions. If the sum of plane products equals its value for the nonincreasing arrangement along the integer labels, an invertible affine transformation puts the values in that order.\par
+According to \textit{Section 209}, fix the non-zero direction $h$, and move the larger number in each of the four direction pairs to the smaller end of the labels. Planes containing the direction are unchanged in weight. Every other plane selects one point in each direction pair with even parity relative to a linear section. The total from these planes is half the sum of two products, the product of the four pair sums and the product of the four directed differences. Sorting replaces only the latter product by its absolute value. Therefore, if there are no equal pairs, swapping odd-numbered pairs will strictly increase the planar product sum. Since the maximum value is already achieved, only even-numbered pairs need to be swapped. If there are equal pairs, they can be used to adjust the parity of the number of exchanges.\par
+Use the four-point hyperplane with the highest non-zero bit of $h$ equal to zero as the cross-section of the quotient. The indicator function of any even subset of the four points is an affine function, since it is a constant or an indicator function of a two-point line. Thus, this step is precisely implemented by $x\mapsto x+\ell(\bar x)h$, $\ell$ is this affine function, and $\bar x$ is the quotient label. If there is still a strict reverse order, the difference between the corresponding two labels is taken as $h$, and the sum of the integer labels multiplied by the value strictly decreases. Ending after a finite number of steps, the combination of all operations remains affine. Appendix X1 checks this conclusion using 30 plane systems and 128 adjacent equal patterns. $\square$\par
+\paperheading{223. Mass outside the support and the anticommutation deficit}
+Proof of Lemma 26.3. Let $g=F_*-F(Z)$. By (W20),\par
+\formula{2g=F_*-F(N_U)+F_*-F(N_V)+\|A_U-A_V\|_{\rm F}^2.}
+Assume (X4) ensures that the three terms are non-negative and $\mathcal D(N)\le2g$ on both sides. Write $\eta=g^{1/4}$. If $\eta>10^{-9}\lambda^4$, the distance between unit vectors is at most 2, which is given by (X3). Here, set $\eta\le10^{-9}\lambda^4$, including $\eta=0$.\par
+Discussed separately for each side; $U$ refers to the current frame, $N=U\Lambda U^\dagger$, $\rho=N^2$. According to \textit{Section 208} (W16) and Lemma 25.2.\par
+\formula{\epsilon=2\sum_P p_P s(P)\le2g,\qquad
+ p_P=d^{-1}|\operatorname{tr}(\rho P)|^2,\quad
+ s(P)=\sum_{Q:\,PQ=-QP}p_Q .}
+Here $r=8,L=1024$, $\sqrt{\epsilon}\le\sqrt2\,\eta^2$ satisfy the smallness conditions of this lemma. After applying a Clifford transformation on one side, the diagonal matrix $\rho_0$ with the same spectrum is obtained, and let $N_0=\sqrt{\rho_0}$ be given by (W23).\par
+\formula{\|\rho-\rho_0\|_{\rm F}\le128\eta,\qquad
+ \|N-N_0\|_{\rm F}\le128\eta/\lambda .\quad \text{(X11)}}
+Let $B$ consist of the eight occupied labels of $\rho_0$, let $P$ project onto their span, and $P^\perp=I-P$. We do not assume that $B$ is affine for now.\par
+\subhead{The interior and exterior are distinguished by translation}
+Let $c_x=\rho_{xx}$. If $B+h\ne B$, there exists $x\in B$, and $x+h\notin B$. Hence $|c_x-c_{x+h}|\ge\lambda^2-256\eta\ge\lambda^2/2$. A Pauli operator $Q$ with displacement $h$ anticommutes with $Z^z$ satisfying $z\cdot h=1$. The binary Fourier orthogonality implies\par
+\formula{s(Q)\ge\sum_{z:\,z\cdot h=1}p_{Z^z}
+       =\tfrac14\sum_x|c_x-c_{x+h}|^2\ge\lambda^4/16.}
+According to the definition of $\epsilon$, the total Pauli mass at displacements that do not preserve $B$ is at most $8\epsilon/\lambda^4$. On each diagonal of the matrix with a fixed displacement, the Pauli expansion again yields the Parseval identity. All matrix elements of $P^\perp\rho P$ occur at these displacements, therefore\par
+\formula{\|P^\perp\rho P\|_{\rm F}\le4\eta^2/\lambda^2.}
+Let $\alpha=\|P^\perp U\|_{\rm F}$. First, from (X11), we obtain $\alpha\le128\eta/\lambda^2<1/2$, and then\par
+\formula{\|P^\perp\rho P^\perp\|_{\rm F}\le\alpha\|P^\perp\rho\|_{\rm F},} which is the result of inserting the support projection using $UU^\dagger$ on the right side. Therefore\par
+\formula{\|P^\perp\rho\|_{\rm F}\le8\eta^2/\lambda^2,\qquad
+ \alpha\le8\eta^2/\lambda^4,\qquad
+ \beta:=\|P^\perp U\Lambda\|_{\rm F}\le8\eta^2/\lambda^3 .\quad \text{(X12)}}
+\subhead{Orthogonalization and purity cost}
+Let $J$ be the isometric mapping that embeds the eight-dimensional space into the environment according to $B$. Decompose $J^\dagger U$ into $W H$, $W$ is unitary, $H=(I-U^\dagger P^\perp U)^{1/2}$. Take $\widehat U=JW$, $\widehat N=\widehat U\Lambda\widehat U^\dagger$. Since $(I-H)^2\preceq I-H^2$ and $\|I-H\|_{\rm F}\le\operatorname{tr}(I-H^2)=\alpha^2$, there\par
+\formula{\begin{aligned}
+ \|U-\widehat U\|_{\rm F}&\le\sqrt2\,\alpha,&
+ \|(U-\widehat U)\Lambda\|_{\rm F}&\le\sqrt2\,\beta,\\
+ \|\Delta\|_{\rm F}&\le2\sqrt2\,\beta\le24\eta^2/\lambda^3,&
+ \|\widehat N-N_0\|_{\rm F}&\le129\eta/\lambda ,
+ \end{aligned}\quad \text{(X13)}}
+Here $\Delta=N-\widehat N$. The same decomposition yields $\|P\Delta P\|_{\rm F}\le2\alpha^2$, $\|P^\perp\Delta P^\perp\|_{\rm F}\le\alpha^2$.\par
+$F$ is regarded as the value of a real multilinear function of eight arguments composed of four inner products on the same vector. Each inner product uses the same Pauli matrix. Two pairs of inputs are handled via Pauli orthogonality and Cauchy--Schwarz, while the other two pairs are directly treated using operator norms. Therefore, the modulus of the mixed terms is at most the product of the norms of the eight inputs. Starting from $\widehat N$, $F(N)$ is expanded, and the sum of terms containing at least two factors $\Delta$ does not exceed $247\|\Delta\|_{\rm F}^2$, due to $\|\Delta\|_{\rm F}\le1$. The two diagonal blocks in the linear term sum up to $24\alpha^2$.\par
+The next term of the remainder contains only the cross-block part of $\Delta$. If the other seven inputs are all $N_0$, this part is zero. Indeed, for the Pauli matrix to have a non-zero expectation on $N_0$, the two displacements must be equal. Thus, it sends the diagonal labels to the diagonal labels, and it is impossible for only one side to leave $B$. The seven additional inputs are transferred one by one from $\widehat N$ to $N_0$, and the resulting upper bound is $56\|\Delta\|_{\rm F}\|\widehat N-N_0\|_{\rm F}$. If $B$ is an affine three-space, this part can be eliminated directly on $\widehat N$, because any Pauli pair with a non-zero expectation for $\widehat N$ will keep both sides at $B$. In summary,\par
+\formula{|F(N)-F(\widehat N)|\le
+ 2^{18}\big(\eta^4/\lambda^8+
+  \mathbf1_{\{B\ {\rm  nonaffine }\}}\eta^3/\lambda^4\big).\quad \text{(X14)}}
+If $B$ is not affine, \textit{Section 221} gives $F_*-F(\widehat N)\ge1344D\ge1344\lambda^8$. On the other hand, (X14) plus $2g$ is strictly less than this number at the current threshold, which is a contradiction. Therefore, both sides have $B$ as an affine three-space, and on each side there is\par
+\formula{F_*-F(\widehat N)\le2^{19}\eta^4/\lambda^8.\quad \text{(X15)}}
+This proof takes into account a detail. The linear term across blocks on non-affine supports disappears automatically at the diagonal reference matrix, so the cubic error is retained first in (X14).\par
+\paperheading{224. Clustering close eigenvalues and testing equality}
+First, use an affine transformation to move $B$ into a standard three-digit support. At most three exception labels can be assigned in \textit{Section 209}. Now, there can be four or more exception labels, and the loss caused by misplacement must be controlled.\par
+Let $\eta>0$, take $\theta=2^{25}\eta/\lambda^2$. Group the probability $t_i$ according to whether the adjacent difference is strictly greater than $\theta$. Cut at places where the difference is large, and the total span within each group is at most $7\theta$. Write $t_{\pi(a)}$ for diagonal entry $a$ of $\rho_0$. From (X11)--(X13), on the standard support\par
+\formula{\|W\Lambda^2 W^\dagger-J^\dagger\rho_0J\|_{\rm F}
+ \le128\eta+2\sqrt2\,\alpha\le129\eta .}
+Expanding the square between the two eigenbases gives $\sum_{a,i}|W_{ai}|^2(t_i-t_{\pi(a)})^2$. The sum of $|W_{ai}|^2$ over cross-group terms is at most $(129\eta/\theta)^2$. Take the polar decomposition of each diagonal block, replace its singular values by one and set the off-block entries to zero. This gives a unitary $R$. Since $(1-s)^2\le1-s^2$ holds for $0\le s\le1$,\par
+\formula{\|W-R\|_{\rm F}\le\sqrt2\cdot129\eta/\theta<192\eta/\theta .}
+In the coefficient polynomial of \textit{Section 222}, the adjacent differences within groups are set to zero, and only the differences between groups are retained. For $R$, the remaining polynomial is the planar product sum of the standard permutation minus the planar product sum of the $\pi$ permutation. The reason is that when the eigenvalues within a group are identical, rotation no longer affects $b_R$. These remaining coefficients are non-negative integers.\par
+For $W$ and $R$, the difference of the coefficients at the same position is at most\par
+\formula{70\cdot 24\cdot16\,\|W-R\|_{\rm F}<1/2 .}
+In fact, the norm difference of the fourth exterior power is at most $4\|W-R\|_{\rm F}$, as can be seen by subtracting each term of the fourth tensor power. The norm of the intermediate operator is 2, and the coefficients are 16 when the basis is changed on both sides. The degree of any monomial in the expansion of each four-element set is at most $4!$. Finally, it is given by $\eta/\theta=\lambda^2/2^{25}\le2^{-25}$.\par
+If a surviving coefficient for $R$ is nonzero, the corresponding coefficient for $W$ is at least $1/2$. Every surviving factor is at least $\theta$, including $t_7=\lambda^2$ since $2^{25}10^{-9}<1$. Given that all other coefficients are non-negative and (X10), $F_*-F(\widehat N)\ge84\theta^4$, and (X15) are contradictory. Hence, all residual coefficients are zero. Each group is assigned the same value, while the values between different groups are strictly decreasing. In this case, the arrangement of $\pi$ is optimal, and the affine ordering lemma in \textit{Section 222} provides an affine transformation that orders all groups simultaneously. The probability error of placing the original $\rho_0$ into each label is at most $7\theta$. In the transformed basis,\par
+\formula{\|J^\dagger N_0J-\Lambda\|_{\rm F}\le\sqrt8\cdot7\theta/(2\lambda)
+ \le10\theta/\lambda .\quad \text{(X16)}}
+If $\eta=0$, (X11) yields $N=N_0$, and given (X10) and zero deficit, this arrangement is precisely optimal. This can be established directly using the affine ordering lemma; (X16) remains valid in $\theta=0$, without division by $\theta$.\par
+\paperheading{225. Two-sided Clifford alignment}
+Perform the above support and labeling transformations on both sides. $U',V'$ represents the eight-dimensional unitary factors of each transformed state, $\widehat U=J_A U',\widehat V=J_B V'$. $K(U)$ in \textit{Section 210} is obtained by normalizing the four-order Pauli tensor to an eight-frame representation. From (W20), after removing the matrix element weights\par
+$\|K(U)-K(V)\|_{\rm F}\le\sqrt{2g}/\lambda^4$. Derived from (W22) and (X12)--(X13),\par
+\formula{\|K(\widehat U)-K(\widehat V)\|_{\rm F}
+ \le\left(2\cdot8^5\cdot12+\sqrt2\right)\eta^2/\lambda^4
+ \le2^{20}\eta^2/\lambda^4\le1 .}
+After the affine support is transformed into the standard support, the $I,Z$ count on the additional zero position cancels out the normalization factor. By Lemma 25.3, there is a three-qubit Clifford unitary $L$, including a global phase, such that\par
+\formula{\|U'(V')^\dagger-L\|_{\rm F}\le2^{19}\eta^2/\lambda^4 .}
+Replace $Z$'s two frames with $\widehat U,\widehat V$, then replace the central positive matrix $U'\Lambda(U')^\dagger$ with $\Lambda$, and finally replace the relative unitary matrix with $L$. From (X13), (X16) and the above formula, the total distance in three steps does not exceed\par
+\formula{24\eta^2/\lambda^4+129\eta/\lambda+10\theta/\lambda+
+ 2^{19}\eta^2/\lambda^4\le 10^9\eta/\lambda^4 .}
+The obtained $J_A\Lambda L J_B^\dagger$ belongs to $\mathcal O_\mu$, since the transpose of a Clifford unitary is Clifford. The trivial upper bound when combining with the large $\eta$ is proved for (X3). In particular, if $g=0$, the errors on both sides are zero. Conversely each state in the orbit attains the same value because Clifford conjugation permutes the Pauli operators up to signs.\par
+Lemma 26.3 is proved. \textit{Section 219} verifies the two (X4) required for Theorem 26.1. \textit{Sections 221}--222 verify the two (X4) required for Theorem 26.2, and both the ordered computational-basis state and its local Clifford image belong to the support class of Theorem 26.2. The seven-valued example in \textit{Section 213} also applies to both theorems, demonstrating the sharpness of the unified exponent. $\square$\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

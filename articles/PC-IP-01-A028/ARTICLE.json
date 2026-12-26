@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-A028",
+  "title": "Spectral error estimates from binary planes",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "github.com",
+      "identifier": "github.com / main.tex",
+      "url": "https://github.com/0thernes/nonlocal-magic-spectral-frontier/blob/90941a104870f470fd8c8d850681605548191cd4/paper/main.tex"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "The fourth-moment curvature constant is fourteen. Actual Pauli data improve strictly on the scalar signed-measure bound at noninteger powers above one. The fourth-moment gap vanishes through rank eight and in a specified rank-nine region.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O028"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-028",
+      "result": "Partial result",
+      "location": "Article and Section 143 and the linked proof index",
+      "note": "A bound on the possible gap leaves exact minimization open wherever the bound is positive. A counterexample to the relaxation does not give a quantum counterexample."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-028/article.pdf",
+  "tex": "entries/PC-IP-01-028/article.tex"
+}

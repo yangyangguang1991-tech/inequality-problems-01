@@ -1,0 +1,54 @@
+{
+  "id": "PC-IP-01-A003",
+  "title": "Moments of a first-order power weight",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Florian Fischer, Matthias Keller, Felix Pogorzelski. An Improved Discrete p-Hardy Inequality",
+      "identifier": "arXiv 1910.03004",
+      "url": "https://arxiv.org/pdf/1910.03004"
+    },
+    {
+      "name": "DOI 10.1090",
+      "identifier": "DOI 10.1090/proc/17511",
+      "url": "https://doi.org/10.1090/proc/17511"
+    },
+    {
+      "name": "Jian-Guo Liu, Robert L. Pego. On generating functions of Hausdorff moment sequences",
+      "identifier": "arXiv 1401.8052v4#S3.SS5",
+      "url": "https://arxiv.org/html/1401.8052v4#S3.SS5"
+    },
+    {
+      "name": "www.sciencedirect.com",
+      "identifier": "www.sciencedirect.com/science/article/pii/S0024379511000978",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0024379511000978"
+    }
+  ],
+  "summary": "A boundary-value formula separates positivity of moments from positivity of the individual coefficients.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O003"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-003",
+      "result": "Proof proposed",
+      "location": "Section 4 and the linked proof index",
+      "note": "The analytic branch is the one obtained from the value one at zero. The moment measure and the discrete energy inequality have different hypotheses."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-003/article.pdf",
+  "tex": "entries/PC-IP-01-003/article.tex"
+}

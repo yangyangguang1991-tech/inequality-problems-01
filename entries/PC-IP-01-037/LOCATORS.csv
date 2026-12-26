@@ -1,0 +1,418 @@
+locator,section,kind,heading,path,formula_count,role
+S336-01,336,Argument,Abstract,proof.md#s336-01,7,Main
+S336-02,336,Argument,Define,proof.md#s336-02,13,Main
+S336-03,336,Theorem,Theorem 36.1 · The largest eigenvalue of a triple self-convolution,proof.md#s336-03,27,Main
+S337-00,337,Study,Positivity on planes and complementary operators,proof.md#s337-00,24,Main
+S338-00,338,Introduction,Selecting a commuting group from products of expectations,proof.md#s338-00,42,Main
+S338-01,338,Argument,Small clusters and main blocks,proof.md#s338-01,10,Main
+S338-02,338,Argument,twice group,proof.md#s338-02,8,Main
+S338-03,338,Argument,Quaternium,proof.md#s338-03,16,Main
+S338-04,338,Argument,more than sixteen times,proof.md#s338-04,4,Main
+S339-00,339,Introduction,Affine independence and a convolution deficit,proof.md#s339-00,23,Main
+S339-01,339,Argument,Geometric facts,proof.md#s339-01,5,Main
+S339-02,339,Argument,Five or six large labels,proof.md#s339-02,22,Main
+S339-03,339,Argument,Four large labels,proof.md#s339-03,27,Main
+S340-00,340,Introduction,A local estimate on the principal block,proof.md#s340-00,7,Main
+S340-01,340,Argument,Terms entirely in the principal block,proof.md#s340-01,4,Main
+S340-02,340,Argument,Other items,proof.md#s340-02,33,Main
+S340-03,340,Argument,Quantitative margin,proof.md#s340-03,20,Main
+S341-00,341,Introduction,A single-register fourth moment with fixed spectrum,proof.md#s341-00,2,Main
+S341-01,341,Argument,Flat projection,proof.md#s341-01,9,Main
+S341-02,341,Argument,Delete one code,proof.md#s341-02,7,Main
+S341-03,341,Theorem,Theorem 36.2 · A single-register fourth moment with fixed spectrum,proof.md#s341-03,21,Main
+S341-04,341,Note,Prove the upper bound,proof.md#s341-04,17,Main
+S341-05,341,Note,All equality cases,proof.md#s341-05,20,Main
+S342-00,342,Introduction,Combining four blocks in bipartite entropy,proof.md#s342-00,0,Main
+S342-01,342,Theorem,Theorem 36.3 · Combining four blocks in bipartite entropy,proof.md#s342-01,21,Main
+S342-02,342,Argument,Two scenarios for one side,proof.md#s342-02,36,Main
+S342-03,342,Argument,Determine which terms need to be combined,proof.md#s342-03,7,Main
+S342-04,342,Argument,Combination,proof.md#s342-04,16,Main
+S342-05,342,Note,The bipartite comparison and equality,proof.md#s342-05,4,Main
+S343-01,343,Argument,Plane and local terms,proof.md#s343-01,10,Main
+S343-02,343,Example,Example cases,proof.md#s343-02,15,Main
+S344-01,344,Argument,Triple convolution,proof.md#s344-01,0,Main
+S344-02,344,Argument,Dual spectrum,proof.md#s344-02,0,Main
+S344-03,344,Argument,Trace and spectrum,proof.md#s344-03,0,Main
+S344-04,344,Note,Unsolved problems,proof.md#s344-04,3,Main
+S367-01,367,Argument,Abstract,proof.md#s367-01,8,Main
+S367-02,367,Theorem,Theorem 39.1 · A sharp mixed fourth moment of Pauli coefficients,proof.md#s367-02,29,Main
+S368-00,368,Study,Two squared masses and their joint measurement,proof.md#s368-00,33,Main
+S369-01,369,Lemma,Lemma 39.2 · Concentration and equality for a coarse measurement,proof.md#s369-01,6,Main
+S369-02,369,Note,Proof,proof.md#s369-02,33,Main
+S369-03,369,Argument,Sufficient and necessary conditions for parallel codes,proof.md#s369-03,12,Main
+S369-04,369,Counterexample,Counterexample · Example 39.3 (The smaller projection of equality may not be a stabilizer code),proof.md#s369-04,8,Main
+S370-00,370,Introduction,Selecting a commuting group from the first input,proof.md#s370-00,13,Main
+S370-01,370,Argument,Large Group Estimation,proof.md#s370-01,29,Main
+S370-02,370,Argument,Semi-order case,proof.md#s370-02,5,Main
+S371-00,371,Study,Equal orders and merging adjacent blocks,proof.md#s371-00,38,Main
+S372-01,372,Theorem,Theorem 39.4 · A fixed-spectrum application with adjacent drops,proof.md#s372-01,6,Main
+S372-02,372,Note,Proof,proof.md#s372-02,34,Main
+S372-03,372,Corollary,Corollary · 39.5 (The plane term),proof.md#s372-03,11,Main
+S373-01,373,Note,Finite complex calculation,proof.md#s373-01,11,Main
+S373-02,373,Argument,Relation to public issues,proof.md#s373-02,1,Main
+S373-03,373,Argument,Two inputs to the mixed bound,proof.md#s373-03,0,Main
+S374-01,374,Argument,Abstract,proof.md#s374-01,13,Main
+S374-02,374,Theorem,Theorem 40.1 (A sharp mixed-moment bound),proof.md#s374-02,11,Main
+S374-03,374,Corollary,Corollary · 40.2 (Ky Fan sums),proof.md#s374-03,13,Main
+S374-04,374,Note,The equalization construction simultaneously,proof.md#s374-04,18,Main
+S375-00,375,Introduction,A strengthened Pauli channel inequality,proof.md#s375-00,10,Main
+S375-01,375,Theorem,Theorem 40.3 (Channel form and equalities),proof.md#s375-01,17,Main
+S375-02,375,Note,Theorem 40.1 Derived from Channel Formulation,proof.md#s375-02,8,Main
+S375-03,375,Argument,Two basic bounds,proof.md#s375-03,11,Main
+S376-00,376,Study,Two mass distributions for a commuting measurement,proof.md#s376-00,34,Main
+S377-00,377,Introduction,Selecting a coarse measurement,proof.md#s377-00,4,Main
+S377-01,377,Argument,Small group,proof.md#s377-01,3,Main
+S377-02,377,Argument,Critical group,proof.md#s377-02,34,Main
+S377-03,377,Argument,Large groups,proof.md#s377-03,41,Main
+S378-00,378,Introduction,Rounding a block to a projection,proof.md#s378-00,33,Main
+S378-01,378,Argument,No translation is maintained in the projection,proof.md#s378-01,15,Main
+S379-00,379,Introduction,Additional constraints on a doubled block,proof.md#s379-00,6,Main
+S379-01,379,Argument,"First, define $\delta$",proof.md#s379-01,24,Main
+S379-02,379,Argument,Further constraints $\eta$,proof.md#s379-02,22,Main
+S380-00,380,Study,A local estimate near a projection and equality,proof.md#s380-00,66,Main
+S381-01,381,Lemma,Lemma · Scalar Lemma,proof.md#s381-01,5,Main
+S381-02,381,Argument,Computer-Assisted Proofs,proof.md#s381-02,28,Main
+S382-01,382,Theorem,Theorem 40.4 · A fixed-spectrum theorem allowing dyadic drops,proof.md#s382-01,8,Main
+S382-02,382,Argument,Itemwise upper bounds,proof.md#s382-02,29,Main
+S382-03,382,Note,All equal signs,proof.md#s382-03,33,Main
+S382-04,382,Example,Three examples,proof.md#s382-04,6,Main
+S383-01,383,Corollary,Corollary · 40.5,proof.md#s383-01,7,Main
+S383-02,383,Note,Proof,proof.md#s383-02,4,Main
+S383-03,383,Note,The scope of dual reduction,proof.md#s383-03,3,Main
+S384-01,384,Argument,Diagonal test,proof.md#s384-01,19,Main
+S384-02,384,Argument,Complex matrix verification,proof.md#s384-02,1,Main
+S384-03,384,Note,Relationship with the literature,proof.md#s384-03,3,Main
+S384-04,384,Argument,Changes at several drops,proof.md#s384-04,0,Main
+S143-00,143,Introduction,An error bound for arbitrary Schmidt spectra,proof.md#s143-00,11,Supporting
+S143-01,143,Theorem,Theorem 21.1 (Computer-Assisted),proof.md#s143-01,8,Supporting
+S324-00,324,Introduction,A density matrix at one position,proof.md#s324-00,27,Supporting
+S324-01,324,Theorem,Theorem 35.2 · A density matrix at one position,proof.md#s324-01,5,Supporting
+S324-02,324,Argument,Sorting constant,proof.md#s324-02,9,Supporting
+S311-01,311,Argument,Abstract,proof.md#s311-01,9,Supporting
+S311-02,311,Theorem,Theorem 34.1 · Staircase spectra with one missing block at the first drop,proof.md#s311-02,25,Supporting
+S312-00,312,Study,A termwise comparison for cubes and truncations,proof.md#s312-00,42,Supporting
+S313-00,313,Introduction,"Projection inequalities on four, six, seven and eight points",proof.md#s313-00,13,Supporting
+S313-01,313,Theorem,"Theorem 34.2 · Projection inequalities on four, six, seven and eight points",proof.md#s313-01,10,Supporting
+S313-02,313,Argument,Plane and two defects,proof.md#s313-02,15,Supporting
+S313-03,313,Argument,Seven-point interpolation,proof.md#s313-03,9,Supporting
+S313-04,313,Argument,Choice of constants,proof.md#s313-04,24,Supporting
+S314-00,314,Study,Joint measurement of large Pauli expectations,proof.md#s314-00,49,Supporting
+S315-00,315,Study,Second and third moments on a centralizer,proof.md#s315-00,44,Supporting
+S316-00,316,Introduction,Partitioning the outcome probabilities,proof.md#s316-00,4,Supporting
+S316-01,316,Argument,The main probability is at most half,proof.md#s316-01,10,Supporting
+S316-02,316,Argument,Large groups,proof.md#s316-02,9,Supporting
+S316-03,316,Argument,Small group,proof.md#s316-03,7,Supporting
+S316-04,316,Argument,$g=1$ and close to the main block,proof.md#s316-04,15,Supporting
+S316-05,316,Argument,External interval,proof.md#s316-05,54,Supporting
+S317-00,317,Introduction,Binary rearrangement for small groups,proof.md#s317-00,4,Supporting
+S317-01,317,Argument,Reordering Principle,proof.md#s317-01,5,Supporting
+S317-02,317,Argument,Upper Envelope,proof.md#s317-02,40,Supporting
+S317-03,317,Argument,Division by Remainder and Truncation,proof.md#s317-03,9,Supporting
+S323-01,323,Argument,Abstract,proof.md#s323-01,6,Supporting
+S323-02,323,Theorem,Theorem 35.1 · Multiple drops at nondyadic positions,proof.md#s323-02,32,Supporting
+S325-00,325,Introduction,From one exceptional drop to several,proof.md#s325-00,7,Supporting
+S325-01,325,Argument,Recurrence relation,proof.md#s325-01,16,Supporting
+S325-02,325,Argument,At least three small rank points,proof.md#s325-02,6,Supporting
+S325-03,325,Argument,There are exactly two small rank points,proof.md#s325-03,9,Supporting
+S325-04,325,Argument,There is exactly one small rank point,proof.md#s325-04,9,Supporting
+S325-05,325,Argument,Return to pure state,proof.md#s325-05,9,Supporting
+S326-00,326,Study,Recursive equality and a common affine block,proof.md#s326-00,47,Supporting
+S327-00,327,Introduction,Two Fourier representations of a one-point contraction,proof.md#s327-00,25,Supporting
+S327-01,327,Argument,Joint Measurement,proof.md#s327-01,35,Supporting
+S327-02,327,Argument,Improvement of representation mass,proof.md#s327-02,15,Supporting
+S328-00,328,Introduction,Locating the region that requires direct compression,proof.md#s328-00,1,Supporting
+S328-01,328,Argument,Three-point system,proof.md#s328-01,11,Supporting
+S328-02,328,Argument,The five-point system is sufficient to control the external areas of the remaining three systems,proof.md#s328-02,18,Supporting
+S328-03,328,Argument,$g=1$,proof.md#s328-03,43,Supporting
+S329-00,329,Introduction,An extra generator in the eight-block case,proof.md#s329-00,13,Supporting
+S329-01,329,Argument,$c\ge0.658$,proof.md#s329-01,20,Supporting
+S330-00,330,Introduction,A bound for small remaining expectations,proof.md#s330-00,29,Supporting
+S330-01,330,Argument,Anticommutation criterion,proof.md#s330-01,44,Supporting
+S330-02,330,Argument,Convert the anticommutation into moment estimation,proof.md#s330-02,20,Supporting
+S331-00,331,Study,Seven-point planes in the principal block,proof.md#s331-00,58,Supporting
+S332-00,332,Introduction,Auxiliary labels and complementary information sets,proof.md#s332-00,22,Supporting
+S332-01,332,Argument,Marking,proof.md#s332-01,12,Supporting
+S332-02,332,Argument,Estimation of Two Information Sets,proof.md#s332-02,22,Supporting
+S332-03,332,Argument,Completeness of enumeration,proof.md#s332-03,3,Supporting
+S332-04,332,Argument,Combined Calculation,proof.md#s332-04,4,Supporting
+S333-00,333,Study,Local strictness and the one-point operator bound,proof.md#s333-00,26,Supporting
+S360-00,360,Introduction,Arbitrary amplitudes with one extra qubit,proof.md#s360-00,9,Supporting
+S360-01,360,Argument,Remove the high threshold,proof.md#s360-01,5,Supporting
+S360-02,360,Argument,At most five restricted points,proof.md#s360-02,17,Supporting
+S360-03,360,Argument,Six to eight restricted points,proof.md#s360-03,29,Supporting
+S361-00,361,Introduction,Grouping and compression with unrestricted ancillas,proof.md#s361-00,32,Supporting
+S361-01,361,Note,How to apply Lemma 38.2 after compression,proof.md#s361-01,11,Supporting
+S263-01,263,Argument,Abstract,proof.md#s263-01,3,Supporting
+S263-02,263,Argument,Set,proof.md#s263-02,18,Supporting
+S263-03,263,Theorem,Theorem 30.1 · Optimizers and sharp stability at all integral orders,proof.md#s263-03,12,Supporting
+S263-04,263,Argument,Existing works and the problem in this paper,proof.md#s263-04,0,Supporting
+S299-01,299,Argument,Abstract,proof.md#s299-01,1,Supporting
+S299-02,299,Theorem,Theorem 33.1 · The two remaining orders and a unified binary spectrum theorem,proof.md#s299-02,27,Supporting
+S299-03,299,Note,Proof arrangement,proof.md#s299-03,26,Supporting
+S319-00,319,Introduction,Inclusion and exclusion and projection equality,proof.md#s319-00,39,Supporting
+S319-01,319,Note,Characterizing equality,proof.md#s319-01,21,Supporting
+S321-01,321,Argument,Optimal Value,proof.md#s321-01,5,Supporting
+S321-02,321,Argument,High-order Truncation,proof.md#s321-02,16,Supporting
+S321-03,321,Argument,Common code chain,proof.md#s321-03,15,Supporting
+S321-04,321,Argument,"At the same time, normalize",proof.md#s321-04,15,Supporting
+S320-01,320,Argument,Continuous parameters,proof.md#s320-01,10,Supporting
+S320-02,320,Argument,Finite groups,proof.md#s320-02,1,Supporting
+S320-03,320,Note,Another route of computation,proof.md#s320-03,9,Supporting
+S334-01,334,Argument,Polynomials,proof.md#s334-01,9,Supporting
+S334-02,334,Argument,Finite geometry,proof.md#s334-02,1,Supporting
+S334-03,334,Argument,Another Implementation,proof.md#s334-03,5,Supporting
+S334-04,334,Argument,Check the recursive sequence,proof.md#s334-04,4,Supporting
+S334-05,334,Note,A specific boundary,proof.md#s334-05,7,Supporting
+S346-00,346,Introduction,Credit from two low-rank truncations,proof.md#s346-00,25,Supporting
+S346-01,346,Lemma,Lemma 37.2 · Credit from two low-rank truncations,proof.md#s346-01,11,Supporting
+S346-02,346,Argument,Grouping,proof.md#s346-02,10,Supporting
+S346-03,346,Argument,Two small points,proof.md#s346-03,9,Supporting
+S346-04,346,Argument,Quadratic expression,proof.md#s346-04,6,Supporting
+S346-05,346,Note,Equal sign,proof.md#s346-05,3,Supporting
+S347-00,347,Introduction,Common notation and sufficient rational bounds,proof.md#s347-00,10,Supporting
+S347-01,347,Argument,Measurement coordinates,proof.md#s347-01,28,Supporting
+S347-02,347,Argument,Upper Bound Table,proof.md#s347-02,45,Supporting
+S357-00,357,Introduction,A joint distribution on eight outcomes,proof.md#s357-00,24,Supporting
+S357-01,357,Argument,Four independent positions,proof.md#s357-01,2,Supporting
+S357-02,357,Argument,Plane and external point,proof.md#s357-02,5,Supporting
+S358-00,358,Introduction,Integer certificates for the distributional comparison,proof.md#s358-00,11,Supporting
+S358-01,358,Argument,Row vector,proof.md#s358-01,15,Supporting
+S358-02,358,Argument,Objective function,proof.md#s358-02,16,Supporting
+S358-03,358,Lemma,Lemma 38.2 · Integer certificates for the distributional comparison,proof.md#s358-03,2,Supporting
+S358-04,358,Note,Proof,proof.md#s358-04,11,Supporting
+S358-05,358,Corollary,Corollary · Plane Proofs,proof.md#s358-05,3,Supporting
+S359-00,359,Introduction,A failed termwise inequality at eightfold dimension,proof.md#s359-00,15,Supporting
+S359-01,359,Lemma,Lemma 38.3 · A failed termwise inequality at eightfold dimension,proof.md#s359-01,10,Supporting
+S359-02,359,Note,Proof,proof.md#s359-02,5,Supporting
+S359-03,359,Argument,Why use combinations,proof.md#s359-03,5,Supporting
+S364-00,364,Study,Equality and two adjacent stabilizer codes,proof.md#s364-00,47,Supporting
+S356-01,356,Argument,Abstract,proof.md#s356-01,7,Supporting
+S356-02,356,Argument,Define,proof.md#s356-02,9,Supporting
+S356-03,356,Theorem,Theorem 38.1 · Four arbitrary equal-length blocks with adjacent drops,proof.md#s356-03,28,Supporting
+S163-00,163,Introduction,Binary self-dual codes at integral orders,proof.md#s163-00,34,Supporting
+S163-01,163,Conclusion,Conclusion,proof.md#s163-01,1,Supporting
+S216-01,216,Argument,Abstract,proof.md#s216-01,0,Supporting
+S216-02,216,Argument,Problem,proof.md#s216-02,16,Supporting
+S216-03,216,Theorem,"Theorem 26.1 (Any local unitary, proof involves finite computations)",proof.md#s216-03,9,Supporting
+S216-04,216,Theorem,"Theorem 26.2 (Any rank-8 positive spectrum, restricted support)",proof.md#s216-04,1,Supporting
+S216-05,216,Lemma,Lemma 26.3 (From pairing upper bound to stability),proof.md#s216-05,11,Supporting
+S271-01,271,Theorem,Theorem 30.3 · A block comparison for commuting Paulis,proof.md#s271-01,2,Supporting
+S271-02,271,Argument,Pairwise reduction,proof.md#s271-02,11,Supporting
+S271-03,271,Argument,Fix the high position,proof.md#s271-03,3,Supporting
+S271-04,271,Argument,Merge and sort each block,proof.md#s271-04,4,Supporting
+S272-00,272,Introduction,Appending a block of rank at most two,proof.md#s272-00,4,Supporting
+S272-01,272,Lemma,Lemma 30.4 · Appending a block of rank at most two,proof.md#s272-01,4,Supporting
+S272-02,272,Note,Proof,proof.md#s272-02,28,Supporting
+S273-01,273,Theorem,Theorem 30.5 · Reduction of the excess to one large block,proof.md#s273-01,3,Supporting
+S273-02,273,Note,Proof,proof.md#s273-02,10,Supporting
+S273-03,273,Argument,Explanation,proof.md#s273-03,0,Supporting
+S178-01,178,Theorem,Theorem 23.3 · High-rank two-level spectra in equal registers,proof.md#s178-01,69,Supporting
+S278-00,278,Study,Pairing and the contribution outside a maximal commuting group,proof.md#s278-00,37,Supporting
+S283-00,283,Study,Two levels of support in paired optimizers,proof.md#s283-00,31,Supporting
+S284-00,284,Introduction,Clifford extension with a missing coset,proof.md#s284-00,5,Supporting
+S284-01,284,Lemma,Lemma 31.3 · Clifford extension with a missing coset,proof.md#s284-01,4,Supporting
+S284-02,284,Argument,Phases of stabilizer states,proof.md#s284-02,6,Supporting
+S284-03,284,Argument,Tags,proof.md#s284-03,17,Supporting
+S284-04,284,Argument,Phase,proof.md#s284-04,22,Supporting
+S285-00,285,Study,Recovering all optimizers from equality on both sides,proof.md#s285-00,27,Supporting
+S287-01,287,Argument,Abstract,proof.md#s287-01,20,Supporting
+S287-02,287,Theorem,Theorem 32.1 · Integral orders for eight blocks and high orders for four blocks,proof.md#s287-02,25,Supporting
+S300-00,300,Study,Two compression deficits inside a code,proof.md#s300-00,35,Supporting
+S301-00,301,Introduction,Row bounds on Paulis and a chord inequality,proof.md#s301-00,11,Supporting
+S301-01,301,Lemma,Lemma 33.2 · Row bounds on Paulis and a chord inequality,proof.md#s301-01,47,Supporting
+S302-00,302,Study,The contribution of auxiliary bits on both sides,proof.md#s302-00,31,Supporting
+S303-01,303,Lemma,Lemma 33.3 · A rational polynomial test for compression,proof.md#s303-01,41,Supporting
+S304-00,304,Study,Tail convolution in the large-expectation group,proof.md#s304-00,59,Supporting
+S305-00,305,Study,"Local labels, common bits and Bell factors",proof.md#s305-00,63,Supporting
+S306-00,306,Introduction,Two possible dimensions for a maximal group,proof.md#s306-00,9,Supporting
+S306-01,306,Argument,$B=D$,proof.md#s306-01,4,Supporting
+S306-02,306,Argument,$B=D/2$,proof.md#s306-02,7,Supporting
+S307-00,307,Study,Common labels for a group of relative size one half,proof.md#s307-00,38,Supporting
+S308-00,308,Study,Dimension restrictions for two smaller groups,proof.md#s308-00,59,Supporting
+S309-00,309,Introduction,Interval covers and cross-checks,proof.md#s309-00,35,Supporting
+S309-01,309,Argument,The second set of calculations,proof.md#s309-01,10,Supporting
+S160-00,160,Introduction,Perfect Pauli correlations at fixed Schmidt spectrum,proof.md#s160-00,4,Supporting
+S160-01,160,Proposition,Proposition,proof.md#s160-01,29,Supporting
+S318-00,318,Introduction,The seven-point error outside the principal block,proof.md#s318-00,13,Supporting
+S318-01,318,Argument,The defect value is zero,proof.md#s318-01,13,Supporting
+S318-02,318,Argument,Nonzero at the missing point,proof.md#s318-02,4,Supporting
+S201-01,201,Argument,Abstract,proof.md#s201-01,18,Supporting
+S201-02,201,Theorem,Theorem 25.1 (Including computer-assisted parts),proof.md#s201-02,8,Supporting
+S348-00,348,Introduction,At most one exceptional coset in the centralizer,proof.md#s348-00,27,Supporting
+S348-01,348,Argument,Improvement,proof.md#s348-01,19,Supporting
+S349-00,349,Introduction,The principal block and two group sizes,proof.md#s349-00,8,Supporting
+S349-01,349,Argument,$g=2$,proof.md#s349-01,7,Supporting
+S349-02,349,Argument,"$g=1,\ t\le0.07$",proof.md#s349-02,13,Supporting
+S349-03,349,Argument,"$g=1,\ 0.07\le t\le1/2$",proof.md#s349-03,39,Supporting
+S350-00,350,Introduction,Six-point moments in small commuting groups,proof.md#s350-00,6,Supporting
+S350-01,350,Argument,The upper bound is obtained from more than half of the total amount,proof.md#s350-01,31,Supporting
+S350-02,350,Argument,The upper bound is obtained from the number of larger cosets,proof.md#s350-02,11,Supporting
+S351-00,351,Introduction,Commutation between three classes of large Paulis,proof.md#s351-00,3,Supporting
+S351-01,351,Argument,Two and three commuting representatives,proof.md#s351-01,12,Supporting
+S351-02,351,Argument,The enhancement of $t\le0.04$,proof.md#s351-02,39,Supporting
+S352-01,352,Argument,Line 11,proof.md#s352-01,16,Supporting
+S352-02,352,Argument,Convexity when the trailing mass is fixed,proof.md#s352-02,14,Supporting
+S352-03,352,Argument,Rows 1–8,proof.md#s352-03,43,Supporting
+S353-00,353,Introduction,Five-point terms after enlarging the group,proof.md#s353-00,20,Supporting
+S353-01,353,Argument,The larger $c$,proof.md#s353-01,19,Supporting
+S345-01,345,Argument,Abstract,proof.md#s345-01,9,Supporting
+S345-02,345,Theorem,Theorem 37.1 · Removing the amplitude-gap restriction at separated drops,proof.md#s345-02,35,Supporting
+S144-00,144,Study,From complex local unitaries to eight projections,proof.md#s144-00,32,Supporting
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,proof.md#s134-00,61,Supporting
+S202-00,202,Introduction,Decomposition with three exceptions,proof.md#s202-00,45,Supporting
+S202-01,202,Argument,Public constraints,proof.md#s202-01,14,Supporting
+S208-00,208,Introduction,From anticommutation error to a commuting Pauli algebra,proof.md#s208-00,9,Supporting
+S208-01,208,Lemma,Lemma 25.2 · From anticommutation error to a commuting Pauli algebra,proof.md#s208-01,47,Supporting
+S213-00,213,Study,Sharpness of the quarter-power exponent,proof.md#s213-00,30,Supporting
+S220-00,220,Study,A counterexample for the semidefinite relaxation,proof.md#s220-00,14,Supporting
+S264-00,264,Introduction,Expanding bipartite truncations,proof.md#s264-00,19,Supporting
+S264-01,264,Argument,Code and information set,proof.md#s264-01,25,Supporting
+S264-02,264,Argument,Individual deficit,proof.md#s264-02,4,Supporting
+S252-00,252,Introduction,From a square root to two independent blocks,proof.md#s252-00,20,Supporting
+S252-01,252,Theorem,Theorem 29.2 (Intersection estimation for any rank),proof.md#s252-01,3,Supporting
+S253-01,253,Note,Prerequisites for proving Theorem 29.2,proof.md#s253-01,27,Supporting
+S254-00,254,Study,Separating the interaction of two blocks,proof.md#s254-00,43,Supporting
+S255-00,255,Study,Mixed exterior powers and an antisymmetric Bell basis,proof.md#s255-00,51,Supporting
+S281-00,281,Introduction,Eliminating ancillary qubits while preserving equality,proof.md#s281-00,14,Supporting
+S281-01,281,Argument,Diagonal,proof.md#s281-01,3,Supporting
+S281-02,281,Argument,Non-diagonal,proof.md#s281-02,10,Supporting
+S281-03,281,Argument,The remaining tags,proof.md#s281-03,6,Supporting
+S281-04,281,Argument,Combined constant,proof.md#s281-04,32,Supporting
+S282-00,282,Introduction,A high-order estimate for four blocks,proof.md#s282-00,24,Supporting
+S282-01,282,Argument,The principal subgroup,proof.md#s282-01,9,Supporting
+S282-02,282,Argument,Projection spectrum,proof.md#s282-02,9,Supporting
+S282-03,282,Argument,The remaining centralized nodes,proof.md#s282-03,34,Supporting
+S275-01,275,Argument,Abstract,proof.md#s275-01,19,Supporting
+S275-02,275,Theorem,Theorem 31.1 · Binary spectra and all equality states,proof.md#s275-02,20,Supporting
+S275-03,275,Argument,Relationship with related sections,proof.md#s275-03,6,Supporting
+S276-00,276,Study,Affine mass constraints from a Schmidt spectrum,proof.md#s276-00,33,Supporting
+S277-01,277,Lemma,Lemma 31.2 · Majority signs of characters and affine spans,proof.md#s277-01,11,Supporting
+S277-02,277,Note,Proof,proof.md#s277-02,54,Supporting
+S279-00,279,Introduction,Two explicit overlap estimates,proof.md#s279-00,12,Supporting
+S279-01,279,Argument,The first row,proof.md#s279-01,20,Supporting
+S279-02,279,Argument,Second line,proof.md#s279-02,11,Supporting
+S279-03,279,Argument,Finally algebraic,proof.md#s279-03,15,Supporting
+S280-00,280,Study,Selecting a local code from a stabilizer overlap,proof.md#s280-00,32,Supporting
+S288-00,288,Study,The group generated by large expectations,proof.md#s288-00,30,Supporting
+S289-00,289,Study,Mass inside and outside a centralizer,proof.md#s289-00,48,Supporting
+S290-01,290,Lemma,Lemma 32.2 · A spectral bound on the second outcome probability,proof.md#s290-01,8,Supporting
+S290-02,290,Note,Proof,proof.md#s290-02,35,Supporting
+S140-00,140,Study,Signed affine decompositions for real frames,proof.md#s140-00,26,Supporting
+S167-01,167,Theorem,Theorem,proof.md#s167-01,0,Supporting
+S167-02,167,Argument,Grouping,proof.md#s167-02,25,Supporting
+S167-03,167,Argument,The complete 80-line constraints,proof.md#s167-03,36,Supporting
+S167-04,167,Note,Parameter domain and precise verification,proof.md#s167-04,26,Supporting
+S179-01,179,Theorem,Theorem 23.4 · One high and two low amplitudes in rank eight,proof.md#s179-01,3,Supporting
+S179-02,179,Argument,Grouping and Objectives,proof.md#s179-02,25,Supporting
+S179-03,179,Argument,Additional inequalities for mixed groups,proof.md#s179-03,12,Supporting
+S180-00,180,Study,A common direction from two near-extremal three-forms,proof.md#s180-00,99,Supporting
+S181-00,181,Introduction,A mixed inequality from a common direction,proof.md#s181-00,42,Supporting
+S181-01,181,Note,Integer certificates,proof.md#s181-01,31,Supporting
+S204-00,204,Introduction,Cross terms between adjacent types,proof.md#s204-00,17,Supporting
+S204-01,204,Argument,The first type of contraction,proof.md#s204-01,14,Supporting
+S204-02,204,Argument,The second type of contraction,proof.md#s204-02,22,Supporting
+S204-03,204,Argument,Connect the two contractions,proof.md#s204-03,20,Supporting
+S210-00,210,Study,An exact gap in two-sided pairing,proof.md#s210-00,19,Supporting
+S218-00,218,Introduction,Constraints after forgetting a label,proof.md#s218-00,5,Supporting
+S218-01,218,Argument,"Direct constraints, 170 lines in total",proof.md#s218-01,18,Supporting
+S218-02,218,Argument,"Merge constraints, each forgotten tag: 64 rows",proof.md#s218-02,26,Supporting
+S239-00,239,Introduction,Separating spectral overlap from determinant estimates,proof.md#s239-00,17,Supporting
+S239-01,239,Argument,Structure of the proof,proof.md#s239-01,0,Supporting
+S195-01,195,Theorem,Theorem 24.4 · High-rank binary spectra with auxiliary registers,proof.md#s195-01,11,Supporting
+S195-02,195,Argument,Symmetrization and Parameters,proof.md#s195-02,13,Supporting
+S195-03,195,Argument,Near-stable groups,proof.md#s195-03,30,Supporting
+S195-04,195,Argument,Auxiliary bit elimination in full group cases,proof.md#s195-04,67,Supporting
+S195-05,195,Argument,Two-level threshold,proof.md#s195-05,20,Supporting
+S195-06,195,Argument,Quarter group,proof.md#s195-06,54,Supporting
+S196-01,196,Theorem,Theorem 24.5 · Removal of ancillary qubits at dyadic multiples,proof.md#s196-01,34,Supporting
+S196-02,196,Argument,Threshold and full group,proof.md#s196-02,23,Supporting
+S196-03,196,Argument,Minimum group,proof.md#s196-03,22,Supporting
+S196-04,196,Argument,The intermediate subgroup,proof.md#s196-04,54,Supporting
+S196-05,196,Argument,Returning from probability order to group moments,proof.md#s196-05,19,Supporting
+S135-00,135,Study,Paying for overlap in dimension seven,proof.md#s135-00,53,Supporting
+S133-01,133,Note,Problem and conventions,proof.md#s133-01,8,Supporting
+S133-02,133,Theorem,Theorem A,proof.md#s133-02,10,Supporting
+S133-03,133,Theorem,Theorem B,proof.md#s133-03,1,Supporting
+S197-01,197,Theorem,Theorem 24.6 (Computer-Assisted),proof.md#s197-01,5,Supporting
+S197-02,197,Argument,Symbols,proof.md#s197-02,17,Supporting
+S197-03,197,Argument,Joint bounds for binary types,proof.md#s197-03,47,Supporting
+S205-00,205,Study,One deficit for three adjacent types,proof.md#s205-00,69,Supporting
+S223-00,223,Introduction,Mass outside the support and the anticommutation deficit,proof.md#s223-00,21,Supporting
+S223-01,223,Argument,The interior and exterior are distinguished by translation,proof.md#s223-01,20,Supporting
+S223-02,223,Argument,Orthogonalization and purity cost,proof.md#s223-02,38,Supporting
+S224-00,224,Study,Clustering close eigenvalues and testing equality,proof.md#s224-00,38,Supporting
+S225-00,225,Study,Two-sided Clifford alignment,proof.md#s225-00,19,Supporting
+S240-00,240,Introduction,Simultaneous sign representations for fourth-order weights,proof.md#s240-00,16,Supporting
+S240-01,240,Theorem,Theorem 28.2 (Sufficient and necessary conditions for a unified representation),proof.md#s240-01,4,Supporting
+S240-02,240,Argument,Necessity,proof.md#s240-02,18,Supporting
+S241-00,241,Introduction,Occupation phases and interference between parallel planes,proof.md#s241-00,11,Supporting
+S241-01,241,Argument,Minimum weight,proof.md#s241-01,8,Supporting
+S241-02,241,Argument,Phase compatibility,proof.md#s241-02,21,Supporting
+S241-03,241,Argument,Density operator,proof.md#s241-03,28,Supporting
+S242-00,242,Study,Odd-set inequalities with two columns fixed,proof.md#s242-00,17,Supporting
+S243-00,243,Study,A spectral shift from seven to nine columns,proof.md#s243-00,13,Supporting
+S244-01,244,Theorem,Theorem 28.3 · Spectral overlap on four qubits,proof.md#s244-01,3,Supporting
+S244-02,244,Note,Proof,proof.md#s244-02,17,Supporting
+S245-00,245,Introduction,Nine points with no affine three-space,proof.md#s245-00,2,Supporting
+S245-01,245,Argument,Two counts,proof.md#s245-01,14,Supporting
+S245-02,245,Argument,Transfer to the complex frame,proof.md#s245-02,24,Supporting
+S246-00,246,Introduction,Complex frames supported on eleven labels,proof.md#s246-00,15,Supporting
+S246-01,246,Argument,The only additional plane,proof.md#s246-01,20,Supporting
+S246-02,246,Argument,Total weight and singleton sums,proof.md#s246-02,31,Supporting
+S247-01,247,Proposition,Proposition 28.4 · Disjoint affine three-spaces and determinants,proof.md#s247-01,7,Supporting
+S247-02,247,Note,Proof,proof.md#s247-02,40,Supporting
+S248-01,248,Proposition,Proposition 28.5 · Decomposable eight-forms in dimension nine,proof.md#s248-01,2,Supporting
+S248-02,248,Note,Proof,proof.md#s248-02,24,Supporting
+S249-01,249,Argument,Any number of separated three-spaces,proof.md#s249-01,25,Supporting
+S249-02,249,Argument,Sixteen-point embedding of the preservation plane,proof.md#s249-02,8,Supporting
+S249-03,249,Counterexample,Counterexample · A counterexample to a higher-rank relaxation,proof.md#s249-03,9,Supporting
+S159-01,159,Argument,Exact moment formula,proof.md#s159-01,7,Supporting
+S159-02,159,Argument,Positive ordering,proof.md#s159-02,27,Supporting
+S159-03,159,Counterexample,Counterexample · Failure of the proposed extension,proof.md#s159-03,69,Supporting
+S159-04,159,Lemma,Lemma · Complex Phase Lemma,proof.md#s159-04,24,Supporting
+S161-00,161,Study,From nearly fixed labels to a code,proof.md#s161-00,41,Supporting
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,proof.md#s131-00,16,Supporting
+S131-01,131,Argument,Finite Spectrum Inequality,proof.md#s131-01,22,Supporting
+S136-00,136,Study,Explicit constants in the full-dimensional regime,proof.md#s136-00,21,Supporting
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,proof.md#s137-00,45,Supporting
+S138-00,138,Study,A determinant correction with inexact triple marginals,proof.md#s138-00,56,Supporting
+S139-00,139,Study,Two exceptional amplitudes,proof.md#s139-00,25,Supporting
+S198-00,198,Introduction,A common missing direction near saturation,proof.md#s198-00,40,Supporting
+S198-01,198,Argument,The second form replaces the third form,proof.md#s198-01,46,Supporting
+S198-02,198,Argument,Convert to the projection boundary,proof.md#s198-02,23,Supporting
+S221-00,221,Introduction,Strict loss on nonaffine supports,proof.md#s221-00,6,Supporting
+S221-01,221,Argument,Control $a$ first,proof.md#s221-01,7,Supporting
+S221-02,221,Argument,Bounding the individual pair sums in seven columns,proof.md#s221-02,37,Supporting
+S221-03,221,Argument,Return from seven columns to eight columns,proof.md#s221-03,6,Supporting
+S209-00,209,Study,When eight support labels must be affine,proof.md#s209-00,17,Supporting
+S222-00,222,Introduction,Full-dimensional comparison and affine ordering,proof.md#s222-00,8,Supporting
+S222-01,222,Argument,The three-qubit comparison,proof.md#s222-01,20,Supporting
+S222-02,222,Lemma,Lemma · Affine Order Lemma,proof.md#s222-02,7,Supporting
+S219-00,219,Introduction,A partition preserving boundary values,proof.md#s219-00,34,Supporting
+S219-01,219,Note,How to use the boundary,proof.md#s219-01,17,Supporting
+S228-00,228,Introduction,Pairwise uncorrelated signs from binary characters,proof.md#s228-00,6,Supporting
+S228-01,228,Lemma,Lemma 27.4 · Pairwise uncorrelated signs from binary characters,proof.md#s228-01,6,Supporting
+S228-02,228,Note,Proof,proof.md#s228-02,18,Supporting
+S228-03,228,Theorem,Theorem 27.5 (Reachable constants for any column number),proof.md#s228-03,16,Supporting
+S229-00,229,Introduction,Supports containing no affine three-space,proof.md#s229-00,12,Supporting
+S229-01,229,Argument,Seven-column criterion,proof.md#s229-01,18,Supporting
+S231-00,231,Study,Loss after projection onto the eight-dimensional core,proof.md#s231-00,45,Supporting
+S232-00,232,Introduction,The cost of two external labels,proof.md#s232-00,9,Supporting
+S232-01,232,Note,Proof,proof.md#s232-01,37,Supporting
+S232-02,232,Argument,Summation,proof.md#s232-02,7,Supporting
+S233-00,233,Introduction,Restricting attention to labels on planes,proof.md#s233-00,1,Supporting
+S233-01,233,Argument,Remove the labels that do not participate in any plane,proof.md#s233-01,12,Supporting
+S233-02,233,Argument,There is only one external plane,proof.md#s233-02,11,Supporting
+S233-03,233,Note,The range of the eleven-point set,proof.md#s233-03,4,Supporting
+S230-00,230,Introduction,A determinant correction for one affine three-space,proof.md#s230-00,12,Supporting
+S230-01,230,Proposition,Proposition,proof.md#s230-01,17,Supporting
+S158-00,158,Introduction,A critical exponent for unsigned Walsh coefficients,proof.md#s158-00,4,Supporting
+S158-01,158,Theorem,Theorem 22.3 · A critical exponent for unsigned Walsh coefficients,proof.md#s158-01,5,Supporting
+S158-02,158,Lemma,Lemma · Preserving Lemma,proof.md#s158-02,21,Supporting
+S158-03,158,Argument,Necessity,proof.md#s158-03,28,Supporting
+S158-04,158,Argument,Low-dimensional reverse bounds,proof.md#s158-04,8,Supporting
+S203-00,203,Study,A rectangular contraction identity in dimension five,proof.md#s203-00,26,Supporting
+S206-00,206,Study,Linear constraints in three parameter regions,proof.md#s206-00,35,Supporting
+S207-00,207,Study,Certificates for the optimal value,proof.md#s207-00,16,Supporting
+S217-00,217,Introduction,Sixteen classes of exterior coordinates,proof.md#s217-00,27,Supporting
+S217-01,217,Argument,The plane position determines the count,proof.md#s217-01,7,Supporting

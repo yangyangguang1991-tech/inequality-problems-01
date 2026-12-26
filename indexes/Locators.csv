@@ -1,0 +1,1205 @@
+locator,section,kind,heading,path,formula_count,role,entry
+S001-00,1,Introduction,An expansion for the optimal discrete weight,entries/PC-IP-01-001/proof.md#s001-00,9,Main,PC-IP-01-001
+S001-01,1,Theorem,Theorem 1 · An expansion for the optimal discrete weight,entries/PC-IP-01-001/proof.md#s001-01,8,Main,PC-IP-01-001
+S002-00,2,Introduction,Removing alternating signs in the binomial basis,entries/PC-IP-01-001/proof.md#s002-00,33,Main,PC-IP-01-001
+S002-01,2,Argument,Normalization,entries/PC-IP-01-001/proof.md#s002-01,7,Main,PC-IP-01-001
+S002-02,2,Argument,Radius and the first correction,entries/PC-IP-01-001/proof.md#s002-02,18,Main,PC-IP-01-001
+S002-03,2,Corollary,Corollary · Coefficient growth,entries/PC-IP-01-001/proof.md#s002-03,8,Main,PC-IP-01-001
+S002-04,2,Argument,Independent arithmetic verification,entries/PC-IP-01-001/proof.md#s002-04,9,Main,PC-IP-01-001
+S002-05,2,Note,Distinguishing the two weights,entries/PC-IP-01-001/proof.md#s002-05,3,Main,PC-IP-01-001
+S003-00,3,Introduction,Integrality of a rescaled weight,entries/PC-IP-01-002/proof.md#s003-00,8,Main,PC-IP-01-002
+S003-01,3,Theorem,Theorem 2 · Integrality of a rescaled weight,entries/PC-IP-01-002/proof.md#s003-01,16,Main,PC-IP-01-002
+S004-00,4,Introduction,A moment threshold for the first-order power weight,entries/PC-IP-01-003/proof.md#s004-00,19,Main,PC-IP-01-003
+S004-01,4,Theorem,Theorem 3 · A moment threshold for the first-order power weight,entries/PC-IP-01-003/proof.md#s004-01,6,Main,PC-IP-01-003
+S004-02,4,Note,Proof,entries/PC-IP-01-003/proof.md#s004-02,26,Main,PC-IP-01-003
+S004-03,4,Argument,Short Certificates and Verification,entries/PC-IP-01-003/proof.md#s004-03,12,Main,PC-IP-01-003
+S004-04,4,Argument,coefficient tail,entries/PC-IP-01-003/proof.md#s004-04,7,Main,PC-IP-01-003
+S004-05,4,Argument,Attribution,entries/PC-IP-01-003/proof.md#s004-05,2,Main,PC-IP-01-003
+S005-00,5,Introduction,A class of three-dimensional Hadwiger coverings,entries/PC-IP-01-005/proof.md#s005-00,0,Main,PC-IP-01-005
+S005-01,5,Theorem,Theorem 4 · A class of three-dimensional Hadwiger coverings,entries/PC-IP-01-005/proof.md#s005-01,5,Main,PC-IP-01-005
+S005-02,5,Argument,Lower bound,entries/PC-IP-01-005/proof.md#s005-02,2,Main,PC-IP-01-005
+S005-03,5,Argument,High-dimensional constructions,entries/PC-IP-01-005/proof.md#s005-03,18,Main,PC-IP-01-005
+S005-04,5,Argument,Plane case,entries/PC-IP-01-005/proof.md#s005-04,22,Main,PC-IP-01-005
+S006-00,6,Study,The information range determined by two moments,entries/PC-IP-01-011/proof.md#s006-00,81,Main,PC-IP-01-011
+S007-01,7,Conclusion,Extremal power-mean ratios at fixed weights,entries/PC-IP-01-012/proof.md#s007-01,35,Main,PC-IP-01-012
+S007-02,7,Example,A test case for a Nesbitt-type bound,entries/PC-IP-01-013/proof.md#s007-02,22,Main,PC-IP-01-013
+S007-03,7,Argument,First Proof problem 4 and cubic stability,entries/PC-IP-01-014/proof.md#s007-03,13,Main,PC-IP-01-014
+S008-00,8,Introduction,Source notes for discrete inequalities and companion problems,entries/PC-IP-01-001/proof.md#s008-00,0,Main,PC-IP-01-001
+S008-01,8,Note,Scope and priority,entries/PC-IP-01-001/proof.md#s008-01,0,Main,PC-IP-01-001
+S009-00,9,Introduction,Integral exponents and lower bounds for the alternative weight,entries/PC-IP-01-004/proof.md#s009-00,10,Main,PC-IP-01-004
+S009-01,9,Theorem,Theorem 5 (Integer Exponent),entries/PC-IP-01-004/proof.md#s009-01,7,Main,PC-IP-01-004
+S009-02,9,Argument,Centered formula,entries/PC-IP-01-004/proof.md#s009-02,19,Main,PC-IP-01-004
+S009-03,9,Argument,Proof in the integer case,entries/PC-IP-01-004/proof.md#s009-03,16,Main,PC-IP-01-004
+S009-04,9,Theorem,Theorem 6 (Optimality and pointwise improvement),entries/PC-IP-01-004/proof.md#s009-04,9,Main,PC-IP-01-004
+S009-05,9,Lemma,Lemma · Comparison Lemma,entries/PC-IP-01-004/proof.md#s009-05,12,Main,PC-IP-01-004
+S009-06,9,Argument,Higher orders,entries/PC-IP-01-004/proof.md#s009-06,12,Main,PC-IP-01-004
+S009-07,9,Argument,Low-order positive measure representations,entries/PC-IP-01-004/proof.md#s009-07,25,Main,PC-IP-01-004
+S009-08,9,Note,A fourth-moment certificate,entries/PC-IP-01-004/proof.md#s009-08,20,Main,PC-IP-01-004
+S009-09,9,Argument,The tail of all parameters,entries/PC-IP-01-004/proof.md#s009-09,8,Main,PC-IP-01-004
+S010-01,10,Theorem,Theorem 7 · An obstruction on the negative real axis,entries/PC-IP-01-004/proof.md#s010-01,10,Main,PC-IP-01-004
+S010-02,10,Argument,"Fix the analytic bud, and do not take negative numbers as fractional powers",entries/PC-IP-01-004/proof.md#s010-02,33,Main,PC-IP-01-004
+S010-03,10,Note,Boundary comparison,entries/PC-IP-01-004/proof.md#s010-03,33,Main,PC-IP-01-004
+S010-04,10,Theorem,Theorem 8 (There is a failure interval for any even-order polynomial),entries/PC-IP-01-004/proof.md#s010-04,45,Main,PC-IP-01-004
+S011-00,11,Introduction,Bodies with several truncated corners,entries/PC-IP-01-005/proof.md#s011-00,2,Main,PC-IP-01-005
+S011-01,11,Argument,Two opposite angles,entries/PC-IP-01-005/proof.md#s011-01,19,Main,PC-IP-01-005
+S011-02,11,Argument,Four interleaved angles,entries/PC-IP-01-005/proof.md#s011-02,32,Main,PC-IP-01-005
+S011-03,11,Note,Geometric argument,entries/PC-IP-01-005/proof.md#s011-03,1,Main,PC-IP-01-005
+S011-04,11,Argument,Relation to the illumination literature,entries/PC-IP-01-005/proof.md#s011-04,1,Main,PC-IP-01-005
+S012-00,12,Introduction,Exact checks for the alternative Birman weight,entries/PC-IP-01-005/proof.md#s012-00,6,Main,PC-IP-01-005
+S012-01,12,Argument,Scope of the argument,entries/PC-IP-01-005/proof.md#s012-01,5,Main,PC-IP-01-005
+S013-01,13,Theorem,Theorem 9 · The covering factor for a single missing corner,entries/PC-IP-01-005/proof.md#s013-01,13,Main,PC-IP-01-005
+S013-02,13,Argument,Lower bound and finite evidence,entries/PC-IP-01-005/proof.md#s013-02,10,Main,PC-IP-01-005
+S013-03,13,Argument,Outer region,entries/PC-IP-01-005/proof.md#s013-03,11,Main,PC-IP-01-005
+S013-04,13,Argument,Construction,entries/PC-IP-01-005/proof.md#s013-04,38,Main,PC-IP-01-005
+S013-05,13,Argument,Preparatory work,entries/PC-IP-01-005/proof.md#s013-05,1,Main,PC-IP-01-005
+S014-01,14,Theorem,Theorem 10 · Real exponents for the alternative Rellich weight,entries/PC-IP-01-004/proof.md#s014-01,16,Main,PC-IP-01-004
+S014-02,14,Argument,Double secant integral,entries/PC-IP-01-004/proof.md#s014-02,42,Main,PC-IP-01-004
+S014-03,14,Argument,Back to the original weights,entries/PC-IP-01-004/proof.md#s014-03,10,Main,PC-IP-01-004
+S014-04,14,Argument,Cross 2 from the left side,entries/PC-IP-01-004/proof.md#s014-04,39,Main,PC-IP-01-004
+S014-05,14,Argument,The tail of the coefficients,entries/PC-IP-01-004/proof.md#s014-05,12,Main,PC-IP-01-004
+S015-01,15,Argument,All computational sufficient conditions for all orders,entries/PC-IP-01-004/proof.md#s015-01,15,Main,PC-IP-01-004
+S015-02,15,Argument,An independent sharp threshold value,entries/PC-IP-01-004/proof.md#s015-02,9,Main,PC-IP-01-004
+S015-03,15,Note,Proof,entries/PC-IP-01-004/proof.md#s015-03,28,Main,PC-IP-01-004
+S015-04,15,Note,A rational certificate for small moments,entries/PC-IP-01-004/proof.md#s015-04,31,Main,PC-IP-01-004
+S015-05,15,Argument,Determine the critical point,entries/PC-IP-01-004/proof.md#s015-05,10,Main,PC-IP-01-004
+S016-01,16,Theorem,Theorem 11 · The fifth-order alternative Birman weight,entries/PC-IP-01-004/proof.md#s016-01,5,Main,PC-IP-01-004
+S016-02,16,Argument,Reduce the specific nucleus to third order,entries/PC-IP-01-004/proof.md#s016-02,49,Main,PC-IP-01-004
+S016-03,16,Argument,The fifth-order logarithmic derivative of the third-order kernel,entries/PC-IP-01-004/proof.md#s016-03,21,Main,PC-IP-01-004
+S017-01,17,Argument,Two independent calculations,entries/PC-IP-01-004/proof.md#s017-01,9,Main,PC-IP-01-004
+S017-02,17,Argument,Another Proof of Large Exponent,entries/PC-IP-01-004/proof.md#s017-02,25,Main,PC-IP-01-004
+S017-03,17,Note,Two discrete generators,entries/PC-IP-01-004/proof.md#s017-03,0,Main,PC-IP-01-004
+S017-04,17,Note,Scope of the tests,entries/PC-IP-01-004/proof.md#s017-04,7,Main,PC-IP-01-004
+S018-01,18,Theorem,Theorem 12 · Two exact thresholds at order two,entries/PC-IP-01-004/proof.md#s018-01,8,Main,PC-IP-01-004
+S018-02,18,Argument,Allowing sign changes,entries/PC-IP-01-004/proof.md#s018-02,38,Main,PC-IP-01-004
+S018-03,18,Argument,Two secants,entries/PC-IP-01-004/proof.md#s018-03,33,Main,PC-IP-01-004
+S018-04,18,Argument,Infinite tail,entries/PC-IP-01-004/proof.md#s018-04,13,Main,PC-IP-01-004
+S018-05,18,Note,The continuous parameter certificate for the first hundred items,entries/PC-IP-01-004/proof.md#s018-05,12,Main,PC-IP-01-004
+S018-06,18,Argument,The third order will also lose positivity,entries/PC-IP-01-004/proof.md#s018-06,10,Main,PC-IP-01-004
+S019-01,19,Theorem,Theorem 13 · The sixth-order alternative Birman weight,entries/PC-IP-01-004/proof.md#s019-01,4,Main,PC-IP-01-004
+S019-02,19,Argument,Third-order generalized Stieltjes representation,entries/PC-IP-01-004/proof.md#s019-02,32,Main,PC-IP-01-004
+S019-03,19,Argument,Third-order kernel to sixth-order logarithmic derivative,entries/PC-IP-01-004/proof.md#s019-03,34,Main,PC-IP-01-004
+S020-01,20,Theorem,Theorem 14 · Six cube corners and the nine-vertex problem,entries/PC-IP-01-005/proof.md#s020-01,3,Main,PC-IP-01-005
+S020-02,20,Argument,Spatial diagonal,entries/PC-IP-01-005/proof.md#s020-02,30,Main,PC-IP-01-005
+S020-03,20,Argument,Adjacent missing corners,entries/PC-IP-01-005/proof.md#s020-03,51,Main,PC-IP-01-005
+S020-04,20,Argument,The same diagonal,entries/PC-IP-01-005/proof.md#s020-04,28,Main,PC-IP-01-005
+S020-05,20,Theorem,Theorem 15 (Seven pairs of antipodal points),entries/PC-IP-01-005/proof.md#s020-05,17,Main,PC-IP-01-005
+S020-06,20,Corollary,Corollary · Sharp bound for nine vertices,entries/PC-IP-01-005/proof.md#s020-06,4,Main,PC-IP-01-005
+S021-00,21,Introduction,Evidence for the nine-vertex case,entries/PC-IP-01-005/proof.md#s021-00,0,Main,PC-IP-01-005
+S021-01,21,Argument,Scope of the conclusions,entries/PC-IP-01-005/proof.md#s021-01,0,Main,PC-IP-01-005
+S022-01,22,Theorem,Theorem 16 · Covering a cross-polytope and the second conjecture of Joós,entries/PC-IP-01-006/proof.md#s022-01,8,Main,PC-IP-01-006
+S022-02,22,Argument,Why this copy count is critical,entries/PC-IP-01-006/proof.md#s022-02,16,Main,PC-IP-01-006
+S022-03,22,Argument,The sign graph is not three-colorable,entries/PC-IP-01-006/proof.md#s022-03,19,Main,PC-IP-01-006
+S022-04,22,Argument,The right endpoint of the plateau,entries/PC-IP-01-006/proof.md#s022-04,14,Main,PC-IP-01-006
+S023-01,23,Theorem,Theorem 17 · Failure at large even orders below exponent two,entries/PC-IP-01-004/proof.md#s023-01,8,Main,PC-IP-01-004
+S023-02,23,Argument,Locatable zero point,entries/PC-IP-01-004/proof.md#s023-02,16,Main,PC-IP-01-004
+S023-03,23,Argument,Precise integration,entries/PC-IP-01-004/proof.md#s023-03,15,Main,PC-IP-01-004
+S023-04,23,Argument,Unified estimation of the middle and tail segments,entries/PC-IP-01-004/proof.md#s023-04,30,Main,PC-IP-01-004
+S023-05,23,Argument,Existence and uniqueness of roots,entries/PC-IP-01-004/proof.md#s023-05,23,Main,PC-IP-01-004
+S023-06,23,Argument,Two asymptotic and critical positions,entries/PC-IP-01-004/proof.md#s023-06,27,Main,PC-IP-01-004
+S023-07,23,Argument,From root to expansion,entries/PC-IP-01-004/proof.md#s023-07,20,Main,PC-IP-01-004
+S024-01,24,Theorem,Theorem 18 · A coefficient range for each fixed order,entries/PC-IP-01-004/proof.md#s024-01,51,Main,PC-IP-01-004
+S024-02,24,Argument,The effective bound for order three,entries/PC-IP-01-004/proof.md#s024-02,16,Main,PC-IP-01-004
+S024-03,24,Argument,What remains of the third order?,entries/PC-IP-01-004/proof.md#s024-03,20,Main,PC-IP-01-004
+S025-01,25,Theorem,Theorem 19 · The seventh-order alternative Birman weight,entries/PC-IP-01-004/proof.md#s025-01,4,Main,PC-IP-01-004
+S025-02,25,Argument,Integral representation,entries/PC-IP-01-004/proof.md#s025-02,30,Main,PC-IP-01-004
+S025-03,25,Note,Proof $q_{1/2}\ge0$,entries/PC-IP-01-004/proof.md#s025-03,30,Main,PC-IP-01-004
+S025-04,25,Argument,Seventh-order interleaved logarithmic derivative,entries/PC-IP-01-004/proof.md#s025-04,9,Main,PC-IP-01-004
+S026-01,26,Theorem,Theorem 20 · Cross-polytopal projections and ten vertices,entries/PC-IP-01-005/proof.md#s026-01,55,Main,PC-IP-01-005
+S026-02,26,Argument,Three-dimensional ten-vertex,entries/PC-IP-01-005/proof.md#s026-02,7,Main,PC-IP-01-005
+S027-01,27,Example,High even-order finite examples,entries/PC-IP-01-005/proof.md#s027-01,6,Main,PC-IP-01-005
+S027-02,27,Argument,Original problem and prior results,entries/PC-IP-01-005/proof.md#s027-02,1,Main,PC-IP-01-005
+S027-03,27,Argument,Recent research records,entries/PC-IP-01-005/proof.md#s027-03,0,Main,PC-IP-01-005
+S027-04,27,Note,Scope of the argument,entries/PC-IP-01-005/proof.md#s027-04,2,Main,PC-IP-01-005
+S028-01,28,Theorem,Theorem 21 · The third conjecture of Joós in all dimensions,entries/PC-IP-01-006/proof.md#s028-01,9,Main,PC-IP-01-006
+S028-02,28,Argument,Convert geometry into coloring,entries/PC-IP-01-006/proof.md#s028-02,24,Main,PC-IP-01-006
+S028-03,28,Argument,"Meanwhile, keep both sets of colors",entries/PC-IP-01-006/proof.md#s028-03,60,Main,PC-IP-01-006
+S028-04,28,Argument,Key three-dimensional tests,entries/PC-IP-01-006/proof.md#s028-04,17,Main,PC-IP-01-006
+S028-05,28,Argument,Apply local inspection to any dimension,entries/PC-IP-01-006/proof.md#s028-05,31,Main,PC-IP-01-006
+S029-01,29,Argument,Direct Proof of Five Dimensions,entries/PC-IP-01-006/proof.md#s029-01,6,Main,PC-IP-01-006
+S029-02,29,Argument,Points to be covered,entries/PC-IP-01-006/proof.md#s029-02,13,Main,PC-IP-01-006
+S029-03,29,Argument,Capacity of a single copy,entries/PC-IP-01-006/proof.md#s029-03,25,Main,PC-IP-01-006
+S029-04,29,Note,Independent Graph Theory Certificate,entries/PC-IP-01-006/proof.md#s029-04,1,Main,PC-IP-01-006
+S029-05,29,Note,Why the five-dimensional certificate cannot be directly promoted,entries/PC-IP-01-006/proof.md#s029-05,1,Main,PC-IP-01-006
+S030-01,30,Theorem,Theorem 22 · The first lattice point of convergence,entries/PC-IP-01-004/proof.md#s030-01,14,Main,PC-IP-01-004
+S030-02,30,Argument,Convergence radius,entries/PC-IP-01-004/proof.md#s030-02,20,Main,PC-IP-01-004
+S030-03,30,Argument,Outside the first circle,entries/PC-IP-01-004/proof.md#s030-03,33,Main,PC-IP-01-004
+S030-04,30,Argument,Back to the short interval,entries/PC-IP-01-004/proof.md#s030-04,38,Main,PC-IP-01-004
+S030-05,30,Argument,Zero points in the opposite direction,entries/PC-IP-01-004/proof.md#s030-05,14,Main,PC-IP-01-004
+S030-06,30,Argument,"In another circular region, all shifts are taken into account",entries/PC-IP-01-004/proof.md#s030-06,36,Main,PC-IP-01-004
+S030-07,30,Argument,Returning from the kernel to the power series,entries/PC-IP-01-004/proof.md#s030-07,32,Main,PC-IP-01-004
+S031-01,31,Theorem,"Theorem 23 · Complex zeros, transitions and eventual signs",entries/PC-IP-01-004/proof.md#s031-01,4,Main,PC-IP-01-004
+S031-02,31,Argument,Several roots along the imaginary direction,entries/PC-IP-01-004/proof.md#s031-02,54,Main,PC-IP-01-004
+S031-03,31,Argument,The outermost zero point and coefficients,entries/PC-IP-01-004/proof.md#s031-03,58,Main,PC-IP-01-004
+S031-04,31,Argument,The final value of the coefficients greater than 2 is positive,entries/PC-IP-01-004/proof.md#s031-04,16,Main,PC-IP-01-004
+S031-05,31,Argument,Critical transition,entries/PC-IP-01-004/proof.md#s031-05,50,Main,PC-IP-01-004
+S032-01,32,Argument,The finite witness itself reaches the optimal value,entries/PC-IP-01-006/proof.md#s032-01,4,Main,PC-IP-01-006
+S032-02,32,Argument,Two additional lower bound paths,entries/PC-IP-01-006/proof.md#s032-02,24,Main,PC-IP-01-006
+S032-03,32,Argument,Can a single ball cover the marks on one sign facet?,entries/PC-IP-01-006/proof.md#s032-03,1,Main,PC-IP-01-006
+S032-04,32,Counterexample,Counterexample · A counterexample to off-center rounding in dimension three,entries/PC-IP-01-006/proof.md#s032-04,9,Main,PC-IP-01-006
+S032-05,32,Note,Consistency of the large exponent range,entries/PC-IP-01-006/proof.md#s032-05,18,Main,PC-IP-01-006
+S033-00,33,Introduction,References on convergence and covering constants,entries/PC-IP-01-006/proof.md#s033-00,4,Main,PC-IP-01-006
+S033-01,33,Argument,Scale and cardinality,entries/PC-IP-01-006/proof.md#s033-01,0,Main,PC-IP-01-006
+S033-02,33,Note,Attribution and scope,entries/PC-IP-01-006/proof.md#s033-02,0,Main,PC-IP-01-006
+S034-01,34,Theorem,Theorem 24 · Negative values of the alternative Birman weight,entries/PC-IP-01-004/proof.md#s034-01,4,Main,PC-IP-01-004
+S034-02,34,Counterexample,Counterexample · A finite counter-example that can be verified independently,entries/PC-IP-01-004/proof.md#s034-02,8,Main,PC-IP-01-004
+S034-03,34,Argument,How to prove on finite intervals,entries/PC-IP-01-004/proof.md#s034-03,15,Main,PC-IP-01-004
+S034-04,34,Argument,Nuclear and difference equations,entries/PC-IP-01-004/proof.md#s034-04,22,Main,PC-IP-01-004
+S034-05,34,Argument,Sign of the limiting expression,entries/PC-IP-01-004/proof.md#s034-05,63,Main,PC-IP-01-004
+S034-06,34,Argument,The limit is strictly negative,entries/PC-IP-01-004/proof.md#s034-06,31,Main,PC-IP-01-004
+S034-07,34,Argument,Visible quantifier differences,entries/PC-IP-01-004/proof.md#s034-07,3,Main,PC-IP-01-004
+S035-01,35,Theorem,Theorem 25 · Barycentric inequalities for covering a simplex,entries/PC-IP-01-007/proof.md#s035-01,18,Main,PC-IP-01-007
+S035-02,35,Argument,Exact criterion for an uncovered point,entries/PC-IP-01-007/proof.md#s035-02,33,Main,PC-IP-01-007
+S035-03,35,Argument,Another covering direction,entries/PC-IP-01-007/proof.md#s035-03,12,Main,PC-IP-01-007
+S036-01,36,Theorem,Theorem 26 · Seven and eight copies of a tetrahedron,entries/PC-IP-01-007/proof.md#s036-01,10,Main,PC-IP-01-007
+S036-02,36,Argument,Matrices attaining the upper bound,entries/PC-IP-01-007/proof.md#s036-02,13,Main,PC-IP-01-007
+S036-03,36,Argument,Excluding better continuous covers,entries/PC-IP-01-007/proof.md#s036-03,18,Main,PC-IP-01-007
+S037-01,37,Theorem,Theorem 27 · Three-dimensional polytopes with exactly ten vertices,entries/PC-IP-01-005/proof.md#s037-01,7,Main,PC-IP-01-005
+S037-02,37,Lemma,Lemma · Two Geometric Lemmas,entries/PC-IP-01-005/proof.md#s037-02,16,Main,PC-IP-01-005
+S037-03,37,Argument,"Five-point group, five isolated points without four points coplanar",entries/PC-IP-01-005/proof.md#s037-03,41,Main,PC-IP-01-005
+S037-04,37,Argument,"Five-point group, four isolated points in one plane",entries/PC-IP-01-005/proof.md#s037-04,29,Main,PC-IP-01-005
+S037-05,37,Argument,"Two three-point groups, four isolated points in the same plane",entries/PC-IP-01-005/proof.md#s037-05,17,Main,PC-IP-01-005
+S037-06,37,Argument,"Two three-point groups, four isolated points are affinely independent",entries/PC-IP-01-005/proof.md#s037-06,50,Main,PC-IP-01-005
+S038-01,38,Theorem,Theorem 28 · One or two additional copies of a cross-polytope,entries/PC-IP-01-006/proof.md#s038-01,11,Main,PC-IP-01-006
+S038-02,38,Argument,The function of the first extra ball,entries/PC-IP-01-006/proof.md#s038-02,23,Main,PC-IP-01-006
+S038-03,38,Argument,What can this set of witness points prove?,entries/PC-IP-01-006/proof.md#s038-03,12,Main,PC-IP-01-006
+S038-04,38,Note,Constraints of isothermal topology,entries/PC-IP-01-006/proof.md#s038-04,11,Main,PC-IP-01-006
+S038-05,38,Argument,Explicit construction of six additional balls,entries/PC-IP-01-006/proof.md#s038-05,15,Main,PC-IP-01-006
+S039-01,39,Argument,Discrete Inequalities,entries/PC-IP-01-006/proof.md#s039-01,3,Main,PC-IP-01-006
+S039-02,39,Argument,Geometric problems,entries/PC-IP-01-006/proof.md#s039-02,0,Main,PC-IP-01-006
+S039-03,39,Note,Splitting a coordinate,entries/PC-IP-01-006/proof.md#s039-03,0,Main,PC-IP-01-006
+S039-04,39,Note,Scope of the repair problem,entries/PC-IP-01-006/proof.md#s039-04,0,Main,PC-IP-01-006
+S039-05,39,Argument,Further covering questions,entries/PC-IP-01-006/proof.md#s039-05,0,Main,PC-IP-01-006
+S040-01,40,Theorem,Theorem 29 (Simplex case of Fejes Tóth conjecture),entries/PC-IP-01-008/proof.md#s040-01,7,Main,PC-IP-01-008
+S040-02,40,Lemma,Lemma · Sign lemma,entries/PC-IP-01-008/proof.md#s040-02,13,Main,PC-IP-01-008
+S040-03,40,Argument,Loss of scale on a facet,entries/PC-IP-01-008/proof.md#s040-03,28,Main,PC-IP-01-008
+S040-04,40,Argument,The contrapositive gives a strict margin,entries/PC-IP-01-008/proof.md#s040-04,13,Main,PC-IP-01-008
+S040-05,40,Argument,Choosing a segment for each remaining copy,entries/PC-IP-01-008/proof.md#s040-05,35,Main,PC-IP-01-008
+S040-06,40,Conclusion,Optimality and Countable Extensions,entries/PC-IP-01-008/proof.md#s040-06,25,Main,PC-IP-01-008
+S040-07,40,Corollary,Corollary · Prisms with either sign of homothety,entries/PC-IP-01-008/proof.md#s040-07,23,Main,PC-IP-01-008
+S041-01,41,Theorem,Theorem 30 · Equal scales in a linear range of dimensions,entries/PC-IP-01-007/proof.md#s041-01,40,Main,PC-IP-01-007
+S042-01,42,Theorem,"Theorem 31 · Parity, cube corners and illumination",entries/PC-IP-01-005/proof.md#s042-01,6,Main,PC-IP-01-005
+S042-02,42,Argument,Hat with a cap,entries/PC-IP-01-005/proof.md#s042-02,38,Main,PC-IP-01-005
+S042-03,42,Argument,Only keep all odd angles,entries/PC-IP-01-005/proof.md#s042-03,14,Main,PC-IP-01-005
+S042-04,42,Argument,Complete calculation of cutting a plane at each corner,entries/PC-IP-01-005/proof.md#s042-04,25,Main,PC-IP-01-005
+S042-05,42,Argument,Sharp construction,entries/PC-IP-01-005/proof.md#s042-05,16,Main,PC-IP-01-005
+S043-01,43,Theorem,Theorem 32 (First failing order at a fixed exponent and offset),entries/PC-IP-01-004/proof.md#s043-01,9,Main,PC-IP-01-004
+S043-02,43,Note,Recurrence of certificates,entries/PC-IP-01-004/proof.md#s043-02,24,Main,PC-IP-01-004
+S043-03,43,Argument,The limit as the exponent decreases to one,entries/PC-IP-01-004/proof.md#s043-03,20,Main,PC-IP-01-004
+S043-04,43,Argument,The differences between the higher-order and the innermost and outermost cells,entries/PC-IP-01-004/proof.md#s043-04,37,Main,PC-IP-01-004
+S043-05,43,Argument,Real parameter transition near $p=2$,entries/PC-IP-01-004/proof.md#s043-05,26,Main,PC-IP-01-004
+S043-06,43,Argument,Supplementary calculations for taking the limit in the opposite direction,entries/PC-IP-01-004/proof.md#s043-06,27,Main,PC-IP-01-004
+S043-07,43,Argument,Another remote limit,entries/PC-IP-01-004/proof.md#s043-07,12,Main,PC-IP-01-004
+S044-00,44,Introduction,A finite reduction for five extra balls,entries/PC-IP-01-006/proof.md#s044-00,11,Main,PC-IP-01-006
+S044-01,44,Argument,At most four free coordinates,entries/PC-IP-01-006/proof.md#s044-01,15,Main,PC-IP-01-006
+S044-02,44,Argument,A carrier argument for arrows in a face,entries/PC-IP-01-006/proof.md#s044-02,22,Main,PC-IP-01-006
+S044-03,44,Argument,Obstructions to extending the carrier,entries/PC-IP-01-006/proof.md#s044-03,7,Main,PC-IP-01-006
+S045-01,45,Argument,The original problem of geometric inequalities,entries/PC-IP-01-008/proof.md#s045-01,0,Main,PC-IP-01-008
+S045-02,45,Argument,The two covering costs,entries/PC-IP-01-008/proof.md#s045-02,0,Main,PC-IP-01-008
+S045-03,45,Argument,Finite calculations,entries/PC-IP-01-008/proof.md#s045-03,0,Main,PC-IP-01-008
+S046-00,46,Introduction,"Products, joins and pyramids",entries/PC-IP-01-008/proof.md#s046-00,6,Main,PC-IP-01-008
+S046-01,46,Theorem,Theorem 33 (Exact constants of simplex direct sums),entries/PC-IP-01-008/proof.md#s046-01,20,Main,PC-IP-01-008
+S046-02,46,Theorem,Theorem 34 (Affine joins),entries/PC-IP-01-008/proof.md#s046-02,7,Main,PC-IP-01-008
+S046-03,46,Note,Proof,entries/PC-IP-01-008/proof.md#s046-03,30,Main,PC-IP-01-008
+S046-04,46,Argument,"One factor is an ellipsoid, and the other factor is arbitrary",entries/PC-IP-01-008/proof.md#s046-04,14,Main,PC-IP-01-008
+S047-01,47,Theorem,Theorem 35 · Integral versus fractional covering costs,entries/PC-IP-01-008/proof.md#s047-01,30,Main,PC-IP-01-008
+S047-02,47,Argument,General upper bound for fractions,entries/PC-IP-01-008/proof.md#s047-02,19,Main,PC-IP-01-008
+S048-01,48,Theorem,Theorem 36 · The covering cost of a hypersimplex,entries/PC-IP-01-009/proof.md#s048-01,12,Main,PC-IP-01-009
+S048-02,48,Argument,Unified lower bound,entries/PC-IP-01-009/proof.md#s048-02,19,Main,PC-IP-01-009
+S048-03,48,Argument,Near-optimal coverage,entries/PC-IP-01-009/proof.md#s048-03,36,Main,PC-IP-01-009
+S048-04,48,Note,Why finite coverage cannot be equalized,entries/PC-IP-01-009/proof.md#s048-04,19,Main,PC-IP-01-009
+S048-05,48,Note,The lower bound of the strict intermediate range also has gaps,entries/PC-IP-01-009/proof.md#s048-05,18,Main,PC-IP-01-009
+S049-01,49,Theorem,Theorem 37 · Hanner polytopes and convex bodies defined by graphs,entries/PC-IP-01-009/proof.md#s049-01,9,Main,PC-IP-01-009
+S049-02,49,Argument,Graph bodies and their covering functionals,entries/PC-IP-01-009/proof.md#s049-02,27,Main,PC-IP-01-009
+S050-00,50,Introduction,Mixed costs for convex disks,entries/PC-IP-01-010/proof.md#s050-00,30,Main,PC-IP-01-010
+S050-01,50,Theorem,Theorem 38 · Mixed costs for convex disks,entries/PC-IP-01-010/proof.md#s050-01,17,Main,PC-IP-01-010
+S050-02,50,Argument,Trapezoid and contained coverage,entries/PC-IP-01-010/proof.md#s050-02,18,Main,PC-IP-01-010
+S051-01,51,Theorem,Theorem 39 · A unique critical exponent at each interior lattice site,entries/PC-IP-01-004/proof.md#s051-01,12,Main,PC-IP-01-004
+S051-02,51,Argument,Difference kernel and real function,entries/PC-IP-01-004/proof.md#s051-02,16,Main,PC-IP-01-004
+S051-03,51,Argument,Each offset kernel is negative,entries/PC-IP-01-004/proof.md#s051-03,42,Main,PC-IP-01-004
+S051-04,51,Argument,Real parameter consistency estimation and uniqueness,entries/PC-IP-01-004/proof.md#s051-04,74,Main,PC-IP-01-004
+S052-01,52,Theorem,Theorem 40 · Width of the first negative region,entries/PC-IP-01-004/proof.md#s052-01,11,Main,PC-IP-01-004
+S052-02,52,Argument,The large shift of the limit difference kernel,entries/PC-IP-01-004/proof.md#s052-02,26,Main,PC-IP-01-004
+S052-03,52,Argument,The unified error between real differences and limits,entries/PC-IP-01-004/proof.md#s052-03,22,Main,PC-IP-01-004
+S052-04,52,Argument,Baseline,entries/PC-IP-01-004/proof.md#s052-04,17,Main,PC-IP-01-004
+S052-05,52,Argument,Determination of crossing,entries/PC-IP-01-004/proof.md#s052-05,18,Main,PC-IP-01-004
+S052-06,52,Argument,$p>2$ One side,entries/PC-IP-01-004/proof.md#s052-06,19,Main,PC-IP-01-004
+S053-01,53,Argument,Graph bodies and illumination,entries/PC-IP-01-009/proof.md#s053-01,0,Main,PC-IP-01-009
+S053-02,53,Argument,Problem statements and prior work,entries/PC-IP-01-009/proof.md#s053-02,0,Main,PC-IP-01-009
+S053-03,53,Argument,The comparison class,entries/PC-IP-01-009/proof.md#s053-03,0,Main,PC-IP-01-009
+S053-04,53,Argument,Limits of the argument,entries/PC-IP-01-009/proof.md#s053-04,2,Main,PC-IP-01-009
+S054-01,54,Theorem,Theorem 41 · Sharp covering inequalities for parallel truncations,entries/PC-IP-01-008/proof.md#s054-01,51,Main,PC-IP-01-008
+S055-01,55,Theorem,Theorem 42 · Ordinary and fractional costs for the Birkhoff polytope,entries/PC-IP-01-009/proof.md#s055-01,7,Main,PC-IP-01-009
+S055-02,55,Argument,Edges and coordinates,entries/PC-IP-01-009/proof.md#s055-02,28,Main,PC-IP-01-009
+S055-03,55,Argument,Fractional cost,entries/PC-IP-01-009/proof.md#s055-03,14,Main,PC-IP-01-009
+S055-04,55,Argument,The gap in ordinary coverage,entries/PC-IP-01-009/proof.md#s055-04,25,Main,PC-IP-01-009
+S055-05,55,Argument,Fixed relative gap,entries/PC-IP-01-009/proof.md#s055-05,10,Main,PC-IP-01-009
+S055-06,55,Argument,Characterization of fractional optimal measures,entries/PC-IP-01-009/proof.md#s055-06,39,Main,PC-IP-01-009
+S056-01,56,Theorem,Theorem 43 · Fractional cost for complex graph bodies,entries/PC-IP-01-009/proof.md#s056-01,40,Main,PC-IP-01-009
+S057-01,57,Theorem,Theorem 44 · An inverse kernel at a large offset,entries/PC-IP-01-004/proof.md#s057-01,18,Main,PC-IP-01-004
+S057-02,57,Argument,Normalization,entries/PC-IP-01-004/proof.md#s057-02,22,Main,PC-IP-01-004
+S057-03,57,Argument,Unified high-frequency expansion,entries/PC-IP-01-004/proof.md#s057-03,37,Main,PC-IP-01-004
+S057-04,57,Argument,Coefficient error,entries/PC-IP-01-004/proof.md#s057-04,29,Main,PC-IP-01-004
+S057-05,57,Argument,Low-frequency and inverse nucleus,entries/PC-IP-01-004/proof.md#s057-05,69,Main,PC-IP-01-004
+S058-01,58,Argument,A uniform lower bound at large offsets,entries/PC-IP-01-004/proof.md#s058-01,16,Main,PC-IP-01-004
+S058-02,58,Argument,Compare with classical values point by point,entries/PC-IP-01-004/proof.md#s058-02,30,Main,PC-IP-01-004
+S058-03,58,Conclusion,The optimality conditions of the original problem,entries/PC-IP-01-004/proof.md#s058-03,18,Main,PC-IP-01-004
+S059-01,59,Theorem,Theorem 45 · All-negative covers of simplices and trapezoids,entries/PC-IP-01-008/proof.md#s059-01,55,Main,PC-IP-01-008
+S059-02,59,Argument,All-negative covers of a trapezoid,entries/PC-IP-01-008/proof.md#s059-02,20,Main,PC-IP-01-008
+S059-03,59,Argument,Quadrilateral with Unequal Intercepts,entries/PC-IP-01-008/proof.md#s059-03,5,Main,PC-IP-01-008
+S060-00,60,Introduction,A sharp correction to a distance quadratic form,entries/PC-IP-01-015/proof.md#s060-00,19,Main,PC-IP-01-015
+S060-01,60,Theorem,Theorem 46 · A sharp correction to a distance quadratic form,entries/PC-IP-01-015/proof.md#s060-01,28,Main,PC-IP-01-015
+S060-02,60,Argument,When only a minimum spacing is given,entries/PC-IP-01-015/proof.md#s060-02,12,Main,PC-IP-01-015
+S060-03,60,Argument,The threshold for a fixed set of groups,entries/PC-IP-01-015/proof.md#s060-03,9,Main,PC-IP-01-015
+S061-01,61,Argument,The distance identity,entries/PC-IP-01-015/proof.md#s061-01,0,Main,PC-IP-01-015
+S061-02,61,Argument,Spacing and multiplicity,entries/PC-IP-01-015/proof.md#s061-02,0,Main,PC-IP-01-015
+S061-03,61,Argument,Two extremal directions,entries/PC-IP-01-015/proof.md#s061-03,0,Main,PC-IP-01-015
+S061-04,61,Note,Fixed groups and the universal bound,entries/PC-IP-01-015/proof.md#s061-04,0,Main,PC-IP-01-015
+S062-01,62,Theorem,Theorem 47 · Products of smooth centrally symmetric disks,entries/PC-IP-01-009/proof.md#s062-01,7,Main,PC-IP-01-009
+S062-02,62,Note,Measure on the planar boundary,entries/PC-IP-01-009/proof.md#s062-02,32,Main,PC-IP-01-009
+S062-03,62,Argument,Integrate over a coordinate circle,entries/PC-IP-01-009/proof.md#s062-03,12,Main,PC-IP-01-009
+S062-04,62,Argument,Remove one illuminating direction,entries/PC-IP-01-009/proof.md#s062-04,9,Main,PC-IP-01-009
+S063-01,63,Theorem,Theorem 48 · Complex graph bodies and sums of two planar factors,entries/PC-IP-01-009/proof.md#s063-01,10,Main,PC-IP-01-009
+S063-02,63,Argument,Lower bound,entries/PC-IP-01-009/proof.md#s063-02,14,Main,PC-IP-01-009
+S063-03,63,Argument,Upper bound,entries/PC-IP-01-009/proof.md#s063-03,10,Main,PC-IP-01-009
+S063-04,63,Argument,Exactly solvable elements of the second family,entries/PC-IP-01-009/proof.md#s063-04,32,Main,PC-IP-01-009
+S064-01,64,Theorem,Theorem 49 · Volume efficiency of reversed homotheties,entries/PC-IP-01-008/proof.md#s064-01,7,Main,PC-IP-01-008
+S064-02,64,Note,Proof,entries/PC-IP-01-008/proof.md#s064-02,18,Main,PC-IP-01-008
+S064-03,64,Argument,Explicit expressions for simplexes,entries/PC-IP-01-008/proof.md#s064-03,9,Main,PC-IP-01-008
+S064-04,64,Argument,Calculate all edges and interior areas simultaneously,entries/PC-IP-01-008/proof.md#s064-04,22,Main,PC-IP-01-008
+S064-05,64,Argument,Growth rate,entries/PC-IP-01-008/proof.md#s064-05,14,Main,PC-IP-01-008
+S064-06,64,Note,Low-dimensional boundary,entries/PC-IP-01-008/proof.md#s064-06,8,Main,PC-IP-01-008
+S065-01,65,Theorem,Theorem 50 · An oblique cut and a quadrilateral construction,entries/PC-IP-01-008/proof.md#s065-01,8,Main,PC-IP-01-008
+S065-02,65,Argument,Construction,entries/PC-IP-01-008/proof.md#s065-02,23,Main,PC-IP-01-008
+S065-03,65,Argument,Lower bound of mixed convex functions for general quadrilaterals,entries/PC-IP-01-008/proof.md#s065-03,37,Main,PC-IP-01-008
+S066-00,66,Introduction,A sharp permanent ratio with two entries per row,entries/PC-IP-01-016/proof.md#s066-00,5,Main,PC-IP-01-016
+S066-01,66,Theorem,Theorem 51 · A sharp permanent ratio with two entries per row,entries/PC-IP-01-016/proof.md#s066-01,14,Main,PC-IP-01-016
+S066-02,66,Argument,The constants of each face,entries/PC-IP-01-016/proof.md#s066-02,8,Main,PC-IP-01-016
+S066-03,66,Argument,Calculation for a single cycle,entries/PC-IP-01-016/proof.md#s066-03,35,Main,PC-IP-01-016
+S066-04,66,Argument,From one row to a full sparse matrix,entries/PC-IP-01-016/proof.md#s066-04,17,Main,PC-IP-01-016
+S066-05,66,Note,The original Gyires inequality and equality cases,entries/PC-IP-01-016/proof.md#s066-05,9,Main,PC-IP-01-016
+S067-01,67,Argument,permanent inequality,entries/PC-IP-01-016/proof.md#s067-01,1,Main,PC-IP-01-016
+S067-02,67,Argument,Convex Geometry,entries/PC-IP-01-016/proof.md#s067-02,1,Main,PC-IP-01-016
+S067-03,67,Argument,Reverse covering and plane problems,entries/PC-IP-01-016/proof.md#s067-03,1,Main,PC-IP-01-016
+S067-04,67,Argument,Normalization of the permanent,entries/PC-IP-01-016/proof.md#s067-04,0,Main,PC-IP-01-016
+S067-05,67,Argument,The spectral restriction,entries/PC-IP-01-016/proof.md#s067-05,0,Main,PC-IP-01-016
+S068-01,68,Theorem,Theorem 52 · Two column types and a Poisson binomial maximum,entries/PC-IP-01-016/proof.md#s068-01,9,Main,PC-IP-01-016
+S068-02,68,Lemma,Lemma · A probability lemma,entries/PC-IP-01-016/proof.md#s068-02,27,Main,PC-IP-01-016
+S068-03,68,Argument,Return the matrix,entries/PC-IP-01-016/proof.md#s068-03,16,Main,PC-IP-01-016
+S068-04,68,Counterexample,Counterexample · An example for three types of columns,entries/PC-IP-01-016/proof.md#s068-04,2,Main,PC-IP-01-016
+S069-01,69,Theorem,Theorem 53 · One exceptional column of a stochastic matrix,entries/PC-IP-01-016/proof.md#s069-01,7,Main,PC-IP-01-016
+S069-02,69,Argument,Reduction of any two types of columns,entries/PC-IP-01-016/proof.md#s069-02,35,Main,PC-IP-01-016
+S069-03,69,Argument,A special column completes the comparison for all orders,entries/PC-IP-01-016/proof.md#s069-03,27,Main,PC-IP-01-016
+S070-01,70,Theorem,Theorem 54 · Boundary reduction for the Gram inequality,entries/PC-IP-01-016/proof.md#s070-01,11,Main,PC-IP-01-016
+S070-02,70,Argument,Row variation,entries/PC-IP-01-016/proof.md#s070-02,20,Main,PC-IP-01-016
+S070-03,70,Argument,Second-order column variation,entries/PC-IP-01-016/proof.md#s070-03,17,Main,PC-IP-01-016
+S071-00,71,Introduction,Triangular bounds and signed covers of quadrilaterals,entries/PC-IP-01-008/proof.md#s071-00,1,Main,PC-IP-01-008
+S071-01,71,Theorem,Theorem 55 · Triangular bounds and signed covers of quadrilaterals,entries/PC-IP-01-008/proof.md#s071-01,11,Main,PC-IP-01-008
+S071-02,71,Argument,The cost remaining after a positive copy,entries/PC-IP-01-008/proof.md#s071-02,20,Main,PC-IP-01-008
+S071-03,71,Argument,Triangle bounding,entries/PC-IP-01-008/proof.md#s071-03,23,Main,PC-IP-01-008
+S071-04,71,Argument,Quadrilateral,entries/PC-IP-01-008/proof.md#s071-04,17,Main,PC-IP-01-008
+S072-01,72,Theorem,Theorem 56 · The two central candidates for a density ratio,entries/PC-IP-01-017/proof.md#s072-01,14,Main,PC-IP-01-017
+S072-02,72,Note,Proof,entries/PC-IP-01-017/proof.md#s072-02,25,Main,PC-IP-01-017
+S073-01,73,Theorem,Theorem 57 · A square-root bound and its large-mean constant,entries/PC-IP-01-017/proof.md#s073-01,8,Main,PC-IP-01-017
+S073-02,73,Argument,A point-mass bound,entries/PC-IP-01-017/proof.md#s073-02,33,Main,PC-IP-01-017
+S073-03,73,Argument,Exact constants at large mean values,entries/PC-IP-01-017/proof.md#s073-03,14,Main,PC-IP-01-017
+S073-04,73,Argument,The variance also tends to infinity,entries/PC-IP-01-017/proof.md#s073-04,9,Main,PC-IP-01-017
+S073-05,73,Argument,The sharpness of the sample mean,entries/PC-IP-01-017/proof.md#s073-05,18,Main,PC-IP-01-017
+S074-01,74,Theorem,Theorem 58 · The optimal bound given a mean and variance,entries/PC-IP-01-017/proof.md#s074-01,28,Main,PC-IP-01-017
+S074-02,74,Conclusion,Extremes of finite experiments,entries/PC-IP-01-017/proof.md#s074-02,11,Main,PC-IP-01-017
+S074-03,74,Argument,The number of experiments tends to infinity,entries/PC-IP-01-017/proof.md#s074-03,17,Main,PC-IP-01-017
+S074-04,74,Argument,The closure of the generalized distribution,entries/PC-IP-01-017/proof.md#s074-04,28,Main,PC-IP-01-017
+S074-05,74,Example,Examples of minimum viable variance,entries/PC-IP-01-017/proof.md#s074-05,10,Main,PC-IP-01-017
+S074-06,74,Argument,The sharp value for each $p_i<1$,entries/PC-IP-01-017/proof.md#s074-06,21,Main,PC-IP-01-017
+S075-01,75,Argument,Probability inequalities,entries/PC-IP-01-017/proof.md#s075-01,2,Main,PC-IP-01-017
+S075-02,75,Argument,Related prior methods,entries/PC-IP-01-017/proof.md#s075-02,0,Main,PC-IP-01-017
+S075-03,75,Argument,permanent and coverage,entries/PC-IP-01-017/proof.md#s075-03,1,Main,PC-IP-01-017
+S075-04,75,Argument,A constant and a fixed-deficit problem,entries/PC-IP-01-017/proof.md#s075-04,0,Main,PC-IP-01-017
+S076-01,76,Theorem,Theorem 59 · An equality probability for two binomial variables,entries/PC-IP-01-016/proof.md#s076-01,9,Main,PC-IP-01-016
+S076-02,76,Argument,There is a weight that retains its original value,entries/PC-IP-01-016/proof.md#s076-02,17,Main,PC-IP-01-016
+S076-03,76,Argument,Areas with large variance,entries/PC-IP-01-016/proof.md#s076-03,27,Main,PC-IP-01-016
+S076-04,76,Argument,$r=1$ An infinite-parameter band,entries/PC-IP-01-016/proof.md#s076-04,26,Main,PC-IP-01-016
+S076-05,76,Note,Exhaustive certificates for small parameters,entries/PC-IP-01-016/proof.md#s076-05,37,Main,PC-IP-01-016
+S077-01,77,Theorem,Theorem 60 · The Gyires inequality for two row or column types,entries/PC-IP-01-016/proof.md#s077-01,8,Main,PC-IP-01-016
+S077-02,77,Argument,The second Gram comparison,entries/PC-IP-01-016/proof.md#s077-02,30,Main,PC-IP-01-016
+S077-03,77,Note,All equal signs on the first side,entries/PC-IP-01-016/proof.md#s077-03,23,Main,PC-IP-01-016
+S077-04,77,Argument,The two endpoints can be different,entries/PC-IP-01-016/proof.md#s077-04,8,Main,PC-IP-01-016
+S078-00,78,Introduction,Small parameters at a fixed relative variance deficit,entries/PC-IP-01-017/proof.md#s078-00,10,Main,PC-IP-01-017
+S078-01,78,Theorem,Theorem 61 · Small parameters at a fixed relative variance deficit,entries/PC-IP-01-017/proof.md#s078-01,7,Main,PC-IP-01-017
+S078-02,78,Argument,Consistent point probability expansion,entries/PC-IP-01-017/proof.md#s078-02,49,Main,PC-IP-01-017
+S079-01,79,Theorem,Theorem 62 · Extremizers near unit relative deficit,entries/PC-IP-01-017/proof.md#s079-01,8,Main,PC-IP-01-017
+S079-02,79,Argument,Constructed on the specified moments,entries/PC-IP-01-017/proof.md#s079-02,22,Main,PC-IP-01-017
+S079-03,79,Argument,Structure Required for Approaching Sharp Values,entries/PC-IP-01-017/proof.md#s079-03,37,Main,PC-IP-01-017
+S079-04,79,Argument,Finite evidence of pure Bernoulli,entries/PC-IP-01-017/proof.md#s079-04,8,Main,PC-IP-01-017
+S080-01,80,Theorem,Theorem 63 · A sharp bound over the full deficit range,entries/PC-IP-01-017/proof.md#s080-01,2,Main,PC-IP-01-017
+S080-02,80,Argument,Original model and closure,entries/PC-IP-01-017/proof.md#s080-02,14,Main,PC-IP-01-017
+S080-03,80,Argument,Parts with high mean values,entries/PC-IP-01-017/proof.md#s080-03,32,Main,PC-IP-01-017
+S080-04,80,Argument,Explicit enumeration,entries/PC-IP-01-017/proof.md#s080-04,38,Main,PC-IP-01-017
+S080-05,80,Argument,Truncated error,entries/PC-IP-01-017/proof.md#s080-05,40,Main,PC-IP-01-017
+S081-01,81,Argument,Gyires permanent problem,entries/PC-IP-01-016/proof.md#s081-01,0,Main,PC-IP-01-016
+S081-02,81,Conclusion,Poisson binomial extreme values,entries/PC-IP-01-016/proof.md#s081-02,3,Main,PC-IP-01-016
+S081-03,81,Argument,Recent evidence on similar probability problems,entries/PC-IP-01-016/proof.md#s081-03,3,Main,PC-IP-01-016
+S081-04,81,Argument,Computational inputs,entries/PC-IP-01-016/proof.md#s081-04,0,Main,PC-IP-01-016
+S081-05,81,Note,Gram and one-sided bounds,entries/PC-IP-01-016/proof.md#s081-05,0,Main,PC-IP-01-016
+S082-00,82,Introduction,Finite-support thresholds for sums of independent copies,entries/PC-IP-01-018/proof.md#s082-00,12,Main,PC-IP-01-018
+S082-01,82,Theorem,Theorem 64 · Finite-support thresholds for sums of independent copies,entries/PC-IP-01-018/proof.md#s082-01,7,Main,PC-IP-01-018
+S082-02,82,Argument,Minimum observation value and mass vector,entries/PC-IP-01-018/proof.md#s082-02,13,Main,PC-IP-01-018
+S082-03,82,Argument,Support locations,entries/PC-IP-01-018/proof.md#s082-03,25,Main,PC-IP-01-018
+S082-04,82,Argument,The full-parameter formula for two values,entries/PC-IP-01-018/proof.md#s082-04,9,Main,PC-IP-01-018
+S083-01,83,Theorem,Theorem 65 · Endpoint coefficients for any number of summands,entries/PC-IP-01-018/proof.md#s083-01,11,Main,PC-IP-01-018
+S083-02,83,Argument,Any-law loss,entries/PC-IP-01-018/proof.md#s083-02,41,Main,PC-IP-01-018
+S083-03,83,Argument,Summation error,entries/PC-IP-01-018/proof.md#s083-03,11,Main,PC-IP-01-018
+S083-04,83,Argument,Achieve the first term,entries/PC-IP-01-018/proof.md#s083-04,9,Main,PC-IP-01-018
+S084-01,84,Theorem,Theorem 66 · Quantiles and support size near an endpoint,entries/PC-IP-01-018/proof.md#s084-01,11,Main,PC-IP-01-018
+S084-02,84,Argument,Proof of the shape,entries/PC-IP-01-018/proof.md#s084-02,13,Main,PC-IP-01-018
+S084-03,84,Argument,Support budget,entries/PC-IP-01-018/proof.md#s084-03,8,Main,PC-IP-01-018
+S085-01,85,Theorem,Theorem 67 · An arithmetic restriction on jump locations,entries/PC-IP-01-018/proof.md#s085-01,4,Main,PC-IP-01-018
+S085-02,85,Argument,The matrix is obtained from the wins,entries/PC-IP-01-018/proof.md#s085-02,28,Main,PC-IP-01-018
+S085-03,85,Argument,Transfer the finite criterion to any probability law,entries/PC-IP-01-018/proof.md#s085-03,19,Main,PC-IP-01-018
+S085-04,85,Argument,A modulus of continuity at nonintegral rational points,entries/PC-IP-01-018/proof.md#s085-04,14,Main,PC-IP-01-018
+S086-01,86,Theorem,Theorem 68 · Rank-two permanents with reflected rows and columns,entries/PC-IP-01-016/proof.md#s086-01,9,Main,PC-IP-01-016
+S086-02,86,Argument,Converted into two unit cubes,entries/PC-IP-01-016/proof.md#s086-02,19,Main,PC-IP-01-016
+S086-03,86,Argument,Vertex comparison,entries/PC-IP-01-016/proof.md#s086-03,33,Main,PC-IP-01-016
+S087-01,87,Theorem,Theorem 69 · A one-sided Gram bound under row symmetry,entries/PC-IP-01-016/proof.md#s087-01,6,Main,PC-IP-01-016
+S087-02,87,Argument,Dimension reduction using real-rooted polynomials,entries/PC-IP-01-016/proof.md#s087-02,42,Main,PC-IP-01-016
+S087-03,87,Argument,The first term is compensated by the variance difference,entries/PC-IP-01-016/proof.md#s087-03,17,Main,PC-IP-01-016
+S088-01,88,Theorem,Theorem 70 · A scalar criterion at rank two and tests through order twenty,entries/PC-IP-01-016/proof.md#s088-01,7,Main,PC-IP-01-016
+S088-02,88,Argument,The support of a minimal matrix,entries/PC-IP-01-016/proof.md#s088-02,12,Main,PC-IP-01-016
+S088-03,88,Argument,Exactly three types on each side,entries/PC-IP-01-016/proof.md#s088-03,27,Main,PC-IP-01-016
+S088-04,88,Note,The finite certificate,entries/PC-IP-01-016/proof.md#s088-04,6,Main,PC-IP-01-016
+S089-00,89,Introduction,Integer effects and a second term in Poisson approximation,entries/PC-IP-01-017/proof.md#s089-00,12,Main,PC-IP-01-017
+S089-01,89,Theorem,Theorem 71 · Integer effects and a second term in Poisson approximation,entries/PC-IP-01-017/proof.md#s089-01,9,Main,PC-IP-01-017
+S089-02,89,Argument,Constants and derivatives,entries/PC-IP-01-017/proof.md#s089-02,14,Main,PC-IP-01-017
+S089-03,89,Argument,Local expansion near the sharp value,entries/PC-IP-01-017/proof.md#s089-03,23,Main,PC-IP-01-017
+S089-04,89,Argument,Upper and lower bounds for the fixed mean,entries/PC-IP-01-017/proof.md#s089-04,25,Main,PC-IP-01-017
+S090-01,90,Theorem,Theorem 72 · An endpoint slope and a finite approximation scheme,entries/PC-IP-01-017/proof.md#s090-01,5,Main,PC-IP-01-017
+S090-02,90,Argument,Endpoint expansion,entries/PC-IP-01-017/proof.md#s090-02,23,Main,PC-IP-01-017
+S090-03,90,Argument,Global absolute constant,entries/PC-IP-01-017/proof.md#s090-03,37,Main,PC-IP-01-017
+S091-00,91,Introduction,Lee-Yang zeros of Ising covers,entries/PC-IP-01-019/proof.md#s091-00,3,Main,PC-IP-01-019
+S091-01,91,Theorem,Theorem 73 · Lee-Yang zeros of Ising covers,entries/PC-IP-01-019/proof.md#s091-01,33,Main,PC-IP-01-019
+S091-02,91,Argument,Trace formulas and positive determinants,entries/PC-IP-01-019/proof.md#s091-02,15,Main,PC-IP-01-019
+S091-03,91,Argument,Simplicity at the first band edge,entries/PC-IP-01-019/proof.md#s091-03,44,Main,PC-IP-01-019
+S092-01,92,Conclusion,Extremal probabilities for independent copies,entries/PC-IP-01-018/proof.md#s092-01,4,Main,PC-IP-01-018
+S092-02,92,Argument,Gyires and permanent,entries/PC-IP-01-018/proof.md#s092-02,2,Main,PC-IP-01-018
+S092-03,92,Argument,Poisson approximation,entries/PC-IP-01-018/proof.md#s092-03,0,Main,PC-IP-01-018
+S092-04,92,Argument,Mathematical Physics,entries/PC-IP-01-018/proof.md#s092-04,1,Main,PC-IP-01-018
+S092-05,92,Argument,Strict inequalities at a threshold,entries/PC-IP-01-018/proof.md#s092-05,0,Main,PC-IP-01-018
+S093-00,93,Introduction,An extremal reduction on finite partially ordered sets,entries/PC-IP-01-018/proof.md#s093-00,4,Main,PC-IP-01-018
+S093-01,93,Theorem,Theorem 74 · An extremal reduction on finite partially ordered sets,entries/PC-IP-01-018/proof.md#s093-01,16,Main,PC-IP-01-018
+S093-02,93,Note,Proof,entries/PC-IP-01-018/proof.md#s093-02,17,Main,PC-IP-01-018
+S094-01,94,Theorem,Theorem 75 · The first plateau and two jump points,entries/PC-IP-01-018/proof.md#s094-01,14,Main,PC-IP-01-018
+S094-02,94,Note,Upper bound and equilibrium construction,entries/PC-IP-01-018/proof.md#s094-02,20,Main,PC-IP-01-018
+S094-03,94,Argument,Why does the right end actually increase?,entries/PC-IP-01-018/proof.md#s094-03,17,Main,PC-IP-01-018
+S094-04,94,Argument,Rate of approximation to the plateau with finite support,entries/PC-IP-01-018/proof.md#s094-04,24,Main,PC-IP-01-018
+S095-01,95,Theorem,Theorem 76 · Positive weights and a majority condition,entries/PC-IP-01-018/proof.md#s095-01,10,Main,PC-IP-01-018
+S095-02,95,Note,Proof,entries/PC-IP-01-018/proof.md#s095-02,27,Main,PC-IP-01-018
+S096-00,96,Introduction,Finite evaluation under a ratio constraint,entries/PC-IP-01-018/proof.md#s096-00,7,Main,PC-IP-01-018
+S096-01,96,Theorem,Theorem 77 · Finite evaluation under a ratio constraint,entries/PC-IP-01-018/proof.md#s096-01,10,Main,PC-IP-01-018
+S096-02,96,Argument,Causes of finiteness,entries/PC-IP-01-018/proof.md#s096-02,9,Main,PC-IP-01-018
+S096-03,96,Argument,Feasibility in two directions,entries/PC-IP-01-018/proof.md#s096-03,13,Main,PC-IP-01-018
+S096-04,96,Argument,Stairs and candidate positions,entries/PC-IP-01-018/proof.md#s096-04,12,Main,PC-IP-01-018
+S097-01,97,Theorem,Theorem 78 · Infinitely many jumps and failure of attainment,entries/PC-IP-01-018/proof.md#s097-01,11,Main,PC-IP-01-018
+S097-02,97,Argument,Strictly improve any finite law at the critical point,entries/PC-IP-01-018/proof.md#s097-02,17,Main,PC-IP-01-018
+S097-03,97,Argument,The first two hop points of the fixed bandwidth can also be accurately located,entries/PC-IP-01-018/proof.md#s097-03,21,Main,PC-IP-01-018
+S098-00,98,Introduction,Steps before the first accumulation point,entries/PC-IP-01-018/proof.md#s098-00,11,Main,PC-IP-01-018
+S098-01,98,Theorem,Theorem 79 · Steps before the first accumulation point,entries/PC-IP-01-018/proof.md#s098-01,21,Main,PC-IP-01-018
+S098-02,98,Note,Proof,entries/PC-IP-01-018/proof.md#s098-02,33,Main,PC-IP-01-018
+S099-00,99,Introduction,Two summands below the golden ratio,entries/PC-IP-01-018/proof.md#s099-00,11,Main,PC-IP-01-018
+S099-01,99,Theorem,Theorem 80 · Two summands below the golden ratio,entries/PC-IP-01-018/proof.md#s099-01,12,Main,PC-IP-01-018
+S099-02,99,Argument,Two branches of the tree table,entries/PC-IP-01-018/proof.md#s099-02,21,Main,PC-IP-01-018
+S099-03,99,Argument,Why can only one chain be retained,entries/PC-IP-01-018/proof.md#s099-03,24,Main,PC-IP-01-018
+S099-04,99,Argument,All candidates are actual jump points,entries/PC-IP-01-018/proof.md#s099-04,34,Main,PC-IP-01-018
+S099-05,99,Argument,Evaluation on each plateau,entries/PC-IP-01-018/proof.md#s099-05,47,Main,PC-IP-01-018
+S100-01,100,Theorem,Theorem 81 · Fractional powers at the golden ratio,entries/PC-IP-01-018/proof.md#s100-01,10,Main,PC-IP-01-018
+S100-02,100,Argument,Endpoint expansion,entries/PC-IP-01-018/proof.md#s100-02,30,Main,PC-IP-01-018
+S100-03,100,Argument,Two marginal gains for ordinary positions and reward positions,entries/PC-IP-01-018/proof.md#s100-03,26,Main,PC-IP-01-018
+S100-04,100,Argument,Back to the original question,entries/PC-IP-01-018/proof.md#s100-04,15,Main,PC-IP-01-018
+S100-05,100,Argument,All approaching sequences of the critical point,entries/PC-IP-01-018/proof.md#s100-05,50,Main,PC-IP-01-018
+S100-06,100,Argument,The right jump at the first accumulation point,entries/PC-IP-01-018/proof.md#s100-06,39,Main,PC-IP-01-018
+S101-00,101,Introduction,The last jump with a support bound,entries/PC-IP-01-018/proof.md#s101-00,10,Main,PC-IP-01-018
+S101-01,101,Theorem,Theorem 82 · The last jump with a support bound,entries/PC-IP-01-018/proof.md#s101-01,9,Main,PC-IP-01-018
+S101-02,101,Argument,The tuples that must be lost,entries/PC-IP-01-018/proof.md#s101-02,9,Main,PC-IP-01-018
+S101-03,101,Argument,Limit the loss to this tuple type,entries/PC-IP-01-018/proof.md#s101-03,19,Main,PC-IP-01-018
+S102-01,102,Theorem,Theorem 83 · A power law and pointwise stability for near optimizers,entries/PC-IP-01-018/proof.md#s102-01,7,Main,PC-IP-01-018
+S102-02,102,Argument,Mass without additional losses,entries/PC-IP-01-018/proof.md#s102-02,15,Main,PC-IP-01-018
+S102-03,102,Argument,Small error control per coordinate,entries/PC-IP-01-018/proof.md#s102-03,35,Main,PC-IP-01-018
+S103-01,103,Argument,Results that can be directly compared with publicly available problems,entries/PC-IP-01-018/proof.md#s103-01,5,Main,PC-IP-01-018
+S103-02,103,Note,Open questions and paragraph numbers in the cited paper,entries/PC-IP-01-018/proof.md#s103-02,4,Main,PC-IP-01-018
+S103-03,103,Note,Attribution of the one-scale results,entries/PC-IP-01-018/proof.md#s103-03,1,Main,PC-IP-01-018
+S103-04,103,Argument,Clues to Probability Theory,entries/PC-IP-01-018/proof.md#s103-04,2,Main,PC-IP-01-018
+S103-05,103,Argument,The support constraint,entries/PC-IP-01-018/proof.md#s103-05,0,Main,PC-IP-01-018
+S103-06,103,Argument,Empirical counts,entries/PC-IP-01-018/proof.md#s103-06,0,Main,PC-IP-01-018
+S103-07,103,Argument,Origin of the probability problem,entries/PC-IP-01-018/proof.md#s103-07,0,Main,PC-IP-01-018
+S104-01,104,Theorem,Theorem 84 · Stable facets of a uniform simplex in dimension nine,entries/PC-IP-01-020/proof.md#s104-01,3,Main,PC-IP-01-020
+S104-02,104,Argument,Center of mass and pure simplex,entries/PC-IP-01-020/proof.md#s104-02,23,Main,PC-IP-01-020
+S104-03,104,Argument,Projection Criterion,entries/PC-IP-01-020/proof.md#s104-03,9,Main,PC-IP-01-020
+S104-04,104,Argument,The published results yield a negative answer,entries/PC-IP-01-020/proof.md#s104-04,3,Main,PC-IP-01-020
+S105-01,105,Theorem,Theorem 85 · An exhaustive set of 719 integer certificates,entries/PC-IP-01-020/proof.md#s105-01,14,Main,PC-IP-01-020
+S105-02,105,Argument,A theorem of alternatives for fixed weights and a fixed tree,entries/PC-IP-01-020/proof.md#s105-02,12,Main,PC-IP-01-020
+S106-01,106,Theorem,Theorem 86 · An integer seed in dimension ten,entries/PC-IP-01-020/proof.md#s106-01,22,Main,PC-IP-01-020
+S107-01,107,Theorem,Theorem 87 · A rational bracket and a weighted construction,entries/PC-IP-01-021/proof.md#s107-01,7,Main,PC-IP-01-021
+S107-02,107,Argument,Exclusion of the entire mass range,entries/PC-IP-01-021/proof.md#s107-02,22,Main,PC-IP-01-021
+S107-03,107,Example,Nine-dimensional weight distribution example,entries/PC-IP-01-021/proof.md#s107-03,12,Main,PC-IP-01-021
+S108-01,108,Theorem,Theorem 88 · Four-dimensional preparations and two measurements,entries/PC-IP-01-022/proof.md#s108-01,0,Main,PC-IP-01-022
+S108-02,108,Lemma,Lemma · A lemma on unitary matrices of order four,entries/PC-IP-01-022/proof.md#s108-02,8,Main,PC-IP-01-022
+S108-03,108,Argument,From subformulas to messages,entries/PC-IP-01-022/proof.md#s108-03,7,Main,PC-IP-01-022
+S108-04,108,Argument,The necessary and sufficient conditions for two sets of fixed bases,entries/PC-IP-01-022/proof.md#s108-04,6,Main,PC-IP-01-022
+S109-01,109,Theorem,Theorem 89 · A six-dimensional separation and its message cost,entries/PC-IP-01-022/proof.md#s109-01,16,Main,PC-IP-01-022
+S109-02,109,Argument,Seven messages are insufficient,entries/PC-IP-01-022/proof.md#s109-02,27,Main,PC-IP-01-022
+S109-03,109,Argument,Any even-dimensional single reflection basis,entries/PC-IP-01-022/proof.md#s109-03,13,Main,PC-IP-01-022
+S110-00,110,Introduction,Finite support at the golden ratio,entries/PC-IP-01-018/proof.md#s110-00,6,Main,PC-IP-01-018
+S110-01,110,Theorem,Theorem 90 · Finite support at the golden ratio,entries/PC-IP-01-018/proof.md#s110-01,7,Main,PC-IP-01-018
+S110-02,110,Argument,Upper bound,entries/PC-IP-01-018/proof.md#s110-02,21,Main,PC-IP-01-018
+S110-03,110,Argument,Reaching the upper bound,entries/PC-IP-01-018/proof.md#s110-03,16,Main,PC-IP-01-018
+S110-04,110,Argument,Actual evaluation,entries/PC-IP-01-018/proof.md#s110-04,10,Main,PC-IP-01-018
+S110-05,110,Argument,A limited budget for more than three opponents,entries/PC-IP-01-018/proof.md#s110-05,12,Main,PC-IP-01-018
+S110-06,110,Note,Unlimited model support budget,entries/PC-IP-01-018/proof.md#s110-06,28,Main,PC-IP-01-018
+S111-01,111,Argument,The public problem,entries/PC-IP-01-020/proof.md#s111-01,0,Main,PC-IP-01-020
+S111-02,111,Note,Attribution of the two problems,entries/PC-IP-01-020/proof.md#s111-02,0,Main,PC-IP-01-020
+S111-03,111,Argument,Probability and Information Inequality,entries/PC-IP-01-020/proof.md#s111-03,0,Main,PC-IP-01-020
+S111-04,111,Argument,What the certificate checks,entries/PC-IP-01-020/proof.md#s111-04,0,Main,PC-IP-01-020
+S111-05,111,Argument,A boundary contact,entries/PC-IP-01-020/proof.md#s111-05,0,Main,PC-IP-01-020
+S111-06,111,Argument,Scope of the conclusions,entries/PC-IP-01-020/proof.md#s111-06,1,Main,PC-IP-01-020
+S112-00,112,Introduction,A dual criterion and a finite bound in dimension four,entries/PC-IP-01-022/proof.md#s112-00,10,Main,PC-IP-01-022
+S112-01,112,Lemma,Lemma,entries/PC-IP-01-022/proof.md#s112-01,9,Main,PC-IP-01-022
+S112-02,112,Argument,Four-dimensional reduction,entries/PC-IP-01-022/proof.md#s112-02,17,Main,PC-IP-01-022
+S113-00,113,Introduction,Thirteen preparations for a three-dimensional separation,entries/PC-IP-01-024/proof.md#s113-00,2,Main,PC-IP-01-024
+S113-01,113,Argument,Twelve-Point Obstacle,entries/PC-IP-01-024/proof.md#s113-01,22,Main,PC-IP-01-024
+S113-02,113,Argument,The prior literature also provides an independent proof,entries/PC-IP-01-024/proof.md#s113-02,8,Main,PC-IP-01-024
+S114-00,114,Introduction,Minimum conflict graphs and a setting bound,entries/PC-IP-01-024/proof.md#s114-00,9,Main,PC-IP-01-024
+S114-01,114,Argument,The rigidity of rays,entries/PC-IP-01-024/proof.md#s114-01,7,Main,PC-IP-01-024
+S114-02,114,Argument,Number of settings,entries/PC-IP-01-024/proof.md#s114-02,8,Main,PC-IP-01-024
+S115-00,115,Introduction,A sharp communication inequality with 31 input pairs,entries/PC-IP-01-024/proof.md#s115-00,21,Main,PC-IP-01-024
+S115-01,115,Note,Equality at 23 edges and 31 promises,entries/PC-IP-01-024/proof.md#s115-01,8,Main,PC-IP-01-024
+S115-02,115,Note,Perfect quantum strategies for the minimal game,entries/PC-IP-01-024/proof.md#s115-02,2,Main,PC-IP-01-024
+S115-03,115,Argument,Completeness of finite enumeration,entries/PC-IP-01-024/proof.md#s115-03,7,Main,PC-IP-01-024
+S116-00,116,Introduction,Five-dimensional compressions of a reflection,entries/PC-IP-01-022/proof.md#s116-00,11,Main,PC-IP-01-022
+S116-01,116,Argument,Classification,entries/PC-IP-01-022/proof.md#s116-01,22,Main,PC-IP-01-022
+S117-00,117,Introduction,Complex four-dimensional subspaces and rank-one reflections,entries/PC-IP-01-022/proof.md#s117-00,14,Main,PC-IP-01-022
+S117-01,117,Argument,A directly verifiable contrast family,entries/PC-IP-01-022/proof.md#s117-01,19,Main,PC-IP-01-022
+S118-00,118,Introduction,Interpolation with a noise stability deficit,entries/PC-IP-01-025/proof.md#s118-00,14,Main,PC-IP-01-025
+S118-01,118,Theorem,Theorem · Quantitative theorem,entries/PC-IP-01-025/proof.md#s118-01,46,Main,PC-IP-01-025
+S119-00,119,Study,A sharp scalar coefficient for large exponents,entries/PC-IP-01-025/proof.md#s119-00,42,Main,PC-IP-01-025
+S120-00,120,Study,Balanced mutual information and unequal coordinate noise,entries/PC-IP-01-025/proof.md#s120-00,31,Main,PC-IP-01-025
+S121-00,121,Study,Prior work on preparation and noise bounds,entries/PC-IP-01-022/proof.md#s121-00,1,Main,PC-IP-01-022
+S122-00,122,Introduction,The minimum dimension for two projective settings,entries/PC-IP-01-022/proof.md#s122-00,0,Main,PC-IP-01-022
+S122-01,122,Theorem,Theorem,entries/PC-IP-01-022/proof.md#s122-01,15,Main,PC-IP-01-022
+S123-01,123,Theorem,Theorem · Unitary matrices of order five,entries/PC-IP-01-022/proof.md#s123-01,14,Main,PC-IP-01-022
+S124-01,124,Corollary,Corollary · Conclusion,entries/PC-IP-01-022/proof.md#s124-01,4,Main,PC-IP-01-022
+S125-00,125,Study,An upper bound for rank-one reflections,entries/PC-IP-01-022/proof.md#s125-00,40,Main,PC-IP-01-022
+S126-00,126,Study,Finite witnesses and a matching bound in even dimensions,entries/PC-IP-01-022/proof.md#s126-00,36,Main,PC-IP-01-022
+S127-00,127,Introduction,A sharp two-moment information deficit,entries/PC-IP-01-025/proof.md#s127-00,13,Main,PC-IP-01-025
+S127-01,127,Conclusion,Joint optimal constant,entries/PC-IP-01-025/proof.md#s127-01,23,Main,PC-IP-01-025
+S128-00,128,Study,Tangents and an interval certificate,entries/PC-IP-01-025/proof.md#s128-00,68,Main,PC-IP-01-025
+S129-00,129,Study,Two-sided constants and equality for balanced Boolean functions,entries/PC-IP-01-025/proof.md#s129-00,33,Main,PC-IP-01-025
+S130-01,130,Theorem,Theorem · Gap Theorem,entries/PC-IP-01-022/proof.md#s130-01,28,Main,PC-IP-01-022
+S130-02,130,Argument,The exact cost of the Tao matrix is eight,entries/PC-IP-01-022/proof.md#s130-02,5,Main,PC-IP-01-022
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,entries/PC-IP-01-026/proof.md#s131-00,16,Main,PC-IP-01-026
+S131-01,131,Argument,Finite Spectrum Inequality,entries/PC-IP-01-026/proof.md#s131-01,22,Main,PC-IP-01-026
+S132-00,132,Study,Priority and the rank-seven comparison,entries/PC-IP-01-026/proof.md#s132-00,0,Main,PC-IP-01-026
+S133-01,133,Note,Problem and conventions,entries/PC-IP-01-027/proof.md#s133-01,8,Main,PC-IP-01-027
+S133-02,133,Theorem,Theorem A,entries/PC-IP-01-027/proof.md#s133-02,10,Main,PC-IP-01-027
+S133-03,133,Theorem,Theorem B,entries/PC-IP-01-027/proof.md#s133-03,1,Main,PC-IP-01-027
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,entries/PC-IP-01-027/proof.md#s134-00,61,Main,PC-IP-01-027
+S135-00,135,Study,Paying for overlap in dimension seven,entries/PC-IP-01-027/proof.md#s135-00,53,Main,PC-IP-01-027
+S136-00,136,Study,Explicit constants in the full-dimensional regime,entries/PC-IP-01-027/proof.md#s136-00,21,Main,PC-IP-01-027
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,entries/PC-IP-01-027/proof.md#s137-00,45,Main,PC-IP-01-027
+S138-00,138,Study,A determinant correction with inexact triple marginals,entries/PC-IP-01-027/proof.md#s138-00,56,Main,PC-IP-01-027
+S139-00,139,Study,Two exceptional amplitudes,entries/PC-IP-01-027/proof.md#s139-00,25,Main,PC-IP-01-027
+S140-00,140,Study,Signed affine decompositions for real frames,entries/PC-IP-01-027/proof.md#s140-00,26,Main,PC-IP-01-027
+S141-00,141,Study,Determinant sums and equality for complex frames,entries/PC-IP-01-027/proof.md#s141-00,24,Main,PC-IP-01-027
+S142-00,142,Study,Evidence and limits of the support restrictions,entries/PC-IP-01-027/proof.md#s142-00,0,Main,PC-IP-01-027
+S143-00,143,Introduction,An error bound for arbitrary Schmidt spectra,entries/PC-IP-01-028/proof.md#s143-00,11,Main,PC-IP-01-028
+S143-01,143,Theorem,Theorem 21.1 (Computer-Assisted),entries/PC-IP-01-028/proof.md#s143-01,8,Main,PC-IP-01-028
+S144-00,144,Study,From complex local unitaries to eight projections,entries/PC-IP-01-028/proof.md#s144-00,32,Main,PC-IP-01-028
+S145-00,145,Study,Cube symmetries and deletion of a pair,entries/PC-IP-01-028/proof.md#s145-00,24,Main,PC-IP-01-028
+S146-00,146,Study,Triple correlations with Pauli coefficients,entries/PC-IP-01-028/proof.md#s146-00,22,Main,PC-IP-01-028
+S147-01,147,Lemma,Lemma 21.3 · Rearrangement and complementation in binary groups,entries/PC-IP-01-028/proof.md#s147-01,5,Main,PC-IP-01-028
+S147-02,147,Note,Proof,entries/PC-IP-01-028/proof.md#s147-02,27,Main,PC-IP-01-028
+S148-00,148,Study,The four-point benchmark and elimination at minimum rank,entries/PC-IP-01-028/proof.md#s148-00,40,Main,PC-IP-01-028
+S149-00,149,Introduction,Two estimates for separated ranks,entries/PC-IP-01-028/proof.md#s149-00,40,Main,PC-IP-01-028
+S149-01,149,Argument,If $i\ge4$,entries/PC-IP-01-028/proof.md#s149-01,9,Main,PC-IP-01-028
+S149-02,149,Argument,If $j\ge4$,entries/PC-IP-01-028/proof.md#s149-02,9,Main,PC-IP-01-028
+S150-00,150,Study,Fifteen ranges across different scales,entries/PC-IP-01-028/proof.md#s150-00,15,Main,PC-IP-01-028
+S151-00,151,Introduction,Six ranks and fourteen planes on a common scale,entries/PC-IP-01-028/proof.md#s151-00,3,Main,PC-IP-01-028
+S151-01,151,Argument,Four or five points,entries/PC-IP-01-028/proof.md#s151-01,3,Main,PC-IP-01-028
+S151-02,151,Argument,At least six points,entries/PC-IP-01-028/proof.md#s151-02,31,Main,PC-IP-01-028
+S151-03,151,Argument,Finite coverage,entries/PC-IP-01-028/proof.md#s151-03,18,Main,PC-IP-01-028
+S151-04,151,Argument,Manual verification of old ratios,entries/PC-IP-01-028/proof.md#s151-04,9,Main,PC-IP-01-028
+S152-00,152,Study,A counterexample to a rank-eight marginal relaxation,entries/PC-IP-01-028/proof.md#s152-00,28,Main,PC-IP-01-028
+S153-00,153,Introduction,Comparison with published and proposed bounds,entries/PC-IP-01-028/proof.md#s153-00,0,Main,PC-IP-01-028
+S153-01,153,Argument,General Boundary,entries/PC-IP-01-028/proof.md#s153-01,2,Main,PC-IP-01-028
+S153-02,153,Note,Reordering and priority,entries/PC-IP-01-028/proof.md#s153-02,0,Main,PC-IP-01-028
+S153-03,153,Argument,Rank seven and rank eight,entries/PC-IP-01-028/proof.md#s153-03,0,Main,PC-IP-01-028
+S153-04,153,Argument,Local and global comparisons,entries/PC-IP-01-028/proof.md#s153-04,0,Main,PC-IP-01-028
+S153-05,153,Note,Complex calculation method,entries/PC-IP-01-028/proof.md#s153-05,2,Main,PC-IP-01-028
+S153-06,153,Conclusion,Scope of the conclusions,entries/PC-IP-01-028/proof.md#s153-06,0,Main,PC-IP-01-028
+S154-00,154,Introduction,Optimality at high orders and a dimension threshold,entries/PC-IP-01-029/proof.md#s154-00,12,Main,PC-IP-01-029
+S154-01,154,Theorem,Theorem 22.1 · Optimality at high orders and a dimension threshold,entries/PC-IP-01-029/proof.md#s154-01,4,Main,PC-IP-01-029
+S154-02,154,Theorem,Theorem 22.2 · Optimality at high orders and a dimension threshold,entries/PC-IP-01-029/proof.md#s154-02,11,Main,PC-IP-01-029
+S155-00,155,Introduction,Pauli partial sums from stabilizer fidelity,entries/PC-IP-01-029/proof.md#s155-00,8,Main,PC-IP-01-029
+S155-01,155,Note,Proof,entries/PC-IP-01-029/proof.md#s155-01,38,Main,PC-IP-01-029
+S155-02,155,Note,Sharpness and equality,entries/PC-IP-01-029/proof.md#s155-02,23,Main,PC-IP-01-029
+S156-00,156,Study,Rank two at every order,entries/PC-IP-01-029/proof.md#s156-00,26,Main,PC-IP-01-029
+S157-00,157,Introduction,Three copies without a universal optimizer,entries/PC-IP-01-029/proof.md#s157-00,8,Main,PC-IP-01-029
+S157-01,157,Proposition,Proposition,entries/PC-IP-01-029/proof.md#s157-01,2,Main,PC-IP-01-029
+S157-02,157,Note,Proof,entries/PC-IP-01-029/proof.md#s157-02,26,Main,PC-IP-01-029
+S158-00,158,Introduction,A critical exponent for unsigned Walsh coefficients,entries/PC-IP-01-029/proof.md#s158-00,4,Main,PC-IP-01-029
+S158-01,158,Theorem,Theorem 22.3 · A critical exponent for unsigned Walsh coefficients,entries/PC-IP-01-029/proof.md#s158-01,5,Main,PC-IP-01-029
+S158-02,158,Lemma,Lemma · Preserving Lemma,entries/PC-IP-01-029/proof.md#s158-02,21,Main,PC-IP-01-029
+S158-03,158,Argument,Necessity,entries/PC-IP-01-029/proof.md#s158-03,28,Main,PC-IP-01-029
+S158-04,158,Argument,Low-dimensional reverse bounds,entries/PC-IP-01-029/proof.md#s158-04,8,Main,PC-IP-01-029
+S159-01,159,Argument,Exact moment formula,entries/PC-IP-01-029/proof.md#s159-01,7,Main,PC-IP-01-029
+S159-02,159,Argument,Positive ordering,entries/PC-IP-01-029/proof.md#s159-02,27,Main,PC-IP-01-029
+S159-03,159,Counterexample,Counterexample · Failure of the proposed extension,entries/PC-IP-01-029/proof.md#s159-03,69,Main,PC-IP-01-029
+S159-04,159,Lemma,Lemma · Complex Phase Lemma,entries/PC-IP-01-029/proof.md#s159-04,24,Main,PC-IP-01-029
+S160-00,160,Introduction,Perfect Pauli correlations at fixed Schmidt spectrum,entries/PC-IP-01-029/proof.md#s160-00,4,Main,PC-IP-01-029
+S160-01,160,Proposition,Proposition,entries/PC-IP-01-029/proof.md#s160-01,29,Main,PC-IP-01-029
+S161-00,161,Study,From nearly fixed labels to a code,entries/PC-IP-01-029/proof.md#s161-00,41,Main,PC-IP-01-029
+S162-01,162,Argument,Quadratic Error,entries/PC-IP-01-029/proof.md#s162-01,33,Main,PC-IP-01-029
+S162-02,162,Argument,Threshold,entries/PC-IP-01-029/proof.md#s162-02,7,Main,PC-IP-01-029
+S162-03,162,Argument,Compare each part individually,entries/PC-IP-01-029/proof.md#s162-03,37,Main,PC-IP-01-029
+S163-00,163,Introduction,Binary self-dual codes at integral orders,entries/PC-IP-01-029/proof.md#s163-00,34,Main,PC-IP-01-029
+S163-01,163,Conclusion,Conclusion,entries/PC-IP-01-029/proof.md#s163-01,1,Main,PC-IP-01-029
+S164-01,164,Theorem,Theorem 22.4 · A uniform entropy gap estimate at integral orders,entries/PC-IP-01-029/proof.md#s164-01,3,Main,PC-IP-01-029
+S164-02,164,Note,Proof,entries/PC-IP-01-029/proof.md#s164-02,62,Main,PC-IP-01-029
+S165-00,165,Study,Quotient compression and a second-order constraint,entries/PC-IP-01-029/proof.md#s165-00,20,Main,PC-IP-01-029
+S166-01,166,Theorem,Theorem,entries/PC-IP-01-029/proof.md#s166-01,27,Main,PC-IP-01-029
+S166-02,166,Argument,General linear constraints,entries/PC-IP-01-029/proof.md#s166-02,20,Main,PC-IP-01-029
+S166-03,166,Argument,Additional cross-layer constraints,entries/PC-IP-01-029/proof.md#s166-03,45,Main,PC-IP-01-029
+S166-04,166,Note,Integer certificates,entries/PC-IP-01-029/proof.md#s166-04,13,Main,PC-IP-01-029
+S167-01,167,Theorem,Theorem,entries/PC-IP-01-029/proof.md#s167-01,0,Main,PC-IP-01-029
+S167-02,167,Argument,Grouping,entries/PC-IP-01-029/proof.md#s167-02,25,Main,PC-IP-01-029
+S167-03,167,Argument,The complete 80-line constraints,entries/PC-IP-01-029/proof.md#s167-03,36,Main,PC-IP-01-029
+S167-04,167,Note,Parameter domain and precise verification,entries/PC-IP-01-029/proof.md#s167-04,26,Main,PC-IP-01-029
+S168-01,168,Example,Two examples in the smallest dimension of failure,entries/PC-IP-01-029/proof.md#s168-01,23,Main,PC-IP-01-029
+S168-02,168,Note,Verification Scope,entries/PC-IP-01-029/proof.md#s168-02,1,Main,PC-IP-01-029
+S168-03,168,Note,Literature relationships,entries/PC-IP-01-029/proof.md#s168-03,0,Main,PC-IP-01-029
+S168-04,168,Argument,The size of an embedding,entries/PC-IP-01-029/proof.md#s168-04,0,Main,PC-IP-01-029
+S168-05,168,Note,Dependence on the spectrum,entries/PC-IP-01-029/proof.md#s168-05,0,Main,PC-IP-01-029
+S169-01,169,Argument,Abstract,entries/PC-IP-01-030/proof.md#s169-01,11,Main,PC-IP-01-030
+S169-02,169,Theorem,Theorem 23.1 · Schmidt rank at most four at integral orders,entries/PC-IP-01-030/proof.md#s169-02,3,Main,PC-IP-01-030
+S170-00,170,Study,Cubic principal minors for four-column Pauli compressions,entries/PC-IP-01-030/proof.md#s170-00,51,Main,PC-IP-01-030
+S171-00,171,Introduction,A capped-square inequality on one register,entries/PC-IP-01-030/proof.md#s171-00,34,Main,PC-IP-01-030
+S171-01,171,Argument,The one-sided optimum at real orders,entries/PC-IP-01-030/proof.md#s171-01,16,Main,PC-IP-01-030
+S172-00,172,Introduction,Positive combinations of elementary symmetric polynomials,entries/PC-IP-01-030/proof.md#s172-00,10,Main,PC-IP-01-030
+S172-01,172,Argument,Key properties,entries/PC-IP-01-030/proof.md#s172-01,15,Main,PC-IP-01-030
+S173-00,173,Introduction,Principal compressions and a Bell basis,entries/PC-IP-01-030/proof.md#s173-00,37,Main,PC-IP-01-030
+S173-01,173,Lemma,Lemma · Second-order subformula lemma,entries/PC-IP-01-030/proof.md#s173-01,32,Main,PC-IP-01-030
+S174-00,174,Introduction,Triangular parts of the second and third exterior powers,entries/PC-IP-01-030/proof.md#s174-00,18,Main,PC-IP-01-030
+S174-01,174,Argument,Second exterior power,entries/PC-IP-01-030/proof.md#s174-01,16,Main,PC-IP-01-030
+S175-00,175,Introduction,Simultaneous comparison of four symmetric polynomials,entries/PC-IP-01-030/proof.md#s175-00,22,Main,PC-IP-01-030
+S175-01,175,Argument,Decomposition of second-order coefficients,entries/PC-IP-01-030/proof.md#s175-01,23,Main,PC-IP-01-030
+S176-00,176,Study,Combining the two sides and recovering equality,entries/PC-IP-01-030/proof.md#s176-00,16,Main,PC-IP-01-030
+S177-01,177,Theorem,Theorem 23.2 · Real orders for flat rank-three spectra,entries/PC-IP-01-030/proof.md#s177-01,23,Main,PC-IP-01-030
+S178-01,178,Theorem,Theorem 23.3 · High-rank two-level spectra in equal registers,entries/PC-IP-01-030/proof.md#s178-01,69,Main,PC-IP-01-030
+S179-01,179,Theorem,Theorem 23.4 · One high and two low amplitudes in rank eight,entries/PC-IP-01-030/proof.md#s179-01,3,Main,PC-IP-01-030
+S179-02,179,Argument,Grouping and Objectives,entries/PC-IP-01-030/proof.md#s179-02,25,Main,PC-IP-01-030
+S179-03,179,Argument,Additional inequalities for mixed groups,entries/PC-IP-01-030/proof.md#s179-03,12,Main,PC-IP-01-030
+S180-00,180,Study,A common direction from two near-extremal three-forms,entries/PC-IP-01-030/proof.md#s180-00,99,Main,PC-IP-01-030
+S181-00,181,Introduction,A mixed inequality from a common direction,entries/PC-IP-01-030/proof.md#s181-00,42,Main,PC-IP-01-030
+S181-01,181,Note,Integer certificates,entries/PC-IP-01-030/proof.md#s181-01,31,Main,PC-IP-01-030
+S182-00,182,Study,Saturation in the other mixed direction,entries/PC-IP-01-030/proof.md#s182-00,51,Main,PC-IP-01-030
+S183-00,183,Study,An operator constraint for five columns,entries/PC-IP-01-030/proof.md#s183-00,25,Main,PC-IP-01-030
+S184-01,184,Note,Scope of Public Issues,entries/PC-IP-01-030/proof.md#s184-01,1,Main,PC-IP-01-030
+S184-02,184,Argument,Ancillary registers,entries/PC-IP-01-030/proof.md#s184-02,0,Main,PC-IP-01-030
+S184-03,184,Note,Finite and analytic arguments,entries/PC-IP-01-030/proof.md#s184-03,0,Main,PC-IP-01-030
+S184-04,184,Conclusion,Limits of the comparison,entries/PC-IP-01-030/proof.md#s184-04,0,Main,PC-IP-01-030
+S185-01,185,Argument,Abstract,entries/PC-IP-01-030/proof.md#s185-01,8,Main,PC-IP-01-030
+S185-02,185,Theorem,Theorem 24.1 · Real orders without a spectral gap,entries/PC-IP-01-030/proof.md#s185-02,5,Main,PC-IP-01-030
+S185-03,185,Note,The relevant part lemma used,entries/PC-IP-01-030/proof.md#s185-03,27,Main,PC-IP-01-030
+S186-00,186,Introduction,A polynomial of four signs and an ordering argument,entries/PC-IP-01-030/proof.md#s186-00,11,Main,PC-IP-01-030
+S186-01,186,Lemma,Lemma · Equivalence Comparison Lemma,entries/PC-IP-01-030/proof.md#s186-01,12,Main,PC-IP-01-030
+S187-00,187,Study,A remainder and a real threshold at rank three,entries/PC-IP-01-030/proof.md#s187-00,41,Main,PC-IP-01-030
+S188-00,188,Introduction,Extending the range of a quartic comparison,entries/PC-IP-01-030/proof.md#s188-00,8,Main,PC-IP-01-030
+S188-01,188,Argument,The position of the root,entries/PC-IP-01-030/proof.md#s188-01,18,Main,PC-IP-01-030
+S188-02,188,Argument,Extension Selection,entries/PC-IP-01-030/proof.md#s188-02,34,Main,PC-IP-01-030
+S189-01,189,Argument,Small root region,entries/PC-IP-01-030/proof.md#s189-01,23,Main,PC-IP-01-030
+S189-02,189,Argument,Big root region,entries/PC-IP-01-030/proof.md#s189-02,22,Main,PC-IP-01-030
+S190-00,190,Study,A lower bound on the dominant residue,entries/PC-IP-01-030/proof.md#s190-00,72,Main,PC-IP-01-030
+S191-00,191,Introduction,Interior errors and multiple roots,entries/PC-IP-01-030/proof.md#s191-00,5,Main,PC-IP-01-030
+S191-01,191,Argument,Inside the sector,entries/PC-IP-01-030/proof.md#s191-01,12,Main,PC-IP-01-030
+S191-02,191,Argument,Except for the sector,entries/PC-IP-01-030/proof.md#s191-02,22,Main,PC-IP-01-030
+S191-03,191,Argument,Through degenerate points,entries/PC-IP-01-030/proof.md#s191-03,19,Main,PC-IP-01-030
+S192-00,192,Introduction,Odd principal minors for five columns,entries/PC-IP-01-030/proof.md#s192-00,5,Main,PC-IP-01-030
+S192-01,192,Theorem,Theorem 24.2 · Odd principal minors for five columns,entries/PC-IP-01-030/proof.md#s192-01,1,Main,PC-IP-01-030
+S192-02,192,Argument,Projections at an odd number of positions,entries/PC-IP-01-030/proof.md#s192-02,24,Main,PC-IP-01-030
+S192-03,192,Argument,Three positions on the Bell basis,entries/PC-IP-01-030/proof.md#s192-03,30,Main,PC-IP-01-030
+S192-04,192,Argument,Relations between projections,entries/PC-IP-01-030/proof.md#s192-04,30,Main,PC-IP-01-030
+S192-05,192,Argument,The part without $v$,entries/PC-IP-01-030/proof.md#s192-05,46,Main,PC-IP-01-030
+S193-00,193,Study,Large thresholds for five nonzero eigenvalues,entries/PC-IP-01-030/proof.md#s193-00,35,Main,PC-IP-01-030
+S194-01,194,Theorem,Theorem 24.3 · Four equal moduli among five eigenvalues,entries/PC-IP-01-030/proof.md#s194-01,7,Main,PC-IP-01-030
+S194-02,194,Argument,The five coefficients after truncation,entries/PC-IP-01-030/proof.md#s194-02,31,Main,PC-IP-01-030
+S194-03,194,Argument,A quadratic form bound from the joint operator estimate,entries/PC-IP-01-030/proof.md#s194-03,34,Main,PC-IP-01-030
+S194-04,194,Note,Comparison and Equivalence Conditions,entries/PC-IP-01-030/proof.md#s194-04,16,Main,PC-IP-01-030
+S195-01,195,Theorem,Theorem 24.4 · High-rank binary spectra with auxiliary registers,entries/PC-IP-01-030/proof.md#s195-01,11,Main,PC-IP-01-030
+S195-02,195,Argument,Symmetrization and Parameters,entries/PC-IP-01-030/proof.md#s195-02,13,Main,PC-IP-01-030
+S195-03,195,Argument,Near-stable groups,entries/PC-IP-01-030/proof.md#s195-03,30,Main,PC-IP-01-030
+S195-04,195,Argument,Auxiliary bit elimination in full group cases,entries/PC-IP-01-030/proof.md#s195-04,67,Main,PC-IP-01-030
+S195-05,195,Argument,Two-level threshold,entries/PC-IP-01-030/proof.md#s195-05,20,Main,PC-IP-01-030
+S195-06,195,Argument,Quarter group,entries/PC-IP-01-030/proof.md#s195-06,54,Main,PC-IP-01-030
+S196-01,196,Theorem,Theorem 24.5 · Removal of ancillary qubits at dyadic multiples,entries/PC-IP-01-030/proof.md#s196-01,34,Main,PC-IP-01-030
+S196-02,196,Argument,Threshold and full group,entries/PC-IP-01-030/proof.md#s196-02,23,Main,PC-IP-01-030
+S196-03,196,Argument,Minimum group,entries/PC-IP-01-030/proof.md#s196-03,22,Main,PC-IP-01-030
+S196-04,196,Argument,The intermediate subgroup,entries/PC-IP-01-030/proof.md#s196-04,54,Main,PC-IP-01-030
+S196-05,196,Argument,Returning from probability order to group moments,entries/PC-IP-01-030/proof.md#s196-05,19,Main,PC-IP-01-030
+S197-01,197,Theorem,Theorem 24.6 (Computer-Assisted),entries/PC-IP-01-031/proof.md#s197-01,5,Main,PC-IP-01-031
+S197-02,197,Argument,Symbols,entries/PC-IP-01-031/proof.md#s197-02,17,Main,PC-IP-01-031
+S197-03,197,Argument,Joint bounds for binary types,entries/PC-IP-01-031/proof.md#s197-03,47,Main,PC-IP-01-031
+S198-00,198,Introduction,A common missing direction near saturation,entries/PC-IP-01-031/proof.md#s198-00,40,Main,PC-IP-01-031
+S198-01,198,Argument,The second form replaces the third form,entries/PC-IP-01-031/proof.md#s198-01,46,Main,PC-IP-01-031
+S198-02,198,Argument,Convert to the projection boundary,entries/PC-IP-01-031/proof.md#s198-02,23,Main,PC-IP-01-031
+S199-01,199,Argument,A stabilizer direction in the support,entries/PC-IP-01-031/proof.md#s199-01,37,Main,PC-IP-01-031
+S199-02,199,Argument,Complete specifications of the finite part,entries/PC-IP-01-031/proof.md#s199-02,23,Main,PC-IP-01-031
+S199-03,199,Argument,Uncovered cases,entries/PC-IP-01-031/proof.md#s199-03,3,Main,PC-IP-01-031
+S200-01,200,Argument,Quantifiers for Public Issues,entries/PC-IP-01-030/proof.md#s200-01,3,Main,PC-IP-01-030
+S200-02,200,Note,Prior results and the present argument,entries/PC-IP-01-030/proof.md#s200-02,4,Main,PC-IP-01-030
+S200-03,200,Argument,Integer and real orders,entries/PC-IP-01-030/proof.md#s200-03,0,Main,PC-IP-01-030
+S200-04,200,Note,Reusable verification,entries/PC-IP-01-030/proof.md#s200-04,0,Main,PC-IP-01-030
+S200-05,200,Conclusion,Scope of the conclusions,entries/PC-IP-01-030/proof.md#s200-05,0,Main,PC-IP-01-030
+S201-01,201,Argument,Abstract,entries/PC-IP-01-031/proof.md#s201-01,18,Main,PC-IP-01-031
+S201-02,201,Theorem,Theorem 25.1 (Including computer-assisted parts),entries/PC-IP-01-031/proof.md#s201-02,8,Main,PC-IP-01-031
+S202-00,202,Introduction,Decomposition with three exceptions,entries/PC-IP-01-031/proof.md#s202-00,45,Main,PC-IP-01-031
+S202-01,202,Argument,Public constraints,entries/PC-IP-01-031/proof.md#s202-01,14,Main,PC-IP-01-031
+S203-00,203,Study,A rectangular contraction identity in dimension five,entries/PC-IP-01-031/proof.md#s203-00,26,Main,PC-IP-01-031
+S204-00,204,Introduction,Cross terms between adjacent types,entries/PC-IP-01-031/proof.md#s204-00,17,Main,PC-IP-01-031
+S204-01,204,Argument,The first type of contraction,entries/PC-IP-01-031/proof.md#s204-01,14,Main,PC-IP-01-031
+S204-02,204,Argument,The second type of contraction,entries/PC-IP-01-031/proof.md#s204-02,22,Main,PC-IP-01-031
+S204-03,204,Argument,Connect the two contractions,entries/PC-IP-01-031/proof.md#s204-03,20,Main,PC-IP-01-031
+S205-00,205,Study,One deficit for three adjacent types,entries/PC-IP-01-031/proof.md#s205-00,69,Main,PC-IP-01-031
+S206-00,206,Study,Linear constraints in three parameter regions,entries/PC-IP-01-031/proof.md#s206-00,35,Main,PC-IP-01-031
+S207-00,207,Study,Certificates for the optimal value,entries/PC-IP-01-031/proof.md#s207-00,16,Main,PC-IP-01-031
+S208-00,208,Introduction,From anticommutation error to a commuting Pauli algebra,entries/PC-IP-01-031/proof.md#s208-00,9,Main,PC-IP-01-031
+S208-01,208,Lemma,Lemma 25.2 · From anticommutation error to a commuting Pauli algebra,entries/PC-IP-01-031/proof.md#s208-01,47,Main,PC-IP-01-031
+S209-00,209,Study,When eight support labels must be affine,entries/PC-IP-01-031/proof.md#s209-00,17,Main,PC-IP-01-031
+S210-00,210,Study,An exact gap in two-sided pairing,entries/PC-IP-01-031/proof.md#s210-00,19,Main,PC-IP-01-031
+S211-01,211,Lemma,Lemma 25.3 · A Clifford criterion on three qubits,entries/PC-IP-01-031/proof.md#s211-01,27,Main,PC-IP-01-031
+S212-00,212,Study,Optimal states and dimension-independent stability,entries/PC-IP-01-031/proof.md#s212-00,56,Main,PC-IP-01-031
+S213-00,213,Study,Sharpness of the quarter-power exponent,entries/PC-IP-01-031/proof.md#s213-00,30,Main,PC-IP-01-031
+S214-00,214,Study,An obstruction to a linear relaxation,entries/PC-IP-01-031/proof.md#s214-00,10,Main,PC-IP-01-031
+S215-01,215,Argument,Relation to the original problem,entries/PC-IP-01-031/proof.md#s215-01,0,Main,PC-IP-01-031
+S215-02,215,Argument,Finite and unrestricted spectra,entries/PC-IP-01-031/proof.md#s215-02,0,Main,PC-IP-01-031
+S215-03,215,Note,Limits of the comparison,entries/PC-IP-01-031/proof.md#s215-03,1,Main,PC-IP-01-031
+S216-01,216,Argument,Abstract,entries/PC-IP-01-031/proof.md#s216-01,0,Main,PC-IP-01-031
+S216-02,216,Argument,Problem,entries/PC-IP-01-031/proof.md#s216-02,16,Main,PC-IP-01-031
+S216-03,216,Theorem,"Theorem 26.1 (Any local unitary, proof involves finite computations)",entries/PC-IP-01-031/proof.md#s216-03,9,Main,PC-IP-01-031
+S216-04,216,Theorem,"Theorem 26.2 (Any rank-8 positive spectrum, restricted support)",entries/PC-IP-01-031/proof.md#s216-04,1,Main,PC-IP-01-031
+S216-05,216,Lemma,Lemma 26.3 (From pairing upper bound to stability),entries/PC-IP-01-031/proof.md#s216-05,11,Main,PC-IP-01-031
+S217-00,217,Introduction,Sixteen classes of exterior coordinates,entries/PC-IP-01-031/proof.md#s217-00,27,Main,PC-IP-01-031
+S217-01,217,Argument,The plane position determines the count,entries/PC-IP-01-031/proof.md#s217-01,7,Main,PC-IP-01-031
+S218-00,218,Introduction,Constraints after forgetting a label,entries/PC-IP-01-031/proof.md#s218-00,5,Main,PC-IP-01-031
+S218-01,218,Argument,"Direct constraints, 170 lines in total",entries/PC-IP-01-031/proof.md#s218-01,18,Main,PC-IP-01-031
+S218-02,218,Argument,"Merge constraints, each forgotten tag: 64 rows",entries/PC-IP-01-031/proof.md#s218-02,26,Main,PC-IP-01-031
+S219-00,219,Introduction,A partition preserving boundary values,entries/PC-IP-01-031/proof.md#s219-00,34,Main,PC-IP-01-031
+S219-01,219,Note,How to use the boundary,entries/PC-IP-01-031/proof.md#s219-01,17,Main,PC-IP-01-031
+S220-00,220,Study,A counterexample for the semidefinite relaxation,entries/PC-IP-01-031/proof.md#s220-00,14,Main,PC-IP-01-031
+S221-00,221,Introduction,Strict loss on nonaffine supports,entries/PC-IP-01-031/proof.md#s221-00,6,Main,PC-IP-01-031
+S221-01,221,Argument,Control $a$ first,entries/PC-IP-01-031/proof.md#s221-01,7,Main,PC-IP-01-031
+S221-02,221,Argument,Bounding the individual pair sums in seven columns,entries/PC-IP-01-031/proof.md#s221-02,37,Main,PC-IP-01-031
+S221-03,221,Argument,Return from seven columns to eight columns,entries/PC-IP-01-031/proof.md#s221-03,6,Main,PC-IP-01-031
+S222-00,222,Introduction,Full-dimensional comparison and affine ordering,entries/PC-IP-01-031/proof.md#s222-00,8,Main,PC-IP-01-031
+S222-01,222,Argument,The three-qubit comparison,entries/PC-IP-01-031/proof.md#s222-01,20,Main,PC-IP-01-031
+S222-02,222,Lemma,Lemma · Affine Order Lemma,entries/PC-IP-01-031/proof.md#s222-02,7,Main,PC-IP-01-031
+S223-00,223,Introduction,Mass outside the support and the anticommutation deficit,entries/PC-IP-01-031/proof.md#s223-00,21,Main,PC-IP-01-031
+S223-01,223,Argument,The interior and exterior are distinguished by translation,entries/PC-IP-01-031/proof.md#s223-01,20,Main,PC-IP-01-031
+S223-02,223,Argument,Orthogonalization and purity cost,entries/PC-IP-01-031/proof.md#s223-02,38,Main,PC-IP-01-031
+S224-00,224,Study,Clustering close eigenvalues and testing equality,entries/PC-IP-01-031/proof.md#s224-00,38,Main,PC-IP-01-031
+S225-00,225,Study,Two-sided Clifford alignment,entries/PC-IP-01-031/proof.md#s225-00,19,Main,PC-IP-01-031
+S226-01,226,Argument,Public status,entries/PC-IP-01-031/proof.md#s226-01,0,Main,PC-IP-01-031
+S226-02,226,Argument,Contribution of the equality conditions,entries/PC-IP-01-031/proof.md#s226-02,0,Main,PC-IP-01-031
+S226-03,226,Note,Integer certificates and analytic reductions,entries/PC-IP-01-031/proof.md#s226-03,0,Main,PC-IP-01-031
+S226-04,226,Note,Scope of the support argument,entries/PC-IP-01-031/proof.md#s226-04,1,Main,PC-IP-01-031
+S227-01,227,Argument,Abstract,entries/PC-IP-01-032/proof.md#s227-01,0,Main,PC-IP-01-032
+S227-02,227,Argument,Symbols,entries/PC-IP-01-032/proof.md#s227-02,14,Main,PC-IP-01-032
+S227-03,227,Theorem,Theorem 27.1 (Any local unitary),entries/PC-IP-01-032/proof.md#s227-03,5,Main,PC-IP-01-032
+S227-04,227,Theorem,Theorem 27.2 (Any rank-8 positive spectrum),entries/PC-IP-01-032/proof.md#s227-04,7,Main,PC-IP-01-032
+S227-05,227,Theorem,Theorem 27.3 (One-sided support boundary),entries/PC-IP-01-032/proof.md#s227-05,17,Main,PC-IP-01-032
+S228-00,228,Introduction,Pairwise uncorrelated signs from binary characters,entries/PC-IP-01-032/proof.md#s228-00,6,Main,PC-IP-01-032
+S228-01,228,Lemma,Lemma 27.4 · Pairwise uncorrelated signs from binary characters,entries/PC-IP-01-032/proof.md#s228-01,6,Main,PC-IP-01-032
+S228-02,228,Note,Proof,entries/PC-IP-01-032/proof.md#s228-02,18,Main,PC-IP-01-032
+S228-03,228,Theorem,Theorem 27.5 (Reachable constants for any column number),entries/PC-IP-01-032/proof.md#s228-03,16,Main,PC-IP-01-032
+S229-00,229,Introduction,Supports containing no affine three-space,entries/PC-IP-01-032/proof.md#s229-00,12,Main,PC-IP-01-032
+S229-01,229,Argument,Seven-column criterion,entries/PC-IP-01-032/proof.md#s229-01,18,Main,PC-IP-01-032
+S230-00,230,Introduction,A determinant correction for one affine three-space,entries/PC-IP-01-032/proof.md#s230-00,12,Main,PC-IP-01-032
+S230-01,230,Proposition,Proposition,entries/PC-IP-01-032/proof.md#s230-01,17,Main,PC-IP-01-032
+S231-00,231,Study,Loss after projection onto the eight-dimensional core,entries/PC-IP-01-032/proof.md#s231-00,45,Main,PC-IP-01-032
+S232-00,232,Introduction,The cost of two external labels,entries/PC-IP-01-032/proof.md#s232-00,9,Main,PC-IP-01-032
+S232-01,232,Note,Proof,entries/PC-IP-01-032/proof.md#s232-01,37,Main,PC-IP-01-032
+S232-02,232,Argument,Summation,entries/PC-IP-01-032/proof.md#s232-02,7,Main,PC-IP-01-032
+S233-00,233,Introduction,Restricting attention to labels on planes,entries/PC-IP-01-032/proof.md#s233-00,1,Main,PC-IP-01-032
+S233-01,233,Argument,Remove the labels that do not participate in any plane,entries/PC-IP-01-032/proof.md#s233-01,12,Main,PC-IP-01-032
+S233-02,233,Argument,There is only one external plane,entries/PC-IP-01-032/proof.md#s233-02,11,Main,PC-IP-01-032
+S233-03,233,Note,The range of the eleven-point set,entries/PC-IP-01-032/proof.md#s233-03,4,Main,PC-IP-01-032
+S234-00,234,Introduction,Seven constraints for a fourfold block at an odd offset,entries/PC-IP-01-032/proof.md#s234-00,9,Main,PC-IP-01-032
+S234-01,234,Theorem,Theorem 27.6 · Seven constraints for a fourfold block at an odd offset,entries/PC-IP-01-032/proof.md#s234-01,7,Main,PC-IP-01-032
+S234-02,234,Argument,Objective and Variables,entries/PC-IP-01-032/proof.md#s234-02,10,Main,PC-IP-01-032
+S234-03,234,Argument,Seven-class joint bounds,entries/PC-IP-01-032/proof.md#s234-03,3,Main,PC-IP-01-032
+S234-04,234,Note,Proof,entries/PC-IP-01-032/proof.md#s234-04,56,Main,PC-IP-01-032
+S235-00,235,Introduction,Boundary expansions and four-parameter partitions,entries/PC-IP-01-032/proof.md#s235-00,8,Main,PC-IP-01-032
+S235-01,235,Argument,The three amplitudes on the same side are equal,entries/PC-IP-01-032/proof.md#s235-01,26,Main,PC-IP-01-032
+S235-02,235,Argument,"Four exception values are allowed, and they must be distinct from each other",entries/PC-IP-01-032/proof.md#s235-02,24,Main,PC-IP-01-032
+S236-00,236,Introduction,A comparison that fails on eleven points,entries/PC-IP-01-032/proof.md#s236-00,14,Main,PC-IP-01-032
+S236-01,236,Argument,Three finite systems,entries/PC-IP-01-032/proof.md#s236-01,13,Main,PC-IP-01-032
+S237-01,237,Argument,Public progress,entries/PC-IP-01-032/proof.md#s237-01,0,Main,PC-IP-01-032
+S237-02,237,Note,Verification of the estimates,entries/PC-IP-01-032/proof.md#s237-02,0,Main,PC-IP-01-032
+S237-03,237,Argument,Open issues,entries/PC-IP-01-032/proof.md#s237-03,0,Main,PC-IP-01-032
+S238-01,238,Argument,Abstract,entries/PC-IP-01-032/proof.md#s238-01,0,Main,PC-IP-01-032
+S238-02,238,Argument,Symbols,entries/PC-IP-01-032/proof.md#s238-02,12,Main,PC-IP-01-032
+S238-03,238,Theorem,Theorem 28.1 · Two support theorems at ranks eight and nine,entries/PC-IP-01-032/proof.md#s238-03,7,Main,PC-IP-01-032
+S239-00,239,Introduction,Separating spectral overlap from determinant estimates,entries/PC-IP-01-032/proof.md#s239-00,17,Main,PC-IP-01-032
+S239-01,239,Argument,Structure of the proof,entries/PC-IP-01-032/proof.md#s239-01,0,Main,PC-IP-01-032
+S240-00,240,Introduction,Simultaneous sign representations for fourth-order weights,entries/PC-IP-01-032/proof.md#s240-00,16,Main,PC-IP-01-032
+S240-01,240,Theorem,Theorem 28.2 (Sufficient and necessary conditions for a unified representation),entries/PC-IP-01-032/proof.md#s240-01,4,Main,PC-IP-01-032
+S240-02,240,Argument,Necessity,entries/PC-IP-01-032/proof.md#s240-02,18,Main,PC-IP-01-032
+S241-00,241,Introduction,Occupation phases and interference between parallel planes,entries/PC-IP-01-032/proof.md#s241-00,11,Main,PC-IP-01-032
+S241-01,241,Argument,Minimum weight,entries/PC-IP-01-032/proof.md#s241-01,8,Main,PC-IP-01-032
+S241-02,241,Argument,Phase compatibility,entries/PC-IP-01-032/proof.md#s241-02,21,Main,PC-IP-01-032
+S241-03,241,Argument,Density operator,entries/PC-IP-01-032/proof.md#s241-03,28,Main,PC-IP-01-032
+S242-00,242,Study,Odd-set inequalities with two columns fixed,entries/PC-IP-01-032/proof.md#s242-00,17,Main,PC-IP-01-032
+S243-00,243,Study,A spectral shift from seven to nine columns,entries/PC-IP-01-032/proof.md#s243-00,13,Main,PC-IP-01-032
+S244-01,244,Theorem,Theorem 28.3 · Spectral overlap on four qubits,entries/PC-IP-01-032/proof.md#s244-01,3,Main,PC-IP-01-032
+S244-02,244,Note,Proof,entries/PC-IP-01-032/proof.md#s244-02,17,Main,PC-IP-01-032
+S245-00,245,Introduction,Nine points with no affine three-space,entries/PC-IP-01-032/proof.md#s245-00,2,Main,PC-IP-01-032
+S245-01,245,Argument,Two counts,entries/PC-IP-01-032/proof.md#s245-01,14,Main,PC-IP-01-032
+S245-02,245,Argument,Transfer to the complex frame,entries/PC-IP-01-032/proof.md#s245-02,24,Main,PC-IP-01-032
+S246-00,246,Introduction,Complex frames supported on eleven labels,entries/PC-IP-01-032/proof.md#s246-00,15,Main,PC-IP-01-032
+S246-01,246,Argument,The only additional plane,entries/PC-IP-01-032/proof.md#s246-01,20,Main,PC-IP-01-032
+S246-02,246,Argument,Total weight and singleton sums,entries/PC-IP-01-032/proof.md#s246-02,31,Main,PC-IP-01-032
+S247-01,247,Proposition,Proposition 28.4 · Disjoint affine three-spaces and determinants,entries/PC-IP-01-032/proof.md#s247-01,7,Main,PC-IP-01-032
+S247-02,247,Note,Proof,entries/PC-IP-01-032/proof.md#s247-02,40,Main,PC-IP-01-032
+S248-01,248,Proposition,Proposition 28.5 · Decomposable eight-forms in dimension nine,entries/PC-IP-01-032/proof.md#s248-01,2,Main,PC-IP-01-032
+S248-02,248,Note,Proof,entries/PC-IP-01-032/proof.md#s248-02,24,Main,PC-IP-01-032
+S249-01,249,Argument,Any number of separated three-spaces,entries/PC-IP-01-032/proof.md#s249-01,25,Main,PC-IP-01-032
+S249-02,249,Argument,Sixteen-point embedding of the preservation plane,entries/PC-IP-01-032/proof.md#s249-02,8,Main,PC-IP-01-032
+S249-03,249,Counterexample,Counterexample · A counterexample to a higher-rank relaxation,entries/PC-IP-01-032/proof.md#s249-03,9,Main,PC-IP-01-032
+S250-01,250,Argument,Preliminary results,entries/PC-IP-01-032/proof.md#s250-01,0,Main,PC-IP-01-032
+S250-02,250,Argument,Support and rank,entries/PC-IP-01-032/proof.md#s250-02,0,Main,PC-IP-01-032
+S250-03,250,Note,Reproducing the calculation,entries/PC-IP-01-032/proof.md#s250-03,0,Main,PC-IP-01-032
+S250-04,250,Note,boundary,entries/PC-IP-01-032/proof.md#s250-04,0,Main,PC-IP-01-032
+S251-01,251,Argument,Abstract,entries/PC-IP-01-033/proof.md#s251-01,1,Main,PC-IP-01-033
+S251-02,251,Argument,Define,entries/PC-IP-01-033/proof.md#s251-02,19,Main,PC-IP-01-033
+S251-03,251,Theorem,Theorem 29.1 · Pauli symmetry at ranks eight and nine,entries/PC-IP-01-033/proof.md#s251-03,19,Main,PC-IP-01-033
+S251-04,251,Note,Applicable Scope,entries/PC-IP-01-033/proof.md#s251-04,0,Main,PC-IP-01-033
+S252-00,252,Introduction,From a square root to two independent blocks,entries/PC-IP-01-033/proof.md#s252-00,20,Main,PC-IP-01-033
+S252-01,252,Theorem,Theorem 29.2 (Intersection estimation for any rank),entries/PC-IP-01-033/proof.md#s252-01,3,Main,PC-IP-01-033
+S253-01,253,Note,Prerequisites for proving Theorem 29.2,entries/PC-IP-01-033/proof.md#s253-01,27,Main,PC-IP-01-033
+S254-00,254,Study,Separating the interaction of two blocks,entries/PC-IP-01-033/proof.md#s254-00,43,Main,PC-IP-01-033
+S255-00,255,Study,Mixed exterior powers and an antisymmetric Bell basis,entries/PC-IP-01-033/proof.md#s255-00,51,Main,PC-IP-01-033
+S256-00,256,Introduction,Controlling products by capped squares,entries/PC-IP-01-033/proof.md#s256-00,1,Main,PC-IP-01-033
+S256-01,256,Theorem,Theorem 29.3 · Controlling products by capped squares,entries/PC-IP-01-033/proof.md#s256-01,9,Main,PC-IP-01-033
+S256-02,256,Note,Proof,entries/PC-IP-01-033/proof.md#s256-02,22,Main,PC-IP-01-033
+S256-03,256,Argument,Complex sequence cases,entries/PC-IP-01-033/proof.md#s256-03,19,Main,PC-IP-01-033
+S257-01,257,Proposition,Proposition 29.4 · Determinant corrections in four and five columns,entries/PC-IP-01-033/proof.md#s257-01,3,Main,PC-IP-01-033
+S257-02,257,Note,Proof,entries/PC-IP-01-033/proof.md#s257-02,30,Main,PC-IP-01-033
+S257-03,257,Argument,Constant check,entries/PC-IP-01-033/proof.md#s257-03,5,Main,PC-IP-01-033
+S258-01,258,Proposition,Proposition 29.5 · Replacing within-block weights and retaining mixed terms,entries/PC-IP-01-033/proof.md#s258-01,1,Main,PC-IP-01-033
+S258-02,258,Note,Proof,entries/PC-IP-01-033/proof.md#s258-02,40,Main,PC-IP-01-033
+S258-03,258,Argument,The differences in seven columns of input,entries/PC-IP-01-033/proof.md#s258-03,0,Main,PC-IP-01-033
+S259-00,259,Study,Combining the block purity estimates,entries/PC-IP-01-033/proof.md#s259-00,18,Main,PC-IP-01-033
+S260-00,260,Study,Equality and stability at rank eight,entries/PC-IP-01-033/proof.md#s260-00,21,Main,PC-IP-01-033
+S261-01,261,Example,Dense examples,entries/PC-IP-01-033/proof.md#s261-01,1,Main,PC-IP-01-033
+S261-02,261,Conclusion,A stronger exterior power theorem,entries/PC-IP-01-033/proof.md#s261-02,15,Main,PC-IP-01-033
+S261-03,261,Proposition,Proposition 29.6 · Equivalence of the eight-plus-one and rank-eight questions,entries/PC-IP-01-033/proof.md#s261-03,14,Main,PC-IP-01-033
+S261-04,261,Corollary,Corollary · Quantitative inferences,entries/PC-IP-01-033/proof.md#s261-04,6,Main,PC-IP-01-033
+S262-01,262,Argument,Problem status,entries/PC-IP-01-033/proof.md#s262-01,0,Main,PC-IP-01-033
+S262-02,262,Argument,Independent splittings,entries/PC-IP-01-033/proof.md#s262-02,0,Main,PC-IP-01-033
+S262-03,262,Argument,Precise verification,entries/PC-IP-01-033/proof.md#s262-03,4,Main,PC-IP-01-033
+S262-04,262,Note,Range outside this argument,entries/PC-IP-01-033/proof.md#s262-04,0,Main,PC-IP-01-033
+S263-01,263,Argument,Abstract,entries/PC-IP-01-034/proof.md#s263-01,3,Main,PC-IP-01-034
+S263-02,263,Argument,Set,entries/PC-IP-01-034/proof.md#s263-02,18,Main,PC-IP-01-034
+S263-03,263,Theorem,Theorem 30.1 · Optimizers and sharp stability at all integral orders,entries/PC-IP-01-034/proof.md#s263-03,12,Main,PC-IP-01-034
+S263-04,263,Argument,Existing works and the problem in this paper,entries/PC-IP-01-034/proof.md#s263-04,0,Main,PC-IP-01-034
+S264-00,264,Introduction,Expanding bipartite truncations,entries/PC-IP-01-034/proof.md#s264-00,19,Main,PC-IP-01-034
+S264-01,264,Argument,Code and information set,entries/PC-IP-01-034/proof.md#s264-01,25,Main,PC-IP-01-034
+S264-02,264,Argument,Individual deficit,entries/PC-IP-01-034/proof.md#s264-02,4,Main,PC-IP-01-034
+S265-00,265,Introduction,Two mixed fourth moments,entries/PC-IP-01-034/proof.md#s265-00,13,Main,PC-IP-01-034
+S265-01,265,Argument,Large truncation,entries/PC-IP-01-034/proof.md#s265-01,21,Main,PC-IP-01-034
+S265-02,265,Argument,Small truncation,entries/PC-IP-01-034/proof.md#s265-02,25,Main,PC-IP-01-034
+S266-01,266,Lemma,Lemma 30.2 · From high fourth moments to equal-rank codes,entries/PC-IP-01-034/proof.md#s266-01,8,Main,PC-IP-01-034
+S266-02,266,Note,Proof,entries/PC-IP-01-034/proof.md#s266-02,33,Main,PC-IP-01-034
+S267-00,267,Introduction,Discrete distances and nesting of stabilizer codes,entries/PC-IP-01-034/proof.md#s267-00,0,Main,PC-IP-01-034
+S267-01,267,Argument,Overlap of projections,entries/PC-IP-01-034/proof.md#s267-01,8,Main,PC-IP-01-034
+S267-02,267,Argument,Bipartite stabilizer vectors,entries/PC-IP-01-034/proof.md#s267-02,1,Main,PC-IP-01-034
+S267-03,267,Argument,Standard form,entries/PC-IP-01-034/proof.md#s267-03,13,Main,PC-IP-01-034
+S267-04,267,Argument,"At the same time, a chain is arranged properly",entries/PC-IP-01-034/proof.md#s267-04,3,Main,PC-IP-01-034
+S268-01,268,Theorem,Theorem · Proof of Theorem 30.1,entries/PC-IP-01-034/proof.md#s268-01,57,Main,PC-IP-01-034
+S269-00,269,Introduction,The leading term after one sign change,entries/PC-IP-01-034/proof.md#s269-00,7,Main,PC-IP-01-034
+S269-01,269,Note,Proof,entries/PC-IP-01-034/proof.md#s269-01,24,Main,PC-IP-01-034
+S270-00,270,Study,A phase that local Clifford operators cannot remove,entries/PC-IP-01-034/proof.md#s270-00,21,Main,PC-IP-01-034
+S271-01,271,Theorem,Theorem 30.3 · A block comparison for commuting Paulis,entries/PC-IP-01-034/proof.md#s271-01,2,Main,PC-IP-01-034
+S271-02,271,Argument,Pairwise reduction,entries/PC-IP-01-034/proof.md#s271-02,11,Main,PC-IP-01-034
+S271-03,271,Argument,Fix the high position,entries/PC-IP-01-034/proof.md#s271-03,3,Main,PC-IP-01-034
+S271-04,271,Argument,Merge and sort each block,entries/PC-IP-01-034/proof.md#s271-04,4,Main,PC-IP-01-034
+S272-00,272,Introduction,Appending a block of rank at most two,entries/PC-IP-01-034/proof.md#s272-00,4,Main,PC-IP-01-034
+S272-01,272,Lemma,Lemma 30.4 · Appending a block of rank at most two,entries/PC-IP-01-034/proof.md#s272-01,4,Main,PC-IP-01-034
+S272-02,272,Note,Proof,entries/PC-IP-01-034/proof.md#s272-02,28,Main,PC-IP-01-034
+S273-01,273,Theorem,Theorem 30.5 · Reduction of the excess to one large block,entries/PC-IP-01-034/proof.md#s273-01,3,Main,PC-IP-01-034
+S273-02,273,Note,Proof,entries/PC-IP-01-034/proof.md#s273-02,10,Main,PC-IP-01-034
+S273-03,273,Argument,Explanation,entries/PC-IP-01-034/proof.md#s273-03,0,Main,PC-IP-01-034
+S274-01,274,Argument,Verification records,entries/PC-IP-01-034/proof.md#s274-01,11,Main,PC-IP-01-034
+S274-02,274,Note,Literature,entries/PC-IP-01-034/proof.md#s274-02,0,Main,PC-IP-01-034
+S274-03,274,Argument,Role of the spectral gap,entries/PC-IP-01-034/proof.md#s274-03,0,Main,PC-IP-01-034
+S274-04,274,Note,boundary,entries/PC-IP-01-034/proof.md#s274-04,0,Main,PC-IP-01-034
+S275-01,275,Argument,Abstract,entries/PC-IP-01-034/proof.md#s275-01,19,Main,PC-IP-01-034
+S275-02,275,Theorem,Theorem 31.1 · Binary spectra and all equality states,entries/PC-IP-01-034/proof.md#s275-02,20,Main,PC-IP-01-034
+S275-03,275,Argument,Relationship with related sections,entries/PC-IP-01-034/proof.md#s275-03,6,Main,PC-IP-01-034
+S276-00,276,Study,Affine mass constraints from a Schmidt spectrum,entries/PC-IP-01-034/proof.md#s276-00,33,Main,PC-IP-01-034
+S277-01,277,Lemma,Lemma 31.2 · Majority signs of characters and affine spans,entries/PC-IP-01-034/proof.md#s277-01,11,Main,PC-IP-01-034
+S277-02,277,Note,Proof,entries/PC-IP-01-034/proof.md#s277-02,54,Main,PC-IP-01-034
+S278-00,278,Study,Pairing and the contribution outside a maximal commuting group,entries/PC-IP-01-034/proof.md#s278-00,37,Main,PC-IP-01-034
+S279-00,279,Introduction,Two explicit overlap estimates,entries/PC-IP-01-034/proof.md#s279-00,12,Main,PC-IP-01-034
+S279-01,279,Argument,The first row,entries/PC-IP-01-034/proof.md#s279-01,20,Main,PC-IP-01-034
+S279-02,279,Argument,Second line,entries/PC-IP-01-034/proof.md#s279-02,11,Main,PC-IP-01-034
+S279-03,279,Argument,Finally algebraic,entries/PC-IP-01-034/proof.md#s279-03,15,Main,PC-IP-01-034
+S280-00,280,Study,Selecting a local code from a stabilizer overlap,entries/PC-IP-01-034/proof.md#s280-00,32,Main,PC-IP-01-034
+S281-00,281,Introduction,Eliminating ancillary qubits while preserving equality,entries/PC-IP-01-034/proof.md#s281-00,14,Main,PC-IP-01-034
+S281-01,281,Argument,Diagonal,entries/PC-IP-01-034/proof.md#s281-01,3,Main,PC-IP-01-034
+S281-02,281,Argument,Non-diagonal,entries/PC-IP-01-034/proof.md#s281-02,10,Main,PC-IP-01-034
+S281-03,281,Argument,The remaining tags,entries/PC-IP-01-034/proof.md#s281-03,6,Main,PC-IP-01-034
+S281-04,281,Argument,Combined constant,entries/PC-IP-01-034/proof.md#s281-04,32,Main,PC-IP-01-034
+S282-00,282,Introduction,A high-order estimate for four blocks,entries/PC-IP-01-034/proof.md#s282-00,24,Main,PC-IP-01-034
+S282-01,282,Argument,The principal subgroup,entries/PC-IP-01-034/proof.md#s282-01,9,Main,PC-IP-01-034
+S282-02,282,Argument,Projection spectrum,entries/PC-IP-01-034/proof.md#s282-02,9,Main,PC-IP-01-034
+S282-03,282,Argument,The remaining centralized nodes,entries/PC-IP-01-034/proof.md#s282-03,34,Main,PC-IP-01-034
+S283-00,283,Study,Two levels of support in paired optimizers,entries/PC-IP-01-034/proof.md#s283-00,31,Main,PC-IP-01-034
+S284-00,284,Introduction,Clifford extension with a missing coset,entries/PC-IP-01-034/proof.md#s284-00,5,Main,PC-IP-01-034
+S284-01,284,Lemma,Lemma 31.3 · Clifford extension with a missing coset,entries/PC-IP-01-034/proof.md#s284-01,4,Main,PC-IP-01-034
+S284-02,284,Argument,Phases of stabilizer states,entries/PC-IP-01-034/proof.md#s284-02,6,Main,PC-IP-01-034
+S284-03,284,Argument,Tags,entries/PC-IP-01-034/proof.md#s284-03,17,Main,PC-IP-01-034
+S284-04,284,Argument,Phase,entries/PC-IP-01-034/proof.md#s284-04,22,Main,PC-IP-01-034
+S285-00,285,Study,Recovering all optimizers from equality on both sides,entries/PC-IP-01-034/proof.md#s285-00,27,Main,PC-IP-01-034
+S286-01,286,Note,Precise complex calculation,entries/PC-IP-01-034/proof.md#s286-01,22,Main,PC-IP-01-034
+S286-02,286,Argument,Public Progress and Ownership,entries/PC-IP-01-034/proof.md#s286-02,2,Main,PC-IP-01-034
+S286-03,286,Argument,There is still a gap,entries/PC-IP-01-034/proof.md#s286-03,7,Main,PC-IP-01-034
+S287-01,287,Argument,Abstract,entries/PC-IP-01-035/proof.md#s287-01,20,Main,PC-IP-01-035
+S287-02,287,Theorem,Theorem 32.1 · Integral orders for eight blocks and high orders for four blocks,entries/PC-IP-01-035/proof.md#s287-02,25,Main,PC-IP-01-035
+S288-00,288,Study,The group generated by large expectations,entries/PC-IP-01-035/proof.md#s288-00,30,Main,PC-IP-01-035
+S289-00,289,Study,Mass inside and outside a centralizer,entries/PC-IP-01-035/proof.md#s289-00,48,Main,PC-IP-01-035
+S290-01,290,Lemma,Lemma 32.2 · A spectral bound on the second outcome probability,entries/PC-IP-01-035/proof.md#s290-01,8,Main,PC-IP-01-035
+S290-02,290,Note,Proof,entries/PC-IP-01-035/proof.md#s290-02,35,Main,PC-IP-01-035
+S291-00,291,Study,Simultaneous control of auxiliary frequencies,entries/PC-IP-01-035/proof.md#s291-00,37,Main,PC-IP-01-035
+S292-00,292,Introduction,Interval certificates for eight blocks,entries/PC-IP-01-035/proof.md#s292-00,20,Main,PC-IP-01-035
+S292-01,292,Argument,Excluding small subgroups,entries/PC-IP-01-035/proof.md#s292-01,9,Main,PC-IP-01-035
+S292-02,292,Argument,Residual interval,entries/PC-IP-01-035/proof.md#s292-02,18,Main,PC-IP-01-035
+S293-00,293,Study,Checking group moments on rectangles,entries/PC-IP-01-035/proof.md#s293-00,36,Main,PC-IP-01-035
+S294-00,294,Study,Affine planes and successive probability bounds,entries/PC-IP-01-035/proof.md#s294-00,67,Main,PC-IP-01-035
+S295-00,295,Study,Three partial sums for a four-label projection,entries/PC-IP-01-035/proof.md#s295-00,46,Main,PC-IP-01-035
+S296-00,296,Study,Averaging on the centralizer and removing phases,entries/PC-IP-01-035/proof.md#s296-00,38,Main,PC-IP-01-035
+S297-00,297,Study,Rational certificates for the four-block estimate,entries/PC-IP-01-035/proof.md#s297-00,39,Main,PC-IP-01-035
+S298-01,298,Note,Certificate,entries/PC-IP-01-035/proof.md#s298-01,1,Main,PC-IP-01-035
+S298-02,298,Argument,Test,entries/PC-IP-01-035/proof.md#s298-02,12,Main,PC-IP-01-035
+S298-03,298,Argument,Public progress,entries/PC-IP-01-035/proof.md#s298-03,0,Main,PC-IP-01-035
+S298-04,298,Argument,Rank and a spectral descent,entries/PC-IP-01-035/proof.md#s298-04,0,Main,PC-IP-01-035
+S298-05,298,Note,Unsolved Range,entries/PC-IP-01-035/proof.md#s298-05,2,Main,PC-IP-01-035
+S299-01,299,Argument,Abstract,entries/PC-IP-01-035/proof.md#s299-01,1,Main,PC-IP-01-035
+S299-02,299,Theorem,Theorem 33.1 · The two remaining orders and a unified binary spectrum theorem,entries/PC-IP-01-035/proof.md#s299-02,27,Main,PC-IP-01-035
+S299-03,299,Note,Proof arrangement,entries/PC-IP-01-035/proof.md#s299-03,26,Main,PC-IP-01-035
+S300-00,300,Study,Two compression deficits inside a code,entries/PC-IP-01-035/proof.md#s300-00,35,Main,PC-IP-01-035
+S301-00,301,Introduction,Row bounds on Paulis and a chord inequality,entries/PC-IP-01-035/proof.md#s301-00,11,Main,PC-IP-01-035
+S301-01,301,Lemma,Lemma 33.2 · Row bounds on Paulis and a chord inequality,entries/PC-IP-01-035/proof.md#s301-01,47,Main,PC-IP-01-035
+S302-00,302,Study,The contribution of auxiliary bits on both sides,entries/PC-IP-01-035/proof.md#s302-00,31,Main,PC-IP-01-035
+S303-01,303,Lemma,Lemma 33.3 · A rational polynomial test for compression,entries/PC-IP-01-035/proof.md#s303-01,41,Main,PC-IP-01-035
+S304-00,304,Study,Tail convolution in the large-expectation group,entries/PC-IP-01-035/proof.md#s304-00,59,Main,PC-IP-01-035
+S305-00,305,Study,"Local labels, common bits and Bell factors",entries/PC-IP-01-035/proof.md#s305-00,63,Main,PC-IP-01-035
+S306-00,306,Introduction,Two possible dimensions for a maximal group,entries/PC-IP-01-035/proof.md#s306-00,9,Main,PC-IP-01-035
+S306-01,306,Argument,$B=D$,entries/PC-IP-01-035/proof.md#s306-01,4,Main,PC-IP-01-035
+S306-02,306,Argument,$B=D/2$,entries/PC-IP-01-035/proof.md#s306-02,7,Main,PC-IP-01-035
+S307-00,307,Study,Common labels for a group of relative size one half,entries/PC-IP-01-035/proof.md#s307-00,38,Main,PC-IP-01-035
+S308-00,308,Study,Dimension restrictions for two smaller groups,entries/PC-IP-01-035/proof.md#s308-00,59,Main,PC-IP-01-035
+S309-00,309,Introduction,Interval covers and cross-checks,entries/PC-IP-01-035/proof.md#s309-00,35,Main,PC-IP-01-035
+S309-01,309,Argument,The second set of calculations,entries/PC-IP-01-035/proof.md#s309-01,10,Main,PC-IP-01-035
+S310-01,310,Argument,Related published results,entries/PC-IP-01-035/proof.md#s310-01,3,Main,PC-IP-01-035
+S310-02,310,Note,Binary spectra,entries/PC-IP-01-035/proof.md#s310-02,0,Main,PC-IP-01-035
+S310-03,310,Note,boundary,entries/PC-IP-01-035/proof.md#s310-03,0,Main,PC-IP-01-035
+S311-01,311,Argument,Abstract,entries/PC-IP-01-035/proof.md#s311-01,9,Main,PC-IP-01-035
+S311-02,311,Theorem,Theorem 34.1 · Staircase spectra with one missing block at the first drop,entries/PC-IP-01-035/proof.md#s311-02,25,Main,PC-IP-01-035
+S312-00,312,Study,A termwise comparison for cubes and truncations,entries/PC-IP-01-035/proof.md#s312-00,42,Main,PC-IP-01-035
+S313-00,313,Introduction,"Projection inequalities on four, six, seven and eight points",entries/PC-IP-01-035/proof.md#s313-00,13,Main,PC-IP-01-035
+S313-01,313,Theorem,"Theorem 34.2 · Projection inequalities on four, six, seven and eight points",entries/PC-IP-01-035/proof.md#s313-01,10,Main,PC-IP-01-035
+S313-02,313,Argument,Plane and two defects,entries/PC-IP-01-035/proof.md#s313-02,15,Main,PC-IP-01-035
+S313-03,313,Argument,Seven-point interpolation,entries/PC-IP-01-035/proof.md#s313-03,9,Main,PC-IP-01-035
+S313-04,313,Argument,Choice of constants,entries/PC-IP-01-035/proof.md#s313-04,24,Main,PC-IP-01-035
+S314-00,314,Study,Joint measurement of large Pauli expectations,entries/PC-IP-01-035/proof.md#s314-00,49,Main,PC-IP-01-035
+S315-00,315,Study,Second and third moments on a centralizer,entries/PC-IP-01-035/proof.md#s315-00,44,Main,PC-IP-01-035
+S316-00,316,Introduction,Partitioning the outcome probabilities,entries/PC-IP-01-035/proof.md#s316-00,4,Main,PC-IP-01-035
+S316-01,316,Argument,The main probability is at most half,entries/PC-IP-01-035/proof.md#s316-01,10,Main,PC-IP-01-035
+S316-02,316,Argument,Large groups,entries/PC-IP-01-035/proof.md#s316-02,9,Main,PC-IP-01-035
+S316-03,316,Argument,Small group,entries/PC-IP-01-035/proof.md#s316-03,7,Main,PC-IP-01-035
+S316-04,316,Argument,$g=1$ and close to the main block,entries/PC-IP-01-035/proof.md#s316-04,15,Main,PC-IP-01-035
+S316-05,316,Argument,External interval,entries/PC-IP-01-035/proof.md#s316-05,54,Main,PC-IP-01-035
+S317-00,317,Introduction,Binary rearrangement for small groups,entries/PC-IP-01-035/proof.md#s317-00,4,Main,PC-IP-01-035
+S317-01,317,Argument,Reordering Principle,entries/PC-IP-01-035/proof.md#s317-01,5,Main,PC-IP-01-035
+S317-02,317,Argument,Upper Envelope,entries/PC-IP-01-035/proof.md#s317-02,40,Main,PC-IP-01-035
+S317-03,317,Argument,Division by Remainder and Truncation,entries/PC-IP-01-035/proof.md#s317-03,9,Main,PC-IP-01-035
+S318-00,318,Introduction,The seven-point error outside the principal block,entries/PC-IP-01-035/proof.md#s318-00,13,Main,PC-IP-01-035
+S318-01,318,Argument,The defect value is zero,entries/PC-IP-01-035/proof.md#s318-01,13,Main,PC-IP-01-035
+S318-02,318,Argument,Nonzero at the missing point,entries/PC-IP-01-035/proof.md#s318-02,4,Main,PC-IP-01-035
+S319-00,319,Introduction,Inclusion and exclusion and projection equality,entries/PC-IP-01-035/proof.md#s319-00,39,Main,PC-IP-01-035
+S319-01,319,Note,Characterizing equality,entries/PC-IP-01-035/proof.md#s319-01,21,Main,PC-IP-01-035
+S320-01,320,Argument,Continuous parameters,entries/PC-IP-01-035/proof.md#s320-01,10,Main,PC-IP-01-035
+S320-02,320,Argument,Finite groups,entries/PC-IP-01-035/proof.md#s320-02,1,Main,PC-IP-01-035
+S320-03,320,Note,Another route of computation,entries/PC-IP-01-035/proof.md#s320-03,9,Main,PC-IP-01-035
+S321-01,321,Argument,Optimal Value,entries/PC-IP-01-035/proof.md#s321-01,5,Main,PC-IP-01-035
+S321-02,321,Argument,High-order Truncation,entries/PC-IP-01-035/proof.md#s321-02,16,Main,PC-IP-01-035
+S321-03,321,Argument,Common code chain,entries/PC-IP-01-035/proof.md#s321-03,15,Main,PC-IP-01-035
+S321-04,321,Argument,"At the same time, normalize",entries/PC-IP-01-035/proof.md#s321-04,15,Main,PC-IP-01-035
+S322-00,322,Introduction,Evidence for truncated staircase spectra,entries/PC-IP-01-035/proof.md#s322-00,0,Main,PC-IP-01-035
+S322-01,322,Argument,Direct Related Work,entries/PC-IP-01-035/proof.md#s322-01,0,Main,PC-IP-01-035
+S322-02,322,Argument,Truncation and equality,entries/PC-IP-01-035/proof.md#s322-02,0,Main,PC-IP-01-035
+S322-03,322,Note,Scope of the argument,entries/PC-IP-01-035/proof.md#s322-03,2,Main,PC-IP-01-035
+S323-01,323,Argument,Abstract,entries/PC-IP-01-036/proof.md#s323-01,6,Main,PC-IP-01-036
+S323-02,323,Theorem,Theorem 35.1 · Multiple drops at nondyadic positions,entries/PC-IP-01-036/proof.md#s323-02,32,Main,PC-IP-01-036
+S324-00,324,Introduction,A density matrix at one position,entries/PC-IP-01-036/proof.md#s324-00,27,Main,PC-IP-01-036
+S324-01,324,Theorem,Theorem 35.2 · A density matrix at one position,entries/PC-IP-01-036/proof.md#s324-01,5,Main,PC-IP-01-036
+S324-02,324,Argument,Sorting constant,entries/PC-IP-01-036/proof.md#s324-02,9,Main,PC-IP-01-036
+S325-00,325,Introduction,From one exceptional drop to several,entries/PC-IP-01-036/proof.md#s325-00,7,Main,PC-IP-01-036
+S325-01,325,Argument,Recurrence relation,entries/PC-IP-01-036/proof.md#s325-01,16,Main,PC-IP-01-036
+S325-02,325,Argument,At least three small rank points,entries/PC-IP-01-036/proof.md#s325-02,6,Main,PC-IP-01-036
+S325-03,325,Argument,There are exactly two small rank points,entries/PC-IP-01-036/proof.md#s325-03,9,Main,PC-IP-01-036
+S325-04,325,Argument,There is exactly one small rank point,entries/PC-IP-01-036/proof.md#s325-04,9,Main,PC-IP-01-036
+S325-05,325,Argument,Return to pure state,entries/PC-IP-01-036/proof.md#s325-05,9,Main,PC-IP-01-036
+S326-00,326,Study,Recursive equality and a common affine block,entries/PC-IP-01-036/proof.md#s326-00,47,Main,PC-IP-01-036
+S327-00,327,Introduction,Two Fourier representations of a one-point contraction,entries/PC-IP-01-036/proof.md#s327-00,25,Main,PC-IP-01-036
+S327-01,327,Argument,Joint Measurement,entries/PC-IP-01-036/proof.md#s327-01,35,Main,PC-IP-01-036
+S327-02,327,Argument,Improvement of representation mass,entries/PC-IP-01-036/proof.md#s327-02,15,Main,PC-IP-01-036
+S328-00,328,Introduction,Locating the region that requires direct compression,entries/PC-IP-01-036/proof.md#s328-00,1,Main,PC-IP-01-036
+S328-01,328,Argument,Three-point system,entries/PC-IP-01-036/proof.md#s328-01,11,Main,PC-IP-01-036
+S328-02,328,Argument,The five-point system is sufficient to control the external areas of the remaining three systems,entries/PC-IP-01-036/proof.md#s328-02,18,Main,PC-IP-01-036
+S328-03,328,Argument,$g=1$,entries/PC-IP-01-036/proof.md#s328-03,43,Main,PC-IP-01-036
+S329-00,329,Introduction,An extra generator in the eight-block case,entries/PC-IP-01-036/proof.md#s329-00,13,Main,PC-IP-01-036
+S329-01,329,Argument,$c\ge0.658$,entries/PC-IP-01-036/proof.md#s329-01,20,Main,PC-IP-01-036
+S330-00,330,Introduction,A bound for small remaining expectations,entries/PC-IP-01-036/proof.md#s330-00,29,Main,PC-IP-01-036
+S330-01,330,Argument,Anticommutation criterion,entries/PC-IP-01-036/proof.md#s330-01,44,Main,PC-IP-01-036
+S330-02,330,Argument,Convert the anticommutation into moment estimation,entries/PC-IP-01-036/proof.md#s330-02,20,Main,PC-IP-01-036
+S331-00,331,Study,Seven-point planes in the principal block,entries/PC-IP-01-036/proof.md#s331-00,58,Main,PC-IP-01-036
+S332-00,332,Introduction,Auxiliary labels and complementary information sets,entries/PC-IP-01-036/proof.md#s332-00,22,Main,PC-IP-01-036
+S332-01,332,Argument,Marking,entries/PC-IP-01-036/proof.md#s332-01,12,Main,PC-IP-01-036
+S332-02,332,Argument,Estimation of Two Information Sets,entries/PC-IP-01-036/proof.md#s332-02,22,Main,PC-IP-01-036
+S332-03,332,Argument,Completeness of enumeration,entries/PC-IP-01-036/proof.md#s332-03,3,Main,PC-IP-01-036
+S332-04,332,Argument,Combined Calculation,entries/PC-IP-01-036/proof.md#s332-04,4,Main,PC-IP-01-036
+S333-00,333,Study,Local strictness and the one-point operator bound,entries/PC-IP-01-036/proof.md#s333-00,26,Main,PC-IP-01-036
+S334-01,334,Argument,Polynomials,entries/PC-IP-01-036/proof.md#s334-01,9,Main,PC-IP-01-036
+S334-02,334,Argument,Finite geometry,entries/PC-IP-01-036/proof.md#s334-02,1,Main,PC-IP-01-036
+S334-03,334,Argument,Another Implementation,entries/PC-IP-01-036/proof.md#s334-03,5,Main,PC-IP-01-036
+S334-04,334,Argument,Check the recursive sequence,entries/PC-IP-01-036/proof.md#s334-04,4,Main,PC-IP-01-036
+S334-05,334,Note,A specific boundary,entries/PC-IP-01-036/proof.md#s334-05,7,Main,PC-IP-01-036
+S335-00,335,Introduction,Scope of the multiple-drop theorem,entries/PC-IP-01-036/proof.md#s335-00,0,Main,PC-IP-01-036
+S335-01,335,Argument,Grouping by active ranks,entries/PC-IP-01-036/proof.md#s335-01,0,Main,PC-IP-01-036
+S335-02,335,Note,Still unresolved,entries/PC-IP-01-036/proof.md#s335-02,3,Main,PC-IP-01-036
+S336-01,336,Argument,Abstract,entries/PC-IP-01-037/proof.md#s336-01,7,Main,PC-IP-01-037
+S336-02,336,Argument,Define,entries/PC-IP-01-037/proof.md#s336-02,13,Main,PC-IP-01-037
+S336-03,336,Theorem,Theorem 36.1 · The largest eigenvalue of a triple self-convolution,entries/PC-IP-01-037/proof.md#s336-03,27,Main,PC-IP-01-037
+S337-00,337,Study,Positivity on planes and complementary operators,entries/PC-IP-01-037/proof.md#s337-00,24,Main,PC-IP-01-037
+S338-00,338,Introduction,Selecting a commuting group from products of expectations,entries/PC-IP-01-037/proof.md#s338-00,42,Main,PC-IP-01-037
+S338-01,338,Argument,Small clusters and main blocks,entries/PC-IP-01-037/proof.md#s338-01,10,Main,PC-IP-01-037
+S338-02,338,Argument,twice group,entries/PC-IP-01-037/proof.md#s338-02,8,Main,PC-IP-01-037
+S338-03,338,Argument,Quaternium,entries/PC-IP-01-037/proof.md#s338-03,16,Main,PC-IP-01-037
+S338-04,338,Argument,more than sixteen times,entries/PC-IP-01-037/proof.md#s338-04,4,Main,PC-IP-01-037
+S339-00,339,Introduction,Affine independence and a convolution deficit,entries/PC-IP-01-037/proof.md#s339-00,23,Main,PC-IP-01-037
+S339-01,339,Argument,Geometric facts,entries/PC-IP-01-037/proof.md#s339-01,5,Main,PC-IP-01-037
+S339-02,339,Argument,Five or six large labels,entries/PC-IP-01-037/proof.md#s339-02,22,Main,PC-IP-01-037
+S339-03,339,Argument,Four large labels,entries/PC-IP-01-037/proof.md#s339-03,27,Main,PC-IP-01-037
+S340-00,340,Introduction,A local estimate on the principal block,entries/PC-IP-01-037/proof.md#s340-00,7,Main,PC-IP-01-037
+S340-01,340,Argument,Terms entirely in the principal block,entries/PC-IP-01-037/proof.md#s340-01,4,Main,PC-IP-01-037
+S340-02,340,Argument,Other items,entries/PC-IP-01-037/proof.md#s340-02,33,Main,PC-IP-01-037
+S340-03,340,Argument,Quantitative margin,entries/PC-IP-01-037/proof.md#s340-03,20,Main,PC-IP-01-037
+S341-00,341,Introduction,A single-register fourth moment with fixed spectrum,entries/PC-IP-01-037/proof.md#s341-00,2,Main,PC-IP-01-037
+S341-01,341,Argument,Flat projection,entries/PC-IP-01-037/proof.md#s341-01,9,Main,PC-IP-01-037
+S341-02,341,Argument,Delete one code,entries/PC-IP-01-037/proof.md#s341-02,7,Main,PC-IP-01-037
+S341-03,341,Theorem,Theorem 36.2 · A single-register fourth moment with fixed spectrum,entries/PC-IP-01-037/proof.md#s341-03,21,Main,PC-IP-01-037
+S341-04,341,Note,Prove the upper bound,entries/PC-IP-01-037/proof.md#s341-04,17,Main,PC-IP-01-037
+S341-05,341,Note,All equality cases,entries/PC-IP-01-037/proof.md#s341-05,20,Main,PC-IP-01-037
+S342-00,342,Introduction,Combining four blocks in bipartite entropy,entries/PC-IP-01-037/proof.md#s342-00,0,Main,PC-IP-01-037
+S342-01,342,Theorem,Theorem 36.3 · Combining four blocks in bipartite entropy,entries/PC-IP-01-037/proof.md#s342-01,21,Main,PC-IP-01-037
+S342-02,342,Argument,Two scenarios for one side,entries/PC-IP-01-037/proof.md#s342-02,36,Main,PC-IP-01-037
+S342-03,342,Argument,Determine which terms need to be combined,entries/PC-IP-01-037/proof.md#s342-03,7,Main,PC-IP-01-037
+S342-04,342,Argument,Combination,entries/PC-IP-01-037/proof.md#s342-04,16,Main,PC-IP-01-037
+S342-05,342,Note,The bipartite comparison and equality,entries/PC-IP-01-037/proof.md#s342-05,4,Main,PC-IP-01-037
+S343-01,343,Argument,Plane and local terms,entries/PC-IP-01-037/proof.md#s343-01,10,Main,PC-IP-01-037
+S343-02,343,Example,Example cases,entries/PC-IP-01-037/proof.md#s343-02,15,Main,PC-IP-01-037
+S344-01,344,Argument,Triple convolution,entries/PC-IP-01-037/proof.md#s344-01,0,Main,PC-IP-01-037
+S344-02,344,Argument,Dual spectrum,entries/PC-IP-01-037/proof.md#s344-02,0,Main,PC-IP-01-037
+S344-03,344,Argument,Trace and spectrum,entries/PC-IP-01-037/proof.md#s344-03,0,Main,PC-IP-01-037
+S344-04,344,Note,Unsolved problems,entries/PC-IP-01-037/proof.md#s344-04,3,Main,PC-IP-01-037
+S345-01,345,Argument,Abstract,entries/PC-IP-01-036/proof.md#s345-01,9,Main,PC-IP-01-036
+S345-02,345,Theorem,Theorem 37.1 · Removing the amplitude-gap restriction at separated drops,entries/PC-IP-01-036/proof.md#s345-02,35,Main,PC-IP-01-036
+S346-00,346,Introduction,Credit from two low-rank truncations,entries/PC-IP-01-036/proof.md#s346-00,25,Main,PC-IP-01-036
+S346-01,346,Lemma,Lemma 37.2 · Credit from two low-rank truncations,entries/PC-IP-01-036/proof.md#s346-01,11,Main,PC-IP-01-036
+S346-02,346,Argument,Grouping,entries/PC-IP-01-036/proof.md#s346-02,10,Main,PC-IP-01-036
+S346-03,346,Argument,Two small points,entries/PC-IP-01-036/proof.md#s346-03,9,Main,PC-IP-01-036
+S346-04,346,Argument,Quadratic expression,entries/PC-IP-01-036/proof.md#s346-04,6,Main,PC-IP-01-036
+S346-05,346,Note,Equal sign,entries/PC-IP-01-036/proof.md#s346-05,3,Main,PC-IP-01-036
+S347-00,347,Introduction,Common notation and sufficient rational bounds,entries/PC-IP-01-036/proof.md#s347-00,10,Main,PC-IP-01-036
+S347-01,347,Argument,Measurement coordinates,entries/PC-IP-01-036/proof.md#s347-01,28,Main,PC-IP-01-036
+S347-02,347,Argument,Upper Bound Table,entries/PC-IP-01-036/proof.md#s347-02,45,Main,PC-IP-01-036
+S348-00,348,Introduction,At most one exceptional coset in the centralizer,entries/PC-IP-01-036/proof.md#s348-00,27,Main,PC-IP-01-036
+S348-01,348,Argument,Improvement,entries/PC-IP-01-036/proof.md#s348-01,19,Main,PC-IP-01-036
+S349-00,349,Introduction,The principal block and two group sizes,entries/PC-IP-01-036/proof.md#s349-00,8,Main,PC-IP-01-036
+S349-01,349,Argument,$g=2$,entries/PC-IP-01-036/proof.md#s349-01,7,Main,PC-IP-01-036
+S349-02,349,Argument,"$g=1,\ t\le0.07$",entries/PC-IP-01-036/proof.md#s349-02,13,Main,PC-IP-01-036
+S349-03,349,Argument,"$g=1,\ 0.07\le t\le1/2$",entries/PC-IP-01-036/proof.md#s349-03,39,Main,PC-IP-01-036
+S350-00,350,Introduction,Six-point moments in small commuting groups,entries/PC-IP-01-036/proof.md#s350-00,6,Main,PC-IP-01-036
+S350-01,350,Argument,The upper bound is obtained from more than half of the total amount,entries/PC-IP-01-036/proof.md#s350-01,31,Main,PC-IP-01-036
+S350-02,350,Argument,The upper bound is obtained from the number of larger cosets,entries/PC-IP-01-036/proof.md#s350-02,11,Main,PC-IP-01-036
+S351-00,351,Introduction,Commutation between three classes of large Paulis,entries/PC-IP-01-036/proof.md#s351-00,3,Main,PC-IP-01-036
+S351-01,351,Argument,Two and three commuting representatives,entries/PC-IP-01-036/proof.md#s351-01,12,Main,PC-IP-01-036
+S351-02,351,Argument,The enhancement of $t\le0.04$,entries/PC-IP-01-036/proof.md#s351-02,39,Main,PC-IP-01-036
+S352-01,352,Argument,Line 11,entries/PC-IP-01-036/proof.md#s352-01,16,Main,PC-IP-01-036
+S352-02,352,Argument,Convexity when the trailing mass is fixed,entries/PC-IP-01-036/proof.md#s352-02,14,Main,PC-IP-01-036
+S352-03,352,Argument,Rows 1–8,entries/PC-IP-01-036/proof.md#s352-03,43,Main,PC-IP-01-036
+S353-00,353,Introduction,Five-point terms after enlarging the group,entries/PC-IP-01-036/proof.md#s353-00,20,Main,PC-IP-01-036
+S353-01,353,Argument,The larger $c$,entries/PC-IP-01-036/proof.md#s353-01,19,Main,PC-IP-01-036
+S354-01,354,Argument,Interval,entries/PC-IP-01-036/proof.md#s354-01,5,Main,PC-IP-01-036
+S354-02,354,Argument,Finite Groups and Groupings,entries/PC-IP-01-036/proof.md#s354-02,2,Main,PC-IP-01-036
+S354-03,354,Argument,Threshold-by-threshold verification,entries/PC-IP-01-036/proof.md#s354-03,3,Main,PC-IP-01-036
+S355-00,355,Introduction,Limitations for nearby spectral drops,entries/PC-IP-01-036/proof.md#s355-00,0,Main,PC-IP-01-036
+S355-01,355,Argument,Repeated thresholds,entries/PC-IP-01-036/proof.md#s355-01,0,Main,PC-IP-01-036
+S355-02,355,Note,boundary,entries/PC-IP-01-036/proof.md#s355-02,3,Main,PC-IP-01-036
+S356-01,356,Argument,Abstract,entries/PC-IP-01-038/proof.md#s356-01,7,Main,PC-IP-01-038
+S356-02,356,Argument,Define,entries/PC-IP-01-038/proof.md#s356-02,9,Main,PC-IP-01-038
+S356-03,356,Theorem,Theorem 38.1 · Four arbitrary equal-length blocks with adjacent drops,entries/PC-IP-01-038/proof.md#s356-03,28,Main,PC-IP-01-038
+S357-00,357,Introduction,A joint distribution on eight outcomes,entries/PC-IP-01-038/proof.md#s357-00,24,Main,PC-IP-01-038
+S357-01,357,Argument,Four independent positions,entries/PC-IP-01-038/proof.md#s357-01,2,Main,PC-IP-01-038
+S357-02,357,Argument,Plane and external point,entries/PC-IP-01-038/proof.md#s357-02,5,Main,PC-IP-01-038
+S358-00,358,Introduction,Integer certificates for the distributional comparison,entries/PC-IP-01-038/proof.md#s358-00,11,Main,PC-IP-01-038
+S358-01,358,Argument,Row vector,entries/PC-IP-01-038/proof.md#s358-01,15,Main,PC-IP-01-038
+S358-02,358,Argument,Objective function,entries/PC-IP-01-038/proof.md#s358-02,16,Main,PC-IP-01-038
+S358-03,358,Lemma,Lemma 38.2 · Integer certificates for the distributional comparison,entries/PC-IP-01-038/proof.md#s358-03,2,Main,PC-IP-01-038
+S358-04,358,Note,Proof,entries/PC-IP-01-038/proof.md#s358-04,11,Main,PC-IP-01-038
+S358-05,358,Corollary,Corollary · Plane Proofs,entries/PC-IP-01-038/proof.md#s358-05,3,Main,PC-IP-01-038
+S359-00,359,Introduction,A failed termwise inequality at eightfold dimension,entries/PC-IP-01-038/proof.md#s359-00,15,Main,PC-IP-01-038
+S359-01,359,Lemma,Lemma 38.3 · A failed termwise inequality at eightfold dimension,entries/PC-IP-01-038/proof.md#s359-01,10,Main,PC-IP-01-038
+S359-02,359,Note,Proof,entries/PC-IP-01-038/proof.md#s359-02,5,Main,PC-IP-01-038
+S359-03,359,Argument,Why use combinations,entries/PC-IP-01-038/proof.md#s359-03,5,Main,PC-IP-01-038
+S360-00,360,Introduction,Arbitrary amplitudes with one extra qubit,entries/PC-IP-01-038/proof.md#s360-00,9,Main,PC-IP-01-038
+S360-01,360,Argument,Remove the high threshold,entries/PC-IP-01-038/proof.md#s360-01,5,Main,PC-IP-01-038
+S360-02,360,Argument,At most five restricted points,entries/PC-IP-01-038/proof.md#s360-02,17,Main,PC-IP-01-038
+S360-03,360,Argument,Six to eight restricted points,entries/PC-IP-01-038/proof.md#s360-03,29,Main,PC-IP-01-038
+S361-00,361,Introduction,Grouping and compression with unrestricted ancillas,entries/PC-IP-01-038/proof.md#s361-00,32,Main,PC-IP-01-038
+S361-01,361,Note,How to apply Lemma 38.2 after compression,entries/PC-IP-01-038/proof.md#s361-01,11,Main,PC-IP-01-038
+S362-00,362,Introduction,A uniform error estimate near a stabilizer code,entries/PC-IP-01-038/proof.md#s362-00,9,Main,PC-IP-01-038
+S362-01,362,Argument,Constant term,entries/PC-IP-01-038/proof.md#s362-01,19,Main,PC-IP-01-038
+S362-02,362,Argument,Two times and more times,entries/PC-IP-01-038/proof.md#s362-02,26,Main,PC-IP-01-038
+S363-01,363,Argument,Six-point estimate,entries/PC-IP-01-038/proof.md#s363-01,31,Main,PC-IP-01-038
+S363-02,363,Argument,Compare the four sums,entries/PC-IP-01-038/proof.md#s363-02,32,Main,PC-IP-01-038
+S364-00,364,Study,Equality and two adjacent stabilizer codes,entries/PC-IP-01-038/proof.md#s364-00,47,Main,PC-IP-01-038
+S365-00,365,Introduction,Recomputing the certificates,entries/PC-IP-01-038/proof.md#s365-00,11,Main,PC-IP-01-038
+S365-01,365,Note,Constraints,entries/PC-IP-01-038/proof.md#s365-01,4,Main,PC-IP-01-038
+S366-00,366,Introduction,Scope of the adjacent-block reduction,entries/PC-IP-01-038/proof.md#s366-00,0,Main,PC-IP-01-038
+S366-01,366,Argument,Choice of the four blocks,entries/PC-IP-01-038/proof.md#s366-01,0,Main,PC-IP-01-038
+S366-02,366,Argument,Still need to be resolved,entries/PC-IP-01-038/proof.md#s366-02,3,Main,PC-IP-01-038
+S367-01,367,Argument,Abstract,entries/PC-IP-01-037/proof.md#s367-01,8,Main,PC-IP-01-037
+S367-02,367,Theorem,Theorem 39.1 · A sharp mixed fourth moment of Pauli coefficients,entries/PC-IP-01-037/proof.md#s367-02,29,Main,PC-IP-01-037
+S368-00,368,Study,Two squared masses and their joint measurement,entries/PC-IP-01-037/proof.md#s368-00,33,Main,PC-IP-01-037
+S369-01,369,Lemma,Lemma 39.2 · Concentration and equality for a coarse measurement,entries/PC-IP-01-037/proof.md#s369-01,6,Main,PC-IP-01-037
+S369-02,369,Note,Proof,entries/PC-IP-01-037/proof.md#s369-02,33,Main,PC-IP-01-037
+S369-03,369,Argument,Sufficient and necessary conditions for parallel codes,entries/PC-IP-01-037/proof.md#s369-03,12,Main,PC-IP-01-037
+S369-04,369,Counterexample,Counterexample · Example 39.3 (The smaller projection of equality may not be a stabilizer code),entries/PC-IP-01-037/proof.md#s369-04,8,Main,PC-IP-01-037
+S370-00,370,Introduction,Selecting a commuting group from the first input,entries/PC-IP-01-037/proof.md#s370-00,13,Main,PC-IP-01-037
+S370-01,370,Argument,Large Group Estimation,entries/PC-IP-01-037/proof.md#s370-01,29,Main,PC-IP-01-037
+S370-02,370,Argument,Semi-order case,entries/PC-IP-01-037/proof.md#s370-02,5,Main,PC-IP-01-037
+S371-00,371,Study,Equal orders and merging adjacent blocks,entries/PC-IP-01-037/proof.md#s371-00,38,Main,PC-IP-01-037
+S372-01,372,Theorem,Theorem 39.4 · A fixed-spectrum application with adjacent drops,entries/PC-IP-01-037/proof.md#s372-01,6,Main,PC-IP-01-037
+S372-02,372,Note,Proof,entries/PC-IP-01-037/proof.md#s372-02,34,Main,PC-IP-01-037
+S372-03,372,Corollary,Corollary · 39.5 (The plane term),entries/PC-IP-01-037/proof.md#s372-03,11,Main,PC-IP-01-037
+S373-01,373,Note,Finite complex calculation,entries/PC-IP-01-037/proof.md#s373-01,11,Main,PC-IP-01-037
+S373-02,373,Argument,Relation to public issues,entries/PC-IP-01-037/proof.md#s373-02,1,Main,PC-IP-01-037
+S373-03,373,Argument,Two inputs to the mixed bound,entries/PC-IP-01-037/proof.md#s373-03,0,Main,PC-IP-01-037
+S374-01,374,Argument,Abstract,entries/PC-IP-01-037/proof.md#s374-01,13,Main,PC-IP-01-037
+S374-02,374,Theorem,Theorem 40.1 (A sharp mixed-moment bound),entries/PC-IP-01-037/proof.md#s374-02,11,Main,PC-IP-01-037
+S374-03,374,Corollary,Corollary · 40.2 (Ky Fan sums),entries/PC-IP-01-037/proof.md#s374-03,13,Main,PC-IP-01-037
+S374-04,374,Note,The equalization construction simultaneously,entries/PC-IP-01-037/proof.md#s374-04,18,Main,PC-IP-01-037
+S375-00,375,Introduction,A strengthened Pauli channel inequality,entries/PC-IP-01-037/proof.md#s375-00,10,Main,PC-IP-01-037
+S375-01,375,Theorem,Theorem 40.3 (Channel form and equalities),entries/PC-IP-01-037/proof.md#s375-01,17,Main,PC-IP-01-037
+S375-02,375,Note,Theorem 40.1 Derived from Channel Formulation,entries/PC-IP-01-037/proof.md#s375-02,8,Main,PC-IP-01-037
+S375-03,375,Argument,Two basic bounds,entries/PC-IP-01-037/proof.md#s375-03,11,Main,PC-IP-01-037
+S376-00,376,Study,Two mass distributions for a commuting measurement,entries/PC-IP-01-037/proof.md#s376-00,34,Main,PC-IP-01-037
+S377-00,377,Introduction,Selecting a coarse measurement,entries/PC-IP-01-037/proof.md#s377-00,4,Main,PC-IP-01-037
+S377-01,377,Argument,Small group,entries/PC-IP-01-037/proof.md#s377-01,3,Main,PC-IP-01-037
+S377-02,377,Argument,Critical group,entries/PC-IP-01-037/proof.md#s377-02,34,Main,PC-IP-01-037
+S377-03,377,Argument,Large groups,entries/PC-IP-01-037/proof.md#s377-03,41,Main,PC-IP-01-037
+S378-00,378,Introduction,Rounding a block to a projection,entries/PC-IP-01-037/proof.md#s378-00,33,Main,PC-IP-01-037
+S378-01,378,Argument,No translation is maintained in the projection,entries/PC-IP-01-037/proof.md#s378-01,15,Main,PC-IP-01-037
+S379-00,379,Introduction,Additional constraints on a doubled block,entries/PC-IP-01-037/proof.md#s379-00,6,Main,PC-IP-01-037
+S379-01,379,Argument,"First, define $\delta$",entries/PC-IP-01-037/proof.md#s379-01,24,Main,PC-IP-01-037
+S379-02,379,Argument,Further constraints $\eta$,entries/PC-IP-01-037/proof.md#s379-02,22,Main,PC-IP-01-037
+S380-00,380,Study,A local estimate near a projection and equality,entries/PC-IP-01-037/proof.md#s380-00,66,Main,PC-IP-01-037
+S381-01,381,Lemma,Lemma · Scalar Lemma,entries/PC-IP-01-037/proof.md#s381-01,5,Main,PC-IP-01-037
+S381-02,381,Argument,Computer-Assisted Proofs,entries/PC-IP-01-037/proof.md#s381-02,28,Main,PC-IP-01-037
+S382-01,382,Theorem,Theorem 40.4 · A fixed-spectrum theorem allowing dyadic drops,entries/PC-IP-01-037/proof.md#s382-01,8,Main,PC-IP-01-037
+S382-02,382,Argument,Itemwise upper bounds,entries/PC-IP-01-037/proof.md#s382-02,29,Main,PC-IP-01-037
+S382-03,382,Note,All equal signs,entries/PC-IP-01-037/proof.md#s382-03,33,Main,PC-IP-01-037
+S382-04,382,Example,Three examples,entries/PC-IP-01-037/proof.md#s382-04,6,Main,PC-IP-01-037
+S383-01,383,Corollary,Corollary · 40.5,entries/PC-IP-01-037/proof.md#s383-01,7,Main,PC-IP-01-037
+S383-02,383,Note,Proof,entries/PC-IP-01-037/proof.md#s383-02,4,Main,PC-IP-01-037
+S383-03,383,Note,The scope of dual reduction,entries/PC-IP-01-037/proof.md#s383-03,3,Main,PC-IP-01-037
+S384-01,384,Argument,Diagonal test,entries/PC-IP-01-037/proof.md#s384-01,19,Main,PC-IP-01-037
+S384-02,384,Argument,Complex matrix verification,entries/PC-IP-01-037/proof.md#s384-02,1,Main,PC-IP-01-037
+S384-03,384,Note,Relationship with the literature,entries/PC-IP-01-037/proof.md#s384-03,3,Main,PC-IP-01-037
+S384-04,384,Argument,Changes at several drops,entries/PC-IP-01-037/proof.md#s384-04,0,Main,PC-IP-01-037
+S385-01,385,Argument,Abstract,entries/PC-IP-01-038/proof.md#s385-01,2,Main,PC-IP-01-038
+S385-02,385,Argument,Define,entries/PC-IP-01-038/proof.md#s385-02,11,Main,PC-IP-01-038
+S385-03,385,Theorem,Theorem 41.1 (Four blocks and earlier descent points),entries/PC-IP-01-038/proof.md#s385-03,21,Main,PC-IP-01-038
+S385-04,385,Theorem,Theorem 41.2 (Multilayer Version),entries/PC-IP-01-038/proof.md#s385-04,12,Main,PC-IP-01-038
+S386-00,386,Introduction,Enlarging a projection to three halves of its rank,entries/PC-IP-01-038/proof.md#s386-00,1,Main,PC-IP-01-038
+S386-01,386,Theorem,Theorem 41.3 (Convolution deficit),entries/PC-IP-01-038/proof.md#s386-01,10,Main,PC-IP-01-038
+S386-02,386,Argument,Step 1,entries/PC-IP-01-038/proof.md#s386-02,27,Main,PC-IP-01-038
+S386-03,386,Argument,Step 2,entries/PC-IP-01-038/proof.md#s386-03,37,Main,PC-IP-01-038
+S387-00,387,Introduction,Estimates inside and outside a large measurement block,entries/PC-IP-01-038/proof.md#s387-00,14,Main,PC-IP-01-038
+S387-01,387,Argument,Exterior term,entries/PC-IP-01-038/proof.md#s387-01,20,Main,PC-IP-01-038
+S387-02,387,Argument,Interior term,entries/PC-IP-01-038/proof.md#s387-02,14,Main,PC-IP-01-038
+S387-03,387,Argument,Polynomial Test,entries/PC-IP-01-038/proof.md#s387-03,33,Main,PC-IP-01-038
+S388-00,388,Introduction,Terms that must be combined in the truncation expansion,entries/PC-IP-01-038/proof.md#s388-00,5,Main,PC-IP-01-038
+S388-01,388,Argument,Bipod to unilateral,entries/PC-IP-01-038/proof.md#s388-01,13,Main,PC-IP-01-038
+S388-02,388,Argument,Group the second type of descent points,entries/PC-IP-01-038/proof.md#s388-02,26,Main,PC-IP-01-038
+S388-03,388,Argument,Four and Five Points,entries/PC-IP-01-038/proof.md#s388-03,4,Main,PC-IP-01-038
+S389-00,389,Introduction,Dimension-independent marginals,entries/PC-IP-01-038/proof.md#s389-00,7,Main,PC-IP-01-038
+S389-01,389,Argument,Information set,entries/PC-IP-01-038/proof.md#s389-01,4,Main,PC-IP-01-038
+S389-02,389,Argument,Plane,entries/PC-IP-01-038/proof.md#s389-02,36,Main,PC-IP-01-038
+S389-03,389,Argument,Six to eight points,entries/PC-IP-01-038/proof.md#s389-03,16,Main,PC-IP-01-038
+S390-00,390,Introduction,A weighted comparison at four cardinalities,entries/PC-IP-01-038/proof.md#s390-00,10,Main,PC-IP-01-038
+S390-01,390,Lemma,Lemma 41.4 (Finite Comparison),entries/PC-IP-01-038/proof.md#s390-01,11,Main,PC-IP-01-038
+S391-01,391,Argument,Parameter interval,entries/PC-IP-01-038/proof.md#s391-01,31,Main,PC-IP-01-038
+S391-02,391,Argument,Matrix rows,entries/PC-IP-01-038/proof.md#s391-02,9,Main,PC-IP-01-038
+S391-03,391,Note,Certificate,entries/PC-IP-01-038/proof.md#s391-03,6,Main,PC-IP-01-038
+S392-01,392,Argument,"First, check the grouping",entries/PC-IP-01-038/proof.md#s392-01,8,Main,PC-IP-01-038
+S392-02,392,Argument,Induction of Remaining Permutations,entries/PC-IP-01-038/proof.md#s392-02,8,Main,PC-IP-01-038
+S392-03,392,Argument,There are exactly two small dots,entries/PC-IP-01-038/proof.md#s392-03,16,Main,PC-IP-01-038
+S392-04,392,Argument,At most one dot,entries/PC-IP-01-038/proof.md#s392-04,5,Main,PC-IP-01-038
+S393-01,393,Note,Truncated equal signs,entries/PC-IP-01-038/proof.md#s393-01,9,Main,PC-IP-01-038
+S393-02,393,Argument,The relative position of the projection,entries/PC-IP-01-038/proof.md#s393-02,25,Main,PC-IP-01-038
+S394-01,394,Argument,Relative amplitudes,entries/PC-IP-01-038/proof.md#s394-01,22,Main,PC-IP-01-038
+S394-02,394,Argument,Independent implementation,entries/PC-IP-01-038/proof.md#s394-02,10,Main,PC-IP-01-038
+S395-01,395,Argument,The covered parts,entries/PC-IP-01-038/proof.md#s395-01,0,Main,PC-IP-01-038
+S395-02,395,Note,Parts that have not been covered yet,entries/PC-IP-01-038/proof.md#s395-02,4,Main,PC-IP-01-038
+S395-03,395,Argument,Interpolation and exactness,entries/PC-IP-01-038/proof.md#s395-03,0,Main,PC-IP-01-038
+S396-01,396,Argument,Abstract,entries/PC-IP-01-038/proof.md#s396-01,1,Main,PC-IP-01-038
+S396-02,396,Argument,Symbols,entries/PC-IP-01-038/proof.md#s396-02,16,Main,PC-IP-01-038
+S396-03,396,Theorem,Theorem 42.1 (A rank-eight criterion in arbitrary dimensions),entries/PC-IP-01-038/proof.md#s396-03,12,Main,PC-IP-01-038
+S396-04,396,Theorem,Theorem 42.2 (Four blocks of equal length),entries/PC-IP-01-038/proof.md#s396-04,19,Main,PC-IP-01-038
+S397-01,397,Argument,Pairing,entries/PC-IP-01-038/proof.md#s397-01,12,Main,PC-IP-01-038
+S397-02,397,Theorem,Theorem 42.3 (Concentration to two parallel codes),entries/PC-IP-01-038/proof.md#s397-02,6,Main,PC-IP-01-038
+S397-03,397,Argument,The standard form of measurement,entries/PC-IP-01-038/proof.md#s397-03,49,Main,PC-IP-01-038
+S398-01,398,Lemma,Lemma 42.4 (The fourth moment of the tail measurement),entries/PC-IP-01-038/proof.md#s398-01,9,Main,PC-IP-01-038
+S398-02,398,Argument,Decomposition,entries/PC-IP-01-038/proof.md#s398-02,20,Main,PC-IP-01-038
+S398-03,398,Argument,Counting,entries/PC-IP-01-038/proof.md#s398-03,30,Main,PC-IP-01-038
+S399-01,399,Argument,Maximum label,entries/PC-IP-01-038/proof.md#s399-01,16,Main,PC-IP-01-038
+S399-02,399,Argument,A logical system,entries/PC-IP-01-038/proof.md#s399-02,13,Main,PC-IP-01-038
+S399-03,399,Argument,Preliminary exclusion,entries/PC-IP-01-038/proof.md#s399-03,14,Main,PC-IP-01-038
+S400-01,400,Argument,Quarter group,entries/PC-IP-01-038/proof.md#s400-01,47,Main,PC-IP-01-038
+S401-01,401,Argument,Half group,entries/PC-IP-01-038/proof.md#s401-01,37,Main,PC-IP-01-038
+S402-01,402,Argument,Three of the largest probabilities,entries/PC-IP-01-038/proof.md#s402-01,49,Main,PC-IP-01-038
+S403-01,403,Argument,Five intervals,entries/PC-IP-01-038/proof.md#s403-01,16,Main,PC-IP-01-038
+S403-02,403,Argument,Rounding direction,entries/PC-IP-01-038/proof.md#s403-02,30,Main,PC-IP-01-038
+S404-01,404,Lemma,Lemma 42.5 (Contribution outside the subspace),entries/PC-IP-01-038/proof.md#s404-01,6,Main,PC-IP-01-038
+S404-02,404,Argument,Four measurement labels,entries/PC-IP-01-038/proof.md#s404-02,14,Main,PC-IP-01-038
+S404-03,404,Argument,Spectrum difference and ordering,entries/PC-IP-01-038/proof.md#s404-03,46,Main,PC-IP-01-038
+S404-04,404,Note,Equal sign,entries/PC-IP-01-038/proof.md#s404-04,8,Main,PC-IP-01-038
+S405-01,405,Argument,Compression,entries/PC-IP-01-038/proof.md#s405-01,13,Main,PC-IP-01-038
+S405-02,405,Argument,First-order loss,entries/PC-IP-01-038/proof.md#s405-02,14,Main,PC-IP-01-038
+S405-03,405,Note,Equality cases,entries/PC-IP-01-038/proof.md#s405-03,2,Main,PC-IP-01-038
+S406-01,406,Corollary,Corollary 42.6 (A register-independent constant),entries/PC-IP-01-038/proof.md#s406-01,30,Main,PC-IP-01-038
+S406-02,406,Argument,The entire box is tested,entries/PC-IP-01-038/proof.md#s406-02,10,Main,PC-IP-01-038
+S406-03,406,Note,Two sets of complex calculations,entries/PC-IP-01-038/proof.md#s406-03,0,Main,PC-IP-01-038
+S407-01,407,Note,Scope of the results,entries/PC-IP-01-038/proof.md#s407-01,3,Main,PC-IP-01-038
+S407-02,407,Argument,Directly proceed with work,entries/PC-IP-01-038/proof.md#s407-02,0,Main,PC-IP-01-038
+S407-03,407,Argument,Scope of the rank comparison,entries/PC-IP-01-038/proof.md#s407-03,0,Main,PC-IP-01-038

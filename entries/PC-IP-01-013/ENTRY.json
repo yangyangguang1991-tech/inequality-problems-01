@@ -1,0 +1,41 @@
+{
+  "id": "PC-IP-01-013",
+  "title": "What is the least excess of the normalized Nesbitt sum at a given distance from the uniform vector?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "files.ele-math.com",
+      "identifier": "files.ele-math.com/articles/jmi-05-02.pdf",
+      "url": "https://files.ele-math.com/articles/jmi-05-02.pdf"
+    }
+  ],
+  "summary": "The minimum reduces to a finite choice of the number of coordinates above the mean, with constant entries on either side.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Worked example"
+  ],
+  "object_ids": [
+    "PC-IP-01-O013"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A013"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O030",
+  "title": "Four-column Pauli compression",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Sierant, Appendix C",
+      "identifier": "arXiv 2609.13106v2#A3",
+      "url": "https://arxiv.org/html/2609.13106v2#A3"
+    }
+  ],
+  "summary": "Can low Schmidt rank remove dependence on the number of ancillary qubits at higher orders?",
+  "path": "README.md"
+}

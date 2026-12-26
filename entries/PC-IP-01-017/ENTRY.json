@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-017",
+  "title": "What is the sharp uniform square-root factor for pointwise comparison with a Poisson law of equal mean, and how can the optimum at prescribed moments be computed?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press, variance-bound proposal and the square-root question",
+      "identifier": "www.evidencepress.org/releases/poisson-binomial-density-ratio/",
+      "url": "https://www.evidencepress.org/releases/poisson-binomial-density-ratio/"
+    },
+    {
+      "name": "Dümbgen and Wellner, Poisson-binomial density ratios, Theorems 1 and 2",
+      "identifier": "arXiv 1910.03444#page=2",
+      "url": "https://arxiv.org/pdf/1910.03444#page=2"
+    },
+    {
+      "name": "Mattner, extremal Bernoulli laws",
+      "identifier": "arXiv 2204.06040",
+      "url": "https://arxiv.org/abs/2204.06040"
+    },
+    {
+      "name": "Baillon, Cominetti and Vaisman, point probabilities",
+      "identifier": "DOI 10.1017/S0963548315000127",
+      "url": "https://doi.org/10.1017/S0963548315000127"
+    }
+  ],
+  "summary": "We prove the sharp global square-root bound analytically. For a prescribed deficit through 71/100 we classify every maximizing law with exact rational checks for the higher indices. The first tie lies strictly between 0.61807655884 and 0.61807655885.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IP-01-F006"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A017"
+  ]
+}

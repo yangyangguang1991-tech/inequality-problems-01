@@ -1,0 +1,74 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A003}
+\hypersetup{pdftitle={Moments of a first-order power weight}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Moments of a first-order power weight}
+\paperheading{Question}
+When do odd Taylor coefficients of the power weight admit a positive moment representation?\par
+\paperheading{Result and approach}
+With $0<a<1$ and $r=p-1>0$, normalize $A(z)=(1-(1-z)^a)/(az)$ by $A(0)=1$. Write $A(z)^r=\sum_j c_j z^j$. The first-order weight obtained from $n^a$ has coefficients $2a^rc_{2k+1}$ in powers $n^{-p-2k}$.\par
+Every coefficient is positive. For any integers $d\ge1$ and $B\ge0$, the subsequence $c_{dk+B}$ is completely monotone exactly when $r(1-a)\le1$.\par
+The energy estimate follows by writing the quotient at a site as a convex combination of its previous value and the quotient of increments. The moment problem instead requires a positive representing measure on the whole interval. The boundary calculation in the proof supplies the parameter test.\par
+\paperheading{Scope and attribution}
+The analytic branch is the one obtained from the value one at zero. The moment measure and the discrete energy inequality have different hypotheses.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://arxiv.org/pdf/1910.03004}{Florian Fischer, Matthias Keller, Felix Pogorzelski. An Improved Discrete p-Hardy Inequality. arXiv 1910.03004}\par}
+\noindent {\small \href{https://doi.org/10.1090/proc/17511}{DOI 10.1090 / DOI 10.1090/proc/17511}\par}
+\noindent {\small \href{https://arxiv.org/html/1401.8052v4\#S3.SS5}{Jian-Guo Liu, Robert L. Pego. On generating functions of Hausdorff moment sequences. arXiv 1401.8052v4\#S3.SS5}\par}
+\noindent {\small \href{https://www.sciencedirect.com/science/article/pii/S0024379511000978}{www.sciencedirect.com}\par}
+
+\clearpage
+\paperheading{4. A moment threshold for the first-order power weight}
+Given $0<a<1,r=p-1>0$, let $A(z)=[1-(1-z)^a]/(az)$ have its continuous extension $A(0)=1$, and $F(z)=A(z)^r=\sum_{j\ge0}c_jz^j$. The power function $u_n=n^a$ generates weights $w(n)=[1-(1-1/n)^a]^r-[(1+1/n)^a-1]^r$. Its expansion is $\sum_{k\ge0}M_k n^{-p-2k}$ and $M_k=2a^rc_{2k+1}$. Let $h_n=u_n-u_{n-1}$, then $w(n)=(h_n^r-h_{n+1}^r)/u_n^r$. For a finitely supported sequence with $f_0=0$, writing $f_n/u_n$ as a convex combination of $(f_n-f_{n-1})/h_n$ and $f_{n-1}/u_{n-1}$, using convexity of the function $x\mapsto |x|^p$, multiplying by $u_n h_n^r$ and summing yields $\sum|\Delta f|^p\ge\sum w(n)|f_n|^p$, where at $n=1$ the term of weight $u_0/u_1=0$ is omitted before forming any quotient.\par
+\subhead{Theorem 3}
+All $c_j>0$. Fix integers $d\ge1$ and $B\ge0$. Subsequences $u_k'=c_{dk+B}$ satisfy all $(-1)^m\Delta^m u'_k\ge0$ if and only if $\lambda=r(1-a)\le1$. On and within the critical line, each finite-order alternating difference is strictly positive. Above this threshold every fixed arithmetic subsequence violates at least one alternating difference inequality.\par
+\subhead{Proof}
+$A(z)=\int_0^1(1-vz)^{a-1}dv$. In the upper half-plane, the integrand lies within the convex sector of the open angle $(1-a)\pi<\pi$, so the integral is non-zero. The conjugate and real positivity yield analytic powers on the cut plane $\mathbb C\setminus[1,\infty)$. $F$ is bounded near 1, and $O(|z|^{-\lambda})$ at infinity. By transforming the Cauchy integral of the coefficients to both sides of the cut line, with the contributions of the large and small circles tending to zero, we obtain $c_j=\int_0^1 t^j g(t)\,dt$, where $g(t)=\operatorname{Im}F(1/t+i0)/(\pi t)$. The two ends are $O(t^{\lambda-1})$ and $O((1-t)^a)$, representing a finite signed density.\par
+Write $v=(1/t-1)^a$, $\theta=\arg(1-v e^{-i\pi a})$. The sign of the density is the sign of $\sin(r\theta)$. $d\theta/dv=\sin(\pi a)/|1-ve^{-i\pi a}|^2>0$. Thus, the argument sweeps across $(0,(1-a)\pi)$. For $\lambda\le1$ the density is positive in the open interval. For $\lambda>1$ it is negative on at least one open subinterval. The density has exactly $\lceil\lambda\rceil-1$ interior sign changes. By pushing $t^Bg(t)\,dt$ forward through $t\mapsto t^d$, the moment measure of the subsequence is obtained. In the positive region each difference is the integral of $y^k(1-y)^m$ and is strictly positive. In the other region the pushforward under the injection retains negative mass on an interval. Density of polynomials on a compact interval rules out any positive measure representing the same moments. By the Hausdorff moment theorem some difference is negative. For integer $L\ge\lambda$ the coefficients of $A^{r/L}$ are already known to be strictly positive. Taking a product of $L$ factors proves positivity for arbitrary $r$. Positivity and $F(1)=a^{-r}$ give absolute convergence also at $n=1$ by monotone convergence.\par
+\subhead{Short certificates and verification}
+Here is an elementary proof of coefficient positivity. Let $a_j=(1-a)_j/(j+1)!$, then $A=\sum a_j z^j$, and the ratio $R_i=a_{i+1}/a_i$ is strictly increasing. Let $B=1-1/A=\sum_{j\ge1}b_jz^j$, then $b_1=a_1$, \formula{b_n=\sum_{j=1}^{n-1} b_j a_{n-1-j}(R_{n-1}-R_{n-1-j})>0.} Therefore, the coefficient of $A^r=(1-B)^{-r}$ is strictly positive. Example $a=1/2,r=6$ gives $c_1=3/2,c_3=55/32$, and the first difference of odd coefficients yields $M_0-M_1=-7/1024$. At $a=1/2,r=3$, the fourth-order initial alternating difference of the complete sequence is $-3/128$.\par
+\subhead{Coefficient tail}
+When $t\uparrow1$, $g(t)\sim r a^{-r}\sin(\pi a)(1-t)^a/\pi$. The moment integral is mainly around $t=1$. Using the beta integral and the reflection formula, we obtain $c_j\sim r a^{1-r}j^{-1-a}/\Gamma(1-a)$. Therefore, when $n=1$, omitting the tail $k>K$ gives an error asymptotic to $rK^{-a}/[2^a\Gamma(1-a)]$.\par
+\subhead{Attribution}
+The optimal weight of Fischer, Keller and Pogorzelski \textit{R4} corresponds to $a=1-1/p$. Štampach and Waclawek \textit{R5} proved the moment property for that special case. Liu and Pego \textit{R6} give a criterion for powers of generating functions of completely monotone sequences. Their classification of Raney numbers also includes $a=1/2$. Besenyei--Petz \textit{R7}'s operator monotonicity involves critical powers. This paper provides an explicit criterion for each arithmetic subsequence, without claiming to be the first to use such a method.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

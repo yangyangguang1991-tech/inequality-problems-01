@@ -1,0 +1,57 @@
+{
+  "id": "PC-IP-01-025",
+  "title": "Does the stated coefficient give a universal lower bound on the balanced Boolean information deficit in terms of the noise-stability deficit?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Boolean analysis"
+  ],
+  "sources": [
+    {
+      "name": "Javanmard, Mirrokni and Woodruff, symmetric q-stability on the interval from 1/2 to 9",
+      "identifier": "arXiv 2612.11578",
+      "url": "https://arxiv.org/abs/2612.11578"
+    },
+    {
+      "name": "Symmetric noise stability, Lean development",
+      "identifier": "github.com/google-research/symmetric-q-stability-lean",
+      "url": "https://github.com/google-research/symmetric-q-stability-lean"
+    },
+    {
+      "name": "Symmetric noise stability, introduction",
+      "identifier": "arXiv 2612.11578v1#S1",
+      "url": "https://arxiv.org/html/2612.11578v1#S1"
+    },
+    {
+      "name": "Vu Khac Ky, Higher-Order Noise Stability on the Boolean Cube",
+      "identifier": "arXiv 2612.24787v1",
+      "url": "https://arxiv.org/abs/2612.24787v1"
+    }
+  ],
+  "summary": "Two endpoint noise inequalities yield an explicit multiple of the noise-stability deficit and a Fourier-tail bound. For nontrivial correlation, equality in the first bound forces a signed coordinate.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O025"
+  ],
+  "family_ids": [
+    "PC-IP-01-F010"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A025"
+  ]
+}

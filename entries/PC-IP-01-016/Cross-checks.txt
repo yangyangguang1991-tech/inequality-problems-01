@@ -1,0 +1,5 @@
+006: all retained-sign roundings and six mark types checked.
+005: all 1099 labeled graphs of orders one through five checked.
+016: sample stochastic sandwiches and centered moment comparisons checked.
+017: series bounds, transformed coefficients, 512 off-diagonal and 400 differential comparisons match.
+027, 032, 039: 4096 affine cubes checked, including the exceptional fifth position.

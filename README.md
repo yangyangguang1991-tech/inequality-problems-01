@@ -1,0 +1,67 @@
+# Inequality Problems, Volume I
+
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · IP-01 · First edition · v1.0.0
+
+This thematic volume collects 39 studies in discrete analysis, convex geometry, probability, matrix theory, statistical mechanics and quantum information. Each question has a separate article, a proof index, a bibliography and a set of local reproducibility instructions.
+
+[Download the complete edition](https://github.com/yangyangguang1991-tech/inequality-problems-01/releases/download/v1.0.0/inequality-problems-01-v1.0.0.tar.xz) · [Parent collection](https://github.com/yangyangguang1991-tech/problems-and-conjectures-mathematics-physics-and-computer-science) · [Guide](Guide.pdf) · [Reading map](Reading-map.html) · [All indexes](indexes/README.md)
+
+## Finding a result
+
+Use the table to open a study or read the [findings by question](indexes/Findings.md). The [contribution map](Contribution-map.csv) links statements and sources to their articles. The [proof index](indexes/Results.md) and [section directory](indexes/Sections.md) locate individual arguments. The [reproduction guide](REPRODUCE.md) explains the programs and input data.
+
+The status applies to the formulation in the entry. **Solved** denotes a proof given here for that formulation (17 studies). **Resolved in cited work** credits a result to an external source (4 studies). **Partially Resolved** marks a theorem with a restricted range or a remaining case (18 studies). The [open cases](indexes/Open-problems.md) specify exactly what the partial results leave undecided.
+
+### Attribution
+
+[Study 023](entries/PC-IP-01-023/README.md) credits Yi Yu. [Studies 027](entries/PC-IP-01-027/README.md), [031](entries/PC-IP-01-031/README.md) and [039](entries/PC-IP-01-039/README.md) use the same [rank-eight value theorem by Saturnboots](https://github.com/Saturnboots/quantum-research-notes/tree/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight). The reconstruction and the additional equality arguments are identified in the companion paper. See the [source notes](indexes/Literature.md) and [scope of the claims](SCOPE.md).
+
+## Questions and articles
+
+| Entry | Article | Status | Materials |
+| --- | --- | --- | --- |
+| [001](entries/PC-IP-01-001/README.md) | [Positive expansions of the optimal discrete weight](entries/PC-IP-01-001/article.md) | Solved | [PDF](entries/PC-IP-01-001/article.pdf) · [Sources](entries/PC-IP-01-001/references.md) · [Run](entries/PC-IP-01-001/REPRODUCE.md) |
+| [002](entries/PC-IP-01-002/README.md) | [Integrality and parity of a discrete weight](entries/PC-IP-01-002/article.md) | Solved | [PDF](entries/PC-IP-01-002/article.pdf) · [Sources](entries/PC-IP-01-002/references.md) · [Run](entries/PC-IP-01-002/REPRODUCE.md) |
+| [003](entries/PC-IP-01-003/README.md) | [Moments of a first-order power weight](entries/PC-IP-01-003/article.md) | Solved | [PDF](entries/PC-IP-01-003/article.pdf) · [Sources](entries/PC-IP-01-003/references.md) · [Run](entries/PC-IP-01-003/REPRODUCE.md) |
+| [004](entries/PC-IP-01-004/README.md) | [Sign changes in the alternative Birman weight](entries/PC-IP-01-004/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-004/article.pdf) · [Sources](entries/PC-IP-01-004/references.md) · [Run](entries/PC-IP-01-004/REPRODUCE.md) |
+| [005](entries/PC-IP-01-005/README.md) | [Truncated boxes and illumination in three dimensions](entries/PC-IP-01-005/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-005/article.pdf) · [Sources](entries/PC-IP-01-005/references.md) · [Run](entries/PC-IP-01-005/REPRODUCE.md) |
+| [006](entries/PC-IP-01-006/README.md) | [Cross-polytopes with a few extra copies](entries/PC-IP-01-006/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-006/article.pdf) · [Sources](entries/PC-IP-01-006/references.md) · [Run](entries/PC-IP-01-006/REPRODUCE.md) |
+| [007](entries/PC-IP-01-007/README.md) | [Common scales for covers of a simplex](entries/PC-IP-01-007/article.md) | Solved | [PDF](entries/PC-IP-01-007/article.pdf) · [Sources](entries/PC-IP-01-007/references.md) · [Run](entries/PC-IP-01-007/REPRODUCE.md) |
+| [008](entries/PC-IP-01-008/README.md) | [Signed covers of simplices and truncations](entries/PC-IP-01-008/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-008/article.pdf) · [Sources](entries/PC-IP-01-008/references.md) · [Run](entries/PC-IP-01-008/REPRODUCE.md) |
+| [009](entries/PC-IP-01-009/README.md) | [Fractional covering costs of graph bodies and polytopes](entries/PC-IP-01-009/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-009/article.pdf) · [Sources](entries/PC-IP-01-009/references.md) · [Run](entries/PC-IP-01-009/REPRODUCE.md) |
+| [010](entries/PC-IP-01-010/README.md) | [Planar and product bounds for signed coverings](entries/PC-IP-01-010/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-010/article.pdf) · [Sources](entries/PC-IP-01-010/references.md) · [Run](entries/PC-IP-01-010/REPRODUCE.md) |
+| [011](entries/PC-IP-01-011/README.md) | [The information interval at two fixed distances](entries/PC-IP-01-011/article.md) | Solved | [PDF](entries/PC-IP-01-011/article.pdf) · [Sources](entries/PC-IP-01-011/references.md) · [Run](entries/PC-IP-01-011/REPRODUCE.md) |
+| [012](entries/PC-IP-01-012/README.md) | [Power-mean ratios with prescribed weights](entries/PC-IP-01-012/article.md) | Solved | [PDF](entries/PC-IP-01-012/article.pdf) · [Sources](entries/PC-IP-01-012/references.md) · [Run](entries/PC-IP-01-012/REPRODUCE.md) |
+| [013](entries/PC-IP-01-013/README.md) | [A Nesbitt sum at fixed total variation](entries/PC-IP-01-013/article.md) | Solved | [PDF](entries/PC-IP-01-013/article.pdf) · [Sources](entries/PC-IP-01-013/references.md) · [Run](entries/PC-IP-01-013/REPRODUCE.md) |
+| [014](entries/PC-IP-01-014/README.md) | [A cubic remainder for finite free convolution](entries/PC-IP-01-014/article.md) | Solved | [PDF](entries/PC-IP-01-014/article.pdf) · [Sources](entries/PC-IP-01-014/references.md) · [Run](entries/PC-IP-01-014/REPRODUCE.md) |
+| [015](entries/PC-IP-01-015/README.md) | [A sharp perturbation of a distance form](entries/PC-IP-01-015/article.md) | Solved | [PDF](entries/PC-IP-01-015/article.pdf) · [Sources](entries/PC-IP-01-015/references.md) · [Run](entries/PC-IP-01-015/REPRODUCE.md) |
+| [016](entries/PC-IP-01-016/README.md) | [Permanent bounds beyond the Gyires ratio](entries/PC-IP-01-016/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-016/article.pdf) · [Sources](entries/PC-IP-01-016/references.md) · [Run](entries/PC-IP-01-016/REPRODUCE.md) |
+| [017](entries/PC-IP-01-017/README.md) | [The sharp square-root constant for Poisson-binomial density ratios](entries/PC-IP-01-017/article.md) | Solved | [PDF](entries/PC-IP-01-017/article.pdf) · [Sources](entries/PC-IP-01-017/references.md) · [Run](entries/PC-IP-01-017/REPRODUCE.md) |
+| [018](entries/PC-IP-01-018/README.md) | [Support budgets and jumps for independent sums](entries/PC-IP-01-018/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-018/article.pdf) · [Sources](entries/PC-IP-01-018/references.md) · [Run](entries/PC-IP-01-018/REPRODUCE.md) |
+| [019](entries/PC-IP-01-019/README.md) | [Lee–Yang zeros along cyclic graph covers](entries/PC-IP-01-019/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-019/article.pdf) · [Sources](entries/PC-IP-01-019/references.md) · [Run](entries/PC-IP-01-019/REPRODUCE.md) |
+| [020](entries/PC-IP-01-020/README.md) | [Stable facets of a homogeneous simplex](entries/PC-IP-01-020/article.md) | Solved | [PDF](entries/PC-IP-01-020/article.pdf) · [Sources](entries/PC-IP-01-020/references.md) · [Run](entries/PC-IP-01-020/REPRODUCE.md) |
+| [021](entries/PC-IP-01-021/README.md) | [The critical mass ratio for a nine-dimensional simplex with one stable facet](entries/PC-IP-01-021/article.md) | Solved | [PDF](entries/PC-IP-01-021/article.pdf) · [Sources](entries/PC-IP-01-021/references.md) · [Run](entries/PC-IP-01-021/REPRODUCE.md) |
+| [022](entries/PC-IP-01-022/README.md) | [Two projective measurements and perfect messages](entries/PC-IP-01-022/article.md) | Solved | [PDF](entries/PC-IP-01-022/article.pdf) · [Sources](entries/PC-IP-01-022/references.md) · [Run](entries/PC-IP-01-022/REPRODUCE.md) |
+| [023](entries/PC-IP-01-023/README.md) | [Perfect ququart communication and a small-error threshold](entries/PC-IP-01-023/article.md) | Resolved in cited work | [PDF](entries/PC-IP-01-023/article.pdf) · [Sources](entries/PC-IP-01-023/references.md) · [Run](entries/PC-IP-01-023/REPRODUCE.md) |
+| [024](entries/PC-IP-01-024/README.md) | [Minimal conflict graphs for a qutrit advantage](entries/PC-IP-01-024/article.md) | Solved | [PDF](entries/PC-IP-01-024/article.pdf) · [Sources](entries/PC-IP-01-024/references.md) · [Run](entries/PC-IP-01-024/REPRODUCE.md) |
+| [025](entries/PC-IP-01-025/README.md) | [A deficit in balanced Boolean information](entries/PC-IP-01-025/article.md) | Solved | [PDF](entries/PC-IP-01-025/article.pdf) · [Sources](entries/PC-IP-01-025/references.md) · [Run](entries/PC-IP-01-025/REPRODUCE.md) |
+| [026](entries/PC-IP-01-026/README.md) | [A rational certificate at Schmidt rank seven](entries/PC-IP-01-026/article.md) | Solved | [PDF](entries/PC-IP-01-026/article.pdf) · [Sources](entries/PC-IP-01-026/references.md) · [Run](entries/PC-IP-01-026/REPRODUCE.md) |
+| [027](entries/PC-IP-01-027/README.md) | [Exterior powers at Schmidt rank eight](entries/PC-IP-01-027/article.md) | Resolved in cited work | [PDF](entries/PC-IP-01-027/article.pdf) · [Sources](entries/PC-IP-01-027/references.md) · [Run](entries/PC-IP-01-027/REPRODUCE.md) |
+| [028](entries/PC-IP-01-028/README.md) | [Spectral error estimates from binary planes](entries/PC-IP-01-028/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-028/article.pdf) · [Sources](entries/PC-IP-01-028/references.md) · [Run](entries/PC-IP-01-028/REPRODUCE.md) |
+| [029](entries/PC-IP-01-029/README.md) | [Real orders and the limits of universal sorting](entries/PC-IP-01-029/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-029/article.pdf) · [Sources](entries/PC-IP-01-029/references.md) · [Run](entries/PC-IP-01-029/REPRODUCE.md) |
+| [030](entries/PC-IP-01-030/README.md) | [Small ranks at integral and real orders](entries/PC-IP-01-030/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-030/article.pdf) · [Sources](entries/PC-IP-01-030/references.md) · [Run](entries/PC-IP-01-030/REPRODUCE.md) |
+| [031](entries/PC-IP-01-031/README.md) | [Repeated Schmidt amplitudes and equality cases](entries/PC-IP-01-031/article.md) | Resolved in cited work | [PDF](entries/PC-IP-01-031/article.pdf) · [Sources](entries/PC-IP-01-031/references.md) · [Run](entries/PC-IP-01-031/REPRODUCE.md) |
+| [032](entries/PC-IP-01-032/README.md) | [Sparse Schmidt support and exceptional spectral blocks](entries/PC-IP-01-032/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-032/article.pdf) · [Sources](entries/PC-IP-01-032/references.md) · [Run](entries/PC-IP-01-032/REPRODUCE.md) |
+| [033](entries/PC-IP-01-033/README.md) | [Pauli symmetries of reduced states](entries/PC-IP-01-033/article.md) | Solved | [PDF](entries/PC-IP-01-033/article.pdf) · [Sources](entries/PC-IP-01-033/references.md) · [Run](entries/PC-IP-01-033/REPRODUCE.md) |
+| [034](entries/PC-IP-01-034/README.md) | [Dyadic spectral steps and stability](entries/PC-IP-01-034/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-034/article.pdf) · [Sources](entries/PC-IP-01-034/references.md) · [Run](entries/PC-IP-01-034/REPRODUCE.md) |
+| [035](entries/PC-IP-01-035/README.md) | [Projection bounds beyond dyadic ranks](entries/PC-IP-01-035/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-035/article.pdf) · [Sources](entries/PC-IP-01-035/references.md) · [Run](entries/PC-IP-01-035/REPRODUCE.md) |
+| [036](entries/PC-IP-01-036/README.md) | [Multiple drops and grouped Schmidt spectra](entries/PC-IP-01-036/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-036/article.pdf) · [Sources](entries/PC-IP-01-036/references.md) · [Run](entries/PC-IP-01-036/REPRODUCE.md) |
+| [037](entries/PC-IP-01-037/README.md) | [Threefold quantum convolution and mixed moments](entries/PC-IP-01-037/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-037/article.pdf) · [Sources](entries/PC-IP-01-037/references.md) · [Run](entries/PC-IP-01-037/REPRODUCE.md) |
+| [038](entries/PC-IP-01-038/README.md) | [Four blocks and adjacent spectral drops](entries/PC-IP-01-038/article.md) | Partially Resolved | [PDF](entries/PC-IP-01-038/article.pdf) · [Sources](entries/PC-IP-01-038/references.md) · [Run](entries/PC-IP-01-038/REPRODUCE.md) |
+| [039](entries/PC-IP-01-039/README.md) | [An open set of rank-eight spectra and a four-block comparison](entries/PC-IP-01-039/article.md) | Resolved in cited work | [PDF](entries/PC-IP-01-039/article.pdf) · [Sources](entries/PC-IP-01-039/references.md) · [Run](entries/PC-IP-01-039/REPRODUCE.md) |
+
+## Citation and reuse
+
+Yang-Guang Yang. *[Inequality Problems, Volume I](https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0)*. IP-01, v1.0.0. For a specific result, include the entry identifier and cite the primary sources in that entry.
+
+[Volume citation](CITATION.cff) · [Rights](RIGHTS.md) · [Third-party materials](THIRD_PARTY.md) · [Manuscripts and documentation under CC BY 4.0](LICENSES/CC-BY-4.0.txt) · [Original software under MIT](LICENSES/MIT.txt)

@@ -1,0 +1,15 @@
+{
+  "id": "PC-IP-01-F010",
+  "title": "Information and noise stability",
+  "type": "Problem family",
+  "disciplines": [
+    "Computer Science",
+    "Mathematics"
+  ],
+  "subjects": [
+    "Boolean analysis"
+  ],
+  "summary": "Bound information by a moment deficit for balanced functions on the discrete cube.",
+  "sources": [],
+  "path": "README.md"
+}

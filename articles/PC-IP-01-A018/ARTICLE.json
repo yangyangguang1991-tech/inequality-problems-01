@@ -1,0 +1,64 @@
+{
+  "id": "PC-IP-01-A018",
+  "title": "Support budgets and jumps for independent sums",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "sources": [
+    {
+      "name": "Bellec and Fritz",
+      "identifier": "arXiv 2412.15179",
+      "url": "https://arxiv.org/abs/2412.15179"
+    },
+    {
+      "name": "Zaytsev and Bellec",
+      "identifier": "arXiv 2611.29223",
+      "url": "https://arxiv.org/abs/2611.29223"
+    },
+    {
+      "name": "Zaytsev and Bellec, flag algebras and i.i.d. inequalities",
+      "identifier": "arXiv 2611.29223v1#S7",
+      "url": "https://arxiv.org/html/2611.29223v1#S7"
+    },
+    {
+      "name": "Peiwei Wu and Qian Peng, the endpoint constant",
+      "identifier": "hexagonmath.org/2611.01339v1",
+      "url": "https://hexagonmath.org/2611.01339v1"
+    },
+    {
+      "name": "Douglas A. Lind, entropies of topological Markov shifts",
+      "identifier": "DOI 10.1017/S0143385700002443",
+      "url": "https://doi.org/10.1017/S0143385700002443"
+    },
+    {
+      "name": "Blanc and van Santen, Theorem 3.2.4 on weak Perron numbers",
+      "identifier": "algebra.dmi.unibas.ch/blanc/articles/dyndegafftriang.pdf#page=19",
+      "url": "https://algebra.dmi.unibas.ch/blanc/articles/dyndegafftriang.pdf#page=19"
+    }
+  ],
+  "summary": "Weak Perron numbers characterize feasibility thresholds in the stated range. Empirical counts separate the three components of variation. Power integrals of a single sequence of step functions test for densities in each prescribed integrability class above one.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O018"
+  ],
+  "family_ids": [
+    "PC-IP-01-F006"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-018",
+      "result": "Partial result",
+      "location": "Article and Section 82 and the linked proof index",
+      "note": "Bellec and Fritz posed the extremal question. Zaytsev and Bellec established specific values and jumps. Wu and Peng obtained the two-summand endpoint constant and studied one-scale jumps. Support restrictions and strict inequality matter."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-018/article.pdf",
+  "tex": "entries/PC-IP-01-018/article.tex"
+}

@@ -1,0 +1,5 @@
+Small orders and scalar constants verified
+Through 43/250 cumulative leaves 1263
+Through 7/40 cumulative leaves 3986
+Excluded 297 accepted by depth [128, 386, 1509, 1356, 282, 28, 0, 0, 0, 0, 0, 0]
+Largest rounded upper bound -661/100000000

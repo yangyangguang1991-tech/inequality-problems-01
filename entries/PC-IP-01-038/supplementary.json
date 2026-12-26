@@ -1,0 +1,58 @@
+{
+  "Additional-Checks": {
+    "script": "Additional-Checks.py",
+    "expected": "Additional-Checks.txt"
+  },
+  "Boundary-Tests": {
+    "script": "Boundary-Tests.py",
+    "expected": "Boundary-Tests.txt"
+  },
+  "Cut-Checks": {
+    "script": "Cut-Checks.py",
+    "expected": "Cut-Checks.txt"
+  },
+  "Exchange-Sign": {
+    "script": "Exchange-Sign.py",
+    "expected": "Exchange-Sign.txt"
+  },
+  "Gap-Estimates": {
+    "script": "Gap-Estimates.py",
+    "expected": "Gap-Estimates.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Kernel-Checks": {
+    "script": "Kernel-Checks.py",
+    "expected": "Kernel-Checks.txt"
+  },
+  "Kernel-Moment": {
+    "script": "Kernel-Moment.py",
+    "expected": "Kernel-Moment.txt"
+  },
+  "Marked-Column": {
+    "script": "Marked-Column.py",
+    "expected": "Marked-Column.txt"
+  },
+  "Marked-Cut": {
+    "script": "Marked-Cut.py",
+    "expected": "Marked-Cut.txt"
+  },
+  "Ninth-Checks": {
+    "script": "Ninth-Checks.py",
+    "expected": "Ninth-Checks.txt"
+  },
+  "Odd-Compression": {
+    "script": "Odd-Compression.py",
+    "expected": "Odd-Compression.txt"
+  },
+  "Opposite-Cuts": {
+    "script": "Opposite-Cuts.py",
+    "expected": "Opposite-Cuts.txt"
+  },
+  "Rank-Eight-Checks": {
+    "script": "Rank-Eight-Checks.py",
+    "expected": "Rank-Eight-Checks.txt"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "PC-IP-01-A024",
+  "title": "Minimal conflict graphs for a qutrit advantage",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Cruzeiro, binary outputs",
+      "identifier": "arXiv 2608.05092v2#S5",
+      "url": "https://arxiv.org/html/2608.05092v2#S5"
+    },
+    {
+      "name": "Adan Cabello, Matthias Kleinmann, Costantino Budroni. Necessary and sufficient condition for quantum state-independent contextuality",
+      "identifier": "arXiv 1501.03432#page=4",
+      "url": "https://arxiv.org/pdf/1501.03432#page=4"
+    },
+    {
+      "name": "Emmanuel Zambrini Cruzeiro. Perfect Games in Dimension-Bounded Communication",
+      "identifier": "arXiv 2608.05092v2#S6.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S6.SS3"
+    }
+  ],
+  "summary": "Orthogonality and coloring lead to thirteen preparations and a construction with 31 promised pairs. The finite obstruction list is part of the proof.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O024"
+  ],
+  "family_ids": [
+    "PC-IP-01-F009"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-024",
+      "result": "Proof proposed",
+      "location": "Section 113 and the linked proof index",
+      "note": "The proof uses the specified binary-output model. The classification counts simple graphs up to isomorphism and keeps the distinction between edges and promises."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-024/article.pdf",
+  "tex": "entries/PC-IP-01-024/article.tex"
+}

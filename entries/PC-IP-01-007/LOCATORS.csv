@@ -1,0 +1,8 @@
+locator,section,kind,heading,path,formula_count,role
+S035-01,35,Theorem,Theorem 25 · Barycentric inequalities for covering a simplex,proof.md#s035-01,18,Main
+S035-02,35,Argument,Exact criterion for an uncovered point,proof.md#s035-02,33,Main
+S035-03,35,Argument,Another covering direction,proof.md#s035-03,12,Main
+S036-01,36,Theorem,Theorem 26 · Seven and eight copies of a tetrahedron,proof.md#s036-01,10,Main
+S036-02,36,Argument,Matrices attaining the upper bound,proof.md#s036-02,13,Main
+S036-03,36,Argument,Excluding better continuous covers,proof.md#s036-03,18,Main
+S041-01,41,Theorem,Theorem 30 · Equal scales in a linear range of dimensions,proof.md#s041-01,40,Main

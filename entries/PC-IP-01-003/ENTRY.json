@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-003",
+  "title": "When do odd Taylor coefficients of the power weight admit a positive moment representation?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Florian Fischer, Matthias Keller, Felix Pogorzelski. An Improved Discrete p-Hardy Inequality",
+      "identifier": "arXiv 1910.03004",
+      "url": "https://arxiv.org/pdf/1910.03004"
+    },
+    {
+      "name": "DOI 10.1090",
+      "identifier": "DOI 10.1090/proc/17511",
+      "url": "https://doi.org/10.1090/proc/17511"
+    },
+    {
+      "name": "Jian-Guo Liu, Robert L. Pego. On generating functions of Hausdorff moment sequences",
+      "identifier": "arXiv 1401.8052v4#S3.SS5",
+      "url": "https://arxiv.org/html/1401.8052v4#S3.SS5"
+    },
+    {
+      "name": "www.sciencedirect.com",
+      "identifier": "www.sciencedirect.com/science/article/pii/S0024379511000978",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0024379511000978"
+    }
+  ],
+  "summary": "A boundary-value formula separates positivity of moments from positivity of the individual coefficients.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Worked example"
+  ],
+  "object_ids": [
+    "PC-IP-01-O003"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A003"
+  ]
+}

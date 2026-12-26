@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P117",
+    "file": "P117.py",
+    "inputs": {},
+    "title": "Exclude all stationary boxes for the sharp square-root constant and check the scalar inequalities.",
+    "sha256": "e948fc65da28790635c8f552d40aaa3fe0623b482c3e8940ce5395f0f3b3d254",
+    "stdout_sha256": "8dc3fa8b1c4354f6d98aaac596a856013f6eaffb3b85b43f0a6b2da59ebce5bd",
+    "invoke": "script"
+  },
+  {
+    "id": "P118",
+    "file": "P118.py",
+    "inputs": {},
+    "title": "Repeat the finite exclusion using failure counts and bilinear interpolation.",
+    "sha256": "c19666ff042469da957b281d9f86d62d7d97f3cbc3ac711965095ff71d26a5d2",
+    "stdout_sha256": "e92abef10382abb62de7bfbcb8e8168f00918730fabb95c77ffe1d8ce51f2c8a",
+    "invoke": "script"
+  },
+  {
+    "id": "P119",
+    "file": "P119.py",
+    "inputs": {},
+    "title": "Enclose the squared gap over the full central strip without using stationarity.",
+    "sha256": "4e0854ff81958773058206729aca2a4d742850013c9ca7d4bcb4a1e6e7e3605a",
+    "stdout_sha256": "9c5bf4aa898937d71f1d140c0b90218b9d0c2ad648dd8418c31281814f305da9",
+    "invoke": "script"
+  },
+  {
+    "id": "P022",
+    "title": "Lattice tests for hypersimplices",
+    "file": "P022.js",
+    "sha256": "fb05e70198d00ba9b38cced5f9a884ce58e5c1da0a8e39011173d817ed9fa868",
+    "inputs": {},
+    "stdout_sha256": "4f0f42e9da5c60b200df3ca967fb0d0b2b96581dd22658d0a0b3e6161725c20c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P023",
+    "title": "Edge graphs, covers and distance forms",
+    "file": "P023.js",
+    "sha256": "316fc076b44276f5d0e15d64690a82f953146f223bfe48df720c4cc1016791f6",
+    "inputs": {},
+    "stdout_sha256": "1272e4444f6d3a50889838ae9c82bf0f8556162cff111c0963f5f7ff0d7aa857",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P024",
+    "title": "Semicircles, oblique cuts and permanents",
+    "file": "P024.js",
+    "sha256": "75f89cddf6ba83c4ab68eb27358ea8b17b2f59c7058fc67e96745896b1a0ae16",
+    "inputs": {},
+    "stdout_sha256": "884d57da503c0455dc64d2eedd325caed64e91ec1cdfb58f269661aacf8fc565",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P025",
+    "title": "Matrices, probability ratios and quadrilaterals",
+    "file": "P025.js",
+    "sha256": "d60b2250596d24e3db8342bec2aeb0c26ab97aaccfc57c36b40e578a85a0222c",
+    "inputs": {},
+    "stdout_sha256": "9570c013d01e5b7f8772c158e9d7d6af6f2aa1bc2191799845f400ee54351ea3",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P026",
+    "title": "Permanents with two types",
+    "file": "P026.js",
+    "sha256": "33e0af6c1a50e05c232c9d9f23057022890d0a0ec4e1d9530efab523b89ba0ce",
+    "inputs": {},
+    "stdout_sha256": "cb0951cca90fa651758e176d7f8d162a15a9ca316aa4f3ce510e61780e92b281",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P027",
+    "title": "Finite checks for Poisson ratios",
+    "file": "P027.js",
+    "sha256": "3225e6a545bb8d1224184d046a30fe6ea1ac469bf808b0672248cb893ec3f45c",
+    "inputs": {},
+    "stdout_sha256": "fe8a7f7d4c24f0996940eefae1d2f9f9f459b241cf3ff16190f3ed9cfee92b9f",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P029",
+    "title": "Rank-two polynomial certificates",
+    "file": "P029.js",
+    "sha256": "44cb81efc29d93d87a64032e099f72eb8227b91b6798d47c0f900ed7e2d1f61f",
+    "inputs": {},
+    "stdout_sha256": "fa62e04a66e86d72334405f900d228d33779bc2024dc33a4b28eec6aba974230",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P030",
+    "title": "Endpoint slopes and lattice corrections",
+    "file": "P030.js",
+    "sha256": "c63d1e48a03dddba1a883336e2148d3a04a40615eb6fae0e206425f3e0028a16",
+    "inputs": {},
+    "stdout_sha256": "6886c2f2f43e3001df43b70b65b3d2957e4a5ec7db846ae49c3900d0bb7b2cce",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E017",
+    "file": "E017.py",
+    "inputs": {},
+    "title": "Enumerate small rational Bernoulli laws and compare central maximization using the exact ratio with its common exponential removed. Test the derivative signs through deletion identities and all rational bounds in the analytic tail.",
+    "sha256": "d0444ef509be94f1f687de4a83c1b1b3dce064e985863478a47e412fb477e73f",
+    "stdout_sha256": "bb7cdc4353e4057bf28ab7f235ba704a2c1dc037ec08cf39c29f8cfc21f27949",
+    "invoke": "script"
+  }
+]

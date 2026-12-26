@@ -1,0 +1,5 @@
+Uniform losses and three projection charges verified
+Eight-sets and nine-sets tested: 24310
+One missing point: 7 10
+Pointwise skew-block tests: 7776
+Nearly fixed qubit cutoff and loss examples: 81

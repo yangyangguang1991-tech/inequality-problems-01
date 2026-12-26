@@ -1,0 +1,2 @@
+Spectral drop comparisons passed: 9096
+Small rotation comparisons passed.

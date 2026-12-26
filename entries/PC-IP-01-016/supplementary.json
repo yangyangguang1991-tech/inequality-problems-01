@@ -1,0 +1,86 @@
+{
+  "Column-Checks": {
+    "script": "Column-Checks.py",
+    "expected": "Column-Checks.txt"
+  },
+  "Cross-checks": {
+    "script": "Cross-checks.py",
+    "expected": "Cross-checks.txt"
+  },
+  "Cubic-Checks": {
+    "script": "Cubic-Checks.py",
+    "expected": "Cubic-Checks.txt"
+  },
+  "Diagonal-Cap": {
+    "script": "Diagonal-Cap.py",
+    "expected": "Diagonal-Cap.txt"
+  },
+  "Diagonal-Mass": {
+    "script": "Diagonal-Mass.py",
+    "expected": "Diagonal-Mass.txt"
+  },
+  "Energy-Interval": {
+    "script": "Energy-Interval.py",
+    "expected": "Energy-Interval.txt"
+  },
+  "Fifth-Checks": {
+    "script": "Fifth-Checks.py",
+    "expected": "Fifth-Checks.txt"
+  },
+  "Joint-Energy": {
+    "script": "Joint-Energy.py",
+    "expected": "Joint-Energy.txt"
+  },
+  "Moment-Checks": {
+    "script": "Moment-Checks.py",
+    "expected": "Moment-Checks.txt"
+  },
+  "Plane-Checks": {
+    "script": "Plane-Checks.py",
+    "expected": "Plane-Checks.txt"
+  },
+  "Quartic-Checks": {
+    "script": "Quartic-Checks.py",
+    "expected": "Quartic-Checks.txt"
+  },
+  "Quartic-Strict": {
+    "script": "Quartic-Strict.py",
+    "expected": "Quartic-Strict.txt"
+  },
+  "Rounding-Checks": {
+    "script": "Rounding-Checks.py",
+    "expected": "Rounding-Checks.txt"
+  },
+  "Row-Energy": {
+    "script": "Row-Energy.py",
+    "expected": "Row-Energy.txt"
+  },
+  "Sampling-Checks": {
+    "script": "Sampling-Checks.py",
+    "expected": "Sampling-Checks.txt"
+  },
+  "Selected-Columns": {
+    "script": "Selected-Columns.py",
+    "expected": "Selected-Columns.txt"
+  },
+  "Spectral-Checks": {
+    "script": "Spectral-Checks.py",
+    "expected": "Spectral-Checks.txt"
+  },
+  "Sphere-Checks": {
+    "script": "Sphere-Checks.py",
+    "expected": "Sphere-Checks.txt"
+  },
+  "Tangent-Checks": {
+    "script": "Tangent-Checks.py",
+    "expected": "Tangent-Checks.txt"
+  },
+  "Variance-Prefix": {
+    "script": "Variance-Prefix.py",
+    "expected": "Variance-Prefix.txt"
+  },
+  "Wick-Checks": {
+    "script": "Wick-Checks.py",
+    "expected": "Wick-Checks.txt"
+  }
+}

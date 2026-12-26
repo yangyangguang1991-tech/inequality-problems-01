@@ -1,0 +1,6 @@
+Four-coordinate constants and local pair grid checked.
+Dimension six: strictly above 143/254 and at most 4/7.
+Uniform minimum integrals: 12869
+128 22 17 subtraction rounded up in thousandths: 3199
+1024 82 67 subtraction rounded up in thousandths: 9563
+4096 189 158 subtraction rounded up in thousandths: 20765

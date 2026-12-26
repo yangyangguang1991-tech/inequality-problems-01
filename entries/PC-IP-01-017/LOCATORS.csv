@@ -1,0 +1,76 @@
+locator,section,kind,heading,path,formula_count,role
+S072-01,72,Theorem,Theorem 56 · The two central candidates for a density ratio,proof.md#s072-01,14,Main
+S072-02,72,Note,Proof,proof.md#s072-02,25,Main
+S073-01,73,Theorem,Theorem 57 · A square-root bound and its large-mean constant,proof.md#s073-01,8,Main
+S073-02,73,Argument,A point-mass bound,proof.md#s073-02,33,Main
+S073-03,73,Argument,Exact constants at large mean values,proof.md#s073-03,14,Main
+S073-04,73,Argument,The variance also tends to infinity,proof.md#s073-04,9,Main
+S073-05,73,Argument,The sharpness of the sample mean,proof.md#s073-05,18,Main
+S074-01,74,Theorem,Theorem 58 · The optimal bound given a mean and variance,proof.md#s074-01,28,Main
+S074-02,74,Conclusion,Extremes of finite experiments,proof.md#s074-02,11,Main
+S074-03,74,Argument,The number of experiments tends to infinity,proof.md#s074-03,17,Main
+S074-04,74,Argument,The closure of the generalized distribution,proof.md#s074-04,28,Main
+S074-05,74,Example,Examples of minimum viable variance,proof.md#s074-05,10,Main
+S074-06,74,Argument,The sharp value for each $p_i<1$,proof.md#s074-06,21,Main
+S075-01,75,Argument,Probability inequalities,proof.md#s075-01,2,Main
+S075-02,75,Argument,Related prior methods,proof.md#s075-02,0,Main
+S075-03,75,Argument,permanent and coverage,proof.md#s075-03,1,Main
+S075-04,75,Argument,A constant and a fixed-deficit problem,proof.md#s075-04,0,Main
+S078-00,78,Introduction,Small parameters at a fixed relative variance deficit,proof.md#s078-00,10,Main
+S078-01,78,Theorem,Theorem 61 · Small parameters at a fixed relative variance deficit,proof.md#s078-01,7,Main
+S078-02,78,Argument,Consistent point probability expansion,proof.md#s078-02,49,Main
+S079-01,79,Theorem,Theorem 62 · Extremizers near unit relative deficit,proof.md#s079-01,8,Main
+S079-02,79,Argument,Constructed on the specified moments,proof.md#s079-02,22,Main
+S079-03,79,Argument,Structure Required for Approaching Sharp Values,proof.md#s079-03,37,Main
+S079-04,79,Argument,Finite evidence of pure Bernoulli,proof.md#s079-04,8,Main
+S080-01,80,Theorem,Theorem 63 · A sharp bound over the full deficit range,proof.md#s080-01,2,Main
+S080-02,80,Argument,Original model and closure,proof.md#s080-02,14,Main
+S080-03,80,Argument,Parts with high mean values,proof.md#s080-03,32,Main
+S080-04,80,Argument,Explicit enumeration,proof.md#s080-04,38,Main
+S080-05,80,Argument,Truncated error,proof.md#s080-05,40,Main
+S089-00,89,Introduction,Integer effects and a second term in Poisson approximation,proof.md#s089-00,12,Main
+S089-01,89,Theorem,Theorem 71 · Integer effects and a second term in Poisson approximation,proof.md#s089-01,9,Main
+S089-02,89,Argument,Constants and derivatives,proof.md#s089-02,14,Main
+S089-03,89,Argument,Local expansion near the sharp value,proof.md#s089-03,23,Main
+S089-04,89,Argument,Upper and lower bounds for the fixed mean,proof.md#s089-04,25,Main
+S090-01,90,Theorem,Theorem 72 · An endpoint slope and a finite approximation scheme,proof.md#s090-01,5,Main
+S090-02,90,Argument,Endpoint expansion,proof.md#s090-02,23,Main
+S090-03,90,Argument,Global absolute constant,proof.md#s090-03,37,Main
+S068-01,68,Theorem,Theorem 52 · Two column types and a Poisson binomial maximum,proof.md#s068-01,9,Main
+S068-02,68,Lemma,Lemma · A probability lemma,proof.md#s068-02,27,Main
+S068-03,68,Argument,Return the matrix,proof.md#s068-03,16,Main
+S068-04,68,Counterexample,Counterexample · An example for three types of columns,proof.md#s068-04,2,Main
+S076-01,76,Theorem,Theorem 59 · An equality probability for two binomial variables,proof.md#s076-01,9,Supporting
+S076-02,76,Argument,There is a weight that retains its original value,proof.md#s076-02,17,Supporting
+S076-03,76,Argument,Areas with large variance,proof.md#s076-03,27,Supporting
+S076-04,76,Argument,$r=1$ An infinite-parameter band,proof.md#s076-04,26,Supporting
+S076-05,76,Note,Exhaustive certificates for small parameters,proof.md#s076-05,37,Supporting
+S066-00,66,Introduction,A sharp permanent ratio with two entries per row,proof.md#s066-00,5,Supporting
+S066-01,66,Theorem,Theorem 51 · A sharp permanent ratio with two entries per row,proof.md#s066-01,14,Supporting
+S066-02,66,Argument,The constants of each face,proof.md#s066-02,8,Supporting
+S066-03,66,Argument,Calculation for a single cycle,proof.md#s066-03,35,Supporting
+S066-04,66,Argument,From one row to a full sparse matrix,proof.md#s066-04,17,Supporting
+S066-05,66,Note,The original Gyires inequality and equality cases,proof.md#s066-05,9,Supporting
+S069-01,69,Theorem,Theorem 53 · One exceptional column of a stochastic matrix,proof.md#s069-01,7,Supporting
+S069-02,69,Argument,Reduction of any two types of columns,proof.md#s069-02,35,Supporting
+S069-03,69,Argument,A special column completes the comparison for all orders,proof.md#s069-03,27,Supporting
+S055-01,55,Theorem,Theorem 42 · Ordinary and fractional costs for the Birkhoff polytope,proof.md#s055-01,7,Supporting
+S055-02,55,Argument,Edges and coordinates,proof.md#s055-02,28,Supporting
+S055-03,55,Argument,Fractional cost,proof.md#s055-03,14,Supporting
+S055-04,55,Argument,The gap in ordinary coverage,proof.md#s055-04,25,Supporting
+S055-05,55,Argument,Fixed relative gap,proof.md#s055-05,10,Supporting
+S055-06,55,Argument,Characterization of fractional optimal measures,proof.md#s055-06,39,Supporting
+S046-00,46,Introduction,"Products, joins and pyramids",proof.md#s046-00,6,Supporting
+S046-01,46,Theorem,Theorem 33 (Exact constants of simplex direct sums),proof.md#s046-01,20,Supporting
+S046-02,46,Theorem,Theorem 34 (Affine joins),proof.md#s046-02,7,Supporting
+S046-03,46,Note,Proof,proof.md#s046-03,30,Supporting
+S046-04,46,Argument,"One factor is an ellipsoid, and the other factor is arbitrary",proof.md#s046-04,14,Supporting
+S047-01,47,Theorem,Theorem 35 · Integral versus fractional covering costs,proof.md#s047-01,30,Supporting
+S047-02,47,Argument,General upper bound for fractions,proof.md#s047-02,19,Supporting
+S040-01,40,Theorem,Theorem 29 (Simplex case of Fejes Tóth conjecture),proof.md#s040-01,7,Supporting
+S040-02,40,Lemma,Lemma · Sign lemma,proof.md#s040-02,13,Supporting
+S040-03,40,Argument,Loss of scale on a facet,proof.md#s040-03,28,Supporting
+S040-04,40,Argument,The contrapositive gives a strict margin,proof.md#s040-04,13,Supporting
+S040-05,40,Argument,Choosing a segment for each remaining copy,proof.md#s040-05,35,Supporting
+S040-06,40,Conclusion,Optimality and Countable Extensions,proof.md#s040-06,25,Supporting
+S040-07,40,Corollary,Corollary · Prisms with either sign of homothety,proof.md#s040-07,23,Supporting

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "P035",
+    "title": "Rooted trees and the initial mass box",
+    "file": "P035.js",
+    "sha256": "7ee9c9f98339e7efbe2bc68927b16df4f9391035eff85f5f56b8e800f9bb976e",
+    "inputs": {},
+    "stdout_sha256": "c30427a1d7afcaa354445bb779bcaa863409e72ea8d137ffdb7f6ac03d52e319",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P036",
+    "title": "Uniform constructions and a weighted example",
+    "file": "P036.js",
+    "sha256": "11b7e09ed41d252a55ab0f8bcc00d604308676d9ec86f18069b42bcfb5675c2a",
+    "inputs": {},
+    "stdout_sha256": "009ef97c1283c28ca6e40cbe170735765422c3a3a64c72cae9189a8a80e9f17b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P116",
+    "title": "The sharp weighted simplex threshold and density bounds",
+    "file": "P116.py",
+    "sha256": "c006291449ccc56792d1f0605e8e4fbbf97e1ca5f24d15c40c682e7714a83fa4",
+    "inputs": {
+      "mass-certificate.json": "1dc6e1c4f9118f81cba566bcf3a57265c9b02dbf76005eed93226a350661de82"
+    },
+    "stdout_sha256": "405930791a8d951c042e1d81f617ddfa655e4fe3f95b9909fa1a9b7cf9dc4122",
+    "invoke": "script"
+  },
+  {
+    "id": "E021",
+    "file": "E021.py",
+    "inputs": {},
+    "title": "Square the rational enclosures and compare the density bounds without floating-point conversion. The separate P116 program is needed for the actual computer-assisted certificate.",
+    "sha256": "73a5178a4e80b73e8baddb7b998757af3480b5eedf1e6b6262bac398a3de5986",
+    "stdout_sha256": "598d588d96f884b90dcd24fc194beb2329b843761392caaa8158eb8ee5800f33",
+    "invoke": "script"
+  }
+]

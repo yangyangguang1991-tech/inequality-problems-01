@@ -1,0 +1,5 @@
+Dimension six lower bound 434/773
+Affine recurrence verified through n = 40.
+Symmetric mean inequality passed on the ternary grids.
+Random marking excludes q at or below 215 for n = 10000
+Random marking excludes q at or below 3000 for n = 1000000

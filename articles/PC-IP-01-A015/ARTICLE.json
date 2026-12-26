@@ -1,0 +1,44 @@
+{
+  "id": "PC-IP-01-A015",
+  "title": "A sharp perturbation of a distance form",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Peter Graham, Section 3",
+      "identifier": "hexagonmath.org/pdf/2612.00247v1#page=4",
+      "url": "https://hexagonmath.org/pdf/2612.00247v1#page=4"
+    },
+    {
+      "name": "hexagonmath.org",
+      "identifier": "hexagonmath.org/2612.00247v1",
+      "url": "https://hexagonmath.org/2612.00247v1"
+    }
+  ],
+  "summary": "A one-dimensional Dirichlet quotient determines the best universal coefficient at a fixed multiplicity cap and the optimal perturbation size.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-015",
+      "result": "Proof proposed",
+      "location": "Section 60 and the linked proof index",
+      "note": "The distance form and the original sufficient perturbation are due to Peter Graham. The optimization is uniform over the models allowed by the cap."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-015/article.pdf",
+  "tex": "entries/PC-IP-01-015/article.tex"
+}

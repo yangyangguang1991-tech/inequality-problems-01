@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F005",
+  "title": "Permanents of stochastic matrices",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Matrix analysis"
+  ],
+  "summary": "Compare a permanent with products or Gram matrices under rank or type constraints.",
+  "sources": [],
+  "path": "README.md"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "PC-IP-01-002",
+  "title": "What denominator clears the quadratic coefficients in Remark 6 of the earlier expansion problem?",
+  "type": "Problem",
+  "origin": "Literature",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Discrete analysis"
+  ],
+  "sources": [
+    {
+      "name": "Optimal discrete Hardy–Rellich–Birman inequalities, Remark 6",
+      "identifier": "arXiv 2405.07742v1#S1",
+      "url": "https://arxiv.org/html/2405.07742v1#S1"
+    }
+  ],
+  "summary": "Scaling coefficient k by four to the power k minus the order gives an integer. Its parity is determined by a binary generating series.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O002"
+  ],
+  "family_ids": [
+    "PC-IP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A002"
+  ]
+}

@@ -1,0 +1,3 @@
+Balanced functions without a period: 58
+Relations tested: 28736
+Every active diagonal deficit checked in four dimensions of the register

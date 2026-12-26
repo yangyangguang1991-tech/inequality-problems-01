@@ -1,0 +1,40 @@
+{
+  "id": "PC-IP-01-O016",
+  "title": "Stochastic Gram permanent",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Matrix analysis"
+  ],
+  "sources": [
+    {
+      "name": "Minc problem list, Gyires question",
+      "identifier": "yair-lavi.com/mincs-list/conjecture-20/index.html",
+      "url": "https://yair-lavi.com/mincs-list/conjecture-20/index.html"
+    },
+    {
+      "name": "itsdavis.com",
+      "identifier": "itsdavis.com/solved-conjectures/docs/gyires-ratio-research/",
+      "url": "https://itsdavis.com/solved-conjectures/docs/gyires-ratio-research/"
+    },
+    {
+      "name": "Cinna Davis, Gyires's inequality under rank, moment or spectral bounds",
+      "identifier": "itsdavis.com/solved-conjectures/results/gyires-rank-two/",
+      "url": "https://itsdavis.com/solved-conjectures/results/gyires-rank-two/"
+    },
+    {
+      "name": "Peter McCullagh, determinant approximation for permanents",
+      "identifier": "arXiv 1205.5723",
+      "url": "https://arxiv.org/abs/1205.5723"
+    },
+    {
+      "name": "Brice Pouly, singular values and the cost of sampling without replacement",
+      "identifier": "hexagonmath.org/2612.02156v1",
+      "url": "https://hexagonmath.org/2612.02156v1"
+    }
+  ],
+  "summary": "When is the permanent of a stochastic Gram matrix bounded by that of its doubly stochastic factor?",
+  "path": "README.md"
+}

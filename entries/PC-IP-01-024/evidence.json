@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P040",
+    "title": "Enumeration and coloring of graphs without four-cycles",
+    "file": "P040.js",
+    "sha256": "a782f9e1ce1a3712f9e8949ac9583b1ed87fe502d72c756e37020bd590078d4f",
+    "inputs": {},
+    "stdout_sha256": "41d6543783ffae96d4478cff11c2c1dbaf74c49e6f4d3cc1ecdd10ac7bc1958e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P043",
+    "title": "Decoding, classical scores and obstruction embeddings",
+    "file": "P043.js",
+    "sha256": "97931582c4455c5abeff1f2ee2455bec28cbb967168cabc0e94e950848cce447",
+    "inputs": {},
+    "stdout_sha256": "99190633d51c431e9d92eb1f031b614f603b01460d2d06d20ef9695cc8d73f83",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E024",
+    "file": "E024.py",
+    "inputs": {},
+    "title": "Build the full 24-edge orthogonality graph, then delete an edge and test the 23-edge witness. Eight star centers give 31 promises. This checks a witness and leaves global minimality to the classification.",
+    "sha256": "ad63f56824900d8ef9ca4245fb49942afd50677a18df3b94d473db4fc1c2074a",
+    "stdout_sha256": "b892e0089b71c4cb06a50fdd3edead11864e440e9b3fa8ff434b4100b050d0d9",
+    "invoke": "script"
+  }
+]

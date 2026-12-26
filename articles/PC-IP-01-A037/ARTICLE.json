@@ -1,0 +1,51 @@
+{
+  "id": "PC-IP-01-A037",
+  "title": "Threefold quantum convolution and mixed moments",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Kaifeng Bu, Weichen Gu, Arthur Jaffe. Stabilizer Testing and Magic Entropy via Quantum Fourier Analysis",
+      "identifier": "arXiv 2306.09292#page=8",
+      "url": "https://arxiv.org/pdf/2306.09292#page=8"
+    },
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    }
+  ],
+  "summary": "Through three qubits the ordered bound holds at all spectra. For two pure shifted inputs and four simple tops the active ranks determine the optimal stability exponent. Weighted vertex covers give exact distances for alternating chains of small rotations. The distance formula extends to multiple small rotations at a common spectral drop.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O037"
+  ],
+  "family_ids": [
+    "PC-IP-01-F012"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-037",
+      "result": "Partial result",
+      "location": "Article, including the section on several rotations at the same spectral drop, and the local proof index",
+      "note": "The repeated-input assumptions, normalization of the convolution and allowed output ranks vary between results. They are stated separately."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-037/article.pdf",
+  "tex": "entries/PC-IP-01-037/article.tex"
+}

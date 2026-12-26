@@ -1,0 +1,54 @@
+{
+  "id": "PC-IP-01-A005",
+  "title": "Truncated boxes and illumination in three dimensions",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Aiger, Har-Peled and Žužić",
+      "identifier": "arXiv 2611.32334v3",
+      "url": "https://arxiv.org/abs/2611.32334v3"
+    },
+    {
+      "name": "Dror Aiger, Sariel Har-Peled, Goran Žužić. Hadwiger's Covering Conjecture in Three Dimensions",
+      "identifier": "arXiv 2611.32334v3#S4",
+      "url": "https://arxiv.org/html/2611.32334v3#S4"
+    },
+    {
+      "name": "msp.org",
+      "identifier": "msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf",
+      "url": "https://msp.org/pjm/2006/228-2/pjm-v228-n2-p08-p.pdf"
+    },
+    {
+      "name": "Lu Liu, Chan He and Senlin Wu, Finite Attainment and Rationality of Homothetic Covering Functionals",
+      "identifier": "10.3390/math14234364",
+      "url": "https://doi.org/10.3390/math14234364"
+    }
+  ],
+  "summary": "For a cube missing one corner the optimum in dimension five is 7/12. In dimension six it is strictly greater than 53/94 and at most 4/7. In higher dimensions the squared loss budget divided by the number of free coordinates has a lower bound with both a logarithm and a log-log term.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O005"
+  ],
+  "family_ids": [
+    "PC-IP-01-F002"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-005",
+      "result": "Partial result",
+      "location": "Article, including the section on reassigning the two negative pairs, and the local proof index",
+      "note": "The designated-face result is a count under retained-corner hypotheses. It does not decide the unrestricted seven-copy question in dimension three."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-005/article.pdf",
+  "tex": "entries/PC-IP-01-005/article.tex"
+}

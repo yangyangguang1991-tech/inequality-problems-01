@@ -1,0 +1,47 @@
+locator,section,kind,heading,path,formula_count,role
+S040-01,40,Theorem,Theorem 29 (Simplex case of Fejes Tóth conjecture),proof.md#s040-01,7,Main
+S040-02,40,Lemma,Lemma · Sign lemma,proof.md#s040-02,13,Main
+S040-03,40,Argument,Loss of scale on a facet,proof.md#s040-03,28,Main
+S040-04,40,Argument,The contrapositive gives a strict margin,proof.md#s040-04,13,Main
+S040-05,40,Argument,Choosing a segment for each remaining copy,proof.md#s040-05,35,Main
+S040-06,40,Conclusion,Optimality and Countable Extensions,proof.md#s040-06,25,Main
+S040-07,40,Corollary,Corollary · Prisms with either sign of homothety,proof.md#s040-07,23,Main
+S046-00,46,Introduction,"Products, joins and pyramids",proof.md#s046-00,6,Main
+S046-01,46,Theorem,Theorem 33 (Exact constants of simplex direct sums),proof.md#s046-01,20,Main
+S046-02,46,Theorem,Theorem 34 (Affine joins),proof.md#s046-02,7,Main
+S046-03,46,Note,Proof,proof.md#s046-03,30,Main
+S046-04,46,Argument,"One factor is an ellipsoid, and the other factor is arbitrary",proof.md#s046-04,14,Main
+S050-00,50,Introduction,Mixed costs for convex disks,proof.md#s050-00,30,Main
+S050-01,50,Theorem,Theorem 38 · Mixed costs for convex disks,proof.md#s050-01,17,Main
+S050-02,50,Argument,Trapezoid and contained coverage,proof.md#s050-02,18,Main
+S059-01,59,Theorem,Theorem 45 · All-negative covers of simplices and trapezoids,proof.md#s059-01,55,Main
+S059-02,59,Argument,All-negative covers of a trapezoid,proof.md#s059-02,20,Main
+S059-03,59,Argument,Quadrilateral with Unequal Intercepts,proof.md#s059-03,5,Main
+S062-01,62,Theorem,Theorem 47 · Products of smooth centrally symmetric disks,proof.md#s062-01,7,Main
+S062-02,62,Note,Measure on the planar boundary,proof.md#s062-02,32,Main
+S062-03,62,Argument,Integrate over a coordinate circle,proof.md#s062-03,12,Main
+S062-04,62,Argument,Remove one illuminating direction,proof.md#s062-04,9,Main
+S063-01,63,Theorem,Theorem 48 · Complex graph bodies and sums of two planar factors,proof.md#s063-01,10,Main
+S063-02,63,Argument,Lower bound,proof.md#s063-02,14,Main
+S063-03,63,Argument,Upper bound,proof.md#s063-03,10,Main
+S063-04,63,Argument,Exactly solvable elements of the second family,proof.md#s063-04,32,Main
+S064-01,64,Theorem,Theorem 49 · Volume efficiency of reversed homotheties,proof.md#s064-01,7,Main
+S064-02,64,Note,Proof,proof.md#s064-02,18,Main
+S064-03,64,Argument,Explicit expressions for simplexes,proof.md#s064-03,9,Main
+S064-04,64,Argument,Calculate all edges and interior areas simultaneously,proof.md#s064-04,22,Main
+S064-05,64,Argument,Growth rate,proof.md#s064-05,14,Main
+S064-06,64,Note,Low-dimensional boundary,proof.md#s064-06,8,Main
+S065-01,65,Theorem,Theorem 50 · An oblique cut and a quadrilateral construction,proof.md#s065-01,8,Main
+S065-02,65,Argument,Construction,proof.md#s065-02,23,Main
+S065-03,65,Argument,Lower bound of mixed convex functions for general quadrilaterals,proof.md#s065-03,37,Main
+S071-00,71,Introduction,Triangular bounds and signed covers of quadrilaterals,proof.md#s071-00,1,Main
+S071-01,71,Theorem,Theorem 55 · Triangular bounds and signed covers of quadrilaterals,proof.md#s071-01,11,Main
+S071-02,71,Argument,The cost remaining after a positive copy,proof.md#s071-02,20,Main
+S071-03,71,Argument,Triangle bounding,proof.md#s071-03,23,Main
+S071-04,71,Argument,Quadrilateral,proof.md#s071-04,17,Main
+S054-01,54,Theorem,Theorem 41 · Sharp covering inequalities for parallel truncations,proof.md#s054-01,51,Supporting
+S056-01,56,Theorem,Theorem 43 · Fractional cost for complex graph bodies,proof.md#s056-01,40,Supporting
+S049-01,49,Theorem,Theorem 37 · Hanner polytopes and convex bodies defined by graphs,proof.md#s049-01,9,Supporting
+S049-02,49,Argument,Graph bodies and their covering functionals,proof.md#s049-02,27,Supporting
+S047-01,47,Theorem,Theorem 35 · Integral versus fractional covering costs,proof.md#s047-01,30,Supporting
+S047-02,47,Argument,General upper bound for fractions,proof.md#s047-02,19,Supporting

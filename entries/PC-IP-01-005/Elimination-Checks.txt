@@ -1,0 +1,4 @@
+z 0 arrays 19683 terminal vectors 531441 extendible 159
+z 1 arrays 19683 terminal vectors 531441 extendible 0
+denominator 20 greatest extension 19/20 3/20 -1
+denominator 30 greatest extension 1 -11/30 -8/15

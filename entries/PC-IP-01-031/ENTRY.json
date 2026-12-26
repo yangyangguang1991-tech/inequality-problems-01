@@ -1,0 +1,69 @@
+{
+  "id": "PC-IP-01-031",
+  "title": "How much multiplicity suffices for the sorted state to optimize the rank-eight fourth moment?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    },
+    {
+      "name": "Daegeon Kang, three qubits per party",
+      "identifier": "github.com/d3741141-arch/e27-stabilizer-entropy",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "At rank eight no multiplicity condition is necessary at order two, by the value theorem of Saturnboots proved in the companion. The interpolation problem at real orders has a four-atom extremal signed measure and a strict separation from actual Pauli data.",
+  "status": "Resolved in cited work",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O031"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "companion": {
+    "text": "Rank-Eight-Proof.md",
+    "pdf": "Rank-Eight-Proof.pdf",
+    "tex": "Rank-Eight-Proof.tex",
+    "check": "Rank-Eight-Checks.py"
+  },
+  "article_ids": [
+    "PC-IP-01-A031"
+  ]
+}

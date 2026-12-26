@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-A026",
+  "title": "A rational certificate at Schmidt rank seven",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    },
+    {
+      "name": "Heming Xiao, rank-seven argument",
+      "identifier": "github.com / 04896eee2c449fdaa7e0fa98652afdd1f47dfd18",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy/tree/04896eee2c449fdaa7e0fa98652afdd1f47dfd18"
+    },
+    {
+      "name": "research.shunyaekam.com",
+      "identifier": "research.shunyaekam.com/papers/schmidt-rank-seven/",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/"
+    }
+  ],
+  "summary": "A finite reduction supplies 210 rational spectral checks, together with obstructions to weaker relaxations.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O026"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-026",
+      "result": "Proof proposed",
+      "location": "Section 131 and the linked proof index",
+      "note": "The general rank-seven claim is credited to Heming Xiao. This contribution is a route to checking a restricted polynomial system. It is not a priority claim for rank seven."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-026/article.pdf",
+  "tex": "entries/PC-IP-01-026/article.tex"
+}

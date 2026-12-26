@@ -1,0 +1,5 @@
+Sheets 2 connected pairs 1 small stars 2 five-edge selections 0
+Sheets 3 connected pairs 22 small stars 42 five-edge selections 0
+Sheets 4 connected pairs 414 small stars 0 five-edge selections 3168
+Sheets 5 connected pairs 11016 small stars 0 five-edge selections 166560
+Terminal determinant identities 625

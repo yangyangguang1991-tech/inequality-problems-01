@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-A033",
+  "title": "Pauli symmetries of reduced states",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, Section 3",
+      "identifier": "arXiv 2609.13106v2#S3",
+      "url": "https://arxiv.org/html/2609.13106v2#S3"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2#A2",
+      "url": "https://arxiv.org/html/2609.13106v2#A2"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    },
+    {
+      "name": "Robert T. Powers and Erling Stormer, Free States of the Canonical Anticommutation Relations",
+      "identifier": "Communications in Mathematical Physics 16",
+      "url": "https://inspirehep.net/literature/65435"
+    }
+  ],
+  "summary": "At rank nine independent nontrivial Pauli splittings suffice, including a one-dimensional sign space. The excess is bounded by a square-root estimate using only the two lists of marginal Pauli commutator norms, without a spectral gap or paired signs.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O033"
+  ],
+  "family_ids": [
+    "PC-IP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-033",
+      "result": "Partial result",
+      "location": "Article and Section 251 and the linked proof index",
+      "note": "The value comparison covers every nontrivial splitting, including one plus eight. The additional strict loss excludes one plus eight."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-033/article.pdf",
+  "tex": "entries/PC-IP-01-033/article.tex"
+}

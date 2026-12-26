@@ -1,0 +1,36 @@
+{
+  "id": "PC-IP-01-O021",
+  "title": "Infimal barycentric ratio",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Discrete geometry"
+  ],
+  "sources": [
+    {
+      "name": "Papp, Regős, Domokos and Bozóki, Corollary 6",
+      "identifier": "arXiv 2302.04252#page=5",
+      "url": "https://arxiv.org/pdf/2302.04252#page=5"
+    },
+    {
+      "name": "Papp et al., published article",
+      "identifier": "DOI 10.1016/j.ejor.2023.04.028",
+      "url": "https://doi.org/10.1016/j.ejor.2023.04.028"
+    },
+    {
+      "name": "Papp et al., verification materials",
+      "identifier": "github.com/dpapp-github/mono-unstable",
+      "url": "https://github.com/dpapp-github/mono-unstable"
+    },
+    {
+      "name": "Almádi, Dawson and Domokos, Weighting Convex Bodies",
+      "identifier": "arXiv 2612.20133",
+      "url": "https://arxiv.org/abs/2612.20133"
+    }
+  ],
+  "summary": "What is the infimum of the barycentric mass ratio permitting exactly one stable facet in dimension nine?",
+  "path": "README.md"
+}

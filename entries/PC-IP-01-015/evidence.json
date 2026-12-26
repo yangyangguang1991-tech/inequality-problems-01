@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P023",
+    "title": "Edge graphs, covers and distance forms",
+    "file": "P023.js",
+    "sha256": "316fc076b44276f5d0e15d64690a82f953146f223bfe48df720c4cc1016791f6",
+    "inputs": {},
+    "stdout_sha256": "1272e4444f6d3a50889838ae9c82bf0f8556162cff111c0963f5f7ff0d7aa857",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E015",
+    "file": "E015.py",
+    "inputs": {},
+    "title": "On two gaps the Dirichlet quotient is exactly half the interior weight. Verify the two affine branches of the perturbation bound on either side of their intersection.",
+    "sha256": "a92e0c4680e46fe33fe3bb656f9bbfa476e2cf7d92de48388878ea86502ce903",
+    "stdout_sha256": "e51756d64b9cebbb1cf920bbf950978047e095790ccc847a01f6682094f1b2c3",
+    "invoke": "script"
+  }
+]

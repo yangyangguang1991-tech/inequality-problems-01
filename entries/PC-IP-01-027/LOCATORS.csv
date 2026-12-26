@@ -1,0 +1,15 @@
+locator,section,kind,heading,path,formula_count,role
+S133-01,133,Note,Problem and conventions,proof.md#s133-01,8,Main
+S133-02,133,Theorem,Theorem A,proof.md#s133-02,10,Main
+S133-03,133,Theorem,Theorem B,proof.md#s133-03,1,Main
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,proof.md#s134-00,61,Main
+S135-00,135,Study,Paying for overlap in dimension seven,proof.md#s135-00,53,Main
+S136-00,136,Study,Explicit constants in the full-dimensional regime,proof.md#s136-00,21,Main
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,proof.md#s137-00,45,Main
+S138-00,138,Study,A determinant correction with inexact triple marginals,proof.md#s138-00,56,Main
+S139-00,139,Study,Two exceptional amplitudes,proof.md#s139-00,25,Main
+S140-00,140,Study,Signed affine decompositions for real frames,proof.md#s140-00,26,Main
+S141-00,141,Study,Determinant sums and equality for complex frames,proof.md#s141-00,24,Main
+S142-00,142,Study,Evidence and limits of the support restrictions,proof.md#s142-00,0,Main
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,proof.md#s131-00,16,Supporting
+S131-01,131,Argument,Finite Spectrum Inequality,proof.md#s131-01,22,Supporting

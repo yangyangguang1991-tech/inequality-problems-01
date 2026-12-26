@@ -1,0 +1,35 @@
+{
+  "id": "PC-IP-01-O017",
+  "title": "Poisson density ratio",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press, variance-bound proposal and the square-root question",
+      "identifier": "www.evidencepress.org/releases/poisson-binomial-density-ratio/",
+      "url": "https://www.evidencepress.org/releases/poisson-binomial-density-ratio/"
+    },
+    {
+      "name": "Dümbgen and Wellner, Poisson-binomial density ratios, Theorems 1 and 2",
+      "identifier": "arXiv 1910.03444#page=2",
+      "url": "https://arxiv.org/pdf/1910.03444#page=2"
+    },
+    {
+      "name": "Mattner, extremal Bernoulli laws",
+      "identifier": "arXiv 2204.06040",
+      "url": "https://arxiv.org/abs/2204.06040"
+    },
+    {
+      "name": "Baillon, Cominetti and Vaisman, point probabilities",
+      "identifier": "DOI 10.1017/S0963548315000127",
+      "url": "https://doi.org/10.1017/S0963548315000127"
+    }
+  ],
+  "summary": "What is the sharp uniform square-root factor for pointwise comparison with a Poisson law of equal mean, and how can the optimum at prescribed moments be computed?",
+  "path": "README.md"
+}

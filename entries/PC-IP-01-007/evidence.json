@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P015",
+    "title": "Dual templates and equality matrices",
+    "file": "P015.js",
+    "sha256": "97d4bf796038b646ee813e2c1e1cc9383dbfc9440d14877d59d4cf39a1cef757",
+    "inputs": {},
+    "stdout_sha256": "f37dbce176e9382a349c67aef5e89d57b49e0f87b0a7df485f1f58932f1965de",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E007",
+    "file": "E007.py",
+    "inputs": {},
+    "title": "Check balanced reciprocal minimization by enumerating all small compositions. This is the discrete minimization after the geometric reduction.",
+    "sha256": "cd4ccd7bb36adb8560e55f6b68b05e5e39bc6125809c42bc83cf82a5eac53b70",
+    "stdout_sha256": "05c56a4fe92600b4db2dfc806530d1f66d25a5d1b523f979cedfc5ebb6379581",
+    "invoke": "script"
+  }
+]

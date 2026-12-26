@@ -1,0 +1,4 @@
+Sorted codes 586
+17 projected 586
+limit 17 boxes 586 search [(0, 1), (1, 245), (2, 595), (3, 432), (4, 327), (5, 8), (6, 8)] witness None
+The common parameters exclude z > 1/17.

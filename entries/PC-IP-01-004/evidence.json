@@ -1,0 +1,128 @@
+[
+  {
+    "id": "P002",
+    "title": "Rational comparison of the two weights",
+    "file": "P002.js",
+    "sha256": "d0552bd4776e4a1d986a787fc205fe6305faab1861baf108b2775c00f1680b99",
+    "inputs": {},
+    "stdout_sha256": "ebeff9044b5fa5850843ab059a2b2144312976e8a9720b17f8f1a48035f1e189",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P003",
+    "title": "Interval bounds in order two",
+    "file": "P003.js",
+    "sha256": "608d9bcc73c6194e632bc6b39825e4bba0305017640b97daf32bdb5da0660c2d",
+    "inputs": {},
+    "stdout_sha256": "ace999e7f536f4fb1cce63efcc13703ce190f404e819a60594b86196def85a78",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P004",
+    "title": "Bernstein coefficients in order six",
+    "file": "P004.js",
+    "sha256": "1c9d1fd7e554d51230645648033ad07af322e9a360827783146b7ad735881e69",
+    "inputs": {},
+    "stdout_sha256": "1e09dfcbf29edc2d2a3983e7ee14dc0da4ef72b0560a0c12784b4dfa55a9575c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P005",
+    "title": "Isolating negative roots",
+    "file": "P005.js",
+    "sha256": "8ac1a29b9fe1ada2bc5e22baaa1d0210059c6c2ecd788ac363189fcd86395da0",
+    "inputs": {},
+    "stdout_sha256": "b3cbf407dbc242a231b2db09a3a130f635d1bb87126f039617269699167345a5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P006",
+    "title": "Interval bounds for an integral density",
+    "file": "P006.js",
+    "sha256": "70125be1366da08a902c69900455edadf2c98337d46a75d6d8a53cbebb389bc1",
+    "inputs": {},
+    "stdout_sha256": "2c65a89f03fca4b193a74a42e29cf5af781d9cb19de12a0946994f94b761aa1c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P007",
+    "title": "The left tail in order seven",
+    "file": "P007.js",
+    "sha256": "1dc7b4b73bdcaf202140bea48c1245b443e3ae1d4b28498d3ee864e63dad270a",
+    "inputs": {},
+    "stdout_sha256": "764934edce871862f9bde4db108241646e4210cf8112610ac5723d20cb7a5c9a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P008",
+    "title": "Cumulants in order seven",
+    "file": "P008.js",
+    "sha256": "94cb469e6789ba4e62f91bbed59f82c967ed9359d17534a4d2c9da96fdccf98a",
+    "inputs": {},
+    "stdout_sha256": "cb663c84c65f748b225950f724d4e16f385fc135956bcefbdcda7ea018f7b0a9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P013",
+    "title": "A strict comparison for a negative weight",
+    "file": "P013.js",
+    "sha256": "78ceada1ed96d548bd563bf9405597fea33c5008989c1bf783650bfc47247a5c",
+    "inputs": {},
+    "stdout_sha256": "124140699cc262b44ef61772f044bc637ecdb2e9701d9565a02d50f709139586",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P014",
+    "title": "Positive polynomials and low-order examples",
+    "file": "P014.js",
+    "sha256": "e747f551018b158869e9c0124dabcf59327606e4120cb874869869e7592d0ea3",
+    "inputs": {},
+    "stdout_sha256": "a4138e4da133a1228789ca56e2ad29708dcec14e4acddaa674a337e5a07944fd",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P018",
+    "title": "Negative weight at order 359",
+    "file": "P018.js",
+    "sha256": "29b00fb1ffcb5b657aaf8763cdf5ada9254fc4a5092389d96cc104fc81278528",
+    "inputs": {},
+    "stdout_sha256": "f1d8952e35c706bebb7747ac539805fab027bb50ba6da78f7aff92b78fbb8d6a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P019",
+    "title": "Scanning for the first negative site",
+    "file": "P019.js",
+    "sha256": "d69a6bcc29ede07af89962aa5aee723167eb461c0d8f75d7b381011ac19869e4",
+    "inputs": {},
+    "stdout_sha256": "56cb5db03cc388b6554ff5bc9eda436d55e990dd3fc7345f4f141598eb2219e0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P021",
+    "title": "Coefficients of derivative polynomials",
+    "file": "P021.js",
+    "sha256": "480b73844815d06ef4bd69d275ef4e01e8282fc1d55205d45df3f7e014e3ce71",
+    "inputs": {},
+    "stdout_sha256": "1bc9a19ea396a60c1a71f6cc4c49075de353b64ef3302d203efd743981b2c791",
+    "invoke": "stdin"
+  },
+  {
+    "id": "birman-order2-certificate",
+    "title": "Birman Order2 Certificate",
+    "file": "birman-order2-certificate.js",
+    "sha256": "2720ec4fb88a06c9a6006593905987129f2e7281a663450ea169ada8db49adcc",
+    "inputs": {},
+    "stdout_sha256": "08046a555b3375c0c0e3c8a7f63405dcc13f7a3c8196e0488d24415f339168e4",
+    "invoke": "script"
+  },
+  {
+    "id": "E004",
+    "file": "E004.py",
+    "inputs": {},
+    "title": "Check the count at and to both sides of every integer transition. Strict negativity excludes the zero itself.",
+    "sha256": "a2129b820cb26bb564e9c6e47979610b70b20b83acf6de633634cfe741c17212",
+    "stdout_sha256": "04b22e0f7a813dc3b1dd8cbac58ebcfa2676845b370b9591ba635221550081c6",
+    "invoke": "script"
+  }
+]

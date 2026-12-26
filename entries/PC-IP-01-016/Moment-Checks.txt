@@ -1,0 +1,4 @@
+Orders 2 to 6 and rounding constants verified
+Leaves 1579 excluded by cuts 173
+Accepted by depth [15, 123, 1006, 262, 0, 0, 0, 0, 0]
+Residual and normalized trace upper bounds -1253/100000000 48756421/12500000

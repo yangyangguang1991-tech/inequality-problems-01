@@ -1,0 +1,4 @@
+Dimension 3 scale 14/23 closed cells 50
+Dimension 4 scale 3/5 closed cells 35
+Dimension 5 scale 23/39 closed cells 126
+Dimension 6 scale 38/65 closed cells 210

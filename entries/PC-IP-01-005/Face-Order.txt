@@ -1,0 +1,4 @@
+Ordered four-tuples tested 1341
+Scale and cost comparisons verified
+Complementary edge cases tested 2115
+Unmarked singleton comparisons verified

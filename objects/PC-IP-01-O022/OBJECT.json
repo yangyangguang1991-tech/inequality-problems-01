@@ -1,0 +1,42 @@
+{
+  "id": "PC-IP-01-O022",
+  "title": "Message cost of a pair of bases",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Cruzeiro, two measurement settings",
+      "identifier": "arXiv 2608.05092v2#S4.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S4.SS3"
+    },
+    {
+      "name": "Cruzeiro, finite communication games",
+      "identifier": "arXiv 2608.05092",
+      "url": "https://arxiv.org/abs/2608.05092"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2608.05092v2#S3",
+      "url": "https://arxiv.org/html/2608.05092v2#S3"
+    },
+    {
+      "name": "Yi Yu, negative ququart result as cited by Peng",
+      "identifier": "DOI 10.5281/zenodo.25110949",
+      "url": "https://doi.org/10.5281/zenodo.25110949"
+    },
+    {
+      "name": "Liuning Peng, Lean 4 formalization report, aiXiv 2612.04335",
+      "identifier": "aixiv.online/abs/2612.04335",
+      "url": "https://aixiv.online/abs/2612.04335"
+    }
+  ],
+  "summary": "In which dimension can two projective measurement settings first require more classical messages than the dimension?",
+  "path": "README.md"
+}

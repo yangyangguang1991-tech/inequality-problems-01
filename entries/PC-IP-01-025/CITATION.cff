@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-025 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-025 — A deficit in balanced Boolean information"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Two endpoint noise inequalities yield an explicit multiple of the noise-stability deficit and a Fourier-tail bound. For nontrivial correlation, equality in the first bound forces a signed coordinate."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-025"

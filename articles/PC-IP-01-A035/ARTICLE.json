@@ -1,0 +1,56 @@
+{
+  "id": "PC-IP-01-A035",
+  "title": "Projection bounds beyond dyadic ranks",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Sierant, Section 4",
+      "identifier": "arXiv 2609.13106v2#S4",
+      "url": "https://arxiv.org/html/2609.13106v2#S4"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "Certain non-dyadic descents allow arbitrary ancillary registers. At order two all patterns through rank eight are admissible. We also give an interpolation bound at real orders with a strict improvement for Pauli data.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O035"
+  ],
+  "family_ids": [
+    "PC-IP-01-F012"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-035",
+      "result": "Partial result",
+      "location": "Article and Section 287 and the linked proof index",
+      "note": "Each result uses its own admissible set of ranks and gaps. One-point estimates do not imply all of the mixed inequalities."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-035/article.pdf",
+  "tex": "entries/PC-IP-01-035/article.tex"
+}

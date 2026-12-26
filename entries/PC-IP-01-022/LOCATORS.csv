@@ -1,0 +1,24 @@
+locator,section,kind,heading,path,formula_count,role
+S108-01,108,Theorem,Theorem 88 · Four-dimensional preparations and two measurements,proof.md#s108-01,0,Main
+S108-02,108,Lemma,Lemma · A lemma on unitary matrices of order four,proof.md#s108-02,8,Main
+S108-03,108,Argument,From subformulas to messages,proof.md#s108-03,7,Main
+S108-04,108,Argument,The necessary and sufficient conditions for two sets of fixed bases,proof.md#s108-04,6,Main
+S109-01,109,Theorem,Theorem 89 · A six-dimensional separation and its message cost,proof.md#s109-01,16,Main
+S109-02,109,Argument,Seven messages are insufficient,proof.md#s109-02,27,Main
+S109-03,109,Argument,Any even-dimensional single reflection basis,proof.md#s109-03,13,Main
+S112-00,112,Introduction,A dual criterion and a finite bound in dimension four,proof.md#s112-00,10,Main
+S112-01,112,Lemma,Lemma,proof.md#s112-01,9,Main
+S112-02,112,Argument,Four-dimensional reduction,proof.md#s112-02,17,Main
+S116-00,116,Introduction,Five-dimensional compressions of a reflection,proof.md#s116-00,11,Main
+S116-01,116,Argument,Classification,proof.md#s116-01,22,Main
+S117-00,117,Introduction,Complex four-dimensional subspaces and rank-one reflections,proof.md#s117-00,14,Main
+S117-01,117,Argument,A directly verifiable contrast family,proof.md#s117-01,19,Main
+S121-00,121,Study,Prior work on preparation and noise bounds,proof.md#s121-00,1,Main
+S122-00,122,Introduction,The minimum dimension for two projective settings,proof.md#s122-00,0,Main
+S122-01,122,Theorem,Theorem,proof.md#s122-01,15,Main
+S123-01,123,Theorem,Theorem · Unitary matrices of order five,proof.md#s123-01,14,Main
+S124-01,124,Corollary,Corollary · Conclusion,proof.md#s124-01,4,Main
+S125-00,125,Study,An upper bound for rank-one reflections,proof.md#s125-00,40,Main
+S126-00,126,Study,Finite witnesses and a matching bound in even dimensions,proof.md#s126-00,36,Main
+S130-01,130,Theorem,Theorem · Gap Theorem,proof.md#s130-01,28,Main
+S130-02,130,Argument,The exact cost of the Tao matrix is eight,proof.md#s130-02,5,Main

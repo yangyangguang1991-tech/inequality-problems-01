@@ -1,0 +1,93 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Compile with pdflatex -no-shell-escape -halt-on-error article.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,graphicx,xcolor,fancyhdr}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage[unicode,breaklinks=true,pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{152C44}
+\definecolor{accent}{HTML}{006558}
+\definecolor{muted}{HTML}{45596B}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Yang-Guang Yang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Inequality Problems \enspace / \enspace I}
+\fancyhead[R]{\footnotesize\sffamily\color{accent}\paperid}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Yang-Guang Yang \enspace \textperiodcentered\enspace Research manuscript}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{.45em plus .13em minus .08em}
+\setlength{\parindent}{0pt}
+\emergencystretch=10em\tolerance=3600\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\newsavebox{\eqbox}
+\newcommand{\formula}[1]{\par\begingroup\centering
+\sbox{\eqbox}{$\displaystyle #1$}%
+\ifdim\wd\eqbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\eqbox}}\else\usebox{\eqbox}\fi\par\endgroup}
+\newcommand{\paperheading}[1]{\par\addvspace{.95em}\noindent
+{\color{ink}\large\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent
+{\color{accent}\bfseries\sffamily\raggedright #1\par}\nobreak}
+\newcommand{\front}[2]{\noindent{\small\sffamily\bfseries\color{accent}#1\par}
+\vspace{.25em}
+{\LARGE\bfseries\color{ink}\raggedright #2\par}\vspace{.12em}
+{\sffamily Yang-Guang Yang \enspace \color{muted}\small\href{https://orcid.org/0000-0001-9236-7544}{0000-0001-9236-7544}\par}
+\vspace{.35em}}
+
+\newcommand{\paperid}{PC-IP-01-A020}
+\hypersetup{pdftitle={Stable facets of a homogeneous simplex}}
+\begin{document}
+\front{RESEARCH ARTICLE}{Stable facets of a homogeneous simplex}
+\paperheading{Question}
+Can a homogeneous nine-dimensional simplex have exactly one stable facet?\par
+\paperheading{Result and approach}
+Translate the centroid to zero and scale each outward normal $u_i$ so its supporting equation is $u_i\cdot x=1$. The normals sum to zero. Failure of relative-interior contact for facet $i$ is equivalent to $u_i\cdot u_j\ge\|u_i\|^2$ for some $j\ne i$.\par
+An arrow to such a witness strictly increases norm. If just one facet is stable these arrows give a rooted tree on the ten polar vertices. The equal-mass obstruction excludes all such trees. The local integer calculation enumerates 719 isomorphism classes and checks positive definiteness. The conclusion for the homogeneous simplex uses only the equal-mass theorem and polarity.\par
+\paperheading{Scope and attribution}
+The lower bound and tree method are due to Papp, Regős, Domokos and Bozóki. Dawson gave the ten-dimensional construction. The public formalization task has its own criteria.\par
+\paperheading{Reading the proof}
+Full definitions and dependencies accompany this paper in \textit{proof.md}. Its section numbers are stable across the collection. The source register, local programs and reproduction notes travel with the article.\par
+
+\paperheading{Primary sources}
+\noindent {\small \href{https://lefttosolve.com/physics/p/monostable-homogeneous-simplex-dimension-nine}{Left to Solve, homogeneous nine-simplex}\par}
+\noindent {\small \href{https://arxiv.org/pdf/2302.04252\#page=5}{Papp, Regős, Domokos and Bozóki, Corollary 6 / arXiv 2302.04252\#page=5}\par}
+\noindent {\small \href{https://doi.org/10.1016/j.ejor.2023.04.028}{Papp et al., published article / DOI 10.1016/j.ejor.2023.04.028}\par}
+
+\clearpage
+\paperheading{104. Stable facets of a uniform simplex in dimension nine}
+{\small\color{muted} The equal-mass vertex obstruction is due to Papp and coauthors. Its application here uses polarity.\par}
+\subhead{Theorem 84}
+Every nondegenerate nine-dimensional simplex of uniform volume density has at least two stable facets. More generally, for $d\ge1$ a uniform simplex of dimension $d$ with exactly one stable facet exists if and only if $d\ge10$. Throughout, a facet has codimension one. Dawson constructed the ten-dimensional example in 1985. Dawson and Finbow ruled out dimensions at most eight in 2001. Bozóki and coauthors recorded the remaining dimension-nine case. Left to Solve lists the formal question separately. The argument here is a mathematical proof proposal with no claim of a verified Lean submission. The original problems related to the nine-dimensional space are \textit{R159}, Dawson--Finbow's history and criteria \textit{R160}, Dawson--Finbow 2001 \textit{R161}, and Bozóki et al.'s discussion of the nine-dimensional space \textit{R162}.\par
+\subhead{Center of mass and polar simplex}
+Let the vertices of the non-degenerate simplex be $v_0,\ldots,v_d$. Translate an internal reference point to the origin. Write its positive barycentric weights as $q_i$, i.e., $\sum_i q_i v_i=0$, and denote it as $M=\sum_iq_i$. The uniform solid can be taken as $q_i=1$. Let $u_i$ be the normal vector of the opposite hyperplane, and normalize it to obtain the equation as $\langle u_i,x\rangle=1$.\par
+\formula{\langle u_i,v_j\rangle=1\quad(j\ne i),\qquad
+\langle u_i,v_i\rangle=1-M/q_i,\qquad \sum_iq_i u_i=0.}
+The first equation defines the hyperplane, the second equation is derived from the linear relationships of the vertices. The last equation merely requires an inner product with each $v_j$. These normal vectors span the entire space, with each $d$ being linearly independent. In fact, fixing $k$, if $\sum_{i\ne k}a_i u_i=0$, and an inner product with $v_k$ yields $\sum a_i=0$, then comparing with each $v_j$ gives $a_j=0$. Conversely, for any $d$ rank and $d+1$ normal vectors satisfying the above positive relations, the $d$ planes other than the $i$ th one are combined to obtain $v_i$. The same inner product relation indicates that $v_i$ satisfies all half-space constraints, $\sum q_i v_i=0$, and each face pairs with its opposite vertex. Thus, a simplex with that point as a reference point is constructed.\par
+\subhead{Projection Criterion}
+The perpendicular foot from the origin to the affine hull of facet $i$ is $u_i/\|u_i\|^2$. It lies in the relative interior precisely when $\langle u_i,u_j\rangle<\|u_i\|^2$ holds for every $j\ne i$. Thus facet $i$ fails to be stable if and only if there is a witness $j\ne i$ satisfying\par
+\formula{\langle u_i,u_j\rangle\ge\|u_i\|^2. \quad \text{(104.1)}}
+Equality puts the foot on another supporting hyperplane and therefore excludes relative-interior contact as well. By Cauchy--Schwarz and $u_i\ne u_j$, the arrow $i\to j$ strictly increases the norm. Every vector of maximum norm gives a stable facet. If exactly one facet is stable, choosing one arrow at each other index yields a tree rooted at that facet. Conversely, a full-rank structure satisfying all root-directed arrows has exactly one stable facet, since there is always a stable facet, and the remaining surfaces are excluded.\par
+\subhead{The published results yield a negative answer}
+In uniform conditions $\sum_i u_i=0$, thus the same point mass is placed at each vertex $u_i$ of the polar simplex, and the center of mass also lies at the origin. A vertex can independently touch its support hyperplane perpendicular to $u_i$ precisely when it satisfies all the strict inequalities in the preceding section. This is exactly the vertex instability equilibrium criterion used by Papp, Regős, Domokos, and Bozóki. Their Theorem 7 uses the weak inequality (104.1) at the remaining points. Their Corollary 6 requires at least eleven equal point masses for such a skeleton to have a single unstable vertex, regardless of ambient dimension. A nine-simplex has only ten facets. This argument also excludes lower dimensions, and a segment can be checked directly. The known constructions from dimension ten on complete the proof. \textit{Section 106} gives a uniform rational realization. The proof method and the priority of the eleven-vertex lower bound belong to the cited authors. This paper points out its direct implications for open nine-dimensional problems, and provides a compressed proof and weighted generalization of the entire computation. Papp et al. originally derived Theorem 7 \textit{R163}, the 2023 official publication version \textit{R164}, and the author's original computation proof \textit{R165}\par
+\paperheading{105. An exhaustive set of 719 integer certificates}
+\subhead{Theorem 85}
+Suppose that at most ten vectors have sum zero. If these vectors satisfy each edge $u_i\cdot(u_i-u_{p(i)})\le0$ in a rooted tree, then they are all zero. Repeated vectors and arbitrary finite ambient dimensions are allowed. The equal weights in the hypothesis refer to vertices.\par
+Take ten points, with the root number being 0. For any coordinate, set $x=(x_1,\ldots,x_9)^t$, and eliminate $x_0=-\mathbf1^t x$. Let $e_i$ be the $i$ th unit vector. Define a symmetric integer matrix of order nine.\par
+\formula{B_i=\begin{cases}
+2e_i e_i^t-e_i e_{p(i)}^t-e_{p(i)}e_i^t,&p(i)\ne0,\\
+2e_i e_i^t+e_i\mathbf1^t+\mathbf1 e_i^t,&p(i)=0 .
+\end{cases}}
+Each item $x^t B_i x=2x_i(x_i-x_{p(i)})$. If there exists a positive integer $w_i$ such that $Q=\sum_i w_i B_i$ is positive definite, then as long as one coordinate contains $x\ne0$, the sum over all coordinates yields $\sum_i2w_i u_i\cdot(u_i-u_{p(i)})>0$, which contradicts the edge condition. With fewer than ten points, a zero vector can be added under the root until ten points are reached, still satisfying the same condition. The addition is used solely for this vector lemma.\par
+The subtrees of the root can be uniquely decomposed into several unordered rooted trees. Using a bracket encoding with pairs of brackets around each subtree, and concatenating them according to the size of the subtrees and lexicographical order for equal sizes, all unlabeled types without omissions can be listed individually by induction. The numbers of subtrees ranging from 1 to 10 are $1,1,2,4,9,20,48,115,286,719$. The trees are sorted lexicographically based on the complete bracket string, and non-root nodes are numbered in preorder. Appendix O, paragraph 1, lists all integer weights in this order, with the maximum component being 1024. The nine order principal minors of Bareiss fractions free elimination exact verification $Q$ are all positive. Thus, 719 matrices cover the $9!=362880$ parent index table of the original paper examined by increasing labels. The weights are used only for row-by-row verification of clear inequalities, and there is no need to reproduce the numerical optimization of the weights. Section 2.3 of the original paper \textit{R166}\par
+\subhead{A theorem of alternatives for fixed weights and a fixed tree}
+For any positive $q$, the root can be eliminated. Let $F_i$ denote the symmetric matrix of $2q_0x_i(x_i-x_{p(i)})$. The given parent index can be achieved by $d+1$ full-rank normal vectors, provided there exists a positive definite $d$-order Gram matrix $G$ such that $\operatorname{tr}(F_iG)\le0$ holds for all $i$. Conversely, $G$ can be decomposed into all non-root vectors, and the weighted sum can be restored to zero to obtain the root. This feasibility condition is also equivalent to the cone $\{\sum_i c_iF_i:c_i\ge0\}$ containing no nonzero positive semidefinite matrix. In fact, if both matrices exist simultaneously, the trace inner product leads to a contradiction. If the positive definite cone and the polyhedral cone $\{G:\operatorname{tr}(F_iG)\le0\}$ do not intersect, a convex separation theorem with one side as an open set yields a non-zero separation matrix. Both sides are closed under scaling, so the separation constant must be zero. The matrix is non-negative on the positive definite cone, hence positive semidefinite. It is non-positive on the polyhedral cone, so by the finite-dimensional Farkas lemma, it is a non-negative linear combination of $F_i$. \textit{Section 105} actually finds a positive definite combination, thus the rank-decreasing vector group is also excluded.\par
+\paperheading{106. An integer seed in dimension ten}
+\subhead{Theorem 86}
+Each $d\ge10$ possesses a uniform simplex implemented by a full-rank rational Gram matrix, and except for the unique stable facet, each surface violates stability with strictly positive residual terms. The ten-dimensional seed requires only two columns of planar integer coordinates and a regular simplex. Dawson has proved this existence result. The seed here follows the two-arm structure of Conway's double helix, and Table 1 by Domokos--Kovács provides examples of relevant angles. Early constructions and sources \textit{R160}, Domokos--Kovács Table 1 \textit{R167}\par
+Let $n=d+1$. First take $n=11$. The plane roots are $z_0=(24,0)$, and the two arms are\par
+\formula{(5,\pm10),\quad(-2,\pm8),\quad(-5,\pm5),\quad(-6,\pm3),\quad(-6,\pm2),}
+The edges are connected to the root in the listed order, all along the same symbol. Let $a_i=11z_i+(4,0)$, then $\sum_i a_i=0$. The five $\langle a_i,a_{p(i)}-a_i\rangle$ listed outward from the root for each arm are successively $231,550,132,44,242$. Take $u_i=(a_i,e_i-\mathbf1/11)$. The additional coordinates reduce the residual of each edge by exactly 1, while ensuring that these vectors have rank ten and sum to zero. The polar simplex in the linear span of this space provides the required example.\par
+If $m=n-11\ge1$, the original root $a_0=(268,0)$ is replaced by $99a_0/100$, and $m$ plane vectors $a_0/(100m)$ are added, all connecting edges are formed to the new root. The plane remains zero. The residual of the two edges originally connected to the root only decreases by $268\cdot59/100<231$. The residual of each added vector is $\|a_0\|^2(99m-1)/(100m)^2$. Each plane vector is assigned the $(e_i-\mathbf1/n)/(100m)$. The residual of all edges decreases by only $(100m)^{-2}$, thus remaining strictly positive. The rank of the assigned coordinates is $n-1$, and the zero sum of all vectors limits the total rank to $n-1$. All $d\ge11$ are obtained via the inverse construction in \textit{Section 104}.\par
+
+\par\medskip\hrule\smallskip{\small\sffamily\color{muted}First edition\enspace / \enspace CC BY 4.0 for original text and data\enspace / \enspace MIT for code.\\The local distribution includes sources, evidence and a guide to reproduction.\par}
+\end{document}

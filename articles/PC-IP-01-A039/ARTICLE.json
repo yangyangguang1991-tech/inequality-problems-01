@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-A039",
+  "title": "An open set of rank-eight spectra and a four-block comparison",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Heming Xiao, rank seven",
+      "identifier": "github.com/heming-xiao/rank-seven-stabilizer-entropy",
+      "url": "https://github.com/heming-xiao/rank-seven-stabilizer-entropy"
+    },
+    {
+      "name": "Daegeon Kang, three qubits per party",
+      "identifier": "github.com/d3741141-arch/e27-stabilizer-entropy",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "The explicit box of distinct amplitudes is contained in the full rank-eight theorem of Saturnboots. Its proof is included. A retained defect gives support and marginal estimates, and all maximizing states form one local Clifford orbit.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O039"
+  ],
+  "family_ids": [
+    "PC-IP-01-F012"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-039",
+      "result": "Credited theorem and further deductions",
+      "location": "Rank-Eight-Proof.md and article.md",
+      "note": "The box follows from the general value theorem of Saturnboots. The four-block argument has its own hypotheses."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-039/article.pdf",
+  "tex": "entries/PC-IP-01-039/article.tex"
+}

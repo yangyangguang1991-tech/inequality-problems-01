@@ -1,0 +1,6 @@
+005 independent deletions and grid incidences: 34 48490
+006 split-column masks and upper witnesses: 4092
+008 coefficients of the integrated bound: 81 formal substitutions OK
+017 switch derivative identities: 29 rational inputs and both Bessel signs OK
+019 central-angle multiplicities: 10000
+027-039 real Pauli arcs and small-leakage constants: 121 and 126 inputs OK

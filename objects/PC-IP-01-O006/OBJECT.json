@@ -1,0 +1,35 @@
+{
+  "id": "PC-IP-01-O006",
+  "title": "Unit cross-polytope",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Antal Joós, covering factors",
+      "identifier": "DOI 10.55016/ojs/cdm.v20i2.77509",
+      "url": "https://doi.org/10.55016/ojs/cdm.v20i2.77509"
+    },
+    {
+      "name": "Joós, published text",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=9",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=9"
+    },
+    {
+      "name": "Joós, third conjecture",
+      "identifier": "cdm.ucalgary.ca/article/download/77509/58520/271803#page=10",
+      "url": "https://cdm.ucalgary.ca/article/download/77509/58520/271803#page=10"
+    },
+    {
+      "name": "cdm.ucalgary.ca",
+      "identifier": "cdm.ucalgary.ca/article/view/77509",
+      "url": "https://cdm.ucalgary.ca/article/view/77509"
+    }
+  ],
+  "summary": "When does the optimal common scale for the unit cross-polytope first decrease as copies are added beyond twice the dimension?",
+  "path": "README.md"
+}

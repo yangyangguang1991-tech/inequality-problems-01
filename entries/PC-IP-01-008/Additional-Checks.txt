@@ -1,0 +1,5 @@
+Truncated cube strata, dimensions 4 through 100: 176831
+Exact phase counts: 4160
+Repeated two-cycle field tests: 360
+Planar compression comparisons: 12915
+Conditional Walsh identity verified through 16 syndromes

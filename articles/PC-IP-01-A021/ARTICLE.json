@@ -1,0 +1,55 @@
+{
+  "id": "PC-IP-01-A021",
+  "title": "The critical mass ratio for a nine-dimensional simplex with one stable facet",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Discrete geometry"
+  ],
+  "sources": [
+    {
+      "name": "Papp, Regős, Domokos and Bozóki, Corollary 6",
+      "identifier": "arXiv 2302.04252#page=5",
+      "url": "https://arxiv.org/pdf/2302.04252#page=5"
+    },
+    {
+      "name": "Papp et al., published article",
+      "identifier": "DOI 10.1016/j.ejor.2023.04.028",
+      "url": "https://doi.org/10.1016/j.ejor.2023.04.028"
+    },
+    {
+      "name": "Papp et al., verification materials",
+      "identifier": "github.com/dpapp-github/mono-unstable",
+      "url": "https://github.com/dpapp-github/mono-unstable"
+    },
+    {
+      "name": "Almádi, Dawson and Domokos, Weighting Convex Bodies",
+      "identifier": "arXiv 2612.20133",
+      "url": "https://arxiv.org/abs/2612.20133"
+    }
+  ],
+  "summary": "An isolated zero of a system of 29 quadratics specifies the infimum between 1.0480871674 and 1.0480871678. A singular certificate excludes the endpoint and a perturbation approaches it. For volume densities the infimum is strictly between the square of this ratio and 1.159606.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O021"
+  ],
+  "family_ids": [
+    "PC-IP-01-F008"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-021",
+      "result": "Proof proposed",
+      "location": "Theorem and Sections 1 to 6",
+      "note": "This is a weighted extension of the equal-mass tree obstruction. The sharp threshold uses a separate computer-assisted argument with a rational contraction test."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-021/article.pdf",
+  "tex": "entries/PC-IP-01-021/article.tex"
+}

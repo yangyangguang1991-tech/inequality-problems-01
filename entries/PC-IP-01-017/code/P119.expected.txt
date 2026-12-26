@@ -1,0 +1,13 @@
+Through 1 pairs 14 rectangles 1806 corners 1585
+Through 2 pairs 35 rectangles 10855 corners 7878
+Through 5 pairs 140 rectangles 108192 corners 74442
+Through 10 pairs 377 rectangles 420611 corners 283548
+Through 15 pairs 438 rectangles 439512 corners 294847
+Through 20 pairs 486 rectangles 451526 corners 301920
+Through 25 pairs 526 rectangles 462372 corners 308397
+Through 30 pairs 563 rectangles 472695 corners 314533
+Through 35 pairs 598 rectangles 482806 corners 320521
+Through 40 pairs 633 rectangles 493143 corners 326626
+Through 45 pairs 668 rectangles 503640 corners 332815
+Through 49 pairs 696 rectangles 511912 corners 337665
+Central strip verified without a stationarity test.

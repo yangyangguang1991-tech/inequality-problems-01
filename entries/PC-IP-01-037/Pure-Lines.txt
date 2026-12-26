@@ -1,0 +1,12 @@
+Two pure inputs, dimension 4 normalized loss 1/81
+Two pure inputs, dimension 8 normalized loss 1/81
+One pure input, dimension 8 normalized loss 1/729
+Two pure inputs, dimension 16 normalized loss 1/81
+One pure input, dimension 16 normalized loss 1/729
+Two pure inputs, dimension 32 normalized loss 1/81
+One pure input, dimension 32 normalized loss 1/729
+Two pure inputs, dimension 64 normalized loss 1/81
+One pure input, dimension 64 normalized loss 1/729
+Two pure inputs, dimension 128 normalized loss 1/81
+One pure input, dimension 128 normalized loss 1/729
+Product probability comparisons passed.

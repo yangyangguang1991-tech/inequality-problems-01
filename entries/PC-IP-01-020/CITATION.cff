@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-020 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-020 — Stable facets of a homogeneous simplex"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Polarity converts the facet test to the equal-point-mass vertex criterion. The eleven-vertex lower bound excludes dimension nine. An integer construction gives examples from dimension ten on."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-020"

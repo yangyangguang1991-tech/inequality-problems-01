@@ -1,0 +1,11 @@
+Twelve strict rational comparisons passed.
+Dimension 16 odd size 3 frame 0 mixed form False passed
+Dimension 16 odd size 3 frame 1 mixed form False passed
+Dimension 16 odd size 3 frame 1 mixed form True passed
+Dimension 16 odd size 3 frame 2 mixed form False passed
+Dimension 16 odd size 3 frame 2 mixed form True passed
+Dimension 16 odd size 7 frame 0 mixed form False passed
+Dimension 16 odd size 7 frame 1 mixed form False passed
+Dimension 16 odd size 7 frame 1 mixed form True passed
+Dimension 16 odd size 7 frame 2 mixed form False passed
+Dimension 16 odd size 7 frame 2 mixed form True passed

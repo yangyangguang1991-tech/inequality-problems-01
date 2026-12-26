@@ -1,0 +1,2 @@
+Coordinate prefix comparisons 254
+Ranks 2 and 6 are compatible despite distinct middle targets

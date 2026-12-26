@@ -1,0 +1,4 @@
+Sorted codes 554
+16 projected 554
+limit 16 boxes 554 search [(0, 1), (1, 241), (2, 381), (3, 68), (4, 16)] witness None
+The common parameters exclude z > 1/16.

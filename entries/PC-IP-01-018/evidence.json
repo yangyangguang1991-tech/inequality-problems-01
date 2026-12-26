@@ -1,0 +1,56 @@
+[
+  {
+    "id": "P031",
+    "title": "Poset reductions and weighted examples",
+    "file": "P031.js",
+    "sha256": "68ad0043409b86ebb2eb31c961d9f651ba06b05233afe56cb0062fc1937fab24",
+    "inputs": {},
+    "stdout_sha256": "d68677eb4f7cdecc2019377f4a5acdde8ed60059800d203811f020051e0469ba",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P032",
+    "title": "Interlacing of algebraic roots",
+    "file": "P032.js",
+    "sha256": "dc45a0f70221667b9d28f8c68fbeccbc4338b4ad76ff3264899af1606b963ab0",
+    "inputs": {},
+    "stdout_sha256": "d28f61c8e67ebfc03f1dfaa1cc907e3dcfd5e397cba522e5749f46820de2b783",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P033",
+    "title": "Steps and loss polynomials",
+    "file": "P033.js",
+    "sha256": "0feb39ab9925f8ad2ebb254aa70b286aa1b1a48ab1836bf1c700a2fab8fba8e3",
+    "inputs": {},
+    "stdout_sha256": "5dd75516866210e5c29f96f6ed53e0fe6805e1928b4b745f9c772545ee6bae0b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P034",
+    "title": "Normalized jumps near the golden ratio",
+    "file": "P034.js",
+    "sha256": "e5544345029603a649e0368e670ae0239ccc8bfb82458490ed3d31106620235f",
+    "inputs": {},
+    "stdout_sha256": "583d76cfb0690f21d30c4d9b68be06877266bc81831cd00caad5dc45230cbd3c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P039",
+    "title": "Support at the golden ratio",
+    "file": "P039.js",
+    "sha256": "0f05bd0e9341b46355840c66d36cbebb9fb32fe19200d6aa4d7153752e497d02",
+    "inputs": {},
+    "stdout_sha256": "1d803ae3f221be31e244b1a40a05ec58590a7966d78971e1125b0e92ae50db92",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E018",
+    "file": "E018.py",
+    "inputs": {},
+    "title": "Check a matrix whose smaller eigenvalue has a larger algebraic conjugate. A separate polynomial in the resultant calculation must be the minimal polynomial of the candidate radius. Construct a row-bounded lift for a matrix with an oversized row and check the aggregate map.",
+    "sha256": "ad320f2aeebe8066915a2ee78ab061a8bdf454df490e4375a10ca6189eee8356",
+    "stdout_sha256": "875bbd3d39bb5c317ad8042e6533581b1169ed59bbcd8d42d337e5336e8e04bc",
+    "invoke": "script"
+  }
+]

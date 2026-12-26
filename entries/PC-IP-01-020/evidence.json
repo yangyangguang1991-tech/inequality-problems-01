@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P035",
+    "title": "Rooted trees and the initial mass box",
+    "file": "P035.js",
+    "sha256": "7ee9c9f98339e7efbe2bc68927b16df4f9391035eff85f5f56b8e800f9bb976e",
+    "inputs": {},
+    "stdout_sha256": "c30427a1d7afcaa354445bb779bcaa863409e72ea8d137ffdb7f6ac03d52e319",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P036",
+    "title": "Uniform constructions and a weighted example",
+    "file": "P036.js",
+    "sha256": "11b7e09ed41d252a55ab0f8bcc00d604308676d9ec86f18069b42bcfb5675c2a",
+    "inputs": {},
+    "stdout_sha256": "009ef97c1283c28ca6e40cbe170735765422c3a3a64c72cae9189a8a80e9f17b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E020",
+    "file": "E020.py",
+    "inputs": {},
+    "title": "Check the polar calculation on a regular nine-simplex. The second example tests a projection landing on the relative boundary, which fails the strict test.",
+    "sha256": "b4af7326bc510d089366f398e7d8609ef5c8b20be99b0f5104dae27651ebde71",
+    "stdout_sha256": "ebd3298c4282c981746fd9c102e0c69260c61ae469c30b4f192fe7d94fdfdc84",
+    "invoke": "script"
+  }
+]

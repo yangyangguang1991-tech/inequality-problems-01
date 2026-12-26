@@ -1,0 +1,16 @@
+{
+  "id": "PC-IP-01-F011",
+  "title": "Stabilizer entropy at prescribed rank",
+  "type": "Problem family",
+  "disciplines": [
+    "Computer Science",
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "summary": "Fix Schmidt amplitudes and optimize a Pauli moment over local unitary orbits. Rank, order and support assumptions vary.",
+  "sources": [],
+  "path": "README.md"
+}

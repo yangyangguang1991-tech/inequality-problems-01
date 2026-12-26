@@ -1,0 +1,61 @@
+{
+  "id": "PC-IP-01-010",
+  "title": "How do reversal and Cartesian products affect the covering cost of a convex disk?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "G. Fejes Tóth, covering problems",
+      "identifier": "arXiv 2202.11379#page=4",
+      "url": "https://arxiv.org/pdf/2202.11379#page=4"
+    },
+    {
+      "name": "DOI 10.37236",
+      "identifier": "DOI 10.37236/761",
+      "url": "https://doi.org/10.37236/761"
+    },
+    {
+      "name": "www.sciencedirect.com",
+      "identifier": "www.sciencedirect.com/science/article/pii/S0925772108000588",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925772108000588"
+    },
+    {
+      "name": "Rotem, Schejter and Slomka, the complex illumination problem",
+      "identifier": "DOI 10.1007/s00493-025-00195-7",
+      "url": "https://doi.org/10.1007/s00493-025-00195-7"
+    },
+    {
+      "name": "Alon Schejter, Counterexamples to the complex illumination conjectures",
+      "identifier": "arXiv 2612.09159",
+      "url": "https://arxiv.org/abs/2612.09159"
+    }
+  ],
+  "summary": "Endpoint reversal applies to small signed copies on a smooth boundary. With positive curvature coefficient a change of arclength gives a uniform expansion of the ordinary boundary cost with error of order five in the scale cap.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O010"
+  ],
+  "family_ids": [
+    "PC-IP-01-F003"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A010"
+  ]
+}

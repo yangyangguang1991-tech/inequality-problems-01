@@ -1,0 +1,2 @@
+Six beta factors and 501 central triples verified
+Concentration, conditional independence and the asymptotic bounds require the proof

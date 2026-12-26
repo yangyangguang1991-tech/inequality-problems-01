@@ -1,0 +1,62 @@
+{
+  "Analytic-Checks": {
+    "script": "Analytic-Checks.py",
+    "expected": "Analytic-Checks.txt"
+  },
+  "Central-Checks": {
+    "script": "Central-Checks.py",
+    "expected": "Central-Checks.txt"
+  },
+  "Charlier-Checks": {
+    "script": "Charlier-Checks.py",
+    "expected": "Charlier-Checks.txt"
+  },
+  "Circle-Checks": {
+    "script": "Circle-Checks.py",
+    "expected": "Circle-Checks.txt"
+  },
+  "Cross-checks": {
+    "script": "Cross-checks.py",
+    "expected": "Cross-checks.txt"
+  },
+  "Endpoint-Checks": {
+    "script": "Endpoint-Checks.py",
+    "expected": "Endpoint-Checks.txt"
+  },
+  "Energy-Checks": {
+    "script": "Energy-Checks.py",
+    "expected": "Energy-Checks.txt"
+  },
+  "Extension-Checks": {
+    "script": "Extension-Checks.py",
+    "expected": "Extension-Checks.txt"
+  },
+  "Fourier-Checks": {
+    "script": "Fourier-Checks.py",
+    "expected": "Fourier-Checks.txt"
+  },
+  "Half-Checks": {
+    "script": "Half-Checks.py",
+    "expected": "Half-Checks.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Optimizer-Check": {
+    "script": "Optimizer-Check.py",
+    "expected": "Optimizer-Check.txt"
+  },
+  "Profile-Checks": {
+    "script": "Profile-Checks.py",
+    "expected": "Profile-Checks.txt"
+  },
+  "Switch-Checks": {
+    "script": "Switch-Checks.py",
+    "expected": "Switch-Checks.txt"
+  },
+  "Two-Trial-Checks": {
+    "script": "Two-Trial-Checks.py",
+    "expected": "Two-Trial-Checks.txt"
+  }
+}

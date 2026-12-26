@@ -1,0 +1,200 @@
+[
+  {
+    "id": "P001",
+    "title": "Positivity, integrality and parity",
+    "file": "P001.js",
+    "sha256": "34bb9b326148ccd55263a05030afa514f1144595a7a3f909b20641ee761e462e",
+    "inputs": {},
+    "stdout_sha256": "f467c72b8dd9e0933a60ad9934ddd99c907da4a3fad540f4caa70095c4d52175",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P002",
+    "title": "Rational comparison of the two weights",
+    "file": "P002.js",
+    "sha256": "d0552bd4776e4a1d986a787fc205fe6305faab1861baf108b2775c00f1680b99",
+    "inputs": {},
+    "stdout_sha256": "ebeff9044b5fa5850843ab059a2b2144312976e8a9720b17f8f1a48035f1e189",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P003",
+    "title": "Interval bounds in order two",
+    "file": "P003.js",
+    "sha256": "608d9bcc73c6194e632bc6b39825e4bba0305017640b97daf32bdb5da0660c2d",
+    "inputs": {},
+    "stdout_sha256": "ace999e7f536f4fb1cce63efcc13703ce190f404e819a60594b86196def85a78",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P004",
+    "title": "Bernstein coefficients in order six",
+    "file": "P004.js",
+    "sha256": "1c9d1fd7e554d51230645648033ad07af322e9a360827783146b7ad735881e69",
+    "inputs": {},
+    "stdout_sha256": "1e09dfcbf29edc2d2a3983e7ee14dc0da4ef72b0560a0c12784b4dfa55a9575c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P005",
+    "title": "Isolating negative roots",
+    "file": "P005.js",
+    "sha256": "8ac1a29b9fe1ada2bc5e22baaa1d0210059c6c2ecd788ac363189fcd86395da0",
+    "inputs": {},
+    "stdout_sha256": "b3cbf407dbc242a231b2db09a3a130f635d1bb87126f039617269699167345a5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P006",
+    "title": "Interval bounds for an integral density",
+    "file": "P006.js",
+    "sha256": "70125be1366da08a902c69900455edadf2c98337d46a75d6d8a53cbebb389bc1",
+    "inputs": {},
+    "stdout_sha256": "2c65a89f03fca4b193a74a42e29cf5af781d9cb19de12a0946994f94b761aa1c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P007",
+    "title": "The left tail in order seven",
+    "file": "P007.js",
+    "sha256": "1dc7b4b73bdcaf202140bea48c1245b443e3ae1d4b28498d3ee864e63dad270a",
+    "inputs": {},
+    "stdout_sha256": "764934edce871862f9bde4db108241646e4210cf8112610ac5723d20cb7a5c9a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P008",
+    "title": "Cumulants in order seven",
+    "file": "P008.js",
+    "sha256": "94cb469e6789ba4e62f91bbed59f82c967ed9359d17534a4d2c9da96fdccf98a",
+    "inputs": {},
+    "stdout_sha256": "cb663c84c65f748b225950f724d4e16f385fc135956bcefbdcda7ea018f7b0a9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P009",
+    "title": "The central cell in dimension five",
+    "file": "P009.js",
+    "sha256": "899ee15e35c750a3bcc570532abb6d6d49cb41c9e56b0e0b717994e150282fe9",
+    "inputs": {},
+    "stdout_sha256": "2c9f3195cdbc614d709927b7a26ec3738cf97214f411a99d6f00a9c7eac585b2",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P010",
+    "title": "Finite search for covers",
+    "file": "P010.js",
+    "sha256": "8c3474a30de9aff37314782a2b4bef3b3e99a2f2be72e50825fb9b288ee38bc9",
+    "inputs": {},
+    "stdout_sha256": "de1b5c529070ae3925ed5411a9f65f2e447f6e77ecf3ebeed6e0d81f6c6478a6",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P011",
+    "title": "Low-dimensional covering tests",
+    "file": "P011.js",
+    "sha256": "6453b82e3a70e5ee850c33bb89554df83bea037c3323e08a7d0a9ab80844bef1",
+    "inputs": {},
+    "stdout_sha256": "25be182fbac5ac25b96f0e31c26c2ced9ae66f4c99212a29c77f954e38adf1df",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P012",
+    "title": "Local topology and the boundary",
+    "file": "P012.js",
+    "sha256": "967783fdcb92cb2f8a0a7312093984bae8e2f677d739cb9a3566926ffbc18345",
+    "inputs": {},
+    "stdout_sha256": "6a3acf0c8bdde748b83e168c55d32a5f6ac29dbd870bc727ec8226934c8500d9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P013",
+    "title": "A strict comparison for a negative weight",
+    "file": "P013.js",
+    "sha256": "78ceada1ed96d548bd563bf9405597fea33c5008989c1bf783650bfc47247a5c",
+    "inputs": {},
+    "stdout_sha256": "124140699cc262b44ef61772f044bc637ecdb2e9701d9565a02d50f709139586",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P014",
+    "title": "Positive polynomials and low-order examples",
+    "file": "P014.js",
+    "sha256": "e747f551018b158869e9c0124dabcf59327606e4120cb874869869e7592d0ea3",
+    "inputs": {},
+    "stdout_sha256": "a4138e4da133a1228789ca56e2ad29708dcec14e4acddaa674a337e5a07944fd",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P017",
+    "title": "Colorings of cross-polytopes",
+    "file": "P017.js",
+    "sha256": "e9cd9d40c00f335fb6a35f8cd914595d6d1c61b5e160cd62b942521e0bfd1c3b",
+    "inputs": {},
+    "stdout_sha256": "71f7a36f95fd1594b2a3ad21d122e4f92170b76a25ec9637b813f173228852b4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P018",
+    "title": "Negative weight at order 359",
+    "file": "P018.js",
+    "sha256": "29b00fb1ffcb5b657aaf8763cdf5ada9254fc4a5092389d96cc104fc81278528",
+    "inputs": {},
+    "stdout_sha256": "f1d8952e35c706bebb7747ac539805fab027bb50ba6da78f7aff92b78fbb8d6a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P019",
+    "title": "Scanning for the first negative site",
+    "file": "P019.js",
+    "sha256": "d69a6bcc29ede07af89962aa5aee723167eb461c0d8f75d7b381011ac19869e4",
+    "inputs": {},
+    "stdout_sha256": "56cb5db03cc388b6554ff5bc9eda436d55e990dd3fc7345f4f141598eb2219e0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P020",
+    "title": "Section homology and a rank increment",
+    "file": "P020.js",
+    "sha256": "433f4d8ed008994971e309309fd75d96bdfaf49ed21198be6cd784f3839ffad2",
+    "inputs": {},
+    "stdout_sha256": "840ce6446774d0db223aec1aad1d4c0b217f47f21a71769286435d6bbe037c4d",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P021",
+    "title": "Coefficients of derivative polynomials",
+    "file": "P021.js",
+    "sha256": "480b73844815d06ef4bd69d275ef4e01e8282fc1d55205d45df3f7e014e3ce71",
+    "inputs": {},
+    "stdout_sha256": "1bc9a19ea396a60c1a71f6cc4c49075de353b64ef3302d203efd743981b2c791",
+    "invoke": "stdin"
+  },
+  {
+    "id": "verify-hardy",
+    "title": "Verify Hardy",
+    "file": "verify-hardy.js",
+    "sha256": "0897ca3c1a7d8af53d6e2a50d32668d41faff0a8d2d5bb6c5049149b57d6a0f9",
+    "inputs": {},
+    "stdout_sha256": "af87362ad8cebd084682bc946cbd23691d40ab8d509d2171976121a412a3bf93",
+    "invoke": "script"
+  },
+  {
+    "id": "birman-order2-certificate",
+    "title": "Birman Order2 Certificate",
+    "file": "birman-order2-certificate.js",
+    "sha256": "2720ec4fb88a06c9a6006593905987129f2e7281a663450ea169ada8db49adcc",
+    "inputs": {},
+    "stdout_sha256": "08046a555b3375c0c0e3c8a7f63405dcc13f7a3c8196e0488d24415f339168e4",
+    "invoke": "script"
+  },
+  {
+    "id": "E006",
+    "file": "E006.py",
+    "inputs": {},
+    "title": "Recompute the off-center obstruction using every sign and every marked coordinate. The strict margin concerns the local test only. Check the unshifted opposite offset and every free mark at the perturbed optimum.",
+    "sha256": "a6c6746d6057f329162265a9ceb2f40b1b898e892c301da4f64066403c14c133",
+    "stdout_sha256": "ffa02bc9d45e21e23abca1a84e7ffe970c8c6863091f1cc4e2cb925bd72d4668",
+    "invoke": "script"
+  }
+]

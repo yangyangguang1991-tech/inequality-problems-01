@@ -1,0 +1,11 @@
+[
+  {
+    "id": "E011",
+    "file": "E011.py",
+    "inputs": {},
+    "title": "For all interior moment pairs on a small rational grid verify that both two-point laws have exactly the specified moments. Boundary laws follow by taking constant or Bernoulli variables.",
+    "sha256": "db4141704ecd849df808aa84b26f6b182898f30224efa352b22ec0a901c33568",
+    "stdout_sha256": "a36c332535b37d51f4174c90fe0c78ab34119d68e30c4a006bba3492ac6dde60",
+    "invoke": "script"
+  }
+]

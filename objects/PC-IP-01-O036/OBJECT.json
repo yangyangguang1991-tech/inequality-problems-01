@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O036",
+  "title": "Sequence of spectral drops",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "github.com",
+      "identifier": "github.com / main.tex",
+      "url": "https://github.com/0thernes/nonlocal-magic-spectral-frontier/blob/90941a104870f470fd8c8d850681605548191cd4/paper/main.tex"
+    },
+    {
+      "name": "Daegeon Kang, three qubits per party",
+      "identifier": "github.com/d3741141-arch/e27-stabilizer-entropy",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    }
+  ],
+  "summary": "Which collections of spectral drops can be treated simultaneously in arbitrary registers?",
+  "path": "README.md"
+}

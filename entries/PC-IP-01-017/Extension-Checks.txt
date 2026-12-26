@@ -1,0 +1,19 @@
+Obstruction crossing strictly between 0.61808 and 0.61809
+Circle bound, scaled by 64 times 10^9: 19966328139
+Index two: terminal boxes, maximum depth, minimum times 10^12 rounded down 29 3 3087241
+3 118 3 -984438
+4 66 1 -506675
+5 27 2 -1002754
+6 16 1 -2401700
+7 16 1 -45456756
+8 11 1 -398835
+9 8 0 -12215547
+10 8 0 -29214632
+11 8 0 -48073040
+12 8 0 -62919906
+13 8 0 -71802658
+14 8 0 -81399206
+15 8 0 -90662391
+16 8 0 -100518333
+17+ 64 0 -8135039
+Leaves 382 upper bound scaled by 10^9 -398835

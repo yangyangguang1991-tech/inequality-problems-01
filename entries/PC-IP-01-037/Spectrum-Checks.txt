@@ -1,0 +1,5 @@
+Affine permutations 2 2
+Affine permutations 4 24
+Affine permutations 8 1344
+Paired diagonal loss: 14400 rational tests OK
+Complex eigenbasis choices and quantitative deficit: 256 OK

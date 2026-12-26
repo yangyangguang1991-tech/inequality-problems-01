@@ -1,0 +1,2 @@
+Dyadic probability checks passed: 4680
+Full left sums passed: 924

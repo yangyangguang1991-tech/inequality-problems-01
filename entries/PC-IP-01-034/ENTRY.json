@@ -1,0 +1,64 @@
+{
+  "id": "PC-IP-01-034",
+  "title": "When are all minimizers of a fixed-spectrum entropy related by local Clifford operations?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Sierant, Section 4",
+      "identifier": "arXiv 2609.13106v2#S4",
+      "url": "https://arxiv.org/html/2609.13106v2#S4"
+    },
+    {
+      "name": "Saturnboots, rank eight on arbitrary registers",
+      "identifier": "GitHub c604ee7",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf"
+    }
+  ],
+  "summary": "At order two we classify all maximizing states through rank eight and in a rank-nine neighborhood up to local Clifford operations. For fixed majority overlap with a stabilizer vector we determine the Shannon minimum.",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "object_ids": [
+    "PC-IP-01-O034"
+  ],
+  "family_ids": [
+    "PC-IP-01-F012"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "companion": {
+    "text": "Rank-Eight-Proof.md",
+    "pdf": "Rank-Eight-Proof.pdf",
+    "tex": "Rank-Eight-Proof.tex",
+    "check": "Rank-Eight-Checks.py"
+  },
+  "article_ids": [
+    "PC-IP-01-A034"
+  ]
+}

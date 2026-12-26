@@ -1,0 +1,2 @@
+4 dimensions: 16 cases, only the joint move loses one
+8 dimensions: 64 cases, only the joint move loses one

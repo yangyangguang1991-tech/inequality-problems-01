@@ -1,0 +1,3 @@
+Grid interpolation and orders through 39 OK
+Frobenius bound and cut at orders 40 and above OK
+Rank-two spectral endpoint 7/20 OK

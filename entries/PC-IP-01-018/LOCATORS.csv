@@ -1,0 +1,75 @@
+locator,section,kind,heading,path,formula_count,role
+S082-00,82,Introduction,Finite-support thresholds for sums of independent copies,proof.md#s082-00,12,Main
+S082-01,82,Theorem,Theorem 64 · Finite-support thresholds for sums of independent copies,proof.md#s082-01,7,Main
+S082-02,82,Argument,Minimum observation value and mass vector,proof.md#s082-02,13,Main
+S082-03,82,Argument,Support locations,proof.md#s082-03,25,Main
+S082-04,82,Argument,The full-parameter formula for two values,proof.md#s082-04,9,Main
+S083-01,83,Theorem,Theorem 65 · Endpoint coefficients for any number of summands,proof.md#s083-01,11,Main
+S083-02,83,Argument,Any-law loss,proof.md#s083-02,41,Main
+S083-03,83,Argument,Summation error,proof.md#s083-03,11,Main
+S083-04,83,Argument,Achieve the first term,proof.md#s083-04,9,Main
+S084-01,84,Theorem,Theorem 66 · Quantiles and support size near an endpoint,proof.md#s084-01,11,Main
+S084-02,84,Argument,Proof of the shape,proof.md#s084-02,13,Main
+S084-03,84,Argument,Support budget,proof.md#s084-03,8,Main
+S085-01,85,Theorem,Theorem 67 · An arithmetic restriction on jump locations,proof.md#s085-01,4,Main
+S085-02,85,Argument,The matrix is obtained from the wins,proof.md#s085-02,28,Main
+S085-03,85,Argument,Transfer the finite criterion to any probability law,proof.md#s085-03,19,Main
+S085-04,85,Argument,A modulus of continuity at nonintegral rational points,proof.md#s085-04,14,Main
+S092-01,92,Conclusion,Extremal probabilities for independent copies,proof.md#s092-01,4,Main
+S092-02,92,Argument,Gyires and permanent,proof.md#s092-02,2,Main
+S092-03,92,Argument,Poisson approximation,proof.md#s092-03,0,Main
+S092-04,92,Argument,Mathematical Physics,proof.md#s092-04,1,Main
+S092-05,92,Argument,Strict inequalities at a threshold,proof.md#s092-05,0,Main
+S093-00,93,Introduction,An extremal reduction on finite partially ordered sets,proof.md#s093-00,4,Main
+S093-01,93,Theorem,Theorem 74 · An extremal reduction on finite partially ordered sets,proof.md#s093-01,16,Main
+S093-02,93,Note,Proof,proof.md#s093-02,17,Main
+S094-01,94,Theorem,Theorem 75 · The first plateau and two jump points,proof.md#s094-01,14,Main
+S094-02,94,Note,Upper bound and equilibrium construction,proof.md#s094-02,20,Main
+S094-03,94,Argument,Why does the right end actually increase?,proof.md#s094-03,17,Main
+S094-04,94,Argument,Rate of approximation to the plateau with finite support,proof.md#s094-04,24,Main
+S095-01,95,Theorem,Theorem 76 · Positive weights and a majority condition,proof.md#s095-01,10,Main
+S095-02,95,Note,Proof,proof.md#s095-02,27,Main
+S096-00,96,Introduction,Finite evaluation under a ratio constraint,proof.md#s096-00,7,Main
+S096-01,96,Theorem,Theorem 77 · Finite evaluation under a ratio constraint,proof.md#s096-01,10,Main
+S096-02,96,Argument,Causes of finiteness,proof.md#s096-02,9,Main
+S096-03,96,Argument,Feasibility in two directions,proof.md#s096-03,13,Main
+S096-04,96,Argument,Stairs and candidate positions,proof.md#s096-04,12,Main
+S097-01,97,Theorem,Theorem 78 · Infinitely many jumps and failure of attainment,proof.md#s097-01,11,Main
+S097-02,97,Argument,Strictly improve any finite law at the critical point,proof.md#s097-02,17,Main
+S097-03,97,Argument,The first two hop points of the fixed bandwidth can also be accurately located,proof.md#s097-03,21,Main
+S098-00,98,Introduction,Steps before the first accumulation point,proof.md#s098-00,11,Main
+S098-01,98,Theorem,Theorem 79 · Steps before the first accumulation point,proof.md#s098-01,21,Main
+S098-02,98,Note,Proof,proof.md#s098-02,33,Main
+S099-00,99,Introduction,Two summands below the golden ratio,proof.md#s099-00,11,Main
+S099-01,99,Theorem,Theorem 80 · Two summands below the golden ratio,proof.md#s099-01,12,Main
+S099-02,99,Argument,Two branches of the tree table,proof.md#s099-02,21,Main
+S099-03,99,Argument,Why can only one chain be retained,proof.md#s099-03,24,Main
+S099-04,99,Argument,All candidates are actual jump points,proof.md#s099-04,34,Main
+S099-05,99,Argument,Evaluation on each plateau,proof.md#s099-05,47,Main
+S100-01,100,Theorem,Theorem 81 · Fractional powers at the golden ratio,proof.md#s100-01,10,Main
+S100-02,100,Argument,Endpoint expansion,proof.md#s100-02,30,Main
+S100-03,100,Argument,Two marginal gains for ordinary positions and reward positions,proof.md#s100-03,26,Main
+S100-04,100,Argument,Back to the original question,proof.md#s100-04,15,Main
+S100-05,100,Argument,All approaching sequences of the critical point,proof.md#s100-05,50,Main
+S100-06,100,Argument,The right jump at the first accumulation point,proof.md#s100-06,39,Main
+S101-00,101,Introduction,The last jump with a support bound,proof.md#s101-00,10,Main
+S101-01,101,Theorem,Theorem 82 · The last jump with a support bound,proof.md#s101-01,9,Main
+S101-02,101,Argument,The tuples that must be lost,proof.md#s101-02,9,Main
+S101-03,101,Argument,Limit the loss to this tuple type,proof.md#s101-03,19,Main
+S102-01,102,Theorem,Theorem 83 · A power law and pointwise stability for near optimizers,proof.md#s102-01,7,Main
+S102-02,102,Argument,Mass without additional losses,proof.md#s102-02,15,Main
+S102-03,102,Argument,Small error control per coordinate,proof.md#s102-03,35,Main
+S103-01,103,Argument,Results that can be directly compared with publicly available problems,proof.md#s103-01,5,Main
+S103-02,103,Note,Open questions and paragraph numbers in the cited paper,proof.md#s103-02,4,Main
+S103-03,103,Note,Attribution of the one-scale results,proof.md#s103-03,1,Main
+S103-04,103,Argument,Clues to Probability Theory,proof.md#s103-04,2,Main
+S103-05,103,Argument,The support constraint,proof.md#s103-05,0,Main
+S103-06,103,Argument,Empirical counts,proof.md#s103-06,0,Main
+S103-07,103,Argument,Origin of the probability problem,proof.md#s103-07,0,Main
+S110-00,110,Introduction,Finite support at the golden ratio,proof.md#s110-00,6,Main
+S110-01,110,Theorem,Theorem 90 · Finite support at the golden ratio,proof.md#s110-01,7,Main
+S110-02,110,Argument,Upper bound,proof.md#s110-02,21,Main
+S110-03,110,Argument,Reaching the upper bound,proof.md#s110-03,16,Main
+S110-04,110,Argument,Actual evaluation,proof.md#s110-04,10,Main
+S110-05,110,Argument,A limited budget for more than three opponents,proof.md#s110-05,12,Main
+S110-06,110,Note,Unlimited model support budget,proof.md#s110-06,28,Main

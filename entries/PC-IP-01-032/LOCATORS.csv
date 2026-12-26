@@ -1,0 +1,138 @@
+locator,section,kind,heading,path,formula_count,role
+S227-01,227,Argument,Abstract,proof.md#s227-01,0,Main
+S227-02,227,Argument,Symbols,proof.md#s227-02,14,Main
+S227-03,227,Theorem,Theorem 27.1 (Any local unitary),proof.md#s227-03,5,Main
+S227-04,227,Theorem,Theorem 27.2 (Any rank-8 positive spectrum),proof.md#s227-04,7,Main
+S227-05,227,Theorem,Theorem 27.3 (One-sided support boundary),proof.md#s227-05,17,Main
+S228-00,228,Introduction,Pairwise uncorrelated signs from binary characters,proof.md#s228-00,6,Main
+S228-01,228,Lemma,Lemma 27.4 · Pairwise uncorrelated signs from binary characters,proof.md#s228-01,6,Main
+S228-02,228,Note,Proof,proof.md#s228-02,18,Main
+S228-03,228,Theorem,Theorem 27.5 (Reachable constants for any column number),proof.md#s228-03,16,Main
+S229-00,229,Introduction,Supports containing no affine three-space,proof.md#s229-00,12,Main
+S229-01,229,Argument,Seven-column criterion,proof.md#s229-01,18,Main
+S230-00,230,Introduction,A determinant correction for one affine three-space,proof.md#s230-00,12,Main
+S230-01,230,Proposition,Proposition,proof.md#s230-01,17,Main
+S231-00,231,Study,Loss after projection onto the eight-dimensional core,proof.md#s231-00,45,Main
+S232-00,232,Introduction,The cost of two external labels,proof.md#s232-00,9,Main
+S232-01,232,Note,Proof,proof.md#s232-01,37,Main
+S232-02,232,Argument,Summation,proof.md#s232-02,7,Main
+S233-00,233,Introduction,Restricting attention to labels on planes,proof.md#s233-00,1,Main
+S233-01,233,Argument,Remove the labels that do not participate in any plane,proof.md#s233-01,12,Main
+S233-02,233,Argument,There is only one external plane,proof.md#s233-02,11,Main
+S233-03,233,Note,The range of the eleven-point set,proof.md#s233-03,4,Main
+S234-00,234,Introduction,Seven constraints for a fourfold block at an odd offset,proof.md#s234-00,9,Main
+S234-01,234,Theorem,Theorem 27.6 · Seven constraints for a fourfold block at an odd offset,proof.md#s234-01,7,Main
+S234-02,234,Argument,Objective and Variables,proof.md#s234-02,10,Main
+S234-03,234,Argument,Seven-class joint bounds,proof.md#s234-03,3,Main
+S234-04,234,Note,Proof,proof.md#s234-04,56,Main
+S235-00,235,Introduction,Boundary expansions and four-parameter partitions,proof.md#s235-00,8,Main
+S235-01,235,Argument,The three amplitudes on the same side are equal,proof.md#s235-01,26,Main
+S235-02,235,Argument,"Four exception values are allowed, and they must be distinct from each other",proof.md#s235-02,24,Main
+S236-00,236,Introduction,A comparison that fails on eleven points,proof.md#s236-00,14,Main
+S236-01,236,Argument,Three finite systems,proof.md#s236-01,13,Main
+S237-01,237,Argument,Public progress,proof.md#s237-01,0,Main
+S237-02,237,Note,Verification of the estimates,proof.md#s237-02,0,Main
+S237-03,237,Argument,Open issues,proof.md#s237-03,0,Main
+S238-01,238,Argument,Abstract,proof.md#s238-01,0,Main
+S238-02,238,Argument,Symbols,proof.md#s238-02,12,Main
+S238-03,238,Theorem,Theorem 28.1 · Two support theorems at ranks eight and nine,proof.md#s238-03,7,Main
+S239-00,239,Introduction,Separating spectral overlap from determinant estimates,proof.md#s239-00,17,Main
+S239-01,239,Argument,Structure of the proof,proof.md#s239-01,0,Main
+S240-00,240,Introduction,Simultaneous sign representations for fourth-order weights,proof.md#s240-00,16,Main
+S240-01,240,Theorem,Theorem 28.2 (Sufficient and necessary conditions for a unified representation),proof.md#s240-01,4,Main
+S240-02,240,Argument,Necessity,proof.md#s240-02,18,Main
+S241-00,241,Introduction,Occupation phases and interference between parallel planes,proof.md#s241-00,11,Main
+S241-01,241,Argument,Minimum weight,proof.md#s241-01,8,Main
+S241-02,241,Argument,Phase compatibility,proof.md#s241-02,21,Main
+S241-03,241,Argument,Density operator,proof.md#s241-03,28,Main
+S242-00,242,Study,Odd-set inequalities with two columns fixed,proof.md#s242-00,17,Main
+S243-00,243,Study,A spectral shift from seven to nine columns,proof.md#s243-00,13,Main
+S244-01,244,Theorem,Theorem 28.3 · Spectral overlap on four qubits,proof.md#s244-01,3,Main
+S244-02,244,Note,Proof,proof.md#s244-02,17,Main
+S245-00,245,Introduction,Nine points with no affine three-space,proof.md#s245-00,2,Main
+S245-01,245,Argument,Two counts,proof.md#s245-01,14,Main
+S245-02,245,Argument,Transfer to the complex frame,proof.md#s245-02,24,Main
+S246-00,246,Introduction,Complex frames supported on eleven labels,proof.md#s246-00,15,Main
+S246-01,246,Argument,The only additional plane,proof.md#s246-01,20,Main
+S246-02,246,Argument,Total weight and singleton sums,proof.md#s246-02,31,Main
+S247-01,247,Proposition,Proposition 28.4 · Disjoint affine three-spaces and determinants,proof.md#s247-01,7,Main
+S247-02,247,Note,Proof,proof.md#s247-02,40,Main
+S248-01,248,Proposition,Proposition 28.5 · Decomposable eight-forms in dimension nine,proof.md#s248-01,2,Main
+S248-02,248,Note,Proof,proof.md#s248-02,24,Main
+S249-01,249,Argument,Any number of separated three-spaces,proof.md#s249-01,25,Main
+S249-02,249,Argument,Sixteen-point embedding of the preservation plane,proof.md#s249-02,8,Main
+S249-03,249,Counterexample,Counterexample · A counterexample to a higher-rank relaxation,proof.md#s249-03,9,Main
+S250-01,250,Argument,Preliminary results,proof.md#s250-01,0,Main
+S250-02,250,Argument,Support and rank,proof.md#s250-02,0,Main
+S250-03,250,Note,Reproducing the calculation,proof.md#s250-03,0,Main
+S250-04,250,Note,boundary,proof.md#s250-04,0,Main
+S202-00,202,Introduction,Decomposition with three exceptions,proof.md#s202-00,45,Supporting
+S202-01,202,Argument,Public constraints,proof.md#s202-01,14,Supporting
+S216-01,216,Argument,Abstract,proof.md#s216-01,0,Supporting
+S216-02,216,Argument,Problem,proof.md#s216-02,16,Supporting
+S216-03,216,Theorem,"Theorem 26.1 (Any local unitary, proof involves finite computations)",proof.md#s216-03,9,Supporting
+S216-04,216,Theorem,"Theorem 26.2 (Any rank-8 positive spectrum, restricted support)",proof.md#s216-04,1,Supporting
+S216-05,216,Lemma,Lemma 26.3 (From pairing upper bound to stability),proof.md#s216-05,11,Supporting
+S223-00,223,Introduction,Mass outside the support and the anticommutation deficit,proof.md#s223-00,21,Supporting
+S223-01,223,Argument,The interior and exterior are distinguished by translation,proof.md#s223-01,20,Supporting
+S223-02,223,Argument,Orthogonalization and purity cost,proof.md#s223-02,38,Supporting
+S224-00,224,Study,Clustering close eigenvalues and testing equality,proof.md#s224-00,38,Supporting
+S225-00,225,Study,Two-sided Clifford alignment,proof.md#s225-00,19,Supporting
+S131-00,131,Introduction,A rank-seven comparison with 210 rational certificates,proof.md#s131-00,16,Supporting
+S131-01,131,Argument,Finite Spectrum Inequality,proof.md#s131-01,22,Supporting
+S134-00,134,Study,Normalized exterior powers and two marginal inequalities,proof.md#s134-00,61,Supporting
+S217-00,217,Introduction,Sixteen classes of exterior coordinates,proof.md#s217-00,27,Supporting
+S217-01,217,Argument,The plane position determines the count,proof.md#s217-01,7,Supporting
+S221-00,221,Introduction,Strict loss on nonaffine supports,proof.md#s221-00,6,Supporting
+S221-01,221,Argument,Control $a$ first,proof.md#s221-01,7,Supporting
+S221-02,221,Argument,Bounding the individual pair sums in seven columns,proof.md#s221-02,37,Supporting
+S221-03,221,Argument,Return from seven columns to eight columns,proof.md#s221-03,6,Supporting
+S222-00,222,Introduction,Full-dimensional comparison and affine ordering,proof.md#s222-00,8,Supporting
+S222-01,222,Argument,The three-qubit comparison,proof.md#s222-01,20,Supporting
+S222-02,222,Lemma,Lemma · Affine Order Lemma,proof.md#s222-02,7,Supporting
+S218-00,218,Introduction,Constraints after forgetting a label,proof.md#s218-00,5,Supporting
+S218-01,218,Argument,"Direct constraints, 170 lines in total",proof.md#s218-01,18,Supporting
+S218-02,218,Argument,"Merge constraints, each forgotten tag: 64 rows",proof.md#s218-02,26,Supporting
+S220-00,220,Study,A counterexample for the semidefinite relaxation,proof.md#s220-00,14,Supporting
+S138-00,138,Study,A determinant correction with inexact triple marginals,proof.md#s138-00,56,Supporting
+S140-00,140,Study,Signed affine decompositions for real frames,proof.md#s140-00,26,Supporting
+S167-01,167,Theorem,Theorem,proof.md#s167-01,0,Supporting
+S167-02,167,Argument,Grouping,proof.md#s167-02,25,Supporting
+S167-03,167,Argument,The complete 80-line constraints,proof.md#s167-03,36,Supporting
+S167-04,167,Note,Parameter domain and precise verification,proof.md#s167-04,26,Supporting
+S179-01,179,Theorem,Theorem 23.4 · One high and two low amplitudes in rank eight,proof.md#s179-01,3,Supporting
+S179-02,179,Argument,Grouping and Objectives,proof.md#s179-02,25,Supporting
+S179-03,179,Argument,Additional inequalities for mixed groups,proof.md#s179-03,12,Supporting
+S180-00,180,Study,A common direction from two near-extremal three-forms,proof.md#s180-00,99,Supporting
+S181-00,181,Introduction,A mixed inequality from a common direction,proof.md#s181-00,42,Supporting
+S181-01,181,Note,Integer certificates,proof.md#s181-01,31,Supporting
+S204-00,204,Introduction,Cross terms between adjacent types,proof.md#s204-00,17,Supporting
+S204-01,204,Argument,The first type of contraction,proof.md#s204-01,14,Supporting
+S204-02,204,Argument,The second type of contraction,proof.md#s204-02,22,Supporting
+S204-03,204,Argument,Connect the two contractions,proof.md#s204-03,20,Supporting
+S208-00,208,Introduction,From anticommutation error to a commuting Pauli algebra,proof.md#s208-00,9,Supporting
+S208-01,208,Lemma,Lemma 25.2 · From anticommutation error to a commuting Pauli algebra,proof.md#s208-01,47,Supporting
+S210-00,210,Study,An exact gap in two-sided pairing,proof.md#s210-00,19,Supporting
+S213-00,213,Study,Sharpness of the quarter-power exponent,proof.md#s213-00,30,Supporting
+S209-00,209,Study,When eight support labels must be affine,proof.md#s209-00,17,Supporting
+S219-00,219,Introduction,A partition preserving boundary values,proof.md#s219-00,34,Supporting
+S219-01,219,Note,How to use the boundary,proof.md#s219-01,17,Supporting
+S135-00,135,Study,Paying for overlap in dimension seven,proof.md#s135-00,53,Supporting
+S205-00,205,Study,One deficit for three adjacent types,proof.md#s205-00,69,Supporting
+S133-01,133,Note,Problem and conventions,proof.md#s133-01,8,Supporting
+S133-02,133,Theorem,Theorem A,proof.md#s133-02,10,Supporting
+S133-03,133,Theorem,Theorem B,proof.md#s133-03,1,Supporting
+S197-01,197,Theorem,Theorem 24.6 (Computer-Assisted),proof.md#s197-01,5,Supporting
+S197-02,197,Argument,Symbols,proof.md#s197-02,17,Supporting
+S197-03,197,Argument,Joint bounds for binary types,proof.md#s197-03,47,Supporting
+S201-01,201,Argument,Abstract,proof.md#s201-01,18,Supporting
+S201-02,201,Theorem,Theorem 25.1 (Including computer-assisted parts),proof.md#s201-02,8,Supporting
+S203-00,203,Study,A rectangular contraction identity in dimension five,proof.md#s203-00,26,Supporting
+S206-00,206,Study,Linear constraints in three parameter regions,proof.md#s206-00,35,Supporting
+S207-00,207,Study,Certificates for the optimal value,proof.md#s207-00,16,Supporting
+S198-00,198,Introduction,A common missing direction near saturation,proof.md#s198-00,40,Supporting
+S198-01,198,Argument,The second form replaces the third form,proof.md#s198-01,46,Supporting
+S198-02,198,Argument,Convert to the projection boundary,proof.md#s198-02,23,Supporting
+S136-00,136,Study,Explicit constants in the full-dimensional regime,proof.md#s136-00,21,Supporting
+S137-00,137,Study,A Hodge symmetry error in arbitrary ambient dimension,proof.md#s137-00,45,Supporting
+S139-00,139,Study,Two exceptional amplitudes,proof.md#s139-00,25,Supporting

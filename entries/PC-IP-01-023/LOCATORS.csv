@@ -1,0 +1,13 @@
+locator,section,kind,heading,path,formula_count,role
+S108-01,108,Theorem,Theorem 88 · Four-dimensional preparations and two measurements,proof.md#s108-01,0,Main
+S108-02,108,Lemma,Lemma · A lemma on unitary matrices of order four,proof.md#s108-02,8,Main
+S108-03,108,Argument,From subformulas to messages,proof.md#s108-03,7,Main
+S108-04,108,Argument,The necessary and sufficient conditions for two sets of fixed bases,proof.md#s108-04,6,Main
+S112-00,112,Introduction,A dual criterion and a finite bound in dimension four,proof.md#s112-00,10,Main
+S112-01,112,Lemma,Lemma,proof.md#s112-01,9,Main
+S112-02,112,Argument,Four-dimensional reduction,proof.md#s112-02,17,Main
+S117-00,117,Introduction,Complex four-dimensional subspaces and rank-one reflections,proof.md#s117-00,14,Main
+S117-01,117,Argument,A directly verifiable contrast family,proof.md#s117-01,19,Main
+S124-01,124,Corollary,Corollary · Conclusion,proof.md#s124-01,4,Main
+S125-00,125,Study,An upper bound for rank-one reflections,proof.md#s125-00,40,Main
+S123-01,123,Theorem,Theorem · Unitary matrices of order five,proof.md#s123-01,14,Supporting

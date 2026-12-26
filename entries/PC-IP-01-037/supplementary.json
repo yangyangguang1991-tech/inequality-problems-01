@@ -1,0 +1,82 @@
+{
+  "Active-Intervals": {
+    "script": "Active-Intervals.py",
+    "expected": "Active-Intervals.txt"
+  },
+  "Alternating-Flags": {
+    "script": "Alternating-Flags.py",
+    "expected": "Alternating-Flags.txt"
+  },
+  "Block-Checks": {
+    "script": "Block-Checks.py",
+    "expected": "Block-Checks.txt"
+  },
+  "Block-Labels": {
+    "script": "Block-Labels.py",
+    "expected": "Block-Labels.txt"
+  },
+  "Drop-Constants": {
+    "script": "Drop-Constants.py",
+    "expected": "Drop-Constants.txt"
+  },
+  "Endpoint-Checks": {
+    "script": "Endpoint-Checks.py",
+    "expected": "Endpoint-Checks.txt"
+  },
+  "Exterior-Checks": {
+    "script": "Exterior-Checks.py",
+    "expected": "Exterior-Checks.txt"
+  },
+  "Flag-Checks": {
+    "script": "Flag-Checks.py",
+    "expected": "Flag-Checks.txt"
+  },
+  "Flag-Inclusions": {
+    "script": "Flag-Inclusions.py",
+    "expected": "Flag-Inclusions.txt"
+  },
+  "Flags-Checks": {
+    "script": "Flags-Checks.py",
+    "expected": "Flags-Checks.txt"
+  },
+  "Incidence-Checks": {
+    "script": "Incidence-Checks.py",
+    "expected": "Incidence-Checks.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  },
+  "Parity-Checks": {
+    "script": "Parity-Checks.py",
+    "expected": "Parity-Checks.txt"
+  },
+  "Pure-Lines": {
+    "script": "Pure-Lines.py",
+    "expected": "Pure-Lines.txt"
+  },
+  "Rotation-Blocks": {
+    "script": "Rotation-Blocks.py",
+    "expected": "Rotation-Blocks.txt"
+  },
+  "Rotation-Distance": {
+    "script": "Rotation-Distance.py",
+    "expected": "Rotation-Distance.txt"
+  },
+  "Sharpness-Checks": {
+    "script": "Sharpness-Checks.py",
+    "expected": "Sharpness-Checks.txt"
+  },
+  "Spectrum-Checks": {
+    "script": "Spectrum-Checks.py",
+    "expected": "Spectrum-Checks.txt"
+  },
+  "Support-Checks": {
+    "script": "Support-Checks.py",
+    "expected": "Support-Checks.txt"
+  },
+  "Ties-Checks": {
+    "script": "Ties-Checks.py",
+    "expected": "Ties-Checks.txt"
+  }
+}

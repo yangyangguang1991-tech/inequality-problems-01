@@ -1,0 +1,40 @@
+{
+  "id": "PC-IP-01-O010",
+  "title": "Planar covering efficiency",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "G. Fejes Tóth, covering problems",
+      "identifier": "arXiv 2202.11379#page=4",
+      "url": "https://arxiv.org/pdf/2202.11379#page=4"
+    },
+    {
+      "name": "DOI 10.37236",
+      "identifier": "DOI 10.37236/761",
+      "url": "https://doi.org/10.37236/761"
+    },
+    {
+      "name": "www.sciencedirect.com",
+      "identifier": "www.sciencedirect.com/science/article/pii/S0925772108000588",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925772108000588"
+    },
+    {
+      "name": "Rotem, Schejter and Slomka, the complex illumination problem",
+      "identifier": "DOI 10.1007/s00493-025-00195-7",
+      "url": "https://doi.org/10.1007/s00493-025-00195-7"
+    },
+    {
+      "name": "Alon Schejter, Counterexamples to the complex illumination conjectures",
+      "identifier": "arXiv 2612.09159",
+      "url": "https://arxiv.org/abs/2612.09159"
+    }
+  ],
+  "summary": "How do reversal and Cartesian products affect the covering cost of a convex disk?",
+  "path": "README.md"
+}

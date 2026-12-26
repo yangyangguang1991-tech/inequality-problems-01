@@ -1,0 +1,2 @@
+Graphs with a terminal path: 48
+Exact degree checks: 144

@@ -1,0 +1,2 @@
+Ordered prefix coefficients 57
+Pairs of incident triples 69905

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P044",
+    "title": "Boolean comparisons in small dimensions",
+    "file": "P044.js",
+    "sha256": "5348d0108a88d6c6c43d90d4bf8e69fe6e5b5f5e81215b2d257dc9e4d17f2965",
+    "inputs": {},
+    "stdout_sha256": "9bbbbc6e025a9e2395b5cc4b269226fb3a38dde809e1b0738064a6d2bbcc13b0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P047",
+    "title": "Joint moments and the majority upper bound",
+    "file": "P047.js",
+    "sha256": "b6ac4baca01dfca802c2801edc285a2fd1045dfb0c5b3ed6c95aea27dde80d2c",
+    "inputs": {},
+    "stdout_sha256": "75f978767039f3a998f295335ef9a8e1aaab6307d83452e8a9a9de7944cfe827",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E025",
+    "file": "E025.py",
+    "inputs": {},
+    "title": "Exhaust balanced signs on the three-dimensional cube. Check the Fourier-tail relation and identify every equality case using rational correlation.",
+    "sha256": "a67c7d775854d70ff966a1a6228a93090e59a1e305446bf457ebeb6f373e112c",
+    "stdout_sha256": "5ca2643c6992a4a1eb87bbc00ca8bfccf9ef0b1ac1b8d82e03e28abb5ac9de5a",
+    "invoke": "script"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "PC-IP-01-O012",
+  "title": "Weighted power mean",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Cargo and Shisha",
+      "identifier": "nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/66B/jresv66Bn4p169_A1b.pdf"
+    }
+  ],
+  "summary": "Which data minimize and maximize a power-mean ratio at fixed weights and range?",
+  "path": "README.md"
+}

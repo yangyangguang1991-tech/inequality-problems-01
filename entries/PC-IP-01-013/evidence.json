@@ -1,0 +1,11 @@
+[
+  {
+    "id": "E013",
+    "file": "E013.py",
+    "inputs": {},
+    "title": "Compare the integer rule against every rational probability vector of denominator twelve in dimensions two through four.",
+    "sha256": "7b228e3a234d05a5feb20c22b46fc5ddb6518c628a8be8e4cb3acd759868efee",
+    "stdout_sha256": "38667ac9b6be87eb1cf383696d5374b7d12bf78e74b5ed24bba184246ad14340",
+    "invoke": "script"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O033",
+  "title": "Pauli centralizer of a reduction",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, Section 3",
+      "identifier": "arXiv 2609.13106v2#S3",
+      "url": "https://arxiv.org/html/2609.13106v2#S3"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2609.13106v2#A2",
+      "url": "https://arxiv.org/html/2609.13106v2#A2"
+    }
+  ],
+  "summary": "Which symmetries of a reduced state enforce the sorted fourth-moment comparison?",
+  "path": "README.md"
+}

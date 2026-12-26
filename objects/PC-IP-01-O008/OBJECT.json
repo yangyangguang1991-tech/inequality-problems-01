@@ -1,0 +1,30 @@
+{
+  "id": "PC-IP-01-O008",
+  "title": "Signed homothetic cost",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Signed covering costs",
+      "identifier": "arXiv 2201.08823#page=6",
+      "url": "https://arxiv.org/pdf/2201.08823#page=6"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1905.10516#page=8",
+      "url": "https://arxiv.org/pdf/1905.10516#page=8"
+    },
+    {
+      "name": "DOI 10.1007",
+      "identifier": "DOI 10.1007/BF01667407",
+      "url": "https://doi.org/10.1007/BF01667407"
+    }
+  ],
+  "summary": "What total absolute scale is forced if positive and negative homothets may be mixed?",
+  "path": "README.md"
+}

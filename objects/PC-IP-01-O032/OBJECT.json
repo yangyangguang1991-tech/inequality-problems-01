@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O032",
+  "title": "Support in a stabilizer basis",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    },
+    {
+      "name": "Daegeon Kang, three qubits per party",
+      "identifier": "github.com/d3741141-arch/e27-stabilizer-entropy",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    }
+  ],
+  "summary": "When do bounds on stabilizer-basis support suffice at ranks eight and nine?",
+  "path": "README.md"
+}

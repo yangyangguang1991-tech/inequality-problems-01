@@ -1,0 +1,9 @@
+Through 1 active pairs, boxes, mass bounds, depth 10 574 413 12
+Through 3 active pairs, boxes, mass bounds, depth 51 14595 11007 18
+Through 6 active pairs, boxes, mass bounds, depth 132 44928 34297 20
+Through 12 active pairs, boxes, mass bounds, depth 184 118608 90019 21
+Through 20 active pairs, boxes, mass bounds, depth 224 243734 183492 22
+Through 30 active pairs, boxes, mass bounds, depth 274 442238 330088 24
+Through 40 active pairs, boxes, mass bounds, depth 324 683252 507419 24
+Through 49 active pairs, boxes, mass bounds, depth 369 932071 689048 25
+All stationary boxes excluded.

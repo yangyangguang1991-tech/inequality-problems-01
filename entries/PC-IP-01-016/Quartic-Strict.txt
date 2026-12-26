@@ -1,0 +1,6 @@
+Order four leaves 28 margin -6657/20000000
+Small orders and scalar constants verified
+Interval 321/1600 161/800 cumulative leaves 1937
+Interval 1/5 321/1600 cumulative leaves 3759
+Excluded 971 accepted by depth [908, 1029, 553, 253, 40, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+Largest rounded upper bound -2119/100000000

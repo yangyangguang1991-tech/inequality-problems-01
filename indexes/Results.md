@@ -1,0 +1,213 @@
+# Theorems, propositions, lemmas, corollaries and counterexamples
+
+Each result below links directly to its statement and argument.
+
+- [S001-01](../entries/PC-IP-01-001/proof.md#s001-01) Theorem 1 · An expansion for the optimal discrete weight
+- [S002-03](../entries/PC-IP-01-001/proof.md#s002-03) Corollary · Coefficient growth
+- [S003-01](../entries/PC-IP-01-002/proof.md#s003-01) Theorem 2 · Integrality of a rescaled weight
+- [S004-01](../entries/PC-IP-01-003/proof.md#s004-01) Theorem 3 · A moment threshold for the first-order power weight
+- [S005-01](../entries/PC-IP-01-005/proof.md#s005-01) Theorem 4 · A class of three-dimensional Hadwiger coverings
+- [S009-01](../entries/PC-IP-01-004/proof.md#s009-01) Theorem 5 (Integer Exponent)
+- [S009-04](../entries/PC-IP-01-004/proof.md#s009-04) Theorem 6 (Optimality and pointwise improvement)
+- [S009-05](../entries/PC-IP-01-004/proof.md#s009-05) Lemma · Comparison Lemma
+- [S010-01](../entries/PC-IP-01-004/proof.md#s010-01) Theorem 7 · An obstruction on the negative real axis
+- [S010-04](../entries/PC-IP-01-004/proof.md#s010-04) Theorem 8 (There is a failure interval for any even-order polynomial)
+- [S013-01](../entries/PC-IP-01-005/proof.md#s013-01) Theorem 9 · The covering factor for a single missing corner
+- [S014-01](../entries/PC-IP-01-004/proof.md#s014-01) Theorem 10 · Real exponents for the alternative Rellich weight
+- [S016-01](../entries/PC-IP-01-004/proof.md#s016-01) Theorem 11 · The fifth-order alternative Birman weight
+- [S018-01](../entries/PC-IP-01-004/proof.md#s018-01) Theorem 12 · Two exact thresholds at order two
+- [S019-01](../entries/PC-IP-01-004/proof.md#s019-01) Theorem 13 · The sixth-order alternative Birman weight
+- [S020-01](../entries/PC-IP-01-005/proof.md#s020-01) Theorem 14 · Six cube corners and the nine-vertex problem
+- [S020-05](../entries/PC-IP-01-005/proof.md#s020-05) Theorem 15 (Seven pairs of antipodal points)
+- [S020-06](../entries/PC-IP-01-005/proof.md#s020-06) Corollary · Sharp bound for nine vertices
+- [S022-01](../entries/PC-IP-01-006/proof.md#s022-01) Theorem 16 · Covering a cross-polytope and the second conjecture of Joós
+- [S023-01](../entries/PC-IP-01-004/proof.md#s023-01) Theorem 17 · Failure at large even orders below exponent two
+- [S024-01](../entries/PC-IP-01-004/proof.md#s024-01) Theorem 18 · A coefficient range for each fixed order
+- [S025-01](../entries/PC-IP-01-004/proof.md#s025-01) Theorem 19 · The seventh-order alternative Birman weight
+- [S026-01](../entries/PC-IP-01-005/proof.md#s026-01) Theorem 20 · Cross-polytopal projections and ten vertices
+- [S028-01](../entries/PC-IP-01-006/proof.md#s028-01) Theorem 21 · The third conjecture of Joós in all dimensions
+- [S030-01](../entries/PC-IP-01-004/proof.md#s030-01) Theorem 22 · The first lattice point of convergence
+- [S031-01](../entries/PC-IP-01-004/proof.md#s031-01) Theorem 23 · Complex zeros, transitions and eventual signs
+- [S032-04](../entries/PC-IP-01-006/proof.md#s032-04) Counterexample · A counterexample to off-center rounding in dimension three
+- [S034-01](../entries/PC-IP-01-004/proof.md#s034-01) Theorem 24 · Negative values of the alternative Birman weight
+- [S034-02](../entries/PC-IP-01-004/proof.md#s034-02) Counterexample · A finite counter-example that can be verified independently
+- [S035-01](../entries/PC-IP-01-007/proof.md#s035-01) Theorem 25 · Barycentric inequalities for covering a simplex
+- [S036-01](../entries/PC-IP-01-007/proof.md#s036-01) Theorem 26 · Seven and eight copies of a tetrahedron
+- [S037-01](../entries/PC-IP-01-005/proof.md#s037-01) Theorem 27 · Three-dimensional polytopes with exactly ten vertices
+- [S037-02](../entries/PC-IP-01-005/proof.md#s037-02) Lemma · Two Geometric Lemmas
+- [S038-01](../entries/PC-IP-01-006/proof.md#s038-01) Theorem 28 · One or two additional copies of a cross-polytope
+- [S040-01](../entries/PC-IP-01-008/proof.md#s040-01) Theorem 29 (Simplex case of Fejes Tóth conjecture)
+- [S040-02](../entries/PC-IP-01-008/proof.md#s040-02) Lemma · Sign lemma
+- [S040-07](../entries/PC-IP-01-008/proof.md#s040-07) Corollary · Prisms with either sign of homothety
+- [S041-01](../entries/PC-IP-01-007/proof.md#s041-01) Theorem 30 · Equal scales in a linear range of dimensions
+- [S042-01](../entries/PC-IP-01-005/proof.md#s042-01) Theorem 31 · Parity, cube corners and illumination
+- [S043-01](../entries/PC-IP-01-004/proof.md#s043-01) Theorem 32 (First failing order at a fixed exponent and offset)
+- [S046-01](../entries/PC-IP-01-008/proof.md#s046-01) Theorem 33 (Exact constants of simplex direct sums)
+- [S046-02](../entries/PC-IP-01-008/proof.md#s046-02) Theorem 34 (Affine joins)
+- [S047-01](../entries/PC-IP-01-008/proof.md#s047-01) Theorem 35 · Integral versus fractional covering costs
+- [S048-01](../entries/PC-IP-01-009/proof.md#s048-01) Theorem 36 · The covering cost of a hypersimplex
+- [S049-01](../entries/PC-IP-01-009/proof.md#s049-01) Theorem 37 · Hanner polytopes and convex bodies defined by graphs
+- [S050-01](../entries/PC-IP-01-010/proof.md#s050-01) Theorem 38 · Mixed costs for convex disks
+- [S051-01](../entries/PC-IP-01-004/proof.md#s051-01) Theorem 39 · A unique critical exponent at each interior lattice site
+- [S052-01](../entries/PC-IP-01-004/proof.md#s052-01) Theorem 40 · Width of the first negative region
+- [S054-01](../entries/PC-IP-01-008/proof.md#s054-01) Theorem 41 · Sharp covering inequalities for parallel truncations
+- [S055-01](../entries/PC-IP-01-009/proof.md#s055-01) Theorem 42 · Ordinary and fractional costs for the Birkhoff polytope
+- [S056-01](../entries/PC-IP-01-009/proof.md#s056-01) Theorem 43 · Fractional cost for complex graph bodies
+- [S057-01](../entries/PC-IP-01-004/proof.md#s057-01) Theorem 44 · An inverse kernel at a large offset
+- [S059-01](../entries/PC-IP-01-008/proof.md#s059-01) Theorem 45 · All-negative covers of simplices and trapezoids
+- [S060-01](../entries/PC-IP-01-015/proof.md#s060-01) Theorem 46 · A sharp correction to a distance quadratic form
+- [S062-01](../entries/PC-IP-01-009/proof.md#s062-01) Theorem 47 · Products of smooth centrally symmetric disks
+- [S063-01](../entries/PC-IP-01-009/proof.md#s063-01) Theorem 48 · Complex graph bodies and sums of two planar factors
+- [S064-01](../entries/PC-IP-01-008/proof.md#s064-01) Theorem 49 · Volume efficiency of reversed homotheties
+- [S065-01](../entries/PC-IP-01-008/proof.md#s065-01) Theorem 50 · An oblique cut and a quadrilateral construction
+- [S066-01](../entries/PC-IP-01-016/proof.md#s066-01) Theorem 51 · A sharp permanent ratio with two entries per row
+- [S068-01](../entries/PC-IP-01-016/proof.md#s068-01) Theorem 52 · Two column types and a Poisson binomial maximum
+- [S068-02](../entries/PC-IP-01-016/proof.md#s068-02) Lemma · A probability lemma
+- [S068-04](../entries/PC-IP-01-016/proof.md#s068-04) Counterexample · An example for three types of columns
+- [S069-01](../entries/PC-IP-01-016/proof.md#s069-01) Theorem 53 · One exceptional column of a stochastic matrix
+- [S070-01](../entries/PC-IP-01-016/proof.md#s070-01) Theorem 54 · Boundary reduction for the Gram inequality
+- [S071-01](../entries/PC-IP-01-008/proof.md#s071-01) Theorem 55 · Triangular bounds and signed covers of quadrilaterals
+- [S072-01](../entries/PC-IP-01-017/proof.md#s072-01) Theorem 56 · The two central candidates for a density ratio
+- [S073-01](../entries/PC-IP-01-017/proof.md#s073-01) Theorem 57 · A square-root bound and its large-mean constant
+- [S074-01](../entries/PC-IP-01-017/proof.md#s074-01) Theorem 58 · The optimal bound given a mean and variance
+- [S076-01](../entries/PC-IP-01-016/proof.md#s076-01) Theorem 59 · An equality probability for two binomial variables
+- [S077-01](../entries/PC-IP-01-016/proof.md#s077-01) Theorem 60 · The Gyires inequality for two row or column types
+- [S078-01](../entries/PC-IP-01-017/proof.md#s078-01) Theorem 61 · Small parameters at a fixed relative variance deficit
+- [S079-01](../entries/PC-IP-01-017/proof.md#s079-01) Theorem 62 · Extremizers near unit relative deficit
+- [S080-01](../entries/PC-IP-01-017/proof.md#s080-01) Theorem 63 · A sharp bound over the full deficit range
+- [S082-01](../entries/PC-IP-01-018/proof.md#s082-01) Theorem 64 · Finite-support thresholds for sums of independent copies
+- [S083-01](../entries/PC-IP-01-018/proof.md#s083-01) Theorem 65 · Endpoint coefficients for any number of summands
+- [S084-01](../entries/PC-IP-01-018/proof.md#s084-01) Theorem 66 · Quantiles and support size near an endpoint
+- [S085-01](../entries/PC-IP-01-018/proof.md#s085-01) Theorem 67 · An arithmetic restriction on jump locations
+- [S086-01](../entries/PC-IP-01-016/proof.md#s086-01) Theorem 68 · Rank-two permanents with reflected rows and columns
+- [S087-01](../entries/PC-IP-01-016/proof.md#s087-01) Theorem 69 · A one-sided Gram bound under row symmetry
+- [S088-01](../entries/PC-IP-01-016/proof.md#s088-01) Theorem 70 · A scalar criterion at rank two and tests through order twenty
+- [S089-01](../entries/PC-IP-01-017/proof.md#s089-01) Theorem 71 · Integer effects and a second term in Poisson approximation
+- [S090-01](../entries/PC-IP-01-017/proof.md#s090-01) Theorem 72 · An endpoint slope and a finite approximation scheme
+- [S091-01](../entries/PC-IP-01-019/proof.md#s091-01) Theorem 73 · Lee-Yang zeros of Ising covers
+- [S093-01](../entries/PC-IP-01-018/proof.md#s093-01) Theorem 74 · An extremal reduction on finite partially ordered sets
+- [S094-01](../entries/PC-IP-01-018/proof.md#s094-01) Theorem 75 · The first plateau and two jump points
+- [S095-01](../entries/PC-IP-01-018/proof.md#s095-01) Theorem 76 · Positive weights and a majority condition
+- [S096-01](../entries/PC-IP-01-018/proof.md#s096-01) Theorem 77 · Finite evaluation under a ratio constraint
+- [S097-01](../entries/PC-IP-01-018/proof.md#s097-01) Theorem 78 · Infinitely many jumps and failure of attainment
+- [S098-01](../entries/PC-IP-01-018/proof.md#s098-01) Theorem 79 · Steps before the first accumulation point
+- [S099-01](../entries/PC-IP-01-018/proof.md#s099-01) Theorem 80 · Two summands below the golden ratio
+- [S100-01](../entries/PC-IP-01-018/proof.md#s100-01) Theorem 81 · Fractional powers at the golden ratio
+- [S101-01](../entries/PC-IP-01-018/proof.md#s101-01) Theorem 82 · The last jump with a support bound
+- [S102-01](../entries/PC-IP-01-018/proof.md#s102-01) Theorem 83 · A power law and pointwise stability for near optimizers
+- [S104-01](../entries/PC-IP-01-020/proof.md#s104-01) Theorem 84 · Stable facets of a uniform simplex in dimension nine
+- [S105-01](../entries/PC-IP-01-020/proof.md#s105-01) Theorem 85 · An exhaustive set of 719 integer certificates
+- [S106-01](../entries/PC-IP-01-020/proof.md#s106-01) Theorem 86 · An integer seed in dimension ten
+- [S107-01](../entries/PC-IP-01-021/proof.md#s107-01) Theorem 87 · A rational bracket and a weighted construction
+- [S108-01](../entries/PC-IP-01-022/proof.md#s108-01) Theorem 88 · Four-dimensional preparations and two measurements
+- [S108-02](../entries/PC-IP-01-022/proof.md#s108-02) Lemma · A lemma on unitary matrices of order four
+- [S109-01](../entries/PC-IP-01-022/proof.md#s109-01) Theorem 89 · A six-dimensional separation and its message cost
+- [S110-01](../entries/PC-IP-01-018/proof.md#s110-01) Theorem 90 · Finite support at the golden ratio
+- [S112-01](../entries/PC-IP-01-022/proof.md#s112-01) Lemma
+- [S118-01](../entries/PC-IP-01-025/proof.md#s118-01) Theorem · Quantitative theorem
+- [S122-01](../entries/PC-IP-01-022/proof.md#s122-01) Theorem
+- [S123-01](../entries/PC-IP-01-022/proof.md#s123-01) Theorem · Unitary matrices of order five
+- [S124-01](../entries/PC-IP-01-022/proof.md#s124-01) Corollary · Conclusion
+- [S130-01](../entries/PC-IP-01-022/proof.md#s130-01) Theorem · Gap Theorem
+- [S133-02](../entries/PC-IP-01-027/proof.md#s133-02) Theorem A
+- [S133-03](../entries/PC-IP-01-027/proof.md#s133-03) Theorem B
+- [S143-01](../entries/PC-IP-01-028/proof.md#s143-01) Theorem 21.1 (Computer-Assisted)
+- [S147-01](../entries/PC-IP-01-028/proof.md#s147-01) Lemma 21.3 · Rearrangement and complementation in binary groups
+- [S154-01](../entries/PC-IP-01-029/proof.md#s154-01) Theorem 22.1 · Optimality at high orders and a dimension threshold
+- [S154-02](../entries/PC-IP-01-029/proof.md#s154-02) Theorem 22.2 · Optimality at high orders and a dimension threshold
+- [S157-01](../entries/PC-IP-01-029/proof.md#s157-01) Proposition
+- [S158-01](../entries/PC-IP-01-029/proof.md#s158-01) Theorem 22.3 · A critical exponent for unsigned Walsh coefficients
+- [S158-02](../entries/PC-IP-01-029/proof.md#s158-02) Lemma · Preserving Lemma
+- [S159-03](../entries/PC-IP-01-029/proof.md#s159-03) Counterexample · Failure of the proposed extension
+- [S159-04](../entries/PC-IP-01-029/proof.md#s159-04) Lemma · Complex Phase Lemma
+- [S160-01](../entries/PC-IP-01-029/proof.md#s160-01) Proposition
+- [S164-01](../entries/PC-IP-01-029/proof.md#s164-01) Theorem 22.4 · A uniform entropy gap estimate at integral orders
+- [S166-01](../entries/PC-IP-01-029/proof.md#s166-01) Theorem
+- [S167-01](../entries/PC-IP-01-029/proof.md#s167-01) Theorem
+- [S169-02](../entries/PC-IP-01-030/proof.md#s169-02) Theorem 23.1 · Schmidt rank at most four at integral orders
+- [S173-01](../entries/PC-IP-01-030/proof.md#s173-01) Lemma · Second-order subformula lemma
+- [S177-01](../entries/PC-IP-01-030/proof.md#s177-01) Theorem 23.2 · Real orders for flat rank-three spectra
+- [S178-01](../entries/PC-IP-01-030/proof.md#s178-01) Theorem 23.3 · High-rank two-level spectra in equal registers
+- [S179-01](../entries/PC-IP-01-030/proof.md#s179-01) Theorem 23.4 · One high and two low amplitudes in rank eight
+- [S185-02](../entries/PC-IP-01-030/proof.md#s185-02) Theorem 24.1 · Real orders without a spectral gap
+- [S186-01](../entries/PC-IP-01-030/proof.md#s186-01) Lemma · Equivalence Comparison Lemma
+- [S192-01](../entries/PC-IP-01-030/proof.md#s192-01) Theorem 24.2 · Odd principal minors for five columns
+- [S194-01](../entries/PC-IP-01-030/proof.md#s194-01) Theorem 24.3 · Four equal moduli among five eigenvalues
+- [S195-01](../entries/PC-IP-01-030/proof.md#s195-01) Theorem 24.4 · High-rank binary spectra with auxiliary registers
+- [S196-01](../entries/PC-IP-01-030/proof.md#s196-01) Theorem 24.5 · Removal of ancillary qubits at dyadic multiples
+- [S197-01](../entries/PC-IP-01-031/proof.md#s197-01) Theorem 24.6 (Computer-Assisted)
+- [S201-02](../entries/PC-IP-01-031/proof.md#s201-02) Theorem 25.1 (Including computer-assisted parts)
+- [S208-01](../entries/PC-IP-01-031/proof.md#s208-01) Lemma 25.2 · From anticommutation error to a commuting Pauli algebra
+- [S211-01](../entries/PC-IP-01-031/proof.md#s211-01) Lemma 25.3 · A Clifford criterion on three qubits
+- [S216-03](../entries/PC-IP-01-031/proof.md#s216-03) Theorem 26.1 (Any local unitary, proof involves finite computations)
+- [S216-04](../entries/PC-IP-01-031/proof.md#s216-04) Theorem 26.2 (Any rank-8 positive spectrum, restricted support)
+- [S216-05](../entries/PC-IP-01-031/proof.md#s216-05) Lemma 26.3 (From pairing upper bound to stability)
+- [S222-02](../entries/PC-IP-01-031/proof.md#s222-02) Lemma · Affine Order Lemma
+- [S227-03](../entries/PC-IP-01-032/proof.md#s227-03) Theorem 27.1 (Any local unitary)
+- [S227-04](../entries/PC-IP-01-032/proof.md#s227-04) Theorem 27.2 (Any rank-8 positive spectrum)
+- [S227-05](../entries/PC-IP-01-032/proof.md#s227-05) Theorem 27.3 (One-sided support boundary)
+- [S228-01](../entries/PC-IP-01-032/proof.md#s228-01) Lemma 27.4 · Pairwise uncorrelated signs from binary characters
+- [S228-03](../entries/PC-IP-01-032/proof.md#s228-03) Theorem 27.5 (Reachable constants for any column number)
+- [S230-01](../entries/PC-IP-01-032/proof.md#s230-01) Proposition
+- [S234-01](../entries/PC-IP-01-032/proof.md#s234-01) Theorem 27.6 · Seven constraints for a fourfold block at an odd offset
+- [S238-03](../entries/PC-IP-01-032/proof.md#s238-03) Theorem 28.1 · Two support theorems at ranks eight and nine
+- [S240-01](../entries/PC-IP-01-032/proof.md#s240-01) Theorem 28.2 (Sufficient and necessary conditions for a unified representation)
+- [S244-01](../entries/PC-IP-01-032/proof.md#s244-01) Theorem 28.3 · Spectral overlap on four qubits
+- [S247-01](../entries/PC-IP-01-032/proof.md#s247-01) Proposition 28.4 · Disjoint affine three-spaces and determinants
+- [S248-01](../entries/PC-IP-01-032/proof.md#s248-01) Proposition 28.5 · Decomposable eight-forms in dimension nine
+- [S249-03](../entries/PC-IP-01-032/proof.md#s249-03) Counterexample · A counterexample to a higher-rank relaxation
+- [S251-03](../entries/PC-IP-01-033/proof.md#s251-03) Theorem 29.1 · Pauli symmetry at ranks eight and nine
+- [S252-01](../entries/PC-IP-01-033/proof.md#s252-01) Theorem 29.2 (Intersection estimation for any rank)
+- [S256-01](../entries/PC-IP-01-033/proof.md#s256-01) Theorem 29.3 · Controlling products by capped squares
+- [S257-01](../entries/PC-IP-01-033/proof.md#s257-01) Proposition 29.4 · Determinant corrections in four and five columns
+- [S258-01](../entries/PC-IP-01-033/proof.md#s258-01) Proposition 29.5 · Replacing within-block weights and retaining mixed terms
+- [S261-03](../entries/PC-IP-01-033/proof.md#s261-03) Proposition 29.6 · Equivalence of the eight-plus-one and rank-eight questions
+- [S261-04](../entries/PC-IP-01-033/proof.md#s261-04) Corollary · Quantitative inferences
+- [S263-03](../entries/PC-IP-01-034/proof.md#s263-03) Theorem 30.1 · Optimizers and sharp stability at all integral orders
+- [S266-01](../entries/PC-IP-01-034/proof.md#s266-01) Lemma 30.2 · From high fourth moments to equal-rank codes
+- [S268-01](../entries/PC-IP-01-034/proof.md#s268-01) Theorem · Proof of Theorem 30.1
+- [S271-01](../entries/PC-IP-01-034/proof.md#s271-01) Theorem 30.3 · A block comparison for commuting Paulis
+- [S272-01](../entries/PC-IP-01-034/proof.md#s272-01) Lemma 30.4 · Appending a block of rank at most two
+- [S273-01](../entries/PC-IP-01-034/proof.md#s273-01) Theorem 30.5 · Reduction of the excess to one large block
+- [S275-02](../entries/PC-IP-01-034/proof.md#s275-02) Theorem 31.1 · Binary spectra and all equality states
+- [S277-01](../entries/PC-IP-01-034/proof.md#s277-01) Lemma 31.2 · Majority signs of characters and affine spans
+- [S284-01](../entries/PC-IP-01-034/proof.md#s284-01) Lemma 31.3 · Clifford extension with a missing coset
+- [S287-02](../entries/PC-IP-01-035/proof.md#s287-02) Theorem 32.1 · Integral orders for eight blocks and high orders for four blocks
+- [S290-01](../entries/PC-IP-01-035/proof.md#s290-01) Lemma 32.2 · A spectral bound on the second outcome probability
+- [S299-02](../entries/PC-IP-01-035/proof.md#s299-02) Theorem 33.1 · The two remaining orders and a unified binary spectrum theorem
+- [S301-01](../entries/PC-IP-01-035/proof.md#s301-01) Lemma 33.2 · Row bounds on Paulis and a chord inequality
+- [S303-01](../entries/PC-IP-01-035/proof.md#s303-01) Lemma 33.3 · A rational polynomial test for compression
+- [S311-02](../entries/PC-IP-01-035/proof.md#s311-02) Theorem 34.1 · Staircase spectra with one missing block at the first drop
+- [S313-01](../entries/PC-IP-01-035/proof.md#s313-01) Theorem 34.2 · Projection inequalities on four, six, seven and eight points
+- [S323-02](../entries/PC-IP-01-036/proof.md#s323-02) Theorem 35.1 · Multiple drops at nondyadic positions
+- [S324-01](../entries/PC-IP-01-036/proof.md#s324-01) Theorem 35.2 · A density matrix at one position
+- [S336-03](../entries/PC-IP-01-037/proof.md#s336-03) Theorem 36.1 · The largest eigenvalue of a triple self-convolution
+- [S341-03](../entries/PC-IP-01-037/proof.md#s341-03) Theorem 36.2 · A single-register fourth moment with fixed spectrum
+- [S342-01](../entries/PC-IP-01-037/proof.md#s342-01) Theorem 36.3 · Combining four blocks in bipartite entropy
+- [S345-02](../entries/PC-IP-01-036/proof.md#s345-02) Theorem 37.1 · Removing the amplitude-gap restriction at separated drops
+- [S346-01](../entries/PC-IP-01-036/proof.md#s346-01) Lemma 37.2 · Credit from two low-rank truncations
+- [S356-03](../entries/PC-IP-01-038/proof.md#s356-03) Theorem 38.1 · Four arbitrary equal-length blocks with adjacent drops
+- [S358-03](../entries/PC-IP-01-038/proof.md#s358-03) Lemma 38.2 · Integer certificates for the distributional comparison
+- [S358-05](../entries/PC-IP-01-038/proof.md#s358-05) Corollary · Plane Proofs
+- [S359-01](../entries/PC-IP-01-038/proof.md#s359-01) Lemma 38.3 · A failed termwise inequality at eightfold dimension
+- [S367-02](../entries/PC-IP-01-037/proof.md#s367-02) Theorem 39.1 · A sharp mixed fourth moment of Pauli coefficients
+- [S369-01](../entries/PC-IP-01-037/proof.md#s369-01) Lemma 39.2 · Concentration and equality for a coarse measurement
+- [S369-04](../entries/PC-IP-01-037/proof.md#s369-04) Counterexample · Example 39.3 (The smaller projection of equality may not be a stabilizer code)
+- [S372-01](../entries/PC-IP-01-037/proof.md#s372-01) Theorem 39.4 · A fixed-spectrum application with adjacent drops
+- [S372-03](../entries/PC-IP-01-037/proof.md#s372-03) Corollary · 39.5 (The plane term)
+- [S374-02](../entries/PC-IP-01-037/proof.md#s374-02) Theorem 40.1 (A sharp mixed-moment bound)
+- [S374-03](../entries/PC-IP-01-037/proof.md#s374-03) Corollary · 40.2 (Ky Fan sums)
+- [S375-01](../entries/PC-IP-01-037/proof.md#s375-01) Theorem 40.3 (Channel form and equalities)
+- [S381-01](../entries/PC-IP-01-037/proof.md#s381-01) Lemma · Scalar Lemma
+- [S382-01](../entries/PC-IP-01-037/proof.md#s382-01) Theorem 40.4 · A fixed-spectrum theorem allowing dyadic drops
+- [S383-01](../entries/PC-IP-01-037/proof.md#s383-01) Corollary · 40.5
+- [S385-03](../entries/PC-IP-01-038/proof.md#s385-03) Theorem 41.1 (Four blocks and earlier descent points)
+- [S385-04](../entries/PC-IP-01-038/proof.md#s385-04) Theorem 41.2 (Multilayer Version)
+- [S386-01](../entries/PC-IP-01-038/proof.md#s386-01) Theorem 41.3 (Convolution deficit)
+- [S390-01](../entries/PC-IP-01-038/proof.md#s390-01) Lemma 41.4 (Finite Comparison)
+- [S396-03](../entries/PC-IP-01-038/proof.md#s396-03) Theorem 42.1 (A rank-eight criterion in arbitrary dimensions)
+- [S396-04](../entries/PC-IP-01-038/proof.md#s396-04) Theorem 42.2 (Four blocks of equal length)
+- [S397-02](../entries/PC-IP-01-038/proof.md#s397-02) Theorem 42.3 (Concentration to two parallel codes)
+- [S398-01](../entries/PC-IP-01-038/proof.md#s398-01) Lemma 42.4 (The fourth moment of the tail measurement)
+- [S404-01](../entries/PC-IP-01-038/proof.md#s404-01) Lemma 42.5 (Contribution outside the subspace)
+- [S406-01](../entries/PC-IP-01-038/proof.md#s406-01) Corollary 42.6 (A register-independent constant)

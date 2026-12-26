@@ -1,0 +1,51 @@
+{
+  "id": "PC-IP-01-011",
+  "title": "What Jensen–Shannon divergences are possible when total variation and half the triangular discrimination are fixed?",
+  "type": "Problem",
+  "origin": "Extension",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "Adityanand Guntuboyina, Sujayam Saha, Geoffrey Schiebinger. Sharp Inequalities for f-divergences",
+      "identifier": "arXiv 1302.0336",
+      "url": "https://arxiv.org/abs/1302.0336"
+    },
+    {
+      "name": "Igal Sason. Tight Bounds for Symmetric Divergence Measures and a Refined Bound for Lossless Source Coding",
+      "identifier": "arXiv 1403.7164",
+      "url": "https://arxiv.org/abs/1403.7164"
+    },
+    {
+      "name": "Tomohiro Nishiyama. On Relations Between Tight Bounds for Symmetric f-Divergences and Binary Divergences",
+      "identifier": "arXiv 2210.09571",
+      "url": "https://arxiv.org/abs/2210.09571"
+    }
+  ],
+  "summary": "Two extremal laws for a scalar likelihood contrast give the exact interval, including all boundary points and all values between the endpoints.",
+  "status": "Solved",
+  "verification": [
+    "Proof Proposed",
+    "Worked example"
+  ],
+  "object_ids": [
+    "PC-IP-01-O011"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.md",
+  "pdf": "article.pdf",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "references_path": "references.md",
+  "code": "REPRODUCE.md",
+  "article_ids": [
+    "PC-IP-01-A011"
+  ]
+}

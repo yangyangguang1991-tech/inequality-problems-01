@@ -1,0 +1,4 @@
+Exact Gaussian-integer determinant tests: 21
+Binary top sums through dimension eight: 9572
+Augmented-block corner identities through dimension eight OK
+Complete rank cases in dimensions 1, 2, 4, 8: [5, 15, 70, 495]

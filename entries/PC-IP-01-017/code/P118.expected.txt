@@ -1,0 +1,8 @@
+Index 1 rectangles 298 peak stack 8 mass evaluations 193
+Index 5 rectangles 19244 peak stack 12 mass evaluations 12623
+Index 10 rectangles 43285 peak stack 14 mass evaluations 24478
+Index 20 rectangles 106304 peak stack 17 mass evaluations 53149
+Index 30 rectangles 188592 peak stack 18 mass evaluations 89591
+Index 40 rectangles 288354 peak stack 19 mass evaluations 133266
+Index 49 rectangles 391916 peak stack 20 mass evaluations 178255
+Interpolation check passed for indices 1 to 49.

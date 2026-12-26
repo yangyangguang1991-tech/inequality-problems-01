@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-008 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-008 — Signed covers of simplices and truncations"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For fractional covers by reversed simplices the relative error is bounded by a constant divided by the square of the dimension, uniformly over the positive cap up to one. Ordinary covers require a separate estimate. A uniform ratio formula describes cap reductions on the inverse dimension scale."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-008"

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "E014",
+    "file": "E014.py",
+    "inputs": {},
+    "title": "Verify the convolution deficit by direct subtraction. Test the equality direction of the sharp quadratic remainder separately.",
+    "sha256": "9faa563113c4f5ae3cd706efa7fa50eae9488f292d75df7e07b85b171958e0f8",
+    "stdout_sha256": "9b314d2c40a954772548b5ee4c182a5d3130673c5b246918d07092ed2077ee68",
+    "invoke": "script"
+  }
+]

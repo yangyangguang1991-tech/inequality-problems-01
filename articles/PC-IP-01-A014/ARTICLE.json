@@ -1,0 +1,44 @@
+{
+  "id": "PC-IP-01-A014",
+  "title": "A cubic remainder for finite free convolution",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "First Proof, first batch",
+      "identifier": "1stproof.org/first-batch.html",
+      "url": "https://1stproof.org/first-batch.html"
+    },
+    {
+      "name": "First Proof, research report",
+      "identifier": "arXiv 2602.15822",
+      "url": "https://arxiv.org/abs/2602.15822"
+    }
+  ],
+  "summary": "For centered cubics the deficit is a sum of two squares with a sharp coefficient in the chosen normalization.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O014"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-014",
+      "result": "Proof proposed",
+      "location": "Section 7 and the linked proof index",
+      "note": "First Proof problem 4 has an existing solution. This calculation concerns its degree-three stability refinement."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-014/article.pdf",
+  "tex": "entries/PC-IP-01-014/article.tex"
+}

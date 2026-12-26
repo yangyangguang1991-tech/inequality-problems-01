@@ -1,0 +1,41 @@
+{
+  "identifier": "IP-01",
+  "series": "Inequality Problems",
+  "title": "Inequality Problems, Volume I",
+  "volume": 1,
+  "volume_type": "thematic",
+  "language": "English",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Boolean analysis",
+    "Convex geometry",
+    "Discrete analysis",
+    "Discrete geometry",
+    "Inequalities",
+    "Matrix analysis",
+    "Probability",
+    "Quantum communication",
+    "Quantum information",
+    "Statistical mechanics"
+  ],
+  "description": "Independent studies of discrete weights, convex coverings, probability, matrix inequalities, communication and stabilizer entropy.",
+  "entries": 39,
+  "entry_index": "auto",
+  "guide": "Guide.pdf",
+  "catalog": "indexes/README.md",
+  "licenses": {
+    "manuscripts": "CC-BY-4.0",
+    "software": "MIT"
+  },
+  "version": "1.0.0",
+  "downloads": [
+    {
+      "file": "inequality-problems-01-v1.0.0.tar.xz",
+      "label": "Complete edition with source files (tar.xz)"
+    }
+  ]
+}

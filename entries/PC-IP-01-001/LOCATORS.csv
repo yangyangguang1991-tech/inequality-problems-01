@@ -1,0 +1,11 @@
+locator,section,kind,heading,path,formula_count,role
+S001-00,1,Introduction,An expansion for the optimal discrete weight,proof.md#s001-00,9,Main
+S001-01,1,Theorem,Theorem 1 · An expansion for the optimal discrete weight,proof.md#s001-01,8,Main
+S002-00,2,Introduction,Removing alternating signs in the binomial basis,proof.md#s002-00,33,Main
+S002-01,2,Argument,Normalization,proof.md#s002-01,7,Main
+S002-02,2,Argument,Radius and the first correction,proof.md#s002-02,18,Main
+S002-03,2,Corollary,Corollary · Coefficient growth,proof.md#s002-03,8,Main
+S002-04,2,Argument,Independent arithmetic verification,proof.md#s002-04,9,Main
+S002-05,2,Note,Distinguishing the two weights,proof.md#s002-05,3,Main
+S008-00,8,Introduction,Source notes for discrete inequalities and companion problems,proof.md#s008-00,0,Main
+S008-01,8,Note,Scope and priority,proof.md#s008-01,0,Main

@@ -1,0 +1,31 @@
+{
+  "id": "PC-IP-01-O020",
+  "title": "Polar normals of a simplex",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Discrete geometry"
+  ],
+  "sources": [
+    {
+      "name": "Left to Solve, homogeneous nine-simplex",
+      "identifier": "lefttosolve.com / monostable-homogeneous-simplex-dimension-nine",
+      "url": "https://lefttosolve.com/physics/p/monostable-homogeneous-simplex-dimension-nine"
+    },
+    {
+      "name": "Papp, Regős, Domokos and Bozóki, Corollary 6",
+      "identifier": "arXiv 2302.04252#page=5",
+      "url": "https://arxiv.org/pdf/2302.04252#page=5"
+    },
+    {
+      "name": "Papp et al., published article",
+      "identifier": "DOI 10.1016/j.ejor.2023.04.028",
+      "url": "https://doi.org/10.1016/j.ejor.2023.04.028"
+    }
+  ],
+  "summary": "Can a homogeneous nine-dimensional simplex have exactly one stable facet?",
+  "path": "README.md"
+}

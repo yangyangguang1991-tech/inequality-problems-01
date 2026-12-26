@@ -1,0 +1,828 @@
+[
+  {
+    "id": "P048",
+    "title": "Rational checks and marginal obstructions at rank seven",
+    "file": "P048.js",
+    "sha256": "27e57d3451beb99b686feb8dded0e8c51cd574ee8b443a64f90994fb25425266",
+    "inputs": {},
+    "stdout_sha256": "76a2cc19d0bc0ce5c7bb22a97f54e5ad41c6b6520a220ec7abe5e4330f106985",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P050",
+    "title": "Exterior powers and complement signs",
+    "file": "P050.js",
+    "sha256": "1dd142c7a78bb884f3f3d69551e4a14c5d7dfd6c70755f4c5661f3220407f52e",
+    "inputs": {},
+    "stdout_sha256": "daad95f22ebd7233d73e8327eac9cd86254eda190180d9c55c1fb68524215be9",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P051",
+    "title": "Spectral regions and remainders",
+    "file": "P051.js",
+    "sha256": "b882ea4ac5f3150966d5772794b04e8f23d964a674eeebd586be41944c9867d3",
+    "inputs": {},
+    "stdout_sha256": "ccf1d09dd69ee1abddc5c1b960038e3fbe0400e44cf3e82106e371c967dcae02",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P052",
+    "title": "Exceptional monomials and projections",
+    "file": "P052.js",
+    "sha256": "3e298182aa1b8ce58604a3ea75613a83b78c753e27f42667590f20646b91012c",
+    "inputs": {},
+    "stdout_sha256": "492fed485e6097b942f7c74bd0a726cf53eaa6cc470652ecc1a60db7e771feb3",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P053",
+    "title": "Gaussian integer frames and complete Pauli sums",
+    "file": "P053.js",
+    "sha256": "8da8696fae032e95be2917d7e30f0166c3d742e68fb5362beae1ad3539533755",
+    "inputs": {},
+    "stdout_sha256": "5a95a6674242358b41339eb84fede668fa3f466df765106e6692ed2333d05c5e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P054",
+    "title": "Fifteen rank regimes across scales",
+    "file": "P054.js",
+    "sha256": "1ace4c42ffdb8cd577faeb48db87149a98c78fcd8b54ff520a5c08e44115e1f0",
+    "inputs": {},
+    "stdout_sha256": "1256281633c876e1a16439ad75dceb0096f2f908dc0607c1dcf882770ae2715a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P055",
+    "title": "Pairings and planes on a single scale",
+    "file": "P055.js",
+    "sha256": "a92fc1164b71e262d4e767330970bdc61b8ad8ef3f72c1ab83b6b96a27a356cf",
+    "inputs": {},
+    "stdout_sha256": "24ef90d3f3a3ab5217547492196f39d3832823047af3712cab3080065fc3f939",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P056",
+    "title": "An alternative ordering of bits and planes",
+    "file": "P056.js",
+    "sha256": "b47514a5c3800269de9cdefe9ca115d372c259978004a0898350654bebb1e293",
+    "inputs": {},
+    "stdout_sha256": "e6b264d8ec6b955d1375c9ce65f2f18c3b91c06d64974a01e2bf3519dd7927d8",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P057",
+    "title": "Two amplitudes at rank eight",
+    "file": "P057.js",
+    "sha256": "9341ecd09578eee9fb891fe7cf6b196969115f95fc3cf3c2af7daea6be2209d1",
+    "inputs": {},
+    "stdout_sha256": "e94613375141b09bb42803ad20b52b99c9856729b11797eb853145181e25a3ac",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P058",
+    "title": "Three exceptional amplitudes at rank eight",
+    "file": "P058.js",
+    "sha256": "d879f21662b51e264b2e7550a4c31c30ea531a6ada14ef36ffb685583843271a",
+    "inputs": {},
+    "stdout_sha256": "f728c2ab0f7455d0254e9c113baf7fa7efe40ac41ccc6394fd9fdd04fcc87a65",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P059",
+    "title": "Three copies and critical dimension examples",
+    "file": "P059.js",
+    "sha256": "f01c36043b32e07cec56037ca9c3a00087bc2bc56e3839f115bf5829c9594420",
+    "inputs": {},
+    "stdout_sha256": "ea1c4ec913726111ea325f9d29aee19f6e72f501dd411f37fc6347c0cebfdf70",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P060",
+    "title": "Self-dual code comparisons",
+    "file": "P060.js",
+    "sha256": "1deb0beb2d567b85f6f26c901757e96503b8ab5d29567381b0e4d796cecd1f2f",
+    "inputs": {},
+    "stdout_sha256": "eae0558cc4adc977405a9d71ef549861d9f57d6fc070ab7c5caa866bf56da540",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P061",
+    "title": "Rank-four compressions and partial sums",
+    "file": "P061.js",
+    "sha256": "ecd76f1b75232a1cb6afdeb6565f9e7ddc6bfc91f02295748de8acddc8f7ed37",
+    "inputs": {},
+    "stdout_sha256": "693e34e007a18b51aa8fbf05312ba76f2e86384c3b3aceda8aa3d06c8a2f5df0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P062",
+    "title": "Two-level spectra and computational-basis equality",
+    "file": "P062.js",
+    "sha256": "eadcf8d54434a6938edd040610b0a9fd48a5789b9f82213688ac0c0a3ee9d26f",
+    "inputs": {},
+    "stdout_sha256": "0c65a8420a2797134551385911406b01f436417df40f1fe7020ce97b53b95689",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P063",
+    "title": "Mixed rank-eight certificates",
+    "file": "P063.js",
+    "sha256": "f15a477ef9b27edfc736591722dae6f1b38373036d17a5fa84f364e6739c1c87",
+    "inputs": {},
+    "stdout_sha256": "ab7f27fecb14a9396daa656c63a6abf261b3095b27d55753b714408f40143183",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P064",
+    "title": "Quartic polynomials and Walsh coefficients",
+    "file": "P064.js",
+    "sha256": "b5c7ebf15ad03cd1971ed1b5904c7cb7896d40c47fb1725e286cfd4d4a008a28",
+    "inputs": {},
+    "stdout_sha256": "dfc0e1fa11c3c37e796143e5e4deb467dac642fbfc8f9d44a129bbb69e50d256",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P065",
+    "title": "Five-column Gram matrices and equality",
+    "file": "P065.js",
+    "sha256": "869da482498f8299e3a306b2197fe4d45801113bd1895380fc89deec69614bce",
+    "inputs": {},
+    "stdout_sha256": "83d9dc6779bc823a67f7e140360ac741507459fd079e314431c80e0475aec3c4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P066",
+    "title": "Two duals for two high and one low amplitude",
+    "file": "P066.js",
+    "sha256": "757ff1a0c0fc99cbcd3c12ed1d699bb0842519ab7e8e8d1f9701fc890928eeb7",
+    "inputs": {},
+    "stdout_sha256": "d6e3ecb3949a6f57b283a3be120bce183c21ceffd5f848940a6a42961086429b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P067",
+    "title": "Five-dimensional contraction identities",
+    "file": "P067.js",
+    "sha256": "389394819959eeab0dd8af1095cce3ad6e85f8250e366c8b9e6907e4547bf83e",
+    "inputs": {},
+    "stdout_sha256": "5c184c4db6788d30de1d7fd1781cce60fa45634baa53457c86024802807512da",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P068",
+    "title": "An eighth-degree polynomial for sharpness",
+    "file": "P068.js",
+    "sha256": "b260c76d512d733952243cd561654c51f5ed0611b8819cdabbbc319ba917057c",
+    "inputs": {},
+    "stdout_sha256": "584b9289b46a31f5fed545f5c9679adfd0b7805b2360403e86b4b256af666fa7",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P069",
+    "title": "The global dual for two high and one low amplitude",
+    "file": "P069.js",
+    "sha256": "d0d09de7d7f4109736cb6f04adbe319e94808f275de577c7f358ee2d697b4d88",
+    "inputs": {},
+    "stdout_sha256": "da34b5f3af0fc0d72b3653a6c52c1eb8ced2adead7c6fd2c870b44a42103f87e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P070",
+    "title": "Plane counts, affine orders and supports",
+    "file": "P070.js",
+    "sha256": "fa135e6f6f0ac9e3335e0fb65fd45d6c0529514e12897ccc444c8ba02bef967c",
+    "inputs": {},
+    "stdout_sha256": "7ee969421237fbec20eff23de2248cd05ab366807d26a55a5af590109a592146",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P071",
+    "title": "Integer certificates and relaxation witnesses",
+    "file": "P071.js",
+    "sha256": "eac8e971e84c797e4723e3ba7c7a69bd037e31b7809b0fe740cff37acb16cdfa",
+    "inputs": {
+      "duals-paired.json": "ad3c35453b99bc3f8989a90710cfa8654dce18008eeaa02b4cf785ac1c360d58"
+    },
+    "stdout_sha256": "ad2a256f7e1dac312996ccd481df60cd2a1586fdf7a470ffc3a9b0bb77ad4397",
+    "invoke": "script"
+  },
+  {
+    "id": "P072",
+    "title": "Character sampling and subset moments",
+    "file": "P072.js",
+    "sha256": "ba1f9629441551dcf0df11a3a3666e109112bae1330fce4c01d81e82b6e348f4",
+    "inputs": {},
+    "stdout_sha256": "2f43142983425b3ffd58a344725855770214b0a90cb6164c2d209af97308905a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P073",
+    "title": "Fourfold values in two parameter regions",
+    "file": "P073.js",
+    "sha256": "7505ebbda4365799a24b6388124de3e1763b1e2d5997c7f10cad6f7ca57c3b31",
+    "inputs": {
+      "duals-fourfold.json": "7b616b75fb741cf53381638116fd1c462e4dfd8d14f94bd50bd28c0c60ec48ba"
+    },
+    "stdout_sha256": "25310ceb26adf1c977d26431949de71fb1137ed286dcb166e3b8a45939d9704e",
+    "invoke": "script"
+  },
+  {
+    "id": "P074",
+    "title": "Mixed minors and eleven-point witnesses",
+    "file": "P074.js",
+    "sha256": "e244127205e669db06aa16ddbc55f75b78ddac3290f14162cbbba444230df8fe",
+    "inputs": {
+      "minor-witnesses.json": "d583121840cf2055410f805acc664553ede9acc84c622543bf9d57965d048183"
+    },
+    "stdout_sha256": "73d4a4f4c066e103b23a3795b5c579119532d97f33782996bc305f6e95f469d8",
+    "invoke": "script"
+  },
+  {
+    "id": "P075",
+    "title": "Off-diagonal terms on sixteen points",
+    "file": "P075.js",
+    "sha256": "48df28ad930c7d26a5d538df962673e5744820596a422994e0d71ebdbbf6b50f",
+    "inputs": {},
+    "stdout_sha256": "558bf03a04fcf418ca76ef0c1abaeb500d02148bc113af8328f782e142febf72",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P076",
+    "title": "Complex unitaries and interference",
+    "file": "P076.js",
+    "sha256": "486da97b3f7c9da06577db9cc039362940d7c619a7516b8c2f976502681e808b",
+    "inputs": {},
+    "stdout_sha256": "cec09bc9122da782ff73bba3e4e5e11ce69e366522e459877585e6a306729f63",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P077",
+    "title": "Marginals on nine-point sets",
+    "file": "P077.js",
+    "sha256": "ec1f43425d56adbb5524e8aed9979d4da04c4fa73b91e01769b0c6ce77988aff",
+    "inputs": {},
+    "stdout_sha256": "f891c99fe0f53926e2ac979fa560c06201e2c8d95851e8c8e775bd638aeb2e47",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P078",
+    "title": "Three points outside an eight-point core",
+    "file": "P078.js",
+    "sha256": "a60c18f46dddbd47c785d7c3b3137e0f560bf094a058ffb462b50f58dcc02577",
+    "inputs": {},
+    "stdout_sha256": "0c7bb002ebb22d0f09dbb0188f94f42dd9c71bb5614115c08817f73555a16ce1",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P079",
+    "title": "An integer fourth-moment witness",
+    "file": "P079.js",
+    "sha256": "8f151462b1abc39095255b1afc1c53a32fbc494a1a904b74490be6588649a254",
+    "inputs": {},
+    "stdout_sha256": "67466638bb27f3e5c6527005718bf6a6b6c95be43c232c4380e06760837a9551",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P080",
+    "title": "Antisymmetric Pauli and plane terms",
+    "file": "P080.js",
+    "sha256": "a6592c82d54eb84891b140540c7c1f33ad00563c06788b6714fdd146a6e7d167",
+    "inputs": {},
+    "stdout_sha256": "4fca9b554e6d7c7ac9c21b0c5b8c2891b11caa8cd792a78e972d691db66b547b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P081",
+    "title": "Product comparisons and endpoints",
+    "file": "P081.js",
+    "sha256": "447f6cd8e90252ed79016d098a1e21e0ec240d0cae90772a185476fb3f3040f2",
+    "inputs": {},
+    "stdout_sha256": "ab60176638dc7d38522527b12b0b4bac15b6f7d6607c666b27122cbc2af5a7c5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P082",
+    "title": "Seven allocations of labels",
+    "file": "P082.js",
+    "sha256": "7cd00674d0f397977a39e3aac6588c9cec24f5a13060067341a527e3bb88b838",
+    "inputs": {},
+    "stdout_sha256": "15dfe2caca7fda48df60443c7c43fc6f306e5cdcb77ca8d7dfb73841bc9e01a6",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P083",
+    "title": "Binary self-dual codes and mixed counts",
+    "file": "P083.js",
+    "sha256": "f85e9ce887a14556cff566da3bd62fe54db274ce7cbe4f4831c747ac2218e615",
+    "inputs": {},
+    "stdout_sha256": "0c3e915ce1b4f0eccaa767bdd91c077ad44508f5e8c7c7e040a8de5f19678b6a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P084",
+    "title": "The full signed deficit polynomial",
+    "file": "P084.js",
+    "sha256": "bee889dce244272df10c74e7db585178eae09332dbad7766f5dfe560429aaafe",
+    "inputs": {},
+    "stdout_sha256": "0d09b348fe0f4ff557e91cc833808b115585f6ec65428d7fd94977364aafac9e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P085",
+    "title": "Small sumsets and prefix rectangles",
+    "file": "P085.js",
+    "sha256": "eeba5b720cbfcf1149240b38affffe24ba76b45ff7755431bc29f2516b0a9ce0",
+    "inputs": {},
+    "stdout_sha256": "693f06cdfedfd831388b770b3dda19b9596a993a8ef62f33cc54c3f3535190dc",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P086",
+    "title": "Affine spans and moments",
+    "file": "P086.js",
+    "sha256": "6c003f8e150084727f407d6afdd378ae7d9959a7eb18e483e2173e6000083701",
+    "inputs": {},
+    "stdout_sha256": "e36a03a5c3ca5b1c4ec939371fcf03f457cfed2e7f43287a52aab6116e46a0d5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P087",
+    "title": "Rational coefficients and slack",
+    "file": "P087.js",
+    "sha256": "98c483325c87434a27f26926f56863be0cab36fc954adca79f52891aa6a3c29f",
+    "inputs": {},
+    "stdout_sha256": "d1ea2a3e45f4db9600b795a2a8aec296f92aac32f9cc51f35c96db4586cc89b2",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P088",
+    "title": "Affine and quadratic phase extensions",
+    "file": "P088.js",
+    "sha256": "142327dbad1f1e37297f582b99d66a267d4a8dcad769df851e21ecdd9e3602bd",
+    "inputs": {},
+    "stdout_sha256": "d4afea0af943c6d951021315f60f6eda657c80439d75621065fa8f9f16961b02",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P089",
+    "title": "Interval certificates",
+    "file": "P089.js",
+    "sha256": "a4a343728cb79dadda97704a7db1114aef0078e2901b760122ade8da5c4bd1d7",
+    "inputs": {},
+    "stdout_sha256": "5e951b8049fa96d1f1fc249cd45d9eeda64135d53304f7d507388c907aadedf2",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P090",
+    "title": "Large expectations and centralizers",
+    "file": "P090.js",
+    "sha256": "67674b55d85f1c3afc51642410e02c3e3789151279b5c7c2cde289be72ca719a",
+    "inputs": {},
+    "stdout_sha256": "4135dc10a95a1d7e42763cac06fed9643dcbe2aed49daaa198e5874acd576e9e",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P091",
+    "title": "Four-label prefix sums",
+    "file": "P091.js",
+    "sha256": "83735c240d0f428c749c25053eec7d2bd894ebabd7c67e30f25e084a7f7d21f4",
+    "inputs": {},
+    "stdout_sha256": "8f989839ce71d497e5f61a1d8f43cdf775aea84b0a43f19d7a3337bf7ff366a8",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P092",
+    "title": "Compression polynomials and breakpoints",
+    "file": "P092.py",
+    "sha256": "b0b6fe74b185b193f3e15793e39453510fb4cc73007bdf95ae8c380e2842c96f",
+    "inputs": {},
+    "stdout_sha256": "b1131ffd96917aa03689d63d4383adb3e58f466f784d0db962edeafa5cfb51c2",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P093",
+    "title": "Probability intervals across group sizes",
+    "file": "P093.js",
+    "sha256": "0502000098f50f04f25b7c09de46e1cbca94337f97d58567fb1618d70efab8aa",
+    "inputs": {},
+    "stdout_sha256": "da771d235d47a44172135aeeb6e857e821a3cda2fdc58a55de4cc6cc42f84cd4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P094",
+    "title": "Positivity of rational polynomials",
+    "file": "P094.py",
+    "sha256": "966b2fad9924ffa3ccc714b1f8d76028b7a14637d95aaf5db45fc9fffb6c8b8f",
+    "inputs": {},
+    "stdout_sha256": "b1839388aafda786dc0026c2e217b21a12bc78f7793838102a59214601e7c8ae",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P095",
+    "title": "Rearrangement bounds and cube counts",
+    "file": "P095.js",
+    "sha256": "ad9e2f2754255092b22e2b38cfc4170609c957b94cb01c2f99b9e0dbe267fc2c",
+    "inputs": {},
+    "stdout_sha256": "2e2e64654e2395c65c673b802000d63fe113e5cb0e9e04e048973ca95d63d86d",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P096",
+    "title": "A rational single-point bound",
+    "file": "P096.py",
+    "sha256": "4984e4ae15c63b0806044fa96afe78abe20b8f5cff76c97552d1c60467db8259",
+    "inputs": {},
+    "stdout_sha256": "b856368d48fdecdf727c24905a56f6824890e471afa090a63d6896435ff49911",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P097",
+    "title": "Hitting sets and ancilla labels",
+    "file": "P097.js",
+    "sha256": "4a42993aa1d6645edf62ae4babfaa773254af63f1e52a6ad20490afe43653fe4",
+    "inputs": {},
+    "stdout_sha256": "321d2d797b24d6e7bc626df86218a17f01a756090f113c16224e5e34aeab6b23",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P098",
+    "title": "Convolution, plane labels and four blocks",
+    "file": "P098.py",
+    "sha256": "22db3826fa111542427f906ee3b1e8373273f40341491a55435f1e35e660ccc1",
+    "inputs": {},
+    "stdout_sha256": "909fb28324d9cce7145f0253b50d6a54e54b32cbd5f962536c80375ddf4b920d",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P099",
+    "title": "Partitions and rational coefficients",
+    "file": "P099.py",
+    "sha256": "716338b624db4f4f4d9c56ff7d9d9ee5d940daf98fe94b52213093e28f0b0f76",
+    "inputs": {},
+    "stdout_sha256": "a3bf007e4f2a353dc4f1a2597510631e9ba07576c7e5d370be89f607a6c9ea82",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P100",
+    "title": "Grouping and discriminants",
+    "file": "P100.py",
+    "sha256": "924e3b2dfd0e038fb0f4eef188d0fe9a900f0f688e7932d8705f231046db549c",
+    "inputs": {},
+    "stdout_sha256": "7291b2ae2b897f61062bd6741b2f0d76d0a28c1f5bcba300b1a913e01f94eb25",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P101",
+    "title": "All thresholds up to four times the block size",
+    "file": "P101.py",
+    "sha256": "5d68859ed26c535dc268d4bca8450d7544f9cf02f6b34b725d941005ebaf9711",
+    "inputs": {},
+    "stdout_sha256": "fe515dcab8243dd8d27191f16e11a0398a9dd5c4bc9e18c377dc90eb79fd17cd",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P102",
+    "title": "Grouped terms up to eight times the block size",
+    "file": "P102.py",
+    "sha256": "80f306d23abbaa134b83ed62a3c23e13811690b0ff1223830444cc465dfdf890",
+    "inputs": {},
+    "stdout_sha256": "54493832081d3ae1c1fa38c739f655660c6643b74331ed78a0d8b1de23d0ba65",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P103",
+    "title": "Rational failure of a termwise comparison",
+    "file": "P103.py",
+    "sha256": "1d1f8df9e8e4fa5aad2a9169c3de1c2c97a1c39d58a405b79478467bf092ed1a",
+    "inputs": {},
+    "stdout_sha256": "66b95b1e382af321df20a471786b9785c70830581654b69810943862272c4956",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P104",
+    "title": "Ancillary-register estimates",
+    "file": "P104.py",
+    "sha256": "ba016a0b0e37a6310e5a86a0bf870d241287f0cf466150160abe8864bb4d1cd0",
+    "inputs": {},
+    "stdout_sha256": "7bca3f0c17b9cca6e8fa05fae39ac9e62f0b320b0257f3de55f5eb1e77a10227",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P105",
+    "title": "Diagonal Walsh sums and rational constants",
+    "file": "P105.py",
+    "sha256": "ff0752ad31eddd60f229f81af02adda48454811a1b61e914975a9bb92f896f32",
+    "inputs": {},
+    "stdout_sha256": "c556727219fcb188e060cfe1198bbaadbaabb384065f13c7447f777128b08b8c",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P106",
+    "title": "Three sets of rational intervals",
+    "file": "P106.py",
+    "sha256": "a8ccf03526900c577061ff52fe1a12ada42ddea788068e6b6c7ce2caa372ee92",
+    "inputs": {},
+    "stdout_sha256": "0be520cfd76efebe36b3c2c15fa3507fbf9e84b0ebf79d601dc23a9994d9e56b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P107",
+    "title": "Diagonal equality tests in dimension eight",
+    "file": "P107.py",
+    "sha256": "723eb509f435981a6bc6adac602ce6b86de2f41bbfcda546486e908a7e2e8bac",
+    "inputs": {},
+    "stdout_sha256": "6aeffaba519226c7328474ff459e8f59edec2407e9ac98cf45a6b2ae4052471a",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P108",
+    "title": "Prefix counts for a fixed spectrum",
+    "file": "P108.py",
+    "sha256": "742eb331e54a7a420d4295f0fa563dc79f1626edd5879e4bb32ad3a1324f880e",
+    "inputs": {},
+    "stdout_sha256": "b9445019b4765bcd4a9115506076172091bf5c9ec6527f88589fb6a281caded5",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P109",
+    "title": "Rational convolution deficits",
+    "file": "P109.py",
+    "sha256": "8a1ed56e18240fae0240421c829ce7873e5d1ceed526a66f96f82c6d403fd403",
+    "inputs": {},
+    "stdout_sha256": "8452a05dbd8be6f64bd3b429a4c6f590229f2c6b802af3dde5654f892ce422dc",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P110",
+    "title": "Integer certificates for adjacent drops",
+    "file": "P110.py",
+    "sha256": "e18bc91746a95c821fe17ba8d6ce29f9e030bfb78c53656755c28893c09fbe7f",
+    "inputs": {},
+    "stdout_sha256": "2ef87c3d7d0ea52f5bdeef3162a383099985108554b19d0665834f70163563f0",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P111",
+    "title": "Six direct prefix counts",
+    "file": "P111.py",
+    "sha256": "9e53ca5ec032283d2ccb5e1171b821e652a5d97f23a7a10d71a1e80ab8a4220a",
+    "inputs": {},
+    "stdout_sha256": "1a2dd8ff8251adba692803c04f1d52e213302eaeb042e93ee728ffedc131c3e7",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P112",
+    "title": "Five intervals for measurement tails",
+    "file": "P112.py",
+    "sha256": "fad2414383664955e20ae4c7978f4a950f28b628a7f63ceb0f7433dc33019175",
+    "inputs": {},
+    "stdout_sha256": "3a02d98bb70a6b16acae61fe4d9fd25e644e246be7cfc6e4853e70a733026a4b",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P113",
+    "title": "Logical systems and four-point Bernstein coefficients",
+    "file": "P113.py",
+    "sha256": "b126d66e00055a7b6b81ea648b5c58705261a735ec096b35b4b09e38bf86d57f",
+    "inputs": {},
+    "stdout_sha256": "be3309af0897e12abb5508337b803abdf880980938de260b4506b253d0930be4",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P114",
+    "title": "Affine maps and four-block counts",
+    "file": "P114.py",
+    "sha256": "8555bdbd69b6873e5041eee616244a1cd38305db47eea6863f28587eb70293cc",
+    "inputs": {},
+    "stdout_sha256": "837be3cb39a559e97dddb01f647d656f6f87fb34c53775024bf3059db4077633",
+    "invoke": "stdin"
+  },
+  {
+    "id": "P115",
+    "title": "A parameter box for eight distinct amplitudes",
+    "file": "P115.py",
+    "sha256": "24c11218112ebfcadb8cc0979b08752dbced308f8879a9ea475be183c5f736d1",
+    "inputs": {},
+    "stdout_sha256": "9b9e94077d3497838146dc721f01dfc3325f4d9cdf4eb7e17e96aa5fb4db7276",
+    "invoke": "stdin"
+  },
+  {
+    "id": "verify-mixed",
+    "title": "Verify Mixed",
+    "file": "verify-mixed.py",
+    "sha256": "adfcaa536cf27d1e02b0eceb957c9d095ef467d9c7d644cf37b6ae2da21299bf",
+    "inputs": {
+      "duals-mixed.json": "14d97de4f117efc9210a07af9610c5430b9b37e0c3e92a871627a1b84e10f8a1"
+    },
+    "stdout_sha256": "8c4c3e4a517d8ff41d1b7705a75123c6bc19ac41288ccb241f91dd2d8463b8db",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-triple",
+    "title": "Verify Triple",
+    "file": "verify-triple.py",
+    "sha256": "a329bdf8c54d86739f6390b01eefd694c8418b5ef05e3b9853a3e7e26aa0cdc0",
+    "inputs": {
+      "duals-triple.json": "aed850b977a85cf1ed231ee00cb04f84fa0307dcae4ffa02ae3ad93fee24d951"
+    },
+    "stdout_sha256": "c457972d9dd33bde88d30b3449c43184a5a53f4f5f3dcd65150e378408e1c54d",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-quartic",
+    "title": "Verify Quartic",
+    "file": "verify-quartic.py",
+    "sha256": "dc8aad3f43594c6262fce3b712a5118ec9a1303f7b8ace83c7a75e56c002dd0c",
+    "inputs": {
+      "duals-quartic.json": "eed6d3146edbdfac9d6fdb06bb1014392c477d30928e1cec997d77e1ed7a530a"
+    },
+    "stdout_sha256": "bec7925792eb10bf3e6237c2552d86168e2109b392764da9448270b19c28c26d",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-paired",
+    "title": "Verify Paired",
+    "file": "verify-paired.py",
+    "sha256": "6e4402d4287631b40b60d9a0f9556239007a98b755c6cf0f4d30261dd2bcda4e",
+    "inputs": {
+      "duals-paired.json": "ad3c35453b99bc3f8989a90710cfa8654dce18008eeaa02b4cf785ac1c360d58"
+    },
+    "stdout_sha256": "245737536b1a72d4ee1aec9f8db106f84967eaa9a5a1acf71ca37d7e868161fc",
+    "invoke": "script"
+  },
+  {
+    "id": "verify-fourfold",
+    "title": "Verify Fourfold",
+    "file": "verify-fourfold.py",
+    "sha256": "b77033318025bbeaa8c934ebca0dbb8eae1867b07553f7775ac657fc9d449ea3",
+    "inputs": {
+      "duals-fourfold.json": "7b616b75fb741cf53381638116fd1c462e4dfd8d14f94bd50bd28c0c60ec48ba"
+    },
+    "stdout_sha256": "f66f6b05bbf705d73cede29930d39e03fd5172327880ab41ebfabbd4909a8e92",
+    "invoke": "script"
+  },
+  {
+    "id": "check-occupation",
+    "title": "Check Occupation",
+    "file": "check-occupation.py",
+    "sha256": "9d80bd4169b0e9ef93634e33c03a53e94d555e7224b66a4d0385364a9d9608cc",
+    "inputs": {},
+    "stdout_sha256": "3f986df26e19a25f12db682c0943b598d5f228a3e348b76f513563926535c01c",
+    "invoke": "script"
+  },
+  {
+    "id": "check-symmetry",
+    "title": "Check Symmetry",
+    "file": "check-symmetry.py",
+    "sha256": "fb0299352da484c115a07f34656bedd1510e7b47c23b059966df27203678e62f",
+    "inputs": {},
+    "stdout_sha256": "de472b4fae2db8cd5a9b44aa09428a4c73020ce7520c3613304c725382b44bb2",
+    "invoke": "script"
+  },
+  {
+    "id": "check-dyadic",
+    "title": "Check Dyadic",
+    "file": "check-dyadic.py",
+    "sha256": "25092acff8140f4b1e70dbe5b789421dd9c41d8b2da97982bfa0ee76abd81687",
+    "inputs": {},
+    "stdout_sha256": "633cbf885046228eebced7207ffb6c3a09486f0c0681818d5d9bf7ad791b9dd5",
+    "invoke": "script"
+  },
+  {
+    "id": "check-affine",
+    "title": "Check Affine",
+    "file": "check-affine.py",
+    "sha256": "fb2c436c359889bc05c2010a5973c15be182668ae7fc863cad0b16f6a8c79473",
+    "inputs": {},
+    "stdout_sha256": "f2482f7f5d6591a5a58a6c391635ee96c190d9c862d1c997df0d3257bb12322b",
+    "invoke": "script"
+  },
+  {
+    "id": "check-cosets",
+    "title": "Check Cosets",
+    "file": "check-cosets.py",
+    "sha256": "d788c704bd4d9444de45c090d0a8fbd503aae82e19a31b02d033168cb9f8ef64",
+    "inputs": {},
+    "stdout_sha256": "52033d8bece2d44c1c3520d0f61ca4dca692a41a5f001a0f391d16d1c1ca6703",
+    "invoke": "script"
+  },
+  {
+    "id": "check-subgroups",
+    "title": "Check Subgroups",
+    "file": "check-subgroups.py",
+    "sha256": "0a57d677bfa273b453c7e55abe501861f991b628d687552ae45caa5c3da4ab2d",
+    "inputs": {},
+    "stdout_sha256": "790edf88e93a91d42ab1756a387d65c577140037cde47947cda255f35e2e8cdf",
+    "invoke": "script"
+  },
+  {
+    "id": "check-prefixes",
+    "title": "Check Prefixes",
+    "file": "check-prefixes.py",
+    "sha256": "d7193a16649a84d3b8e9b20882e5abf6beeffeb0106cae2b8438738e229f48a7",
+    "inputs": {},
+    "stdout_sha256": "891a7429c5d03e85ecaec630d750bb29076478d000c3745042c9c3946d6977a0",
+    "invoke": "script"
+  },
+  {
+    "id": "check-multiple",
+    "title": "Check Multiple",
+    "file": "check-multiple.py",
+    "sha256": "6458efe2c0e46e6b1fa4ff258f6aab3c227a0046660998307014f768431c21ee",
+    "inputs": {},
+    "stdout_sha256": "ad32e2f21dcaa9d23254fa25c273a1766b5e7812eb957cc1d8c1705950d219e2",
+    "invoke": "script"
+  },
+  {
+    "id": "check-convolution",
+    "title": "Check Convolution",
+    "file": "check-convolution.py",
+    "sha256": "b1200c4fdf94d885ad4ea96c8d5d36211c44f953a07d3dd87518bf686e6fd2af",
+    "inputs": {},
+    "stdout_sha256": "abafa1ff910c99970364baf580549d17f97b2ea5fd44dfeb4352ba19f1384974",
+    "invoke": "script"
+  },
+  {
+    "id": "check-grouping",
+    "title": "Check Grouping",
+    "file": "check-grouping.py",
+    "sha256": "bbfb74743e315eff25f36f2e8c467819a460b3498729cba64d0de828c116a984",
+    "inputs": {},
+    "stdout_sha256": "8a59a3f39b38f620093ed44ef144ce81dc4286b99490579fd899d6a384b29856",
+    "invoke": "script"
+  },
+  {
+    "id": "check-finite-blocks",
+    "title": "Check Finite Blocks",
+    "file": "check-finite-blocks.py",
+    "sha256": "9e708364afc26fcfb62ab7c02d0653648b9e699b8d753b1e1d9a7ff4a90d1291",
+    "inputs": {
+      "P101.py": "5d68859ed26c535dc268d4bca8450d7544f9cf02f6b34b725d941005ebaf9711",
+      "P102.py": "80f306d23abbaa134b83ed62a3c23e13811690b0ff1223830444cc465dfdf890",
+      "P103.py": "1d1f8df9e8e4fa5aad2a9169c3de1c2c97a1c39d58a405b79478467bf092ed1a",
+      "P104.py": "ba016a0b0e37a6310e5a86a0bf870d241287f0cf466150160abe8864bb4d1cd0"
+    },
+    "stdout_sha256": "790fa9164e697be9dad60ac18edd6aeb51143c9b4ee9cb29fb949510d5064cc8",
+    "invoke": "script"
+  },
+  {
+    "id": "check-mixed-moment",
+    "title": "Check Mixed Moment",
+    "file": "check-mixed-moment.py",
+    "sha256": "2e41142a5f4c394ae8c90491f135e9f364ab135713b9d228122f610ef42b24d5",
+    "inputs": {},
+    "stdout_sha256": "a094ce0317ab8c9b6bbec6f542307c8ca5d1632363c7aaf9156cb8f55397e10f",
+    "invoke": "script"
+  },
+  {
+    "id": "check-leading-sums",
+    "title": "Check Leading Sums",
+    "file": "check-leading-sums.py",
+    "sha256": "a80b5e9a091b492c9b2f305de4ca5e8f84033bea018c2f29c589e8c3a7e658dc",
+    "inputs": {},
+    "stdout_sha256": "3a1f0e6fca535ce56d4324376a3c9380a4f0fa1b4b889ca69063b71b8a2d23dc",
+    "invoke": "script"
+  },
+  {
+    "id": "check-adjacent",
+    "title": "Check Adjacent",
+    "file": "check-adjacent.py",
+    "sha256": "1d240c186712ddcd052ff6e7b1f0af179e8aee7bcb07828667d0d864c055f4a7",
+    "inputs": {
+      "P109.py": "8a1ed56e18240fae0240421c829ce7873e5d1ceed526a66f96f82c6d403fd403",
+      "P110.py": "e18bc91746a95c821fe17ba8d6ce29f9e030bfb78c53656755c28893c09fbe7f",
+      "P111.py": "9e53ca5ec032283d2ccb5e1171b821e652a5d97f23a7a10d71a1e80ab8a4220a"
+    },
+    "stdout_sha256": "4b4d95b6163d40488b0887977abc8348eb956daf429ce3c02938c0dfb97438d1",
+    "invoke": "script"
+  },
+  {
+    "id": "check-concentration",
+    "title": "Check Concentration",
+    "file": "check-concentration.py",
+    "sha256": "93dc6ac067f9f9da53b784f8d91227e95b4f3c333ac17d6c193c21f061c397b6",
+    "inputs": {},
+    "stdout_sha256": "ec8eae3a6732d15c46ef26487d45cd785c62b95b634e86852bfd9aba507f41c2",
+    "invoke": "script"
+  },
+  {
+    "id": "pauli-sum",
+    "title": "Pauli Sum",
+    "file": "pauli-sum.py",
+    "sha256": "cf4a9372b793a560c4da8a57522775e5d60d6c9d008405809e72065cc3e46cb6",
+    "inputs": {},
+    "stdout_sha256": "b32a8689f4079b5b7c565d44f60d2310da12aa7e4222e9f57a6d6c61a8d9cda2",
+    "invoke": "script"
+  },
+  {
+    "id": "E038",
+    "file": "E038.py",
+    "inputs": {},
+    "title": "Check the chord inequality on four equal-sized blocks at two flat dyadic endpoints. Both endpoint eighth-root norms are rational for the chosen vectors.",
+    "sha256": "4aa1dd5e1e62bb9543147158e7a39fb7c3b6d82f7583612ed658bea438265f7d",
+    "stdout_sha256": "fddfe04d28b021d775871fc384f68af287b364d3bb080b9fc23c6b1a01c1a28c",
+    "invoke": "script"
+  }
+]

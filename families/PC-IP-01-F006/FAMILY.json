@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F006",
+  "title": "Extremal laws of sums",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Probability"
+  ],
+  "summary": "Optimize probabilities or ratios under restrictions on independence, variance or support.",
+  "sources": [],
+  "path": "README.md"
+}

@@ -1,0 +1,73 @@
+locator,section,kind,heading,path,formula_count,role
+S066-00,66,Introduction,A sharp permanent ratio with two entries per row,proof.md#s066-00,5,Main
+S066-01,66,Theorem,Theorem 51 · A sharp permanent ratio with two entries per row,proof.md#s066-01,14,Main
+S066-02,66,Argument,The constants of each face,proof.md#s066-02,8,Main
+S066-03,66,Argument,Calculation for a single cycle,proof.md#s066-03,35,Main
+S066-04,66,Argument,From one row to a full sparse matrix,proof.md#s066-04,17,Main
+S066-05,66,Note,The original Gyires inequality and equality cases,proof.md#s066-05,9,Main
+S067-01,67,Argument,permanent inequality,proof.md#s067-01,1,Main
+S067-02,67,Argument,Convex Geometry,proof.md#s067-02,1,Main
+S067-03,67,Argument,Reverse covering and plane problems,proof.md#s067-03,1,Main
+S067-04,67,Argument,Normalization of the permanent,proof.md#s067-04,0,Main
+S067-05,67,Argument,The spectral restriction,proof.md#s067-05,0,Main
+S068-01,68,Theorem,Theorem 52 · Two column types and a Poisson binomial maximum,proof.md#s068-01,9,Main
+S068-02,68,Lemma,Lemma · A probability lemma,proof.md#s068-02,27,Main
+S068-03,68,Argument,Return the matrix,proof.md#s068-03,16,Main
+S068-04,68,Counterexample,Counterexample · An example for three types of columns,proof.md#s068-04,2,Main
+S069-01,69,Theorem,Theorem 53 · One exceptional column of a stochastic matrix,proof.md#s069-01,7,Main
+S069-02,69,Argument,Reduction of any two types of columns,proof.md#s069-02,35,Main
+S069-03,69,Argument,A special column completes the comparison for all orders,proof.md#s069-03,27,Main
+S070-01,70,Theorem,Theorem 54 · Boundary reduction for the Gram inequality,proof.md#s070-01,11,Main
+S070-02,70,Argument,Row variation,proof.md#s070-02,20,Main
+S070-03,70,Argument,Second-order column variation,proof.md#s070-03,17,Main
+S076-01,76,Theorem,Theorem 59 · An equality probability for two binomial variables,proof.md#s076-01,9,Main
+S076-02,76,Argument,There is a weight that retains its original value,proof.md#s076-02,17,Main
+S076-03,76,Argument,Areas with large variance,proof.md#s076-03,27,Main
+S076-04,76,Argument,$r=1$ An infinite-parameter band,proof.md#s076-04,26,Main
+S076-05,76,Note,Exhaustive certificates for small parameters,proof.md#s076-05,37,Main
+S077-01,77,Theorem,Theorem 60 · The Gyires inequality for two row or column types,proof.md#s077-01,8,Main
+S077-02,77,Argument,The second Gram comparison,proof.md#s077-02,30,Main
+S077-03,77,Note,All equal signs on the first side,proof.md#s077-03,23,Main
+S077-04,77,Argument,The two endpoints can be different,proof.md#s077-04,8,Main
+S081-01,81,Argument,Gyires permanent problem,proof.md#s081-01,0,Main
+S081-02,81,Conclusion,Poisson binomial extreme values,proof.md#s081-02,3,Main
+S081-03,81,Argument,Recent evidence on similar probability problems,proof.md#s081-03,3,Main
+S081-04,81,Argument,Computational inputs,proof.md#s081-04,0,Main
+S081-05,81,Note,Gram and one-sided bounds,proof.md#s081-05,0,Main
+S086-01,86,Theorem,Theorem 68 · Rank-two permanents with reflected rows and columns,proof.md#s086-01,9,Main
+S086-02,86,Argument,Converted into two unit cubes,proof.md#s086-02,19,Main
+S086-03,86,Argument,Vertex comparison,proof.md#s086-03,33,Main
+S087-01,87,Theorem,Theorem 69 · A one-sided Gram bound under row symmetry,proof.md#s087-01,6,Main
+S087-02,87,Argument,Dimension reduction using real-rooted polynomials,proof.md#s087-02,42,Main
+S087-03,87,Argument,The first term is compensated by the variance difference,proof.md#s087-03,17,Main
+S088-01,88,Theorem,Theorem 70 · A scalar criterion at rank two and tests through order twenty,proof.md#s088-01,7,Main
+S088-02,88,Argument,The support of a minimal matrix,proof.md#s088-02,12,Main
+S088-03,88,Argument,Exactly three types on each side,proof.md#s088-03,27,Main
+S088-04,88,Note,The finite certificate,proof.md#s088-04,6,Main
+S055-01,55,Theorem,Theorem 42 · Ordinary and fractional costs for the Birkhoff polytope,proof.md#s055-01,7,Supporting
+S055-02,55,Argument,Edges and coordinates,proof.md#s055-02,28,Supporting
+S055-03,55,Argument,Fractional cost,proof.md#s055-03,14,Supporting
+S055-04,55,Argument,The gap in ordinary coverage,proof.md#s055-04,25,Supporting
+S055-05,55,Argument,Fixed relative gap,proof.md#s055-05,10,Supporting
+S055-06,55,Argument,Characterization of fractional optimal measures,proof.md#s055-06,39,Supporting
+S073-01,73,Theorem,Theorem 57 · A square-root bound and its large-mean constant,proof.md#s073-01,8,Supporting
+S073-02,73,Argument,A point-mass bound,proof.md#s073-02,33,Supporting
+S073-03,73,Argument,Exact constants at large mean values,proof.md#s073-03,14,Supporting
+S073-04,73,Argument,The variance also tends to infinity,proof.md#s073-04,9,Supporting
+S073-05,73,Argument,The sharpness of the sample mean,proof.md#s073-05,18,Supporting
+S046-00,46,Introduction,"Products, joins and pyramids",proof.md#s046-00,6,Supporting
+S046-01,46,Theorem,Theorem 33 (Exact constants of simplex direct sums),proof.md#s046-01,20,Supporting
+S046-02,46,Theorem,Theorem 34 (Affine joins),proof.md#s046-02,7,Supporting
+S046-03,46,Note,Proof,proof.md#s046-03,30,Supporting
+S046-04,46,Argument,"One factor is an ellipsoid, and the other factor is arbitrary",proof.md#s046-04,14,Supporting
+S047-01,47,Theorem,Theorem 35 · Integral versus fractional covering costs,proof.md#s047-01,30,Supporting
+S047-02,47,Argument,General upper bound for fractions,proof.md#s047-02,19,Supporting
+S072-01,72,Theorem,Theorem 56 · The two central candidates for a density ratio,proof.md#s072-01,14,Supporting
+S072-02,72,Note,Proof,proof.md#s072-02,25,Supporting
+S040-01,40,Theorem,Theorem 29 (Simplex case of Fejes Tóth conjecture),proof.md#s040-01,7,Supporting
+S040-02,40,Lemma,Lemma · Sign lemma,proof.md#s040-02,13,Supporting
+S040-03,40,Argument,Loss of scale on a facet,proof.md#s040-03,28,Supporting
+S040-04,40,Argument,The contrapositive gives a strict margin,proof.md#s040-04,13,Supporting
+S040-05,40,Argument,Choosing a segment for each remaining copy,proof.md#s040-05,35,Supporting
+S040-06,40,Conclusion,Optimality and Countable Extensions,proof.md#s040-06,25,Supporting
+S040-07,40,Corollary,Corollary · Prisms with either sign of homothety,proof.md#s040-07,23,Supporting

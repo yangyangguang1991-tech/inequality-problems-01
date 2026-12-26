@@ -1,0 +1,14 @@
+{
+  "id": "PC-IP-01-F002",
+  "title": "Coverings by equal positive homothets",
+  "type": "Problem family",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "summary": "Minimize the common scale of translated copies with a fixed orientation.",
+  "sources": [],
+  "path": "README.md"
+}

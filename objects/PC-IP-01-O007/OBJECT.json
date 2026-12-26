@@ -1,0 +1,30 @@
+{
+  "id": "PC-IP-01-O007",
+  "title": "Standard probability simplex",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Convex geometry"
+  ],
+  "sources": [
+    {
+      "name": "Yu et al., simplex coverings",
+      "identifier": "files.ele-math.com/articles/mia-26-48.pdf#page=10",
+      "url": "https://files.ele-math.com/articles/mia-26-48.pdf#page=10"
+    },
+    {
+      "name": "files.ele-math.com",
+      "identifier": "files.ele-math.com/articles/mia-26-48.pdf#page=7",
+      "url": "https://files.ele-math.com/articles/mia-26-48.pdf#page=7"
+    },
+    {
+      "name": "files.ele-math.com",
+      "identifier": "files.ele-math.com/articles/mia-26-48.pdf#page=11",
+      "url": "https://files.ele-math.com/articles/mia-26-48.pdf#page=11"
+    }
+  ],
+  "summary": "What scale is optimal with D + k copies of a simplex on D vertices when D is at least k squared or at least 4k minus 4, and with seven or eight copies of a tetrahedron?",
+  "path": "README.md"
+}

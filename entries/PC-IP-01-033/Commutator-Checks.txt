@@ -1,0 +1,2 @@
+Dimension 16 nonidentity labels 255 commuting splits 0
+Dimension 32 nonidentity labels 1023 commuting splits 0

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite PC-IP-01-021 in Inequality Problems, Volume I. Cite the underlying papers separately."
+type: dataset
+title: "PC-IP-01-021 — The critical mass ratio for a nine-dimensional simplex with one stable facet"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "An isolated zero of a system of 29 quadratics specifies the infimum between 1.0480871674 and 1.0480871678. A singular certificate excludes the endpoint and a perturbation approaches it. For volume densities the infimum is strictly between the square of this ratio and 1.159606."
+
+url: "https://github.com/yangyangguang1991-tech/inequality-problems-01/tree/v1.0.0/entries/PC-IP-01-021"

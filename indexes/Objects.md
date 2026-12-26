@@ -1,0 +1,43 @@
+# Research objects
+
+[Indexes](README.md)
+
+- [PC-IP-01-O001](../objects/PC-IP-01-O001/README.md) Optimal discrete weight
+- [PC-IP-01-O002](../objects/PC-IP-01-O002/README.md) Rescaled quadratic coefficient
+- [PC-IP-01-O003](../objects/PC-IP-01-O003/README.md) Power-weight generating function
+- [PC-IP-01-O004](../objects/PC-IP-01-O004/README.md) Alternative discrete weight
+- [PC-IP-01-O005](../objects/PC-IP-01-O005/README.md) Retained cube corners
+- [PC-IP-01-O006](../objects/PC-IP-01-O006/README.md) Unit cross-polytope
+- [PC-IP-01-O007](../objects/PC-IP-01-O007/README.md) Standard probability simplex
+- [PC-IP-01-O008](../objects/PC-IP-01-O008/README.md) Signed homothetic cost
+- [PC-IP-01-O009](../objects/PC-IP-01-O009/README.md) Fractional covering cost
+- [PC-IP-01-O010](../objects/PC-IP-01-O010/README.md) Planar covering efficiency
+- [PC-IP-01-O011](../objects/PC-IP-01-O011/README.md) Likelihood contrast
+- [PC-IP-01-O012](../objects/PC-IP-01-O012/README.md) Weighted power mean
+- [PC-IP-01-O013](../objects/PC-IP-01-O013/README.md) Nesbitt excess
+- [PC-IP-01-O014](../objects/PC-IP-01-O014/README.md) Reciprocal root information for a cubic
+- [PC-IP-01-O015](../objects/PC-IP-01-O015/README.md) Distance perturbation form
+- [PC-IP-01-O016](../objects/PC-IP-01-O016/README.md) Stochastic Gram permanent
+- [PC-IP-01-O017](../objects/PC-IP-01-O017/README.md) Poisson density ratio
+- [PC-IP-01-O018](../objects/PC-IP-01-O018/README.md) Independent-sum extremal function
+- [PC-IP-01-O019](../objects/PC-IP-01-O019/README.md) Split-vertex transfer matrix
+- [PC-IP-01-O020](../objects/PC-IP-01-O020/README.md) Polar normals of a simplex
+- [PC-IP-01-O021](../objects/PC-IP-01-O021/README.md) Infimal barycentric ratio
+- [PC-IP-01-O022](../objects/PC-IP-01-O022/README.md) Message cost of a pair of bases
+- [PC-IP-01-O023](../objects/PC-IP-01-O023/README.md) Two measurements on a ququart
+- [PC-IP-01-O024](../objects/PC-IP-01-O024/README.md) Thirteen-ray conflict graph
+- [PC-IP-01-O025](../objects/PC-IP-01-O025/README.md) Boolean noise deficit
+- [PC-IP-01-O026](../objects/PC-IP-01-O026/README.md) Rank-seven spectral polynomial
+- [PC-IP-01-O027](../objects/PC-IP-01-O027/README.md) Middle exterior power in rank eight
+- [PC-IP-01-O028](../objects/PC-IP-01-O028/README.md) Counts of binary affine planes
+- [PC-IP-01-O029](../objects/PC-IP-01-O029/README.md) Even Pauli moments
+- [PC-IP-01-O030](../objects/PC-IP-01-O030/README.md) Four-column Pauli compression
+- [PC-IP-01-O031](../objects/PC-IP-01-O031/README.md) Ordered multiplicity blocks
+- [PC-IP-01-O032](../objects/PC-IP-01-O032/README.md) Support in a stabilizer basis
+- [PC-IP-01-O033](../objects/PC-IP-01-O033/README.md) Pauli centralizer of a reduction
+- [PC-IP-01-O034](../objects/PC-IP-01-O034/README.md) Dyadic spectral flag
+- [PC-IP-01-O035](../objects/PC-IP-01-O035/README.md) Projection prefix sums
+- [PC-IP-01-O036](../objects/PC-IP-01-O036/README.md) Sequence of spectral drops
+- [PC-IP-01-O037](../objects/PC-IP-01-O037/README.md) Threefold convolution of a state
+- [PC-IP-01-O038](../objects/PC-IP-01-O038/README.md) Spectrum of equal-length blocks
+- [PC-IP-01-O039](../objects/PC-IP-01-O039/README.md) Rank-eight concentration threshold

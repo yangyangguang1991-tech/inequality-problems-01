@@ -1,0 +1,130 @@
+id,record_type,title,path
+PC-IP-01-001,Problem,Does the optimal Hardy–Rellich–Birman weight have a positive expansion at every admissible lattice point?,entries/PC-IP-01-001/README.md
+PC-IP-01-002,Problem,What denominator clears the quadratic coefficients in Remark 6 of the earlier expansion problem?,entries/PC-IP-01-002/README.md
+PC-IP-01-003,Problem,When do odd Taylor coefficients of the power weight admit a positive moment representation?,entries/PC-IP-01-003/README.md
+PC-IP-01-004,Problem,"For which orders, exponents and lattice sites is the alternative weight positive or larger than the classical weight?",entries/PC-IP-01-004/README.md
+PC-IP-01-005,Problem,Which retained vertices of a cube force six or seven smaller positive homothets to cover a body?,entries/PC-IP-01-005/README.md
+PC-IP-01-006,Problem,When does the optimal common scale for the unit cross-polytope first decrease as copies are added beyond twice the dimension?,entries/PC-IP-01-006/README.md
+PC-IP-01-007,Problem,"What scale is optimal with D + k copies of a simplex on D vertices when D is at least k squared or at least 4k minus 4, and with seven or eight copies of a tetrahedron?",entries/PC-IP-01-007/README.md
+PC-IP-01-008,Problem,What total absolute scale is forced if positive and negative homothets may be mixed?,entries/PC-IP-01-008/README.md
+PC-IP-01-009,Problem,When is a vertex or torus measure optimal for bounding a fractional covering cost?,entries/PC-IP-01-009/README.md
+PC-IP-01-010,Problem,How do reversal and Cartesian products affect the covering cost of a convex disk?,entries/PC-IP-01-010/README.md
+PC-IP-01-011,Problem,What Jensen–Shannon divergences are possible when total variation and half the triangular discrimination are fixed?,entries/PC-IP-01-011/README.md
+PC-IP-01-012,Problem,Which data minimize and maximize a power-mean ratio at fixed weights and range?,entries/PC-IP-01-012/README.md
+PC-IP-01-013,Problem,What is the least excess of the normalized Nesbitt sum at a given distance from the uniform vector?,entries/PC-IP-01-013/README.md
+PC-IP-01-014,Problem,What sharp remainder survives in the three-root reciprocal Fisher information inequality?,entries/PC-IP-01-014/README.md
+PC-IP-01-015,Problem,Which perturbations preserve negative definiteness for signed groups at fixed locations?,entries/PC-IP-01-015/README.md
+PC-IP-01-016,Problem,When is the permanent of a stochastic Gram matrix bounded by that of its doubly stochastic factor?,entries/PC-IP-01-016/README.md
+PC-IP-01-017,Problem,"What is the sharp uniform square-root factor for pointwise comparison with a Poisson law of equal mean, and how can the optimum at prescribed moments be computed?",entries/PC-IP-01-017/README.md
+PC-IP-01-018,Problem,How does the maximum probability that a scaled observation exceeds the sum of independent copies depend on support and scale?,entries/PC-IP-01-018/README.md
+PC-IP-01-019,Problem,What can the trace formula for a split-vertex Ising cell tell us about the first zero and the other passbands?,entries/PC-IP-01-019/README.md
+PC-IP-01-020,Problem,Can a homogeneous nine-dimensional simplex have exactly one stable facet?,entries/PC-IP-01-020/README.md
+PC-IP-01-021,Problem,What is the infimum of the barycentric mass ratio permitting exactly one stable facet in dimension nine?,entries/PC-IP-01-021/README.md
+PC-IP-01-022,Problem,In which dimension can two projective measurement settings first require more classical messages than the dimension?,entries/PC-IP-01-022/README.md
+PC-IP-01-023,Problem,Can two arbitrary measurements on a ququart beat four classical messages in a perfect communication game?,entries/PC-IP-01-023/README.md
+PC-IP-01-024,Problem,How few preparations and promised pairs suffice for a perfect separation with binary outputs in dimension three?,entries/PC-IP-01-024/README.md
+PC-IP-01-025,Problem,Does the stated coefficient give a universal lower bound on the balanced Boolean information deficit in terms of the noise-stability deficit?,entries/PC-IP-01-025/README.md
+PC-IP-01-026,Problem,Can the rank-seven fourth moment comparison be checked by a small rational certificate?,entries/PC-IP-01-026/README.md
+PC-IP-01-027,Problem,Which frame conditions or amplitude restrictions imply the sorted-basis bound at rank eight?,entries/PC-IP-01-027/README.md
+PC-IP-01-028,Problem,How far can the fourth moment move from its sorted value for an arbitrary Schmidt spectrum?,entries/PC-IP-01-028/README.md
+PC-IP-01-029,Problem,For which entropy orders and fixed spectra does a sorted state remain optimal?,entries/PC-IP-01-029/README.md
+PC-IP-01-030,Problem,Can low Schmidt rank remove dependence on the number of ancillary qubits at higher orders?,entries/PC-IP-01-030/README.md
+PC-IP-01-031,Problem,How much multiplicity suffices for the sorted state to optimize the rank-eight fourth moment?,entries/PC-IP-01-031/README.md
+PC-IP-01-032,Problem,When do bounds on stabilizer-basis support suffice at ranks eight and nine?,entries/PC-IP-01-032/README.md
+PC-IP-01-033,Problem,Which symmetries of a reduced state enforce the sorted fourth-moment comparison?,entries/PC-IP-01-033/README.md
+PC-IP-01-034,Problem,When are all minimizers of a fixed-spectrum entropy related by local Clifford operations?,entries/PC-IP-01-034/README.md
+PC-IP-01-035,Problem,Which non-dyadic cutoffs can occur in a spectrum while preserving the sorted fourth-moment maximum?,entries/PC-IP-01-035/README.md
+PC-IP-01-036,Problem,Which collections of spectral drops can be treated simultaneously in arbitrary registers?,entries/PC-IP-01-036/README.md
+PC-IP-01-037,Problem,How concentrated can threefold convolution be under eigenvalue caps on its inputs?,entries/PC-IP-01-037/README.md
+PC-IP-01-038,Problem,Which four-block spectra admit a proof with dimension bounds or with arbitrary ancillas?,entries/PC-IP-01-038/README.md
+PC-IP-01-039,Problem,Can the sorted state be proved optimal on an open set of distinct rank-eight amplitudes with no restriction on the two registers?,entries/PC-IP-01-039/README.md
+PC-IP-01-A001,Article,Positive expansions of the optimal discrete weight,articles/PC-IP-01-A001/README.md
+PC-IP-01-A002,Article,Integrality and parity of a discrete weight,articles/PC-IP-01-A002/README.md
+PC-IP-01-A003,Article,Moments of a first-order power weight,articles/PC-IP-01-A003/README.md
+PC-IP-01-A004,Article,Sign changes in the alternative Birman weight,articles/PC-IP-01-A004/README.md
+PC-IP-01-A005,Article,Truncated boxes and illumination in three dimensions,articles/PC-IP-01-A005/README.md
+PC-IP-01-A006,Article,Cross-polytopes with a few extra copies,articles/PC-IP-01-A006/README.md
+PC-IP-01-A007,Article,Common scales for covers of a simplex,articles/PC-IP-01-A007/README.md
+PC-IP-01-A008,Article,Signed covers of simplices and truncations,articles/PC-IP-01-A008/README.md
+PC-IP-01-A009,Article,Fractional covering costs of graph bodies and polytopes,articles/PC-IP-01-A009/README.md
+PC-IP-01-A010,Article,Planar and product bounds for signed coverings,articles/PC-IP-01-A010/README.md
+PC-IP-01-A011,Article,The information interval at two fixed distances,articles/PC-IP-01-A011/README.md
+PC-IP-01-A012,Article,Power-mean ratios with prescribed weights,articles/PC-IP-01-A012/README.md
+PC-IP-01-A013,Article,A Nesbitt sum at fixed total variation,articles/PC-IP-01-A013/README.md
+PC-IP-01-A014,Article,A cubic remainder for finite free convolution,articles/PC-IP-01-A014/README.md
+PC-IP-01-A015,Article,A sharp perturbation of a distance form,articles/PC-IP-01-A015/README.md
+PC-IP-01-A016,Article,Permanent bounds beyond the Gyires ratio,articles/PC-IP-01-A016/README.md
+PC-IP-01-A017,Article,The sharp square-root constant for Poisson-binomial density ratios,articles/PC-IP-01-A017/README.md
+PC-IP-01-A018,Article,Support budgets and jumps for independent sums,articles/PC-IP-01-A018/README.md
+PC-IP-01-A019,Article,Lee–Yang zeros along cyclic graph covers,articles/PC-IP-01-A019/README.md
+PC-IP-01-A020,Article,Stable facets of a homogeneous simplex,articles/PC-IP-01-A020/README.md
+PC-IP-01-A021,Article,The critical mass ratio for a nine-dimensional simplex with one stable facet,articles/PC-IP-01-A021/README.md
+PC-IP-01-A022,Article,Two projective measurements and perfect messages,articles/PC-IP-01-A022/README.md
+PC-IP-01-A023,Article,Perfect ququart communication and a small-error threshold,articles/PC-IP-01-A023/README.md
+PC-IP-01-A024,Article,Minimal conflict graphs for a qutrit advantage,articles/PC-IP-01-A024/README.md
+PC-IP-01-A025,Article,A deficit in balanced Boolean information,articles/PC-IP-01-A025/README.md
+PC-IP-01-A026,Article,A rational certificate at Schmidt rank seven,articles/PC-IP-01-A026/README.md
+PC-IP-01-A027,Article,Exterior powers at Schmidt rank eight,articles/PC-IP-01-A027/README.md
+PC-IP-01-A028,Article,Spectral error estimates from binary planes,articles/PC-IP-01-A028/README.md
+PC-IP-01-A029,Article,Real orders and the limits of universal sorting,articles/PC-IP-01-A029/README.md
+PC-IP-01-A030,Article,Small ranks at integral and real orders,articles/PC-IP-01-A030/README.md
+PC-IP-01-A031,Article,Repeated Schmidt amplitudes and equality cases,articles/PC-IP-01-A031/README.md
+PC-IP-01-A032,Article,Sparse Schmidt support and exceptional spectral blocks,articles/PC-IP-01-A032/README.md
+PC-IP-01-A033,Article,Pauli symmetries of reduced states,articles/PC-IP-01-A033/README.md
+PC-IP-01-A034,Article,Dyadic spectral steps and stability,articles/PC-IP-01-A034/README.md
+PC-IP-01-A035,Article,Projection bounds beyond dyadic ranks,articles/PC-IP-01-A035/README.md
+PC-IP-01-A036,Article,Multiple drops and grouped Schmidt spectra,articles/PC-IP-01-A036/README.md
+PC-IP-01-A037,Article,Threefold quantum convolution and mixed moments,articles/PC-IP-01-A037/README.md
+PC-IP-01-A038,Article,Four blocks and adjacent spectral drops,articles/PC-IP-01-A038/README.md
+PC-IP-01-A039,Article,An open set of rank-eight spectra and a four-block comparison,articles/PC-IP-01-A039/README.md
+PC-IP-01-F001,Family,"Discrete Hardy, Rellich and Birman inequalities",families/PC-IP-01-F001/README.md
+PC-IP-01-F002,Family,Coverings by equal positive homothets,families/PC-IP-01-F002/README.md
+PC-IP-01-F003,Family,Signed and fractional covering costs,families/PC-IP-01-F003/README.md
+PC-IP-01-F004,Family,Moment and variational inequalities,families/PC-IP-01-F004/README.md
+PC-IP-01-F005,Family,Permanents of stochastic matrices,families/PC-IP-01-F005/README.md
+PC-IP-01-F006,Family,Extremal laws of sums,families/PC-IP-01-F006/README.md
+PC-IP-01-F007,Family,Partition functions under covers,families/PC-IP-01-F007/README.md
+PC-IP-01-F008,Family,Stable facets of simplices,families/PC-IP-01-F008/README.md
+PC-IP-01-F009,Family,Finite perfect communication games,families/PC-IP-01-F009/README.md
+PC-IP-01-F010,Family,Information and noise stability,families/PC-IP-01-F010/README.md
+PC-IP-01-F011,Family,Stabilizer entropy at prescribed rank,families/PC-IP-01-F011/README.md
+PC-IP-01-F012,Family,Stabilizer moments and spectral projections,families/PC-IP-01-F012/README.md
+PC-IP-01-O001,Object,Optimal discrete weight,objects/PC-IP-01-O001/README.md
+PC-IP-01-O002,Object,Rescaled quadratic coefficient,objects/PC-IP-01-O002/README.md
+PC-IP-01-O003,Object,Power-weight generating function,objects/PC-IP-01-O003/README.md
+PC-IP-01-O004,Object,Alternative discrete weight,objects/PC-IP-01-O004/README.md
+PC-IP-01-O005,Object,Retained cube corners,objects/PC-IP-01-O005/README.md
+PC-IP-01-O006,Object,Unit cross-polytope,objects/PC-IP-01-O006/README.md
+PC-IP-01-O007,Object,Standard probability simplex,objects/PC-IP-01-O007/README.md
+PC-IP-01-O008,Object,Signed homothetic cost,objects/PC-IP-01-O008/README.md
+PC-IP-01-O009,Object,Fractional covering cost,objects/PC-IP-01-O009/README.md
+PC-IP-01-O010,Object,Planar covering efficiency,objects/PC-IP-01-O010/README.md
+PC-IP-01-O011,Object,Likelihood contrast,objects/PC-IP-01-O011/README.md
+PC-IP-01-O012,Object,Weighted power mean,objects/PC-IP-01-O012/README.md
+PC-IP-01-O013,Object,Nesbitt excess,objects/PC-IP-01-O013/README.md
+PC-IP-01-O014,Object,Reciprocal root information for a cubic,objects/PC-IP-01-O014/README.md
+PC-IP-01-O015,Object,Distance perturbation form,objects/PC-IP-01-O015/README.md
+PC-IP-01-O016,Object,Stochastic Gram permanent,objects/PC-IP-01-O016/README.md
+PC-IP-01-O017,Object,Poisson density ratio,objects/PC-IP-01-O017/README.md
+PC-IP-01-O018,Object,Independent-sum extremal function,objects/PC-IP-01-O018/README.md
+PC-IP-01-O019,Object,Split-vertex transfer matrix,objects/PC-IP-01-O019/README.md
+PC-IP-01-O020,Object,Polar normals of a simplex,objects/PC-IP-01-O020/README.md
+PC-IP-01-O021,Object,Infimal barycentric ratio,objects/PC-IP-01-O021/README.md
+PC-IP-01-O022,Object,Message cost of a pair of bases,objects/PC-IP-01-O022/README.md
+PC-IP-01-O023,Object,Two measurements on a ququart,objects/PC-IP-01-O023/README.md
+PC-IP-01-O024,Object,Thirteen-ray conflict graph,objects/PC-IP-01-O024/README.md
+PC-IP-01-O025,Object,Boolean noise deficit,objects/PC-IP-01-O025/README.md
+PC-IP-01-O026,Object,Rank-seven spectral polynomial,objects/PC-IP-01-O026/README.md
+PC-IP-01-O027,Object,Middle exterior power in rank eight,objects/PC-IP-01-O027/README.md
+PC-IP-01-O028,Object,Counts of binary affine planes,objects/PC-IP-01-O028/README.md
+PC-IP-01-O029,Object,Even Pauli moments,objects/PC-IP-01-O029/README.md
+PC-IP-01-O030,Object,Four-column Pauli compression,objects/PC-IP-01-O030/README.md
+PC-IP-01-O031,Object,Ordered multiplicity blocks,objects/PC-IP-01-O031/README.md
+PC-IP-01-O032,Object,Support in a stabilizer basis,objects/PC-IP-01-O032/README.md
+PC-IP-01-O033,Object,Pauli centralizer of a reduction,objects/PC-IP-01-O033/README.md
+PC-IP-01-O034,Object,Dyadic spectral flag,objects/PC-IP-01-O034/README.md
+PC-IP-01-O035,Object,Projection prefix sums,objects/PC-IP-01-O035/README.md
+PC-IP-01-O036,Object,Sequence of spectral drops,objects/PC-IP-01-O036/README.md
+PC-IP-01-O037,Object,Threefold convolution of a state,objects/PC-IP-01-O037/README.md
+PC-IP-01-O038,Object,Spectrum of equal-length blocks,objects/PC-IP-01-O038/README.md
+PC-IP-01-O039,Object,Rank-eight concentration threshold,objects/PC-IP-01-O039/README.md

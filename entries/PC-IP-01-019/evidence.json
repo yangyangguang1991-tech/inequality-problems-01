@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P028",
+    "title": "Gaussian integers for graph covers",
+    "file": "P028.js",
+    "sha256": "66120413b5e5b4cba3539ea7e2205b15e6da9ebd5963925c93d7b7d61dda9716",
+    "inputs": {},
+    "stdout_sha256": "679a4d9821a1e207dd57e0eee8270b863e2f8c697d6b8e14f7d0599e24ea4161",
+    "invoke": "stdin"
+  },
+  {
+    "id": "E019",
+    "file": "E019.py",
+    "inputs": {},
+    "title": "Generate band angles for every integer partition of up to twelve sheets and recover all multiplicities by odd-divisor inversion. No trigonometric rounding is used.",
+    "sha256": "2704a098eff3c33edf4597d0f163c90ad87bd5d6dee76103d6dae76c55b87f02",
+    "stdout_sha256": "88939b740643f8f725933a67cfb8099cf220a77fda5ab4285630cce10a7c4f33",
+    "invoke": "script"
+  }
+]

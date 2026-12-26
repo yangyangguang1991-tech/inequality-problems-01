@@ -1,0 +1,3 @@
+Sign 1 orders 2312 zero upper bound 2228 maximum 1/10
+Sign -1 orders 2312 zero upper bound 2275 maximum 1/10
+Both one-triple examples verified

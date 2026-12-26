@@ -1,0 +1,4 @@
+Sorted codes 648
+18 projected 648
+limit 18 boxes 648 search [(0, 1), (1, 284), (2, 943), (3, 1127), (4, 254)] witness None
+Simultaneous orders exclude z > 1/18. Scale at least 127/218.

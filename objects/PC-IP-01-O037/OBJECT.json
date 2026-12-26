@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O037",
+  "title": "Threefold convolution of a state",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "sources": [
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2306.09292#page=8",
+      "url": "https://arxiv.org/pdf/2306.09292#page=8"
+    },
+    {
+      "name": "Open Quantum Problems",
+      "identifier": "E27",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Sierant, nonlocal stabilizer entropy",
+      "identifier": "arXiv 2609.13106v2",
+      "url": "https://arxiv.org/html/2609.13106v2"
+    }
+  ],
+  "summary": "How concentrated can threefold convolution be under eigenvalue caps on its inputs?",
+  "path": "README.md"
+}

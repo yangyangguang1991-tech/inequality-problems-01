@@ -1,0 +1,32 @@
+{
+  "id": "PC-IP-01-O024",
+  "title": "Thirteen-ray conflict graph",
+  "type": "Research object",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum communication"
+  ],
+  "sources": [
+    {
+      "name": "Cruzeiro, binary outputs",
+      "identifier": "arXiv 2608.05092v2#S5",
+      "url": "https://arxiv.org/html/2608.05092v2#S5"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 1501.03432#page=4",
+      "url": "https://arxiv.org/pdf/1501.03432#page=4"
+    },
+    {
+      "name": "arXiv",
+      "identifier": "arXiv 2608.05092v2#S6.SS3",
+      "url": "https://arxiv.org/html/2608.05092v2#S6.SS3"
+    }
+  ],
+  "summary": "How few preparations and promised pairs suffice for a perfect separation with binary outputs in dimension three?",
+  "path": "README.md"
+}

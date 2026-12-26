@@ -1,0 +1,14 @@
+{
+  "Boundary-Tests": {
+    "script": "Boundary-Tests.py",
+    "expected": "Boundary-Tests.txt"
+  },
+  "Cross-checks": {
+    "script": "Cross-checks.py",
+    "expected": "Cross-checks.txt"
+  },
+  "Independent-Examples": {
+    "script": "Independent-Examples.py",
+    "expected": "Independent-Examples.txt"
+  }
+}

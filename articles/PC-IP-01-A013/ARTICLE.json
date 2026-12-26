@@ -1,0 +1,39 @@
+{
+  "id": "PC-IP-01-A013",
+  "title": "A Nesbitt sum at fixed total variation",
+  "type": "Research article",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Inequalities"
+  ],
+  "sources": [
+    {
+      "name": "files.ele-math.com",
+      "identifier": "files.ele-math.com/articles/jmi-05-02.pdf",
+      "url": "https://files.ele-math.com/articles/jmi-05-02.pdf"
+    }
+  ],
+  "summary": "The minimum reduces to a finite choice of the number of coordinates above the mean, with constant entries on either side.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IP-01-O013"
+  ],
+  "family_ids": [
+    "PC-IP-01-F004"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IP-01-013",
+      "result": "Proof proposed",
+      "location": "Section 7 and the linked proof index",
+      "note": "The feasibility restrictions and possible ties between adjacent integers matter. The singular vertex is interpreted separately."
+    }
+  ],
+  "path": "README.md",
+  "pdf": "entries/PC-IP-01-013/article.pdf",
+  "tex": "entries/PC-IP-01-013/article.tex"
+}
